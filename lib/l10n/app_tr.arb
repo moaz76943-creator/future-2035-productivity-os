@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Cevaplar en çok nerede kayıp gidiyor",
   "analyticsStuckEmpty": "Bu dönemde henüz puanlanmış cevap yok.",
   "analyticsStuckDetail": "{attempts, plural, =1{1 cevaptan {again} “Tekrar” idi} other{{attempts} cevaptan {again} “Tekrar” idi}}",
-  "analyticsStuckMore": "{count, plural, =1{1 bölüm daha} other{{count} bölüm daha}}"
+  "analyticsStuckMore": "{count, plural, =1{1 bölüm daha} other{{count} bölüm daha}}",
+  "readingPreviousPart": "Önceki bölüm",
+  "readingNextPart": "Sonraki bölüm",
+  "readingReplayPart": "Bu bölümü tekrarla",
+  "readingSpeedSlower": "Daha yavaş",
+  "readingSpeedFaster": "Daha hızlı",
+  "readingFewerWords": "Bölüm başına daha az kelime",
+  "readingMoreWords": "Bölüm başına daha çok kelime"
 }

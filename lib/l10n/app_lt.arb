@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Kur atsakymai išslysta dažniausiai",
   "analyticsStuckEmpty": "Šiuo laikotarpiu dar nėra įvertintų atsakymų.",
   "analyticsStuckDetail": "{attempts, plural, one{{again} iš {attempts} atsakymo buvo „Dar kartą“} few{{again} iš {attempts} atsakymų buvo „Dar kartą“} other{{again} iš {attempts} atsakymų buvo „Dar kartą“}}",
-  "analyticsStuckMore": "{count, plural, one{dar {count} dalis} few{dar {count} dalys} other{dar {count} dalių}}"
+  "analyticsStuckMore": "{count, plural, one{dar {count} dalis} few{dar {count} dalys} other{dar {count} dalių}}",
+  "readingPreviousPart": "Ankstesnė dalis",
+  "readingNextPart": "Kita dalis",
+  "readingReplayPart": "Pakartoti šią dalį",
+  "readingSpeedSlower": "Lėčiau",
+  "readingSpeedFaster": "Greičiau",
+  "readingFewerWords": "Mažiau žodžių dalyje",
+  "readingMoreWords": "Daugiau žodžių dalyje"
 }

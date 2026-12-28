@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Kde odpovědi unikají nejčastěji",
   "analyticsStuckEmpty": "V tomto období zatím nejsou žádné hodnocené odpovědi.",
   "analyticsStuckDetail": "{attempts, plural, =1{{again} z 1 odpovědi byla „Znovu“} few{{again} ze {attempts} odpovědí bylo „Znovu“} other{{again} z {attempts} odpovědí bylo „Znovu“}}",
-  "analyticsStuckMore": "{count, plural, =1{ještě 1 část} few{ještě {count} části} other{ještě {count} částí}}"
+  "analyticsStuckMore": "{count, plural, =1{ještě 1 část} few{ještě {count} části} other{ještě {count} částí}}",
+  "readingPreviousPart": "Předchozí část",
+  "readingNextPart": "Další část",
+  "readingReplayPart": "Přehrát tuto část znovu",
+  "readingSpeedSlower": "Pomaleji",
+  "readingSpeedFaster": "Rychleji",
+  "readingFewerWords": "Méně slov na část",
+  "readingMoreWords": "Více slov na část"
 }

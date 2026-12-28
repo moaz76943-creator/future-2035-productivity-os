@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "જવાબો સૌથી વધુ ક્યાં છટકે છે",
   "analyticsStuckEmpty": "આ સમયગાળામાં હજુ મૂલ્યાંકિત જવાબો નથી.",
   "analyticsStuckDetail": "{attempts, plural, one{{attempts} જવાબમાંથી {again} “ફરી” હતો} other{{attempts} જવાબોમાંથી {again} “ફરી” હતા}}",
-  "analyticsStuckMore": "{count, plural, one{બીજો {count} વિભાગ} other{બીજા {count} વિભાગો}}"
+  "analyticsStuckMore": "{count, plural, one{બીજો {count} વિભાગ} other{બીજા {count} વિભાગો}}",
+  "readingPreviousPart": "પાછળનો ભાગ",
+  "readingNextPart": "આગળનો ભાગ",
+  "readingReplayPart": "આ ભાગ ફરી સાંભળો",
+  "readingSpeedSlower": "ધીમું",
+  "readingSpeedFaster": "ઝડપી",
+  "readingFewerWords": "ભાગ દીઠ ઓછા શબ્દો",
+  "readingMoreWords": "ભાગ દીઠ વધુ શબ્દો"
 }

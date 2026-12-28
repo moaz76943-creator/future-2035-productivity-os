@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "উত্তর সবচেয়ে বেশি কোথায় পিছলে যায়",
   "analyticsStuckEmpty": "এই সময়ে এখনো মূল্যায়িত উত্তর নেই।",
   "analyticsStuckDetail": "{attempts, plural, one{{attempts}টি উত্তরের মধ্যে {again}টি ছিল “আবার”} other{{attempts}টি উত্তরের মধ্যে {again}টি ছিল “আবার”}}",
-  "analyticsStuckMore": "{count, plural, one{আরও {count}টি বিভাগ} other{আরও {count}টি বিভাগ}}"
+  "analyticsStuckMore": "{count, plural, one{আরও {count}টি বিভাগ} other{আরও {count}টি বিভাগ}}",
+  "readingPreviousPart": "আগের অংশ",
+  "readingNextPart": "পরের অংশ",
+  "readingReplayPart": "এই অংশ আবার শুনুন",
+  "readingSpeedSlower": "ধীরে",
+  "readingSpeedFaster": "দ্রুত",
+  "readingFewerWords": "প্রতি অংশে কম শব্দ",
+  "readingMoreWords": "প্রতি অংশে বেশি শব্দ"
 }

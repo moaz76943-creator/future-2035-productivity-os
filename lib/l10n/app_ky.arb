@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Жооптор кайда көбүрөөк тайгаланып кетет",
   "analyticsStuckEmpty": "Бул мезгилде азырынча бааланган жооптор жок.",
   "analyticsStuckDetail": "{attempts, plural, =1{1 жооптун {again}-и «Кайра» болду} other{{attempts} жооптун {again}-и «Кайра» болду}}",
-  "analyticsStuckMore": "{count, plural, =1{дагы 1 бөлүм} other{дагы {count} бөлүм}}"
+  "analyticsStuckMore": "{count, plural, =1{дагы 1 бөлүм} other{дагы {count} бөлүм}}",
+  "readingPreviousPart": "Мурунку бөлүк",
+  "readingNextPart": "Кийинки бөлүк",
+  "readingReplayPart": "Бул бөлүктү кайталоо",
+  "readingSpeedSlower": "Жайыраак",
+  "readingSpeedFaster": "Тезирээк",
+  "readingFewerWords": "Бөлүккө аз сөз",
+  "readingMoreWords": "Бөлүккө көп сөз"
 }

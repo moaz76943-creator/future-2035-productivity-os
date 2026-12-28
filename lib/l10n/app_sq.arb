@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Ku rrëshqasin më shumë përgjigjet",
   "analyticsStuckEmpty": "Ende nuk ka përgjigje të vlerësuara në këtë periudhë.",
   "analyticsStuckDetail": "{attempts, plural, =1{{again} nga 1 përgjigje ishte «Përsëri»} other{{again} nga {attempts} përgjigje ishin «Përsëri»}}",
-  "analyticsStuckMore": "{count, plural, =1{edhe 1 pjesë} other{edhe {count} pjesë}}"
+  "analyticsStuckMore": "{count, plural, =1{edhe 1 pjesë} other{edhe {count} pjesë}}",
+  "readingPreviousPart": "Pjesa e mëparshme",
+  "readingNextPart": "Pjesa tjetër",
+  "readingReplayPart": "Përsërite këtë pjesë",
+  "readingSpeedSlower": "Më ngadalë",
+  "readingSpeedFaster": "Më shpejt",
+  "readingFewerWords": "Më pak fjalë për pjesë",
+  "readingMoreWords": "Më shumë fjalë për pjesë"
 }

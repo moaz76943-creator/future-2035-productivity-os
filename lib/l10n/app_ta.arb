@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "பதில்கள் எங்கே அதிகம் நழுவுகின்றன",
   "analyticsStuckEmpty": "இந்தக் காலத்தில் இன்னும் மதிப்பிடப்பட்ட பதில்கள் இல்லை.",
   "analyticsStuckDetail": "{attempts, plural, =1{1 பதிலில் {again} “மீண்டும்” ஆக இருந்தது} other{{attempts} பதில்களில் {again} “மீண்டும்” ஆக இருந்தன}}",
-  "analyticsStuckMore": "{count, plural, =1{மேலும் 1 பிரிவு} other{மேலும் {count} பிரிவுகள்}}"
+  "analyticsStuckMore": "{count, plural, =1{மேலும் 1 பிரிவு} other{மேலும் {count} பிரிவுகள்}}",
+  "readingPreviousPart": "முந்தைய பகுதி",
+  "readingNextPart": "அடுத்த பகுதி",
+  "readingReplayPart": "இந்தப் பகுதியை மீண்டும் கேளுங்கள்",
+  "readingSpeedSlower": "மெதுவாக",
+  "readingSpeedFaster": "வேகமாக",
+  "readingFewerWords": "பகுதிக்கு குறைவான சொற்கள்",
+  "readingMoreWords": "பகுதிக்கு அதிக சொற்கள்"
 }

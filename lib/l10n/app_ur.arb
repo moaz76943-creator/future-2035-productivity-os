@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "جوابات سب سے زیادہ کہاں پھسلتے ہیں",
   "analyticsStuckEmpty": "اس مدت میں ابھی جانچے گئے جوابات نہیں ہیں۔",
   "analyticsStuckDetail": "{attempts, plural, =1{1 جواب میں سے {again} ”دوبارہ“ تھا} other{{attempts} جوابات میں سے {again} ”دوبارہ“ تھے}}",
-  "analyticsStuckMore": "{count, plural, =1{1 اور حصہ} other{{count} اور حصے}}"
+  "analyticsStuckMore": "{count, plural, =1{1 اور حصہ} other{{count} اور حصے}}",
+  "readingPreviousPart": "پچھلا حصہ",
+  "readingNextPart": "اگلا حصہ",
+  "readingReplayPart": "یہ حصہ دوبارہ سنیں",
+  "readingSpeedSlower": "آہستہ",
+  "readingSpeedFaster": "تیز",
+  "readingFewerWords": "فی حصہ کم الفاظ",
+  "readingMoreWords": "فی حصہ زیادہ الفاظ"
 }

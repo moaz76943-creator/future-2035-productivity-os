@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "ഉത്തരങ്ങൾ ഏറ്റവും കൂടുതൽ വഴുതുന്നിടം",
   "analyticsStuckEmpty": "ഈ കാലയളവിൽ ഇതുവരെ വിലയിരുത്തിയ ഉത്തരങ്ങളില്ല.",
   "analyticsStuckDetail": "{attempts, plural, =1{1 ഉത്തരത്തിൽ {again} “വീണ്ടും” ആയിരുന്നു} other{{attempts} ഉത്തരങ്ങളിൽ {again} “വീണ്ടും” ആയിരുന്നു}}",
-  "analyticsStuckMore": "{count, plural, =1{1 വിഭാഗം കൂടി} other{{count} വിഭാഗങ്ങൾ കൂടി}}"
+  "analyticsStuckMore": "{count, plural, =1{1 വിഭാഗം കൂടി} other{{count} വിഭാഗങ്ങൾ കൂടി}}",
+  "readingPreviousPart": "മുൻ ഭാഗം",
+  "readingNextPart": "അടുത്ത ഭാഗം",
+  "readingReplayPart": "ഈ ഭാഗം വീണ്ടും കേൾക്കുക",
+  "readingSpeedSlower": "പതുക്കെ",
+  "readingSpeedFaster": "വേഗത്തിൽ",
+  "readingFewerWords": "ഭാഗത്തിന് കുറവ് വാക്കുകൾ",
+  "readingMoreWords": "ഭാഗത്തിന് കൂടുതൽ വാക്കുകൾ"
 }

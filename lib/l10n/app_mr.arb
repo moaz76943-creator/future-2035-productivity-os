@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "उत्तरे सर्वाधिक कुठे निसटतात",
   "analyticsStuckEmpty": "या काळात अजून मूल्यांकित उत्तरे नाहीत.",
   "analyticsStuckDetail": "{attempts, plural, =1{1 उत्तरापैकी {again} “पुन्हा” होते} other{{attempts} उत्तरांपैकी {again} “पुन्हा” होती}}",
-  "analyticsStuckMore": "{count, plural, =1{आणखी 1 विभाग} other{आणखी {count} विभाग}}"
+  "analyticsStuckMore": "{count, plural, =1{आणखी 1 विभाग} other{आणखी {count} विभाग}}",
+  "readingPreviousPart": "मागील भाग",
+  "readingNextPart": "पुढील भाग",
+  "readingReplayPart": "हा भाग पुन्हा ऐका",
+  "readingSpeedSlower": "हळू",
+  "readingSpeedFaster": "जलद",
+  "readingFewerWords": "प्रति भाग कमी शब्द",
+  "readingMoreWords": "प्रति भाग अधिक शब्द"
 }

@@ -135,10 +135,10 @@ class ReaderControls extends StatelessWidget {
                     children: [
                       _Letter('A', on: state.loopA != null, style: style, onTap: onLoopA, onLong: onLoopOff),
                       _Letter('B', on: state.loopB != null, style: style, onTap: onLoopB, onLong: onLoopOff),
-                      IconButton(color: ink, onPressed: onPrev, icon: const Icon(Icons.skip_previous_rounded)),
-                      IconButton(color: ink, onPressed: onReplay, icon: const Icon(Icons.replay_rounded)),
+                      IconButton(color: ink, tooltip: l10n.readingPreviousPart, onPressed: onPrev, icon: const Icon(Icons.skip_previous_rounded)),
+                      IconButton(color: ink, tooltip: l10n.readingReplayPart, onPressed: onReplay, icon: const Icon(Icons.replay_rounded)),
                       playButton,
-                      IconButton(color: ink, onPressed: onNext, icon: const Icon(Icons.skip_next_rounded)),
+                      IconButton(color: ink, tooltip: l10n.readingNextPart, onPressed: onNext, icon: const Icon(Icons.skip_next_rounded)),
                       IconButton(
                         color: ink,
                         tooltip: l10n.readingBookmarks,
@@ -153,6 +153,7 @@ class ReaderControls extends StatelessWidget {
                     children: [
                       IconButton(
                         color: ink,
+                        tooltip: l10n.readingSpeedSlower,
                         visualDensity: VisualDensity.compact,
                         onPressed: () => onRate(prefs.rate - 0.05),
                         icon: const Icon(Icons.remove_rounded),
@@ -178,6 +179,7 @@ class ReaderControls extends StatelessWidget {
                       ),
                       IconButton(
                         color: ink,
+                        tooltip: l10n.readingSpeedFaster,
                         visualDensity: VisualDensity.compact,
                         onPressed: () => onRate(prefs.rate + 0.05),
                         icon: const Icon(Icons.add_rounded),
@@ -268,6 +270,7 @@ class _ModeSwitch extends StatelessWidget {
             children: [
               IconButton(
                 color: ink,
+                tooltip: l10n.readingFewerWords,
                 visualDensity: VisualDensity.compact,
                 onPressed: words > 2 ? () => onWords(words - 1) : null,
                 icon: const Icon(Icons.remove_circle_outline_rounded),
@@ -275,6 +278,7 @@ class _ModeSwitch extends StatelessWidget {
               Flexible(child: Text(fmt.number(words), style: TextStyle(color: ink, fontWeight: FontWeight.w700, fontSize: 16))),
               IconButton(
                 color: ink,
+                tooltip: l10n.readingMoreWords,
                 visualDensity: VisualDensity.compact,
                 onPressed: words < 12 ? () => onWords(words + 1) : null,
                 icon: const Icon(Icons.add_circle_outline_rounded),

@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Waar antwoorde die meeste wegglip",
   "analyticsStuckEmpty": "Nog geen beoordeelde antwoorde in hierdie tydperk nie.",
   "analyticsStuckDetail": "{attempts, plural, =1{{again} van 1 antwoord was “Weer”} other{{again} van {attempts} antwoorde was “Weer”}}",
-  "analyticsStuckMore": "{count, plural, =1{1 verdere afdeling} other{{count} verdere afdelings}}"
+  "analyticsStuckMore": "{count, plural, =1{1 verdere afdeling} other{{count} verdere afdelings}}",
+  "readingPreviousPart": "Vorige deel",
+  "readingNextPart": "Volgende deel",
+  "readingReplayPart": "Herhaal hierdie deel",
+  "readingSpeedSlower": "Stadiger",
+  "readingSpeedFaster": "Vinniger",
+  "readingFewerWords": "Minder woorde per deel",
+  "readingMoreWords": "Meer woorde per deel"
 }

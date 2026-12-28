@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Waar antwoorden het meest wegglippen",
   "analyticsStuckEmpty": "Nog geen beoordeelde antwoorden in deze periode.",
   "analyticsStuckDetail": "{attempts, plural, =1{{again} van 1 antwoord was “Opnieuw”} other{{again} van {attempts} antwoorden waren “Opnieuw”}}",
-  "analyticsStuckMore": "{count, plural, =1{nog 1 deel} other{nog {count} delen}}"
+  "analyticsStuckMore": "{count, plural, =1{nog 1 deel} other{nog {count} delen}}",
+  "readingPreviousPart": "Vorige deel",
+  "readingNextPart": "Volgende deel",
+  "readingReplayPart": "Dit deel herhalen",
+  "readingSpeedSlower": "Langzamer",
+  "readingSpeedFaster": "Sneller",
+  "readingFewerWords": "Minder woorden per deel",
+  "readingMoreWords": "Meer woorden per deel"
 }

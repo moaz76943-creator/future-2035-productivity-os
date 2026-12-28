@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Majibu huteleza zaidi wapi",
   "analyticsStuckEmpty": "Bado hakuna majibu yaliyotathminiwa katika kipindi hiki.",
   "analyticsStuckDetail": "{attempts, plural, =1{{again} kati ya jibu 1 lilikuwa “Tena”} other{{again} kati ya majibu {attempts} yalikuwa “Tena”}}",
-  "analyticsStuckMore": "{count, plural, =1{sehemu 1 zaidi} other{sehemu {count} zaidi}}"
+  "analyticsStuckMore": "{count, plural, =1{sehemu 1 zaidi} other{sehemu {count} zaidi}}",
+  "readingPreviousPart": "Sehemu iliyotangulia",
+  "readingNextPart": "Sehemu inayofuata",
+  "readingReplayPart": "Rudia sehemu hii",
+  "readingSpeedSlower": "Polepole zaidi",
+  "readingSpeedFaster": "Haraka zaidi",
+  "readingFewerWords": "Maneno machache kwa sehemu",
+  "readingMoreWords": "Maneno mengi kwa sehemu"
 }

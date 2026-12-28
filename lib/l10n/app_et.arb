@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Kus vastused kõige rohkem käest libisevad",
   "analyticsStuckEmpty": "Selles ajavahemikus pole veel hinnatud vastuseid.",
   "analyticsStuckDetail": "{attempts, plural, =1{{again} 1 vastusest oli „Uuesti“} other{{again} {attempts} vastusest oli „Uuesti“}}",
-  "analyticsStuckMore": "{count, plural, =1{veel 1 osa} other{veel {count} osa}}"
+  "analyticsStuckMore": "{count, plural, =1{veel 1 osa} other{veel {count} osa}}",
+  "readingPreviousPart": "Eelmine osa",
+  "readingNextPart": "Järgmine osa",
+  "readingReplayPart": "Korda seda osa",
+  "readingSpeedSlower": "Aeglasemalt",
+  "readingSpeedFaster": "Kiiremini",
+  "readingFewerWords": "Vähem sõnu osa kohta",
+  "readingMoreWords": "Rohkem sõnu osa kohta"
 }

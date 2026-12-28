@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Къде отговорите се изплъзват най-често",
   "analyticsStuckEmpty": "Все още няма оценени отговори за този период.",
   "analyticsStuckDetail": "{attempts, plural, =1{{again} от 1 отговор беше „Отново“} other{{again} от {attempts} отговора бяха „Отново“}}",
-  "analyticsStuckMore": "{count, plural, =1{още 1 раздел} other{още {count} раздела}}"
+  "analyticsStuckMore": "{count, plural, =1{още 1 раздел} other{още {count} раздела}}",
+  "readingPreviousPart": "Предишна част",
+  "readingNextPart": "Следваща част",
+  "readingReplayPart": "Повтори тази част",
+  "readingSpeedSlower": "По-бавно",
+  "readingSpeedFaster": "По-бързо",
+  "readingFewerWords": "По-малко думи на част",
+  "readingMoreWords": "Повече думи на част"
 }

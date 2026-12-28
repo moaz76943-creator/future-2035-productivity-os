@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Var svar glider undan mest",
   "analyticsStuckEmpty": "Inga bedömda svar under den här perioden ännu.",
   "analyticsStuckDetail": "{attempts, plural, =1{{again} av 1 svar var ”Igen”} other{{again} av {attempts} svar var ”Igen”}}",
-  "analyticsStuckMore": "{count, plural, =1{1 del till} other{{count} delar till}}"
+  "analyticsStuckMore": "{count, plural, =1{1 del till} other{{count} delar till}}",
+  "readingPreviousPart": "Föregående del",
+  "readingNextPart": "Nästa del",
+  "readingReplayPart": "Spela upp den här delen igen",
+  "readingSpeedSlower": "Långsammare",
+  "readingSpeedFaster": "Snabbare",
+  "readingFewerWords": "Färre ord per del",
+  "readingMoreWords": "Fler ord per del"
 }

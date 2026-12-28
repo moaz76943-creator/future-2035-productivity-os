@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Câu trả lời tuột mất nhiều nhất ở đâu",
   "analyticsStuckEmpty": "Chưa có câu trả lời được chấm trong khoảng này.",
   "analyticsStuckDetail": "{attempts, plural, other{{again} trong {attempts} câu trả lời là “Ôn lại”}}",
-  "analyticsStuckMore": "{count, plural, other{thêm {count} phần}}"
+  "analyticsStuckMore": "{count, plural, other{thêm {count} phần}}",
+  "readingPreviousPart": "Phần trước",
+  "readingNextPart": "Phần tiếp theo",
+  "readingReplayPart": "Nghe lại phần này",
+  "readingSpeedSlower": "Chậm hơn",
+  "readingSpeedFaster": "Nhanh hơn",
+  "readingFewerWords": "Ít từ hơn mỗi phần",
+  "readingMoreWords": "Nhiều từ hơn mỗi phần"
 }

@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "답변이 가장 많이 빠져나가는 곳",
   "analyticsStuckEmpty": "이 기간에는 아직 채점된 답변이 없습니다.",
   "analyticsStuckDetail": "{attempts, plural, other{답변 {attempts}개 중 {again}개가 “다시”}}",
-  "analyticsStuckMore": "{count, plural, other{섹션 {count}개 더}}"
+  "analyticsStuckMore": "{count, plural, other{섹션 {count}개 더}}",
+  "readingPreviousPart": "이전 부분",
+  "readingNextPart": "다음 부분",
+  "readingReplayPart": "이 부분 다시 듣기",
+  "readingSpeedSlower": "더 느리게",
+  "readingSpeedFaster": "더 빠르게",
+  "readingFewerWords": "부분당 단어 줄이기",
+  "readingMoreWords": "부분당 단어 늘리기"
 }

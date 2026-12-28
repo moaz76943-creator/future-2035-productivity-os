@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Где ответы ускользают чаще всего",
   "analyticsStuckEmpty": "В этом периоде пока нет оценённых ответов.",
   "analyticsStuckDetail": "{attempts, plural, one{{again} из {attempts} ответа был «Снова»} few{{again} из {attempts} ответов было «Снова»} many{{again} из {attempts} ответов было «Снова»} other{{again} из {attempts} ответа был «Снова»}}",
-  "analyticsStuckMore": "{count, plural, one{ещё {count} раздел} few{ещё {count} раздела} many{ещё {count} разделов} other{ещё {count} раздела}}"
+  "analyticsStuckMore": "{count, plural, one{ещё {count} раздел} few{ещё {count} раздела} many{ещё {count} разделов} other{ещё {count} раздела}}",
+  "readingPreviousPart": "Предыдущая часть",
+  "readingNextPart": "Следующая часть",
+  "readingReplayPart": "Повторить эту часть",
+  "readingSpeedSlower": "Медленнее",
+  "readingSpeedFaster": "Быстрее",
+  "readingFewerWords": "Меньше слов в части",
+  "readingMoreWords": "Больше слов в части"
 }

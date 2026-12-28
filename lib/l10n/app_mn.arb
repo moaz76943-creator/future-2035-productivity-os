@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Хариултууд хаана хамгийн их гулсдаг вэ",
   "analyticsStuckEmpty": "Энэ хугацаанд одоогоор үнэлэгдсэн хариулт байхгүй.",
   "analyticsStuckDetail": "{attempts, plural, =1{1 хариултын {again} нь “Дахин” байсан} other{{attempts} хариултын {again} нь “Дахин” байсан}}",
-  "analyticsStuckMore": "{count, plural, =1{дахин 1 хэсэг} other{дахин {count} хэсэг}}"
+  "analyticsStuckMore": "{count, plural, =1{дахин 1 хэсэг} other{дахин {count} хэсэг}}",
+  "readingPreviousPart": "Өмнөх хэсэг",
+  "readingNextPart": "Дараагийн хэсэг",
+  "readingReplayPart": "Энэ хэсгийг давтах",
+  "readingSpeedSlower": "Удаан",
+  "readingSpeedFaster": "Хурдан",
+  "readingFewerWords": "Хэсэгт цөөн үг",
+  "readingMoreWords": "Хэсэгт олон үг"
 }

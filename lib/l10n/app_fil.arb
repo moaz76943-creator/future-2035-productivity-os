@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Kung saan pinakamakawala ang mga sagot",
   "analyticsStuckEmpty": "Wala pang na-grade na sagot sa panahong ito.",
   "analyticsStuckDetail": "{attempts, plural, one{{again} sa {attempts} sagot ay “Muli”} other{{again} sa {attempts} sagot ay “Muli”}}",
-  "analyticsStuckMore": "{count, plural, one{{count} pang seksyon} other{{count} pang seksyon}}"
+  "analyticsStuckMore": "{count, plural, one{{count} pang seksyon} other{{count} pang seksyon}}",
+  "readingPreviousPart": "Nakaraang bahagi",
+  "readingNextPart": "Susunod na bahagi",
+  "readingReplayPart": "Ulitin ang bahaging ito",
+  "readingSpeedSlower": "Mas mabagal",
+  "readingSpeedFaster": "Mas mabilis",
+  "readingFewerWords": "Mas kaunting salita bawat bahagi",
+  "readingMoreWords": "Mas maraming salita bawat bahagi"
 }

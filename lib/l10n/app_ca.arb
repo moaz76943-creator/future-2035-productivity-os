@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "On s'escapen més les respostes",
   "analyticsStuckEmpty": "Encara no hi ha respostes avaluades en aquest període.",
   "analyticsStuckDetail": "{attempts, plural, =1{{again} d'1 resposta va ser «De nou»} other{{again} de {attempts} respostes van ser «De nou»}}",
-  "analyticsStuckMore": "{count, plural, =1{1 secció més} other{{count} seccions més}}"
+  "analyticsStuckMore": "{count, plural, =1{1 secció més} other{{count} seccions més}}",
+  "readingPreviousPart": "Part anterior",
+  "readingNextPart": "Part següent",
+  "readingReplayPart": "Repeteix aquesta part",
+  "readingSpeedSlower": "Més lent",
+  "readingSpeedFaster": "Més ràpid",
+  "readingFewerWords": "Menys paraules per part",
+  "readingMoreWords": "Més paraules per part"
 }

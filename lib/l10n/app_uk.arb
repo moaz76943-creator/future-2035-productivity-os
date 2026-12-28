@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Де відповіді вислизають найчастіше",
   "analyticsStuckEmpty": "У цьому періоді ще немає оцінених відповідей.",
   "analyticsStuckDetail": "{attempts, plural, one{{again} з {attempts} відповіді була «Ще раз»} few{{again} з {attempts} відповідей було «Ще раз»} many{{again} з {attempts} відповідей було «Ще раз»} other{{again} з {attempts} відповіді була «Ще раз»}}",
-  "analyticsStuckMore": "{count, plural, one{ще {count} розділ} few{ще {count} розділи} many{ще {count} розділів} other{ще {count} розділу}}"
+  "analyticsStuckMore": "{count, plural, one{ще {count} розділ} few{ще {count} розділи} many{ще {count} розділів} other{ще {count} розділу}}",
+  "readingPreviousPart": "Попередня частина",
+  "readingNextPart": "Наступна частина",
+  "readingReplayPart": "Повторити цю частину",
+  "readingSpeedSlower": "Повільніше",
+  "readingSpeedFaster": "Швидше",
+  "readingFewerWords": "Менше слів у частині",
+  "readingMoreWords": "Більше слів у частині"
 }

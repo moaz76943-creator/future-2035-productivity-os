@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Hvor svar glipper mest",
   "analyticsStuckEmpty": "Ingen vurderte svar i denne perioden ennå.",
   "analyticsStuckDetail": "{attempts, plural, =1{{again} av 1 svar var «Igjen»} other{{again} av {attempts} svar var «Igjen»}}",
-  "analyticsStuckMore": "{count, plural, =1{1 del til} other{{count} deler til}}"
+  "analyticsStuckMore": "{count, plural, =1{1 del til} other{{count} deler til}}",
+  "readingPreviousPart": "Forrige del",
+  "readingNextPart": "Neste del",
+  "readingReplayPart": "Spill av denne delen igjen",
+  "readingSpeedSlower": "Saktere",
+  "readingSpeedFaster": "Raskere",
+  "readingFewerWords": "Færre ord per del",
+  "readingMoreWords": "Flere ord per del"
 }

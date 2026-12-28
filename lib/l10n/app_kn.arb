@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "ಉತ್ತರಗಳು ಎಲ್ಲಿ ಹೆಚ್ಚು ಜಾರುತ್ತವೆ",
   "analyticsStuckEmpty": "ಈ ಅವಧಿಯಲ್ಲಿ ಇನ್ನೂ ಮೌಲ್ಯಮಾಪನಗೊಂಡ ಉತ್ತರಗಳಿಲ್ಲ.",
   "analyticsStuckDetail": "{attempts, plural, one{{attempts} ಉತ್ತರದಲ್ಲಿ {again} “ಮತ್ತೆ” ಆಗಿತ್ತು} other{{attempts} ಉತ್ತರಗಳಲ್ಲಿ {again} “ಮತ್ತೆ” ಆಗಿದ್ದವು}}",
-  "analyticsStuckMore": "{count, plural, one{ಇನ್ನೂ {count} ವಿಭಾಗ} other{ಇನ್ನೂ {count} ವಿಭಾಗಗಳು}}"
+  "analyticsStuckMore": "{count, plural, one{ಇನ್ನೂ {count} ವಿಭಾಗ} other{ಇನ್ನೂ {count} ವಿಭಾಗಗಳು}}",
+  "readingPreviousPart": "ಹಿಂದಿನ ಭಾಗ",
+  "readingNextPart": "ಮುಂದಿನ ಭಾಗ",
+  "readingReplayPart": "ಈ ಭಾಗವನ್ನು ಮತ್ತೆ ಕೇಳಿ",
+  "readingSpeedSlower": "ನಿಧಾನವಾಗಿ",
+  "readingSpeedFaster": "ವೇಗವಾಗಿ",
+  "readingFewerWords": "ಭಾಗಕ್ಕೆ ಕಡಿಮೆ ಪದಗಳು",
+  "readingMoreWords": "ಭಾಗಕ್ಕೆ ಹೆಚ್ಚು ಪದಗಳು"
 }

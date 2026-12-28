@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "回答が最も抜け落ちる場所",
   "analyticsStuckEmpty": "この期間はまだ採点された回答がありません。",
   "analyticsStuckDetail": "{attempts, plural, other{回答{attempts}件のうち{again}件が「もう一度」}}",
-  "analyticsStuckMore": "{count, plural, other{他に{count}セクション}}"
+  "analyticsStuckMore": "{count, plural, other{他に{count}セクション}}",
+  "readingPreviousPart": "前の部分",
+  "readingNextPart": "次の部分",
+  "readingReplayPart": "この部分をもう一度",
+  "readingSpeedSlower": "遅く",
+  "readingSpeedFaster": "速く",
+  "readingFewerWords": "1部分の単語を減らす",
+  "readingMoreWords": "1部分の単語を増やす"
 }

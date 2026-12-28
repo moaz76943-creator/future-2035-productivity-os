@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "సమాధానాలు ఎక్కడ ఎక్కువగా జారిపోతాయి",
   "analyticsStuckEmpty": "ఈ కాలంలో ఇంకా మూల్యాంకనం చేసిన సమాధానాలు లేవు.",
   "analyticsStuckDetail": "{attempts, plural, =1{1 సమాధానంలో {again} “మళ్లీ” అయింది} other{{attempts} సమాధానాల్లో {again} “మళ్లీ” అయ్యాయి}}",
-  "analyticsStuckMore": "{count, plural, =1{మరో 1 విభాగం} other{మరో {count} విభాగాలు}}"
+  "analyticsStuckMore": "{count, plural, =1{మరో 1 విభాగం} other{మరో {count} విభాగాలు}}",
+  "readingPreviousPart": "మునుపటి భాగం",
+  "readingNextPart": "తదుపరి భాగం",
+  "readingReplayPart": "ఈ భాగాన్ని మళ్లీ వినండి",
+  "readingSpeedSlower": "నెమ్మదిగా",
+  "readingSpeedFaster": "వేగంగా",
+  "readingFewerWords": "భాగానికి తక్కువ పదాలు",
+  "readingMoreWords": "భాగానికి ఎక్కువ పదాలు"
 }

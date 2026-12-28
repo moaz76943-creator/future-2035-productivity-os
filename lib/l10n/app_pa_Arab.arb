@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "جواب سب توں ودھ کتھے تِلکدے نیں",
   "analyticsStuckEmpty": "ایس ویلے وچ اجے جانچے ہوئے جواب نہیں نیں۔",
   "analyticsStuckDetail": "{attempts, plural, one{{attempts} جواب وچوں {again} ”فیر“ سی} other{{attempts} جواباں وچوں {again} ”فیر“ سن}}",
-  "analyticsStuckMore": "{count, plural, one{{count} ہور حصہ} other{{count} ہور حصے}}"
+  "analyticsStuckMore": "{count, plural, one{{count} ہور حصہ} other{{count} ہور حصے}}",
+  "readingPreviousPart": "پچھلا حصہ",
+  "readingNextPart": "اگلا حصہ",
+  "readingReplayPart": "ایہہ حصہ فیر سنو",
+  "readingSpeedSlower": "ہولی",
+  "readingSpeedFaster": "تیز",
+  "readingFewerWords": "فی حصہ گھٹ لفظ",
+  "readingMoreWords": "فی حصہ ودھ لفظ"
 }

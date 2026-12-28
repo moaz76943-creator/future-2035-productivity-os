@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Каде одговорите се лизгаат најчесто",
   "analyticsStuckEmpty": "Во овој период сè уште нема оценети одговори.",
   "analyticsStuckDetail": "{attempts, plural, one{{again} од {attempts} одговор беше „Повторно“} other{{again} од {attempts} одговори беа „Повторно“}}",
-  "analyticsStuckMore": "{count, plural, one{уште {count} дел} other{уште {count} дела}}"
+  "analyticsStuckMore": "{count, plural, one{уште {count} дел} other{уште {count} дела}}",
+  "readingPreviousPart": "Претходен дел",
+  "readingNextPart": "Следен дел",
+  "readingReplayPart": "Повтори го овој дел",
+  "readingSpeedSlower": "Побавно",
+  "readingSpeedFaster": "Побрзо",
+  "readingFewerWords": "Помалку зборови по дел",
+  "readingMoreWords": "Повеќе зборови по дел"
 }

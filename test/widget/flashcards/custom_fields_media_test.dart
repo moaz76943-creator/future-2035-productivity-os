@@ -114,6 +114,9 @@ void main() {
     await settle(tester);
     await tester.tap(find.byKey(const Key('deckMenu')));
     await settle(tester);
+    // The side panel scrolls; the layout entry starts below the fold.
+    await tester.ensureVisible(find.byKey(const Key('deckMenu_layout')));
+    await settle(tester);
     await tester.tap(find.byKey(const Key('deckMenu_layout')));
     await settle(tester);
     final l10n = AppLocalizations.of(tester.element(find.byType(DeckScreen)));
@@ -155,7 +158,12 @@ void main() {
     expect(find.text('old.png'), findsOneWidget);
     await tester.ensureVisible(find.byKey(const Key('media_front_image')));
     await settle(tester);
-    await tester.tap(find.byTooltip(l10n.actionDelete).first);
+    await tester.tap(
+      find.descendant(
+        of: find.byKey(const Key('media_front_image')),
+        matching: find.byTooltip(l10n.actionDelete),
+      ),
+    );
     await settle(tester);
     expect(find.text('old.png'), findsNothing);
     expect(find.text(l10n.actionUndo), findsOneWidget);
@@ -164,7 +172,12 @@ void main() {
     expect(find.text('old.png'), findsOneWidget);
     // Delete again, then pick a replacement: the stale undo must vanish so
     // it cannot silently discard the newly picked file.
-    await tester.tap(find.byTooltip(l10n.actionDelete).first);
+    await tester.tap(
+      find.descendant(
+        of: find.byKey(const Key('media_front_image')),
+        matching: find.byTooltip(l10n.actionDelete),
+      ),
+    );
     await settle(tester);
     expect(find.text(l10n.actionUndo), findsOneWidget);
     await tester.tap(find.byKey(const Key('media_front_image')));

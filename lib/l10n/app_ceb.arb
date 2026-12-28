@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Asa labing nagkawala ang mga tubag",
   "analyticsStuckEmpty": "Wala pay gi-grade nga tubag niining panahona.",
   "analyticsStuckDetail": "{attempts, plural, =1{{again} sa 1 ka tubag kay “Usab”} other{{again} sa {attempts} ka tubag kay “Usab”}}",
-  "analyticsStuckMore": "{count, plural, =1{1 pa ka seksyon} other{{count} pa ka seksyon}}"
+  "analyticsStuckMore": "{count, plural, =1{1 pa ka seksyon} other{{count} pa ka seksyon}}",
+  "readingPreviousPart": "Miaging bahin",
+  "readingNextPart": "Sunod nga bahin",
+  "readingReplayPart": "Balika kini nga bahin",
+  "readingSpeedSlower": "Mas hinay",
+  "readingSpeedFaster": "Mas paspas",
+  "readingFewerWords": "Mas gamay nga pulong matag bahin",
+  "readingMoreWords": "Mas daghang pulong matag bahin"
 }

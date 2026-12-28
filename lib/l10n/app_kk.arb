@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Жауаптар қайда көбірек сырғып кетеді",
   "analyticsStuckEmpty": "Бұл кезеңде әлі бағаланған жауаптар жоқ.",
   "analyticsStuckDetail": "{attempts, plural, =1{1 жауаптың {again}-і «Қайта» болды} other{{attempts} жауаптың {again}-і «Қайта» болды}}",
-  "analyticsStuckMore": "{count, plural, =1{тағы 1 бөлім} other{тағы {count} бөлім}}"
+  "analyticsStuckMore": "{count, plural, =1{тағы 1 бөлім} other{тағы {count} бөлім}}",
+  "readingPreviousPart": "Алдыңғы бөлім",
+  "readingNextPart": "Келесі бөлім",
+  "readingReplayPart": "Бұл бөлімді қайталау",
+  "readingSpeedSlower": "Баяуырақ",
+  "readingSpeedFaster": "Жылдамырақ",
+  "readingFewerWords": "Бөлімге аз сөз",
+  "readingMoreWords": "Бөлімге көп сөз"
 }

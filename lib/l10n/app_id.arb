@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Di mana jawaban paling sering lepas",
   "analyticsStuckEmpty": "Belum ada jawaban yang dinilai dalam rentang ini.",
   "analyticsStuckDetail": "{attempts, plural, other{{again} dari {attempts} jawaban adalah “Ulangi”}}",
-  "analyticsStuckMore": "{count, plural, other{{count} bagian lagi}}"
+  "analyticsStuckMore": "{count, plural, other{{count} bagian lagi}}",
+  "readingPreviousPart": "Bagian sebelumnya",
+  "readingNextPart": "Bagian berikutnya",
+  "readingReplayPart": "Ulangi bagian ini",
+  "readingSpeedSlower": "Lebih lambat",
+  "readingSpeedFaster": "Lebih cepat",
+  "readingFewerWords": "Lebih sedikit kata per bagian",
+  "readingMoreWords": "Lebih banyak kata per bagian"
 }

@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Որտեղ են պատասխաններն ամենաշատը սահում",
   "analyticsStuckEmpty": "Այս ժամանակահատվածում դեռ գնահատված պատասխաններ չկան։",
   "analyticsStuckDetail": "{attempts, plural, one{{attempts} պատասխանից {again}-ը «Կրկին» էր} other{{attempts} պատասխանից {again}-ը «Կրկին» էր}}",
-  "analyticsStuckMore": "{count, plural, one{ևս {count} բաժին} other{ևս {count} բաժին}}"
+  "analyticsStuckMore": "{count, plural, one{ևս {count} բաժին} other{ևս {count} բաժին}}",
+  "readingPreviousPart": "Նախորդ մաս",
+  "readingNextPart": "Հաջորդ մաս",
+  "readingReplayPart": "Կրկնել այս մասը",
+  "readingSpeedSlower": "Ավելի դանդաղ",
+  "readingSpeedFaster": "Ավելի արագ",
+  "readingFewerWords": "Քիչ բառ մասում",
+  "readingMoreWords": "Շատ բառ մասում"
 }

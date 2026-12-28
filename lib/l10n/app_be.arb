@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Дзе адказы выслізгваюць часцей за ўсё",
   "analyticsStuckEmpty": "У гэтым перыядзе яшчэ няма ацэненых адказаў.",
   "analyticsStuckDetail": "{attempts, plural, one{{again} з {attempts} адказу было «Зноў»} few{{again} з {attempts} адказаў было «Зноў»} many{{again} з {attempts} адказаў было «Зноў»} other{{again} з {attempts} адказу было «Зноў»}}",
-  "analyticsStuckMore": "{count, plural, one{яшчэ {count} раздзел} few{яшчэ {count} раздзелы} many{яшчэ {count} раздзелаў} other{яшчэ {count} раздзелу}}"
+  "analyticsStuckMore": "{count, plural, one{яшчэ {count} раздзел} few{яшчэ {count} раздзелы} many{яшчэ {count} раздзелаў} other{яшчэ {count} раздзелу}}",
+  "readingPreviousPart": "Папярэдняя частка",
+  "readingNextPart": "Наступная частка",
+  "readingReplayPart": "Паўтарыць гэтую частку",
+  "readingSpeedSlower": "Павольней",
+  "readingSpeedFaster": "Хутчэй",
+  "readingFewerWords": "Менш слоў у частцы",
+  "readingMoreWords": "Больш слоў у частцы"
 }

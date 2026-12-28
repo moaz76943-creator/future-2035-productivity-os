@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Où les réponses s'échappent le plus",
   "analyticsStuckEmpty": "Aucune réponse notée sur cette période pour le moment.",
   "analyticsStuckDetail": "{attempts, plural, one{{again} réponse sur {attempts} était « Encore »} other{{again} réponses sur {attempts} étaient « Encore »}}",
-  "analyticsStuckMore": "{count, plural, one{{count} section de plus} other{{count} sections de plus}}"
+  "analyticsStuckMore": "{count, plural, one{{count} section de plus} other{{count} sections de plus}}",
+  "readingPreviousPart": "Partie précédente",
+  "readingNextPart": "Partie suivante",
+  "readingReplayPart": "Relire cette partie",
+  "readingSpeedSlower": "Plus lent",
+  "readingSpeedFaster": "Plus rapide",
+  "readingFewerWords": "Moins de mots par partie",
+  "readingMoreWords": "Plus de mots par partie"
 }

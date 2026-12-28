@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Πού ξεφεύγουν περισσότερο οι απαντήσεις",
   "analyticsStuckEmpty": "Δεν υπάρχουν ακόμη βαθμολογημένες απαντήσεις σε αυτή την περίοδο.",
   "analyticsStuckDetail": "{attempts, plural, =1{{again} από 1 απάντηση ήταν «Ξανά»} other{{again} από {attempts} απαντήσεις ήταν «Ξανά»}}",
-  "analyticsStuckMore": "{count, plural, =1{1 ακόμη ενότητα} other{{count} ακόμη ενότητες}}"
+  "analyticsStuckMore": "{count, plural, =1{1 ακόμη ενότητα} other{{count} ακόμη ενότητες}}",
+  "readingPreviousPart": "Προηγούμενο μέρος",
+  "readingNextPart": "Επόμενο μέρος",
+  "readingReplayPart": "Επανάληψη αυτού του μέρους",
+  "readingSpeedSlower": "Πιο αργά",
+  "readingSpeedFaster": "Πιο γρήγορα",
+  "readingFewerWords": "Λιγότερες λέξεις ανά μέρος",
+  "readingMoreWords": "Περισσότερες λέξεις ανά μέρος"
 }

@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Hvor svar glipper mest",
   "analyticsStuckEmpty": "Ingen bedømte svar i denne periode endnu.",
   "analyticsStuckDetail": "{attempts, plural, =1{{again} af 1 svar var “Igen”} other{{again} af {attempts} svar var “Igen”}}",
-  "analyticsStuckMore": "{count, plural, =1{1 afsnit mere} other{{count} afsnit mere}}"
+  "analyticsStuckMore": "{count, plural, =1{1 afsnit mere} other{{count} afsnit mere}}",
+  "readingPreviousPart": "Forrige del",
+  "readingNextPart": "Næste del",
+  "readingReplayPart": "Afspil denne del igen",
+  "readingSpeedSlower": "Langsommere",
+  "readingSpeedFaster": "Hurtigere",
+  "readingFewerWords": "Færre ord pr. del",
+  "readingMoreWords": "Flere ord pr. del"
 }

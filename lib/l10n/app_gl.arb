@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Onde escapan máis as respostas",
   "analyticsStuckEmpty": "Aínda non hai respostas cualificadas neste período.",
   "analyticsStuckDetail": "{attempts, plural, =1{{again} de 1 resposta foi «De novo»} other{{again} de {attempts} respostas foron «De novo»}}",
-  "analyticsStuckMore": "{count, plural, =1{1 sección máis} other{{count} seccións máis}}"
+  "analyticsStuckMore": "{count, plural, =1{1 sección máis} other{{count} seccións máis}}",
+  "readingPreviousPart": "Parte anterior",
+  "readingNextPart": "Parte seguinte",
+  "readingReplayPart": "Repetir esta parte",
+  "readingSpeedSlower": "Máis lento",
+  "readingSpeedFaster": "Máis rápido",
+  "readingFewerWords": "Menos palabras por parte",
+  "readingMoreWords": "Máis palabras por parte"
 }

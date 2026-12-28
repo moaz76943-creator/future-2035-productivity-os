@@ -8199,5 +8199,33 @@
         "type": "int"
       }
     }
+  },
+  "readingPreviousPart": "Previous part",
+  "@readingPreviousPart": {
+    "description": "Tooltip: go to the previous reading part"
+  },
+  "readingNextPart": "Next part",
+  "@readingNextPart": {
+    "description": "Tooltip: go to the next reading part"
+  },
+  "readingReplayPart": "Replay this part",
+  "@readingReplayPart": {
+    "description": "Tooltip: replay the current reading part"
+  },
+  "readingSpeedSlower": "Slower",
+  "@readingSpeedSlower": {
+    "description": "Tooltip: slower reading speed"
+  },
+  "readingSpeedFaster": "Faster",
+  "@readingSpeedFaster": {
+    "description": "Tooltip: faster reading speed"
+  },
+  "readingFewerWords": "Fewer words per part",
+  "@readingFewerWords": {
+    "description": "Tooltip: fewer words in each reading part"
+  },
+  "readingMoreWords": "More words per part",
+  "@readingMoreWords": {
+    "description": "Tooltip: more words in each reading part"
   }
 }

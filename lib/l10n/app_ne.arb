@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "उत्तरहरू सबैभन्दा बढी कहाँ चिप्लिन्छन्",
   "analyticsStuckEmpty": "यस अवधिमा अझै मूल्याङ्कन गरिएका उत्तरहरू छैनन्।",
   "analyticsStuckDetail": "{attempts, plural, =1{1 उत्तरमध्ये {again} “फेरि” थियो} other{{attempts} उत्तरमध्ये {again} “फेरि” थिए}}",
-  "analyticsStuckMore": "{count, plural, =1{अझै 1 खण्ड} other{अझै {count} खण्ड}}"
+  "analyticsStuckMore": "{count, plural, =1{अझै 1 खण्ड} other{अझै {count} खण्ड}}",
+  "readingPreviousPart": "अघिल्लो भाग",
+  "readingNextPart": "अर्को भाग",
+  "readingReplayPart": "यो भाग फेरि सुन्नुहोस्",
+  "readingSpeedSlower": "बिस्तारै",
+  "readingSpeedFaster": "छिटो",
+  "readingFewerWords": "प्रति भाग कम शब्द",
+  "readingMoreWords": "प्रति भाग बढी शब्द"
 }

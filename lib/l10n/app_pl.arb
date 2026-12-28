@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Gdzie odpowiedzi umykają najczęściej",
   "analyticsStuckEmpty": "W tym okresie nie ma jeszcze ocenionych odpowiedzi.",
   "analyticsStuckDetail": "{attempts, plural, one{{again} z {attempts} odpowiedzi była „Jeszcze raz”} few{{again} z {attempts} odpowiedzi było „Jeszcze raz”} many{{again} z {attempts} odpowiedzi było „Jeszcze raz”} other{{again} z {attempts} odpowiedzi była „Jeszcze raz”}}",
-  "analyticsStuckMore": "{count, plural, one{jeszcze {count} część} few{jeszcze {count} części} many{jeszcze {count} części} other{jeszcze {count} części}}"
+  "analyticsStuckMore": "{count, plural, one{jeszcze {count} część} few{jeszcze {count} części} many{jeszcze {count} części} other{jeszcze {count} części}}",
+  "readingPreviousPart": "Poprzednia część",
+  "readingNextPart": "Następna część",
+  "readingReplayPart": "Powtórz tę część",
+  "readingSpeedSlower": "Wolniej",
+  "readingSpeedFaster": "Szybciej",
+  "readingFewerWords": "Mniej słów w części",
+  "readingMoreWords": "Więcej słów w części"
 }

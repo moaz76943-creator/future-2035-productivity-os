@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Dove le risposte sfuggono di più",
   "analyticsStuckEmpty": "Nessuna risposta valutata in questo periodo per ora.",
   "analyticsStuckDetail": "{attempts, plural, =1{{again} risposta su 1 era «Di nuovo»} other{{again} risposte su {attempts} erano «Di nuovo»}}",
-  "analyticsStuckMore": "{count, plural, =1{1 altra sezione} other{{count} altre sezioni}}"
+  "analyticsStuckMore": "{count, plural, =1{1 altra sezione} other{{count} altre sezioni}}",
+  "readingPreviousPart": "Parte precedente",
+  "readingNextPart": "Parte successiva",
+  "readingReplayPart": "Ripeti questa parte",
+  "readingSpeedSlower": "Più lento",
+  "readingSpeedFaster": "Più veloce",
+  "readingFewerWords": "Meno parole per parte",
+  "readingMoreWords": "Più parole per parte"
 }

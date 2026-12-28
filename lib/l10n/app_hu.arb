@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Hol csúsznak ki leginkább a válaszok",
   "analyticsStuckEmpty": "Ebben az időszakban még nincs értékelt válasz.",
   "analyticsStuckDetail": "{attempts, plural, =1{{again} / 1 válasz volt „Újra”} other{{again} / {attempts} válasz volt „Újra”}}",
-  "analyticsStuckMore": "{count, plural, =1{még 1 rész} other{még {count} rész}}"
+  "analyticsStuckMore": "{count, plural, =1{még 1 rész} other{még {count} rész}}",
+  "readingPreviousPart": "Előző rész",
+  "readingNextPart": "Következő rész",
+  "readingReplayPart": "Ennek a résznek az ismétlése",
+  "readingSpeedSlower": "Lassabban",
+  "readingSpeedFaster": "Gyorsabban",
+  "readingFewerWords": "Kevesebb szó részenként",
+  "readingMoreWords": "Több szó részenként"
 }

@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "उत्तर सबसे ज़्यादा कहाँ फिसलते हैं",
   "analyticsStuckEmpty": "इस अवधि में अभी कोई मूल्यांकित उत्तर नहीं है।",
   "analyticsStuckDetail": "{attempts, plural, one{{attempts} उत्तर में से {again} “फिर से” था} other{{attempts} उत्तरों में से {again} “फिर से” थे}}",
-  "analyticsStuckMore": "{count, plural, one{{count} और अनुभाग} other{{count} और अनुभाग}}"
+  "analyticsStuckMore": "{count, plural, one{{count} और अनुभाग} other{{count} और अनुभाग}}",
+  "readingPreviousPart": "पिछला भाग",
+  "readingNextPart": "अगला भाग",
+  "readingReplayPart": "यह भाग फिर से सुनें",
+  "readingSpeedSlower": "धीमा",
+  "readingSpeedFaster": "तेज़",
+  "readingFewerWords": "प्रति भाग कम शब्द",
+  "readingMoreWords": "प्रति भाग अधिक शब्द"
 }

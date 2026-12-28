@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "คำตอบหลุดมากที่สุดที่ไหน",
   "analyticsStuckEmpty": "ยังไม่มีคำตอบที่ให้คะแนนในช่วงนี้",
   "analyticsStuckDetail": "{attempts, plural, other{{again} จากคำตอบ {attempts} ข้อเป็น “อีกครั้ง”}}",
-  "analyticsStuckMore": "{count, plural, other{อีก {count} ส่วน}}"
+  "analyticsStuckMore": "{count, plural, other{อีก {count} ส่วน}}",
+  "readingPreviousPart": "ส่วนก่อนหน้า",
+  "readingNextPart": "ส่วนถัดไป",
+  "readingReplayPart": "ฟังส่วนนี้อีกครั้ง",
+  "readingSpeedSlower": "ช้าลง",
+  "readingSpeedFaster": "เร็วขึ้น",
+  "readingFewerWords": "คำต่อส่วนน้อยลง",
+  "readingMoreWords": "คำต่อส่วนมากขึ้น"
 }

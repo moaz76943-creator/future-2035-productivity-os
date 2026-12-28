@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Gdje odgovori najčešće izmiču",
   "analyticsStuckEmpty": "U ovom razdoblju još nema ocijenjenih odgovora.",
   "analyticsStuckDetail": "{attempts, plural, one{{again} od {attempts} odgovora bio je „Ponovno“} few{{again} od {attempts} odgovora bilo je „Ponovno“} other{{again} od {attempts} odgovora bilo je „Ponovno“}}",
-  "analyticsStuckMore": "{count, plural, one{još {count} odjeljak} few{još {count} odjeljka} other{još {count} odjeljaka}}"
+  "analyticsStuckMore": "{count, plural, one{još {count} odjeljak} few{još {count} odjeljka} other{još {count} odjeljaka}}",
+  "readingPreviousPart": "Prethodni dio",
+  "readingNextPart": "Sljedeći dio",
+  "readingReplayPart": "Ponovi ovaj dio",
+  "readingSpeedSlower": "Sporije",
+  "readingSpeedFaster": "Brže",
+  "readingFewerWords": "Manje riječi po dijelu",
+  "readingMoreWords": "Više riječi po dijelu"
 }

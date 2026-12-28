@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Hvar svör renna mest úr greipum",
   "analyticsStuckEmpty": "Engin metin svör á þessu tímabili enn.",
   "analyticsStuckDetail": "{attempts, plural, one{{again} af {attempts} svari var „Aftur“} other{{again} af {attempts} svörum voru „Aftur“}}",
-  "analyticsStuckMore": "{count, plural, one{{count} hluti í viðbót} other{{count} hlutar í viðbót}}"
+  "analyticsStuckMore": "{count, plural, one{{count} hluti í viðbót} other{{count} hlutar í viðbót}}",
+  "readingPreviousPart": "Fyrri hluti",
+  "readingNextPart": "Næsti hluti",
+  "readingReplayPart": "Spila þennan hluta aftur",
+  "readingSpeedSlower": "Hægar",
+  "readingSpeedFaster": "Hraðar",
+  "readingFewerWords": "Færri orð í hluta",
+  "readingMoreWords": "Fleiri orð í hluta"
 }

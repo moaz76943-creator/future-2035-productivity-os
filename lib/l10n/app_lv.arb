@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Kur atbildes izslīd visbiežāk",
   "analyticsStuckEmpty": "Šajā periodā vēl nav novērtētu atbilžu.",
   "analyticsStuckDetail": "{attempts, plural, zero{{again} no {attempts} atbildēm bija „Vēlreiz“} one{{again} no {attempts} atbildes bija „Vēlreiz“} other{{again} no {attempts} atbildēm bija „Vēlreiz“}}",
-  "analyticsStuckMore": "{count, plural, zero{vēl {count} sadaļas} one{vēl {count} sadaļa} other{vēl {count} sadaļas}}"
+  "analyticsStuckMore": "{count, plural, zero{vēl {count} sadaļas} one{vēl {count} sadaļa} other{vēl {count} sadaļas}}",
+  "readingPreviousPart": "Iepriekšējā daļa",
+  "readingNextPart": "Nākamā daļa",
+  "readingReplayPart": "Atkārtot šo daļu",
+  "readingSpeedSlower": "Lēnāk",
+  "readingSpeedFaster": "Ātrāk",
+  "readingFewerWords": "Mazāk vārdu daļā",
+  "readingMoreWords": "Vairāk vārdu daļā"
 }

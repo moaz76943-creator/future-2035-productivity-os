@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Kje odgovori najpogosteje uidejo",
   "analyticsStuckEmpty": "V tem obdobju še ni ocenjenih odgovorov.",
   "analyticsStuckDetail": "{attempts, plural, one{{again} od {attempts} odgovora je bil »Znova«} two{{again} od {attempts} odgovorov je bilo »Znova«} few{{again} od {attempts} odgovorov je bilo »Znova«} other{{again} od {attempts} odgovorov je bilo »Znova«}}",
-  "analyticsStuckMore": "{count, plural, one{še {count} del} two{še {count} dela} few{še {count} deli} other{še {count} delov}}"
+  "analyticsStuckMore": "{count, plural, one{še {count} del} two{še {count} dela} few{še {count} deli} other{še {count} delov}}",
+  "readingPreviousPart": "Prejšnji del",
+  "readingNextPart": "Naslednji del",
+  "readingReplayPart": "Ponovi ta del",
+  "readingSpeedSlower": "Počasneje",
+  "readingSpeedFaster": "Hitreje",
+  "readingFewerWords": "Manj besed na del",
+  "readingMoreWords": "Več besed na del"
 }

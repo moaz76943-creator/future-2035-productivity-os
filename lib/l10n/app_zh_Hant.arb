@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "回答最容易在哪裡滑走",
   "analyticsStuckEmpty": "這個時段還沒有已評分的回答。",
   "analyticsStuckDetail": "{attempts, plural, other{{attempts}個回答中有{again}個是「重來」}}",
-  "analyticsStuckMore": "{count, plural, other{還有{count}個部分}}"
+  "analyticsStuckMore": "{count, plural, other{還有{count}個部分}}",
+  "readingPreviousPart": "上一部分",
+  "readingNextPart": "下一部分",
+  "readingReplayPart": "重播這一部分",
+  "readingSpeedSlower": "更慢",
+  "readingSpeedFaster": "更快",
+  "readingFewerWords": "每部分更少的詞",
+  "readingMoreWords": "每部分更多的詞"
 }

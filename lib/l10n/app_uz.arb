@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Javoblar qayerda koʻproq sirgʻalib ketadi",
   "analyticsStuckEmpty": "Bu davrda hali baholangan javoblar yoʻq.",
   "analyticsStuckDetail": "{attempts, plural, =1{1 javobdan {again} “Yana” edi} other{{attempts} javobdan {again} “Yana” edi}}",
-  "analyticsStuckMore": "{count, plural, =1{yana 1 boʻlim} other{yana {count} boʻlim}}"
+  "analyticsStuckMore": "{count, plural, =1{yana 1 boʻlim} other{yana {count} boʻlim}}",
+  "readingPreviousPart": "Oldingi qism",
+  "readingNextPart": "Keyingi qism",
+  "readingReplayPart": "Bu qismni takrorlash",
+  "readingSpeedSlower": "Sekinroq",
+  "readingSpeedFaster": "Tezroq",
+  "readingFewerWords": "Qismga kamroq soʻz",
+  "readingMoreWords": "Qismga koʻproq soʻz"
 }

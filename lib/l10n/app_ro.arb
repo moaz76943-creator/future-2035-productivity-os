@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Unde scapă cel mai des răspunsurile",
   "analyticsStuckEmpty": "Încă nu există răspunsuri evaluate în această perioadă.",
   "analyticsStuckDetail": "{attempts, plural, =1{{again} dintr-un răspuns a fost „Din nou”} few{{again} din {attempts} răspunsuri au fost „Din nou”} other{{again} din {attempts} de răspunsuri au fost „Din nou”}}",
-  "analyticsStuckMore": "{count, plural, =1{încă o secțiune} few{încă {count} secțiuni} other{încă {count} de secțiuni}}"
+  "analyticsStuckMore": "{count, plural, =1{încă o secțiune} few{încă {count} secțiuni} other{încă {count} de secțiuni}}",
+  "readingPreviousPart": "Partea anterioară",
+  "readingNextPart": "Partea următoare",
+  "readingReplayPart": "Repetă această parte",
+  "readingSpeedSlower": "Mai încet",
+  "readingSpeedFaster": "Mai repede",
+  "readingFewerWords": "Mai puține cuvinte pe parte",
+  "readingMoreWords": "Mai multe cuvinte pe parte"
 }

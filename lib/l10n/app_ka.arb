@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "სად სრიალებს პასუხები ყველაზე მეტად",
   "analyticsStuckEmpty": "ამ პერიოდში ჯერ შეფასებული პასუხები არ არის.",
   "analyticsStuckDetail": "{attempts, plural, =1{1 პასუხიდან {again} იყო „ხელახლა“} other{{attempts} პასუხიდან {again} იყო „ხელახლა“}}",
-  "analyticsStuckMore": "{count, plural, =1{კიდევ 1 განყოფილება} other{კიდევ {count} განყოფილება}}"
+  "analyticsStuckMore": "{count, plural, =1{კიდევ 1 განყოფილება} other{კიდევ {count} განყოფილება}}",
+  "readingPreviousPart": "წინა ნაწილი",
+  "readingNextPart": "შემდეგი ნაწილი",
+  "readingReplayPart": "ამ ნაწილის გამეორება",
+  "readingSpeedSlower": "ნელა",
+  "readingSpeedFaster": "სწრაფად",
+  "readingFewerWords": "ნაკლები სიტყვა ნაწილში",
+  "readingMoreWords": "მეტი სიტყვა ნაწილში"
 }

@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Non egiten duten ihes erantzunek gehien",
   "analyticsStuckEmpty": "Oraindik ez dago erantzun kalifikaturik aldi honetan.",
   "analyticsStuckDetail": "{attempts, plural, =1{erantzun 1etik {again} «Berriro» izan zen} other{{attempts} erantzunetik {again} «Berriro» izan ziren}}",
-  "analyticsStuckMore": "{count, plural, =1{atal 1 gehiago} other{{count} atal gehiago}}"
+  "analyticsStuckMore": "{count, plural, =1{atal 1 gehiago} other{{count} atal gehiago}}",
+  "readingPreviousPart": "Aurreko zatia",
+  "readingNextPart": "Hurrengo zatia",
+  "readingReplayPart": "Errepikatu zati hau",
+  "readingSpeedSlower": "Astiroago",
+  "readingSpeedFaster": "Azkarrago",
+  "readingFewerWords": "Hitz gutxiago zatiko",
+  "readingMoreWords": "Hitz gehiago zatiko"
 }

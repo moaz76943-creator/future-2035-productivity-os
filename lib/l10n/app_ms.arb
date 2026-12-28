@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Di mana jawapan paling kerap terlepas",
   "analyticsStuckEmpty": "Belum ada jawapan yang dinilai dalam tempoh ini.",
   "analyticsStuckDetail": "{attempts, plural, other{{again} daripada {attempts} jawapan ialah “Ulang”}}",
-  "analyticsStuckMore": "{count, plural, other{{count} bahagian lagi}}"
+  "analyticsStuckMore": "{count, plural, other{{count} bahagian lagi}}",
+  "readingPreviousPart": "Bahagian sebelumnya",
+  "readingNextPart": "Bahagian seterusnya",
+  "readingReplayPart": "Ulang bahagian ini",
+  "readingSpeedSlower": "Lebih perlahan",
+  "readingSpeedFaster": "Lebih laju",
+  "readingFewerWords": "Kurang perkataan setiap bahagian",
+  "readingMoreWords": "Lebih perkataan setiap bahagian"
 }

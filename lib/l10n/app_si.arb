@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "පිළිතුරු වැඩියෙන්ම ගිලිහෙන්නේ කොහේද",
   "analyticsStuckEmpty": "මෙම කාලය තුළ තවම ඇගයූ පිළිතුරු නැත.",
   "analyticsStuckDetail": "{attempts, plural, one{පිළිතුරු {attempts}කින් {again} “නැවත” විය} other{පිළිතුරු {attempts}කින් {again} “නැවත” විය}}",
-  "analyticsStuckMore": "{count, plural, one{තවත් කොටස් {count}ක්} other{තවත් කොටස් {count}ක්}}"
+  "analyticsStuckMore": "{count, plural, one{තවත් කොටස් {count}ක්} other{තවත් කොටස් {count}ක්}}",
+  "readingPreviousPart": "පෙර කොටස",
+  "readingNextPart": "ඊළඟ කොටස",
+  "readingReplayPart": "මෙම කොටස නැවත අසන්න",
+  "readingSpeedSlower": "සෙමින්",
+  "readingSpeedFaster": "වේගයෙන්",
+  "readingFewerWords": "කොටසකට අඩු වචන",
+  "readingMoreWords": "කොටසකට වැඩි වචන"
 }

@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Missä vastaukset karkaavat eniten",
   "analyticsStuckEmpty": "Tällä jaksolla ei ole vielä arvioituja vastauksia.",
   "analyticsStuckDetail": "{attempts, plural, =1{{again} / 1 vastaus oli ”Uudelleen”} other{{again} / {attempts} vastausta oli ”Uudelleen”}}",
-  "analyticsStuckMore": "{count, plural, =1{1 osio lisää} other{{count} osiota lisää}}"
+  "analyticsStuckMore": "{count, plural, =1{1 osio lisää} other{{count} osiota lisää}}",
+  "readingPreviousPart": "Edellinen osa",
+  "readingNextPart": "Seuraava osa",
+  "readingReplayPart": "Toista tämä osa",
+  "readingSpeedSlower": "Hitaammin",
+  "readingSpeedFaster": "Nopeammin",
+  "readingFewerWords": "Vähemmän sanoja osaa kohti",
+  "readingMoreWords": "Enemmän sanoja osaa kohti"
 }

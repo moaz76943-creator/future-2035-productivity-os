@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "پاسخ‌ها بیشتر کجا از دست می‌روند",
   "analyticsStuckEmpty": "در این بازه هنوز پاسخ نمره‌داری نیست.",
   "analyticsStuckDetail": "{attempts, plural, one{{again} از {attempts} پاسخ «دوباره» بود} other{{again} از {attempts} پاسخ «دوباره» بود}}",
-  "analyticsStuckMore": "{count, plural, one{{count} بخش دیگر} other{{count} بخش دیگر}}"
+  "analyticsStuckMore": "{count, plural, one{{count} بخش دیگر} other{{count} بخش دیگر}}",
+  "readingPreviousPart": "بخش قبلی",
+  "readingNextPart": "بخش بعدی",
+  "readingReplayPart": "تکرار این بخش",
+  "readingSpeedSlower": "آهسته‌تر",
+  "readingSpeedFaster": "سریع‌تر",
+  "readingFewerWords": "واژه‌های کمتر در هر بخش",
+  "readingMoreWords": "واژه‌های بیشتر در هر بخش"
 }

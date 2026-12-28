@@ -1699,5 +1699,12 @@
   "analyticsStuckTitle": "Cavabların ən çox sürüşdüyü yer",
   "analyticsStuckEmpty": "Bu müddətdə hələ qiymətləndirilmiş cavab yoxdur.",
   "analyticsStuckDetail": "{attempts, plural, =1{1 cavabın {again}-i “Yenidən” idi} other{{attempts} cavabın {again}-i “Yenidən” idi}}",
-  "analyticsStuckMore": "{count, plural, =1{1 bölmə də} other{{count} bölmə də}}"
+  "analyticsStuckMore": "{count, plural, =1{1 bölmə də} other{{count} bölmə də}}",
+  "readingPreviousPart": "Əvvəlki hissə",
+  "readingNextPart": "Növbəti hissə",
+  "readingReplayPart": "Bu hissəni təkrarla",
+  "readingSpeedSlower": "Daha yavaş",
+  "readingSpeedFaster": "Daha sürətli",
+  "readingFewerWords": "Hissə başına daha az söz",
+  "readingMoreWords": "Hissə başına daha çox söz"
 }
