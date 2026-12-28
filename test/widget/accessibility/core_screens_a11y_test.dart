@@ -28,11 +28,9 @@ import '../widget_helpers.dart';
 /// TalkBack-facing contract for the core screens, at the hardest layout the
 /// product promises: a 320px phone with doubled text, in LTR and RTL.
 ///
-/// The control inventory already taps every control at 412px in English, and
-/// the responsive matrix already lays the top-level screens out at 320px with
-/// normal text. Neither covers the language screens (words, sentences, verbs,
-/// the daily lesson), and neither checks semantics at doubled text, where a
-/// label can be clipped away or a target can shrink under its neighbour.
+/// The control inventory taps every control at 412px in English and the
+/// responsive matrix lays top-level screens out at 320px with normal text;
+/// neither covers the language screens or semantics at doubled text.
 /// This walks each core screen a viewport at a time and fails on any tappable
 /// semantics node with no label/value/tooltip/hint (TalkBack would announce
 /// nothing), any fully visible target under 44px, and any layout exception
@@ -277,18 +275,6 @@ Future<void> _checkScreen(
   List<String> problems,
   Map<String, int> counts,
 ) async {
-  // takeException() keeps only the summary; capture the full diagnostics
-  // (which widget, which creator chain) as the framework reports them.
-  final previousOnError = FlutterError.onError;
-  FlutterError.onError = (details) {
-    // ignore: avoid_print
-    print(
-      'A11Y_EXCEPTION_DIAG $path library=${details.library} '
-      'context=${details.context?.toStringDeep()} '
-      'exception=${details.exception} info=${details.informationCollector?.call().map((d) => d.toStringDeep()).join(' | ')}',
-    );
-    previousOnError?.call(details);
-  };
   // Directly to the screen: passing through home first would attribute a
   // home layout exception to whichever screen came next.
   router.go(path);
@@ -296,7 +282,6 @@ Future<void> _checkScreen(
   await settle(tester);
   if (router.routerDelegate.currentConfiguration.isError) {
     problems.add('$path: not a registered route');
-    FlutterError.onError = previousOnError;
     return;
   }
   final seen = <String>{};
@@ -311,18 +296,6 @@ Future<void> _checkScreen(
     final error = tester.takeException();
     if (error != null) {
       problems.add('$path @${offset.round()}: layout exception: $error');
-      // ignore: avoid_print
-      print('A11Y_EXCEPTION_DETAILS $path ${error.runtimeType} $error');
-      if (error is FlutterErrorDetails) {
-        // ignore: avoid_print
-        print('A11Y_EXCEPTION_DIAG $path ${error.toDiagnosticsNode().toStringDeep()}');
-      }
-      if (error is FlutterError) {
-        for (final d in error.diagnostics) {
-          // ignore: avoid_print
-          print('A11Y_EXCEPTION_DIAG $path ${d.toStringDeep()}');
-        }
-      }
     }
     for (final c in _controls(tester)) {
       if (!seen.add('${c.role}|${c.label}|${c.rect.width.round()}x${c.rect.height.round()}')) {
@@ -332,11 +305,9 @@ Future<void> _checkScreen(
       if (c.label.isEmpty && reported.add('unlabeled|${c.role}|${c.rect.center}')) {
         problems.add('$path: unlabeled ${c.role} at ${c.rect}');
       }
-      // Well inside the viewport only: the semantics rect of a control partly
-      // under the pinned header or the floating bottom bar is its clipped
-      // visible slice (a 48px icon button reported 7.5px tall), and a
-      // horizontal row clips its edge items. A genuinely small target is
-      // still caught once scrolling brings it into the middle band.
+      // Middle band only: a control partly under the pinned header or the
+      // floating bottom bar reports its clipped slice (48px read as 7.5px).
+      // A genuinely small target is caught once scrolled into the band.
       final fullyVisible =
           c.rect.top > 110 &&
           c.rect.bottom < _view.height - 110 &&
@@ -352,7 +323,6 @@ Future<void> _checkScreen(
     }
     if (pos == null || offset >= pos.maxScrollExtent) break;
   }
-  FlutterError.onError = previousOnError;
 }
 
 void main() {
@@ -383,8 +353,8 @@ void main() {
         await cards.addCard(id, 'gracias', 'thank you');
         return id;
       });
-      // The first screen lays out during _pumpApp, before any _checkScreen
-      // handler exists, so capture diagnostics from the start.
+      // takeException() keeps only the summary, and the first screen lays
+      // out during _pumpApp: capture full diagnostics (creator chain) here.
       final previousOnError = FlutterError.onError;
       FlutterError.onError = (details) {
         // ignore: avoid_print
