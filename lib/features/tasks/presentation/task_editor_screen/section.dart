@@ -275,7 +275,10 @@ class _ChecklistEditor extends ConsumerWidget {
             secondary: IconButton(
               tooltip: l10n.actionDelete,
               icon: const Icon(Icons.close_rounded, size: 18),
-              onPressed: () => repo.deleteChecklistItem(i.id),
+              onPressed: () {
+                repo.deleteChecklistItem(i.id);
+                showUndoSnack(context, i.label, onUndo: () => repo.restoreChecklistItem(i));
+              },
             ),
           ),
         _InlineAdd(hint: l10n.taskAddChecklistItem, onAdd: (t) => repo.addChecklistItem(taskId, t)),
