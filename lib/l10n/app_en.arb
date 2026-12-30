@@ -8116,6 +8116,118 @@
       }
     }
   },
+  "analyticsLearningTitle": "Learning counters",
+  "@analyticsLearningTitle": {
+    "description": "Section title in Insights for the six local learning counters"
+  },
+  "analyticsLearningNote": "Counted on this device only. Nothing is sent anywhere.",
+  "@analyticsLearningNote": {
+    "description": "Note under the learning counters: counted on device only, nothing sent"
+  },
+  "analyticsLearningEmpty": "Nothing counted in this range yet. Finish a session or answer a few cards and the counters will appear here.",
+  "@analyticsLearningEmpty": {
+    "description": "Empty state when nothing was counted in the range yet"
+  },
+  "statSessionCompletion": "Sessions finished",
+  "@statSessionCompletion": {
+    "description": "Stat label: share of decided focus sessions finished"
+  },
+  "statAgainReviews": "“Again” answers",
+  "@statAgainReviews": {
+    "description": "Stat label: share of card reviews answered Again"
+  },
+  "analyticsAgainDetail": "{total, plural, =1{{again} of 1 review} other{{again} of {total} reviews}}",
+  "@analyticsAgainDetail": {
+    "description": "Caption under the Again rate",
+    "placeholders": {
+      "total": {
+        "type": "int"
+      },
+      "again": {
+        "type": "int"
+      }
+    }
+  },
+  "statOpenedUnfinished": "Opened, not finished",
+  "@statOpenedUnfinished": {
+    "description": "Stat label: items opened in range and not finished"
+  },
+  "analyticsTreatmentLabel": "Still slipping after practice",
+  "@analyticsTreatmentLabel": {
+    "description": "Stat label: share of finished different-approach practice that still slipped"
+  },
+  "analyticsTreatmentDetail": "{finished, plural, =1{{failed} of 1 finished · {unfinished} not finished} other{{failed} of {finished} finished · {unfinished} not finished}}",
+  "@analyticsTreatmentDetail": {
+    "description": "Caption under the treatment failure rate",
+    "placeholders": {
+      "finished": {
+        "type": "int"
+      },
+      "failed": {
+        "type": "int"
+      },
+      "unfinished": {
+        "type": "int"
+      }
+    }
+  },
+  "analyticsStuckTitle": "Where answers slip most",
+  "@analyticsStuckTitle": {
+    "description": "Heading for language sections where answers slip most"
+  },
+  "analyticsStuckEmpty": "No graded answers in this range yet.",
+  "@analyticsStuckEmpty": {
+    "description": "Empty state: no graded answers in range"
+  },
+  "analyticsStuckDetail": "{attempts, plural, =1{{again} of 1 answer was “Again”} other{{again} of {attempts} answers were “Again”}}",
+  "@analyticsStuckDetail": {
+    "description": "Caption for one stuck section row",
+    "placeholders": {
+      "attempts": {
+        "type": "int"
+      },
+      "again": {
+        "type": "int"
+      }
+    }
+  },
+  "analyticsStuckMore": "{count, plural, =1{1 more section} other{{count} more sections}}",
+  "@analyticsStuckMore": {
+    "description": "How many more stuck sections are not shown",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "readingPreviousPart": "Previous part",
+  "@readingPreviousPart": {
+    "description": "Tooltip: go to the previous reading part"
+  },
+  "readingNextPart": "Next part",
+  "@readingNextPart": {
+    "description": "Tooltip: go to the next reading part"
+  },
+  "readingReplayPart": "Replay this part",
+  "@readingReplayPart": {
+    "description": "Tooltip: replay the current reading part"
+  },
+  "readingSpeedSlower": "Slower",
+  "@readingSpeedSlower": {
+    "description": "Tooltip: slower reading speed"
+  },
+  "readingSpeedFaster": "Faster",
+  "@readingSpeedFaster": {
+    "description": "Tooltip: faster reading speed"
+  },
+  "readingFewerWords": "Fewer words per part",
+  "@readingFewerWords": {
+    "description": "Tooltip: fewer words in each reading part"
+  },
+  "readingMoreWords": "More words per part",
+  "@readingMoreWords": {
+    "description": "Tooltip: more words in each reading part"
+  },
   "exportLearnedCards": "Learned cards",
   "@exportLearnedCards": {
     "description": "Export group holding only the cards the learner has studied"

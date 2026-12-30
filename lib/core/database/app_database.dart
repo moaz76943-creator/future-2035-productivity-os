@@ -89,130 +89,143 @@ class AppDatabase extends _$AppDatabase {
       // Data newer than this app is never touched or "downgraded": the app
       // refuses to open it and the file stays exactly as it is.
       if (from > to) throw DatabaseNewerThanAppException(from, to);
-      if (from < 2) {
-        // v2: optional flashcard fields. Existing cards get '' (no extras).
-        await _addColumn(m, flashcards, flashcards.extra);
-      }
-      if (from < 3) {
-        // v3: project milestones.
-        await _createTable(m, milestones);
-        await customStatement(
-          'CREATE INDEX IF NOT EXISTS idx_milestones_project ON milestones (project_id, due_at)',
-        );
-      }
-      if (from < 4) {
-        // v4: task work status and archive. Existing tasks: not started, not archived.
-        await _addColumn(m, tasks, tasks.status);
-        await _addColumn(m, tasks, tasks.archivedAt);
-      }
-      if (from < 5) {
-        // v5: suspended flashcards and per-deck speech languages.
-        await _addColumn(m, flashcards, flashcards.suspended);
-        await _addColumn(m, decks, decks.frontLang);
-        await _addColumn(m, decks, decks.backLang);
-      }
-      if (from < 6) {
-        // v6: FSRS-4.5 memory state and favourites. Reviewed cards get a
-        // starting state from their SM-2 data: stability = current interval,
-        // difficulty from the ease factor (2.5 → 5), last review from history.
-        final fresh = await _addColumn(m, flashcards, flashcards.stability);
-        await _addColumn(m, flashcards, flashcards.difficulty);
-        await _addColumn(m, flashcards, flashcards.lastReviewAt);
-        await _addColumn(m, flashcards, flashcards.favorite);
-        if (fresh) {
-          await customStatement('''
-          UPDATE flashcards SET
-            stability = MAX(interval_days, 0.5),
-            difficulty = MIN(10.0, MAX(1.0, 5.0 + (2500 - ease) / 200.0)),
-            last_review_at = (SELECT MAX(reviewed_at) FROM card_reviews r WHERE r.card_id = flashcards.id)
-          WHERE state <> 'new'
-        ''');
+      // One transaction for the whole upgrade. Drift does not wrap
+      // onUpgrade by itself, so without this a kill mid-upgrade leaves
+      // some steps applied and the version still old. The guards below
+      // already survive that, and stay for files an older build left
+      // half-migrated, but a new interruption should roll back cleanly
+      // and simply run again on the next launch.
+      await transaction(() async {
+        if (from < 2) {
+          // v2: optional flashcard fields. Existing cards get '' (no extras).
+          await _addColumn(m, flashcards, flashcards.extra);
         }
-      }
-      if (from < 7) {
-        // v7: custom field values and card images / audio.
-        await _addColumn(m, flashcards, flashcards.custom);
-        await _createTable(m, cardMedia);
-        await customStatement(
-          'CREATE INDEX IF NOT EXISTS idx_card_media_card ON card_media (card_id)',
-        );
-      }
-      if (from < 8) {
-        // v8: pictures in notes.
-        await _createTable(m, noteImages);
-        await customStatement(
-          'CREATE INDEX IF NOT EXISTS idx_note_images_note ON note_images (note_id)',
-        );
-      }
-      if (from < 9) {
-        // v9: hand-made card order.
-        await _addColumn(m, flashcards, flashcards.position);
-      }
-      if (from < 10) {
-        // v10: optional card colour per task. Existing tasks keep the white card.
-        await _addColumn(m, tasks, tasks.color);
-      }
-      if (from < 11) {
-        // v11: optional card colour per goal.
-        await _addColumn(m, goals, goals.color);
-      }
-      if (from < 12) {
-        // v12: reading studio texts. A new table; nothing existing is touched.
-        await _createTable(m, readingTexts);
-        await customStatement(
-          'CREATE INDEX IF NOT EXISTS idx_reading_texts_read ON reading_texts (last_read_at)',
-        );
-      }
-      if (from < 13) {
-        // v13: downloaded language content gets an identity, progress that
-        // is not a card gets a table, and so does when it is due again. Additive only: every card and
-        // deck a person already has keeps '' and 0, which is the truth
-        // about where it came from. The indexes are partial because most
-        // rows will never carry a key, and the lookups that matter are
-        // "is this item already in study" and "what has this section done".
-        await _addColumn(m, flashcards, flashcards.contentKey);
-        await _addColumn(m, flashcards, flashcards.contentVersion);
-        await _addColumn(m, decks, decks.contentKey);
-        await _createTable(m, learningProgress);
-        await _createTable(m, contentReviewStates);
-        await _createTable(m, contentReviewLogs);
-        await customStatement(
-          "CREATE INDEX IF NOT EXISTS idx_cards_content ON flashcards (content_key) "
-          "WHERE content_key <> ''",
-        );
-        await customStatement(
-          "CREATE INDEX IF NOT EXISTS idx_decks_content ON decks (content_key) "
-          "WHERE content_key <> ''",
-        );
-        await customStatement(
-          'CREATE INDEX IF NOT EXISTS idx_learning_section '
-          'ON learning_progress (language, section, state)',
-        );
-        // The daily path asks one question of the states (what is due in
-        // this language) and three of the log, all of them by date.
-        await customStatement(
-          'CREATE INDEX IF NOT EXISTS idx_content_srs_due '
-          'ON content_review_states (language, due_at)',
-        );
-        await customStatement(
-          'CREATE INDEX IF NOT EXISTS idx_content_reviews_at '
-          'ON content_review_logs (language, reviewed_at)',
-        );
-      }
-      if (from < 14) {
-        // v14: an item the learner has treated can go back on the path, and
-        // the treatment itself leaves a record. Additive only. Every state a
-        // person already has gets 0 acknowledged lapses, which is exactly
-        // what the old rule derived from the lapse count alone, so nobody's
-        // queue changes because this column arrived and no FSRS column is
-        // touched at all. The log is a new table; nothing existing moves.
-        await _addColumn(m, contentReviewStates, contentReviewStates.leechAcknowledgedLapses);
-        await _createTable(m, contentTreatmentLogs);
-        await customStatement(
-          'CREATE INDEX IF NOT EXISTS idx_content_treatment_at '
-          'ON content_treatment_logs (language, started_at)',
-        );
-      }
+        if (from < 3) {
+          // v3: project milestones.
+          await _createTable(m, milestones);
+          await customStatement(
+            'CREATE INDEX IF NOT EXISTS idx_milestones_project ON milestones (project_id, due_at)',
+          );
+        }
+        if (from < 4) {
+          // v4: task work status and archive. Existing tasks: not started, not archived.
+          await _addColumn(m, tasks, tasks.status);
+          await _addColumn(m, tasks, tasks.archivedAt);
+        }
+        if (from < 5) {
+          // v5: suspended flashcards and per-deck speech languages.
+          await _addColumn(m, flashcards, flashcards.suspended);
+          await _addColumn(m, decks, decks.frontLang);
+          await _addColumn(m, decks, decks.backLang);
+        }
+        if (from < 6) {
+          // v6: FSRS-4.5 memory state and favourites. Reviewed cards get a
+          // starting state from their SM-2 data: stability = current interval,
+          // difficulty from the ease factor (2.5 → 5), last review from history.
+          await _addColumn(m, flashcards, flashcards.stability);
+          await _addColumn(m, flashcards, flashcards.difficulty);
+          await _addColumn(m, flashcards, flashcards.lastReviewAt);
+          await _addColumn(m, flashcards, flashcards.favorite);
+          // Per row, not per column. Keying this on the column being new
+          // lost the derivation for good on a phone killed after adding
+          // `stability` but before this update: the retry saw the column,
+          // skipped, and every reviewed card kept stability 0. A card
+          // still at 0/0/null has never been derived, so derive it; a card
+          // carrying any FSRS state is left exactly as it is.
+          await customStatement('''
+            UPDATE flashcards SET
+              stability = MAX(interval_days, 0.5),
+              difficulty = MIN(10.0, MAX(1.0, 5.0 + (2500 - ease) / 200.0)),
+              last_review_at = (SELECT MAX(reviewed_at) FROM card_reviews r WHERE r.card_id = flashcards.id)
+            WHERE state <> 'new' AND stability = 0 AND difficulty = 0
+              AND last_review_at IS NULL
+          ''');
+        }
+        if (from < 7) {
+          // v7: custom field values and card images / audio.
+          await _addColumn(m, flashcards, flashcards.custom);
+          await _createTable(m, cardMedia);
+          await customStatement(
+            'CREATE INDEX IF NOT EXISTS idx_card_media_card ON card_media (card_id)',
+          );
+        }
+        if (from < 8) {
+          // v8: pictures in notes.
+          await _createTable(m, noteImages);
+          await customStatement(
+            'CREATE INDEX IF NOT EXISTS idx_note_images_note ON note_images (note_id)',
+          );
+        }
+        if (from < 9) {
+          // v9: hand-made card order.
+          await _addColumn(m, flashcards, flashcards.position);
+        }
+        if (from < 10) {
+          // v10: optional card colour per task. Existing tasks keep the white card.
+          await _addColumn(m, tasks, tasks.color);
+        }
+        if (from < 11) {
+          // v11: optional card colour per goal.
+          await _addColumn(m, goals, goals.color);
+        }
+        if (from < 12) {
+          // v12: reading studio texts. A new table; nothing existing is touched.
+          await _createTable(m, readingTexts);
+          await customStatement(
+            'CREATE INDEX IF NOT EXISTS idx_reading_texts_read ON reading_texts (last_read_at)',
+          );
+        }
+        if (from < 13) {
+          // v13: downloaded language content gets an identity, progress that
+          // is not a card gets a table, and so does when it is due again. Additive only: every card and
+          // deck a person already has keeps '' and 0, which is the truth
+          // about where it came from. The indexes are partial because most
+          // rows will never carry a key, and the lookups that matter are
+          // "is this item already in study" and "what has this section done".
+          await _addColumn(m, flashcards, flashcards.contentKey);
+          await _addColumn(m, flashcards, flashcards.contentVersion);
+          await _addColumn(m, decks, decks.contentKey);
+          await _createTable(m, learningProgress);
+          await _createTable(m, contentReviewStates);
+          await _createTable(m, contentReviewLogs);
+          await customStatement(
+            "CREATE INDEX IF NOT EXISTS idx_cards_content ON flashcards (content_key) "
+            "WHERE content_key <> ''",
+          );
+          await customStatement(
+            "CREATE INDEX IF NOT EXISTS idx_decks_content ON decks (content_key) "
+            "WHERE content_key <> ''",
+          );
+          await customStatement(
+            'CREATE INDEX IF NOT EXISTS idx_learning_section '
+            'ON learning_progress (language, section, state)',
+          );
+          // The daily path asks one question of the states (what is due in
+          // this language) and three of the log, all of them by date.
+          await customStatement(
+            'CREATE INDEX IF NOT EXISTS idx_content_srs_due '
+            'ON content_review_states (language, due_at)',
+          );
+          await customStatement(
+            'CREATE INDEX IF NOT EXISTS idx_content_reviews_at '
+            'ON content_review_logs (language, reviewed_at)',
+          );
+        }
+        if (from < 14) {
+          // v14: an item the learner has treated can go back on the path, and
+          // the treatment itself leaves a record. Additive only. Every state a
+          // person already has gets 0 acknowledged lapses, which is exactly
+          // what the old rule derived from the lapse count alone, so nobody's
+          // queue changes because this column arrived and no FSRS column is
+          // touched at all. The log is a new table; nothing existing moves.
+          await _addColumn(m, contentReviewStates, contentReviewStates.leechAcknowledgedLapses);
+          await _createTable(m, contentTreatmentLogs);
+          await customStatement(
+            'CREATE INDEX IF NOT EXISTS idx_content_treatment_at '
+            'ON content_treatment_logs (language, started_at)',
+          );
+        }
+      });
     },
     beforeOpen: (details) async {
       await customStatement('PRAGMA foreign_keys = ON');
