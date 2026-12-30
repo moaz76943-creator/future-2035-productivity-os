@@ -1618,6 +1618,7 @@
   "learnPathToday": "Plán na dnešok",
   "learnPathMinutesPerDay": "{count, plural, one{{count} minúta denne} few{{count} minúty denne} many{{count} minút denne} other{{count} minút denne}}",
   "learnStoryEpisode": "Diel {n}",
+  "learnStorySeason": "Séria {n}",
   "learnGoalDailyLife": "Každodenný život",
   "learnPathReadyForLevel": "Väčšinu tejto úrovne už dobre ovládate. Vyskúšajte úroveň {level}, keď sa na ňu budete cítiť.",
   "learnPathConsiderLevel": "Táto úroveň môže byť zatiaľ príliš ťažká. Úroveň {level} môže byť ľahšia.",

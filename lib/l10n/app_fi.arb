@@ -1618,6 +1618,7 @@
   "learnPathToday": "Tämän päivän suunnitelma",
   "learnPathMinutesPerDay": "{count, plural, =1{1 minuutti päivässä} other{{count} minuuttia päivässä}}",
   "learnStoryEpisode": "Jakso {n}",
+  "learnStorySeason": "Kausi {n}",
   "learnGoalDailyLife": "Arki",
   "learnPathReadyForLevel": "Olet oppinut suurimman osan tästä tasosta hyvin. Kokeile tasoa {level}, kun tunnet olevasi valmis.",
   "learnPathConsiderLevel": "Tämä taso voi olla nyt liian vaikea. Taso {level} voi tuntua helpommalta.",

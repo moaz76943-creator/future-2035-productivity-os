@@ -1618,6 +1618,7 @@
   "learnPathToday": "Plan voor vandaag",
   "learnPathMinutesPerDay": "{count, plural, =1{1 minuut per dag} other{{count} minuten per dag}}",
   "learnStoryEpisode": "Aflevering {n}",
+  "learnStorySeason": "Seizoen {n}",
   "learnGoalDailyLife": "Dagelijks leven",
   "learnPathReadyForLevel": "Je beheerst het grootste deel van dit niveau al goed. Probeer niveau {level} wanneer je je er klaar voor voelt.",
   "learnPathConsiderLevel": "Dit niveau is nu misschien te moeilijk. Niveau {level} kan makkelijker voelen.",
