@@ -23,8 +23,8 @@ Rec series({
   'lang': 'xx',
   'cefr_level': cefr,
   'title': 'The Clock Tower',
-  if (titleEn != null) 'title_en': titleEn,
-  if (values != null) 'values': values,
+  'title_en': ?titleEn,
+  'values': ?values,
   if (setting) 'setting': 'A small town.',
   if (cast)
     'cast': [
