@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "По-бавно",
   "readingSpeedFaster": "По-бързо",
   "readingFewerWords": "По-малко думи на част",
-  "readingMoreWords": "Повече думи на част"
+  "readingMoreWords": "Повече думи на част",
+  "exportLearnedCards": "Научени карти",
+  "exportLearnedSummary": "Научени {learned} от {total} карти",
+  "exportWorkbookAnswers": "Отговори"
 }

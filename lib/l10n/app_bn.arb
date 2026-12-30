@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "ধীরে",
   "readingSpeedFaster": "দ্রুত",
   "readingFewerWords": "প্রতি অংশে কম শব্দ",
-  "readingMoreWords": "প্রতি অংশে বেশি শব্দ"
+  "readingMoreWords": "প্রতি অংশে বেশি শব্দ",
+  "exportLearnedCards": "শেখা কার্ড",
+  "exportLearnedSummary": "{total}টি কার্ডের মধ্যে {learned}টি শেখা হয়েছে",
+  "exportWorkbookAnswers": "উত্তর"
 }

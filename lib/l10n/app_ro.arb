@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "Mai încet",
   "readingSpeedFaster": "Mai repede",
   "readingFewerWords": "Mai puține cuvinte pe parte",
-  "readingMoreWords": "Mai multe cuvinte pe parte"
+  "readingMoreWords": "Mai multe cuvinte pe parte",
+  "exportLearnedCards": "Carduri învățate",
+  "exportLearnedSummary": "{learned} din {total} carduri învățate",
+  "exportWorkbookAnswers": "Răspunsuri"
 }

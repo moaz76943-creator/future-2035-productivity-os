@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "더 느리게",
   "readingSpeedFaster": "더 빠르게",
   "readingFewerWords": "부분당 단어 줄이기",
-  "readingMoreWords": "부분당 단어 늘리기"
+  "readingMoreWords": "부분당 단어 늘리기",
+  "exportLearnedCards": "학습한 카드",
+  "exportLearnedSummary": "전체 {total}장 중 {learned}장 학습함",
+  "exportWorkbookAnswers": "정답"
 }

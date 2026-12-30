@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "ნელა",
   "readingSpeedFaster": "სწრაფად",
   "readingFewerWords": "ნაკლები სიტყვა ნაწილში",
-  "readingMoreWords": "მეტი სიტყვა ნაწილში"
+  "readingMoreWords": "მეტი სიტყვა ნაწილში",
+  "exportLearnedCards": "ნასწავლი ბარათები",
+  "exportLearnedSummary": "ნასწავლია {learned} ბარათი {total}-დან",
+  "exportWorkbookAnswers": "პასუხები"
 }

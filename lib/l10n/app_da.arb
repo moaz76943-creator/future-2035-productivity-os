@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "Langsommere",
   "readingSpeedFaster": "Hurtigere",
   "readingFewerWords": "Færre ord pr. del",
-  "readingMoreWords": "Flere ord pr. del"
+  "readingMoreWords": "Flere ord pr. del",
+  "exportLearnedCards": "Lærte kort",
+  "exportLearnedSummary": "{learned} af {total} kort lært",
+  "exportWorkbookAnswers": "Svar"
 }

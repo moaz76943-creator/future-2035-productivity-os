@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "أبطأ",
   "readingSpeedFaster": "أسرع",
   "readingFewerWords": "كلمات أقل في الجزء",
-  "readingMoreWords": "كلمات أكثر في الجزء"
+  "readingMoreWords": "كلمات أكثر في الجزء",
+  "exportLearnedCards": "البطاقات المتعلمة",
+  "exportLearnedSummary": "تم تعلّم {learned} من {total} بطاقة",
+  "exportWorkbookAnswers": "الإجابات"
 }

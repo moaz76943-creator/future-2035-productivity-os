@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "പതുക്കെ",
   "readingSpeedFaster": "വേഗത്തിൽ",
   "readingFewerWords": "ഭാഗത്തിന് കുറവ് വാക്കുകൾ",
-  "readingMoreWords": "ഭാഗത്തിന് കൂടുതൽ വാക്കുകൾ"
+  "readingMoreWords": "ഭാഗത്തിന് കൂടുതൽ വാക്കുകൾ",
+  "exportLearnedCards": "പഠിച്ച കാർഡുകൾ",
+  "exportLearnedSummary": "{total} കാർഡുകളിൽ {learned} എണ്ണം പഠിച്ചു",
+  "exportWorkbookAnswers": "ഉത്തരങ്ങൾ"
 }

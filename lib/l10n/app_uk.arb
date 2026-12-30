@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "Повільніше",
   "readingSpeedFaster": "Швидше",
   "readingFewerWords": "Менше слів у частині",
-  "readingMoreWords": "Більше слів у частині"
+  "readingMoreWords": "Більше слів у частині",
+  "exportLearnedCards": "Вивчені картки",
+  "exportLearnedSummary": "Вивчено {learned} з {total} карток",
+  "exportWorkbookAnswers": "Відповіді"
 }

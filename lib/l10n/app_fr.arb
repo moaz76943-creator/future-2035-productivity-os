@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "Plus lent",
   "readingSpeedFaster": "Plus rapide",
   "readingFewerWords": "Moins de mots par partie",
-  "readingMoreWords": "Plus de mots par partie"
+  "readingMoreWords": "Plus de mots par partie",
+  "exportLearnedCards": "Cartes apprises",
+  "exportLearnedSummary": "{learned} cartes apprises sur {total}",
+  "exportWorkbookAnswers": "Réponses"
 }

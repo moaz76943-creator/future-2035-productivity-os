@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "Stadiger",
   "readingSpeedFaster": "Vinniger",
   "readingFewerWords": "Minder woorde per deel",
-  "readingMoreWords": "Meer woorde per deel"
+  "readingMoreWords": "Meer woorde per deel",
+  "exportLearnedCards": "Geleerde kaarte",
+  "exportLearnedSummary": "{learned} van {total} kaarte geleer",
+  "exportWorkbookAnswers": "Antwoorde"
 }

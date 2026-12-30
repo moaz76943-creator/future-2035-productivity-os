@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "آهسته‌تر",
   "readingSpeedFaster": "سریع‌تر",
   "readingFewerWords": "واژه‌های کمتر در هر بخش",
-  "readingMoreWords": "واژه‌های بیشتر در هر بخش"
+  "readingMoreWords": "واژه‌های بیشتر در هر بخش",
+  "exportLearnedCards": "کارت‌های آموخته‌شده",
+  "exportLearnedSummary": "{learned} کارت از {total} کارت آموخته شده است",
+  "exportWorkbookAnswers": "پاسخ‌ها"
 }

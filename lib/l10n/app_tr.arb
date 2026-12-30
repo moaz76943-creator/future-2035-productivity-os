@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "Daha yavaş",
   "readingSpeedFaster": "Daha hızlı",
   "readingFewerWords": "Bölüm başına daha az kelime",
-  "readingMoreWords": "Bölüm başına daha çok kelime"
+  "readingMoreWords": "Bölüm başına daha çok kelime",
+  "exportLearnedCards": "Öğrenilen kartlar",
+  "exportLearnedSummary": "{total} karttan {learned} tanesi öğrenildi",
+  "exportWorkbookAnswers": "Cevaplar"
 }

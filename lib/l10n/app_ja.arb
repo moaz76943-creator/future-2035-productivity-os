@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "遅く",
   "readingSpeedFaster": "速く",
   "readingFewerWords": "1部分の単語を減らす",
-  "readingMoreWords": "1部分の単語を増やす"
+  "readingMoreWords": "1部分の単語を増やす",
+  "exportLearnedCards": "学習済みのカード",
+  "exportLearnedSummary": "{total}枚中{learned}枚を学習済み",
+  "exportWorkbookAnswers": "答え"
 }

@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "Удаан",
   "readingSpeedFaster": "Хурдан",
   "readingFewerWords": "Хэсэгт цөөн үг",
-  "readingMoreWords": "Хэсэгт олон үг"
+  "readingMoreWords": "Хэсэгт олон үг",
+  "exportLearnedCards": "Сурсан картууд",
+  "exportLearnedSummary": "{total} картаас {learned} сурсан",
+  "exportWorkbookAnswers": "Хариултууд"
 }

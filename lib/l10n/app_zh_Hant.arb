@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "更慢",
   "readingSpeedFaster": "更快",
   "readingFewerWords": "每部分更少的詞",
-  "readingMoreWords": "每部分更多的詞"
+  "readingMoreWords": "每部分更多的詞",
+  "exportLearnedCards": "已學的卡片",
+  "exportLearnedSummary": "共 {total} 張卡片，已學 {learned} 張",
+  "exportWorkbookAnswers": "答案"
 }

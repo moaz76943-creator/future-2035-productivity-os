@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "धीमा",
   "readingSpeedFaster": "तेज़",
   "readingFewerWords": "प्रति भाग कम शब्द",
-  "readingMoreWords": "प्रति भाग अधिक शब्द"
+  "readingMoreWords": "प्रति भाग अधिक शब्द",
+  "exportLearnedCards": "सीखे गए कार्ड",
+  "exportLearnedSummary": "{total} कार्डों में से {learned} सीखे गए",
+  "exportWorkbookAnswers": "उत्तर"
 }

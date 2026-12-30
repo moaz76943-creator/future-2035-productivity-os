@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "Aeglasemalt",
   "readingSpeedFaster": "Kiiremini",
   "readingFewerWords": "Vähem sõnu osa kohta",
-  "readingMoreWords": "Rohkem sõnu osa kohta"
+  "readingMoreWords": "Rohkem sõnu osa kohta",
+  "exportLearnedCards": "Õpitud kaardid",
+  "exportLearnedSummary": "{total} kaardist õpitud {learned}",
+  "exportWorkbookAnswers": "Vastused"
 }

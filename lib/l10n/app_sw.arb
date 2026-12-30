@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "Polepole zaidi",
   "readingSpeedFaster": "Haraka zaidi",
   "readingFewerWords": "Maneno machache kwa sehemu",
-  "readingMoreWords": "Maneno mengi kwa sehemu"
+  "readingMoreWords": "Maneno mengi kwa sehemu",
+  "exportLearnedCards": "Kadi ulizojifunza",
+  "exportLearnedSummary": "Umejifunza kadi {learned} kati ya {total}",
+  "exportWorkbookAnswers": "Majibu"
 }

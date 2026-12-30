@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "ನಿಧಾನವಾಗಿ",
   "readingSpeedFaster": "ವೇಗವಾಗಿ",
   "readingFewerWords": "ಭಾಗಕ್ಕೆ ಕಡಿಮೆ ಪದಗಳು",
-  "readingMoreWords": "ಭಾಗಕ್ಕೆ ಹೆಚ್ಚು ಪದಗಳು"
+  "readingMoreWords": "ಭಾಗಕ್ಕೆ ಹೆಚ್ಚು ಪದಗಳು",
+  "exportLearnedCards": "ಕಲಿತ ಕಾರ್ಡ್‌ಗಳು",
+  "exportLearnedSummary": "{total} ಕಾರ್ಡ್‌ಗಳಲ್ಲಿ {learned} ಕಲಿಯಲಾಗಿದೆ",
+  "exportWorkbookAnswers": "ಉತ್ತರಗಳು"
 }

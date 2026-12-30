@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "Побавно",
   "readingSpeedFaster": "Побрзо",
   "readingFewerWords": "Помалку зборови по дел",
-  "readingMoreWords": "Повеќе зборови по дел"
+  "readingMoreWords": "Повеќе зборови по дел",
+  "exportLearnedCards": "Научени картички",
+  "exportLearnedSummary": "Научени {learned} од {total} картички",
+  "exportWorkbookAnswers": "Одговори"
 }

@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "மெதுவாக",
   "readingSpeedFaster": "வேகமாக",
   "readingFewerWords": "பகுதிக்கு குறைவான சொற்கள்",
-  "readingMoreWords": "பகுதிக்கு அதிக சொற்கள்"
+  "readingMoreWords": "பகுதிக்கு அதிக சொற்கள்",
+  "exportLearnedCards": "கற்ற அட்டைகள்",
+  "exportLearnedSummary": "{total} அட்டைகளில் {learned} கற்கப்பட்டது",
+  "exportWorkbookAnswers": "பதில்கள்"
 }

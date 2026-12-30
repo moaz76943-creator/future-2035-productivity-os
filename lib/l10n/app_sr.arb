@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "Спорије",
   "readingSpeedFaster": "Брже",
   "readingFewerWords": "Мање речи по делу",
-  "readingMoreWords": "Више речи по делу"
+  "readingMoreWords": "Више речи по делу",
+  "exportLearnedCards": "Научене картице",
+  "exportLearnedSummary": "Научено {learned} од {total} картица",
+  "exportWorkbookAnswers": "Одговори"
 }

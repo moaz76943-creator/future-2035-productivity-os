@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "Ավելի դանդաղ",
   "readingSpeedFaster": "Ավելի արագ",
   "readingFewerWords": "Քիչ բառ մասում",
-  "readingMoreWords": "Շատ բառ մասում"
+  "readingMoreWords": "Շատ բառ մասում",
+  "exportLearnedCards": "Սովորած քարտեր",
+  "exportLearnedSummary": "{total} քարտից սովորվել է {learned}",
+  "exportWorkbookAnswers": "Պատասխաններ"
 }

@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "Pomalšie",
   "readingSpeedFaster": "Rýchlejšie",
   "readingFewerWords": "Menej slov na časť",
-  "readingMoreWords": "Viac slov na časť"
+  "readingMoreWords": "Viac slov na časť",
+  "exportLearnedCards": "Naučené kartičky",
+  "exportLearnedSummary": "Naučených {learned} z {total} kartičiek",
+  "exportWorkbookAnswers": "Odpovede"
 }

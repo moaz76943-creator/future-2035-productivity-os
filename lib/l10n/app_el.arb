@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "Πιο αργά",
   "readingSpeedFaster": "Πιο γρήγορα",
   "readingFewerWords": "Λιγότερες λέξεις ανά μέρος",
-  "readingMoreWords": "Περισσότερες λέξεις ανά μέρος"
+  "readingMoreWords": "Περισσότερες λέξεις ανά μέρος",
+  "exportLearnedCards": "Μαθημένες κάρτες",
+  "exportLearnedSummary": "Μαθημένες {learned} από {total} κάρτες",
+  "exportWorkbookAnswers": "Απαντήσεις"
 }

@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "Баяуырақ",
   "readingSpeedFaster": "Жылдамырақ",
   "readingFewerWords": "Бөлімге аз сөз",
-  "readingMoreWords": "Бөлімге көп сөз"
+  "readingMoreWords": "Бөлімге көп сөз",
+  "exportLearnedCards": "Үйренген карталар",
+  "exportLearnedSummary": "{total} картаның {learned} үйренілді",
+  "exportWorkbookAnswers": "Жауаптар"
 }

@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "සෙමින්",
   "readingSpeedFaster": "වේගයෙන්",
   "readingFewerWords": "කොටසකට අඩු වචන",
-  "readingMoreWords": "කොටසකට වැඩි වචන"
+  "readingMoreWords": "කොටසකට වැඩි වචන",
+  "exportLearnedCards": "ඉගෙන ගත් කාඩ්පත්",
+  "exportLearnedSummary": "කාඩ්පත් {total}කින් {learned}ක් ඉගෙන ගෙන ඇත",
+  "exportWorkbookAnswers": "පිළිතුරු"
 }

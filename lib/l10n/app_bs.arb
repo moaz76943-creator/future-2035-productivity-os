@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "Sporije",
   "readingSpeedFaster": "Brže",
   "readingFewerWords": "Manje riječi po dijelu",
-  "readingMoreWords": "Više riječi po dijelu"
+  "readingMoreWords": "Više riječi po dijelu",
+  "exportLearnedCards": "Naučene kartice",
+  "exportLearnedSummary": "Naučeno {learned} od {total} kartica",
+  "exportWorkbookAnswers": "Odgovori"
 }

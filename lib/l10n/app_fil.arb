@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "Mas mabagal",
   "readingSpeedFaster": "Mas mabilis",
   "readingFewerWords": "Mas kaunting salita bawat bahagi",
-  "readingMoreWords": "Mas maraming salita bawat bahagi"
+  "readingMoreWords": "Mas maraming salita bawat bahagi",
+  "exportLearnedCards": "Mga natutunang kard",
+  "exportLearnedSummary": "{learned} sa {total} kard ang natutunan",
+  "exportWorkbookAnswers": "Mga sagot"
 }

@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "Hægar",
   "readingSpeedFaster": "Hraðar",
   "readingFewerWords": "Færri orð í hluta",
-  "readingMoreWords": "Fleiri orð í hluta"
+  "readingMoreWords": "Fleiri orð í hluta",
+  "exportLearnedCards": "Lærð spjöld",
+  "exportLearnedSummary": "{learned} af {total} spjöldum lærð",
+  "exportWorkbookAnswers": "Svör"
 }

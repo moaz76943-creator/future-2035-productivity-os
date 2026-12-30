@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "Lėčiau",
   "readingSpeedFaster": "Greičiau",
   "readingFewerWords": "Mažiau žodžių dalyje",
-  "readingMoreWords": "Daugiau žodžių dalyje"
+  "readingMoreWords": "Daugiau žodžių dalyje",
+  "exportLearnedCards": "Išmoktos kortelės",
+  "exportLearnedSummary": "Išmokta {learned} iš {total} kortelių",
+  "exportWorkbookAnswers": "Atsakymai"
 }

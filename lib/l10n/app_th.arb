@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "ช้าลง",
   "readingSpeedFaster": "เร็วขึ้น",
   "readingFewerWords": "คำต่อส่วนน้อยลง",
-  "readingMoreWords": "คำต่อส่วนมากขึ้น"
+  "readingMoreWords": "คำต่อส่วนมากขึ้น",
+  "exportLearnedCards": "การ์ดที่เรียนรู้แล้ว",
+  "exportLearnedSummary": "เรียนรู้แล้ว {learned} จาก {total} การ์ด",
+  "exportWorkbookAnswers": "เฉลย"
 }

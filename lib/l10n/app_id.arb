@@ -1706,5 +1706,8 @@
   "readingSpeedSlower": "Lebih lambat",
   "readingSpeedFaster": "Lebih cepat",
   "readingFewerWords": "Lebih sedikit kata per bagian",
-  "readingMoreWords": "Lebih banyak kata per bagian"
+  "readingMoreWords": "Lebih banyak kata per bagian",
+  "exportLearnedCards": "Kartu yang dipelajari",
+  "exportLearnedSummary": "{learned} dari {total} kartu telah dipelajari",
+  "exportWorkbookAnswers": "Jawaban"
 }
