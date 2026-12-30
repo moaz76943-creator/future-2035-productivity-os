@@ -7,6 +7,7 @@ import '../../../core/design_system/tokens.dart';
 import '../domain/code_labels.dart';
 import '../domain/content_manifest.dart';
 import '../domain/record_access.dart';
+import 'conversation_simulator_screen.dart';
 import 'dialogue_end.dart';
 import 'learn_widgets.dart';
 import 'questions.dart';
@@ -66,6 +67,18 @@ class _DialoguePage extends ConsumerWidget {
       children: [
         ...dialogueBody(context, args, record),
         const SizedBox(height: Space.md),
+        // Reading the dialogue and practising it are different acts:
+        // the practice branches on what the learner chooses to say,
+        // from this language's downloaded pack alone.
+        OutlinedButton(
+          key: const Key('learnDialoguePractice'),
+          onPressed: () => openDetail(
+            context,
+            ConversationSimulatorScreen(args: args, record: record),
+          ),
+          child: Text(l10n.readingPracticeTitle),
+        ),
+        const SizedBox(height: Space.sm),
         FilledButton(
           onPressed: () {
             recordProgress(
