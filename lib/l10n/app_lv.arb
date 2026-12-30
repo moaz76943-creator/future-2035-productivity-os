@@ -1618,6 +1618,7 @@
   "learnPathToday": "Šodienas plāns",
   "learnPathMinutesPerDay": "{count, plural, zero{{count} minūšu dienā} one{{count} minūte dienā} other{{count} minūtes dienā}}",
   "learnStoryEpisode": "{n}. sērija",
+  "learnStorySeason": "Sezona {n}",
   "learnGoalDailyLife": "Ikdienas dzīve",
   "learnPathReadyForLevel": "Lielāko šī līmeņa daļu jūs jau labi protat. Izmēģiniet {level} līmeni, kad vēlaties.",
   "learnPathConsiderLevel": "Šis līmenis pagaidām var būt par grūtu. {level} līmenis var šķist vieglāks.",

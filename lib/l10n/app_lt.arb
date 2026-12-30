@@ -1618,6 +1618,7 @@
   "learnPathToday": "Šiandienos planas",
   "learnPathMinutesPerDay": "{count, plural, one{{count} minutė per dieną} few{{count} minutės per dieną} many{{count} minučių per dieną} other{{count} minutės per dieną}}",
   "learnStoryEpisode": "{n} dalis",
+  "learnStorySeason": "Sezonas {n}",
   "learnGoalDailyLife": "Kasdienis gyvenimas",
   "learnPathReadyForLevel": "Didžiąją šio lygio dalį jau gerai mokate. Išbandykite {level} lygį, kai norėsite.",
   "learnPathConsiderLevel": "Šis lygis dabar gali būti per sunkus. {level} lygis gali atrodyti lengvesnis.",

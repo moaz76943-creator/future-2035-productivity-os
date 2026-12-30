@@ -1618,6 +1618,7 @@
   "learnPathToday": "Tänane plaan",
   "learnPathMinutesPerDay": "{count, plural, =1{1 minut päevas} other{{count} minutit päevas}}",
   "learnStoryEpisode": "{n}. osa",
+  "learnStorySeason": "Hooaeg {n}",
   "learnGoalDailyLife": "Igapäevaelu",
   "learnPathReadyForLevel": "Olete selle taseme suurema osa hästi selgeks saanud. Proovige taset {level}, kui tunnete end valmis olevat.",
   "learnPathConsiderLevel": "See tase võib praegu liiga raske olla. Tase {level} võib kergem tunduda.",

@@ -9,6 +9,7 @@ import '../../../l10n/gen/app_localizations.dart';
 import '../application/learn_providers.dart';
 import '../domain/content_manifest.dart';
 import '../domain/record_access.dart';
+import '../domain/story_season_two.dart';
 import 'learn_widgets.dart';
 import 'reading_screens.dart';
 import 'section_common.dart';
@@ -63,19 +64,36 @@ class _SeriesPage extends ConsumerWidget {
     final episodes = record.maps('episodes');
     final progress =
         ref.watch(sectionProgressProvider((code: args.contentCode, section: ContentSection.stories))).value ?? const {};
+    // Season two inherits season one's progress for display: a chapter
+    // whose source episodes are all done is done, without any row
+    // being rewritten to say so.
+    final doneChapters = record.i('season') == 2
+        ? seasonTwoDoneChapters(record, {
+            for (final e in progress.entries)
+              if (e.value.state == 'done') e.key,
+          })
+        : const <int>{};
+    bool done(int i, Rec e) =>
+        progress['${record.s('series_id')}#${e.i('episode') ?? i + 1}']?.state ==
+            'done' ||
+        doneChapters.contains(e.i('episode') ?? i + 1);
     // Where the learner stopped is the first unfinished episode, which is
     // a fact in the progress rows and not a guess about their habits.
-    final next = episodes.indexWhere(
-      (e) => progress['${record.s('series_id')}#${e.i('episode') ?? episodes.indexOf(e) + 1}']
-              ?.state !=
-          'done',
-    );
+    final next = episodes.indexed
+        .where((entry) => !done(entry.$1, entry.$2))
+        .map((entry) => entry.$1)
+        .firstOrNull;
+    // The longer second season of this series, when it can honestly
+    // be built from the downloaded episodes; absent stays absent.
+    final seasonTwo = record.i('season') == 2 ? null : storySeasonTwo(record);
     return DetailPage(
-      title: record.s('title') ?? '',
+      title: record.i('season') == 2
+          ? '${record.s('title') ?? ''} · ${context.l10n.learnStorySeason(2)}'
+          : record.s('title') ?? '',
       children: [
         if (record.s('setting') case final s?) Directed(s, tag: args.tag),
         const SizedBox(height: Space.md),
-        if (next > 0)
+        if (next != null && next > 0)
           Padding(
             padding: const EdgeInsets.only(bottom: Space.md),
             child: FilledButton(
@@ -95,13 +113,28 @@ class _SeriesPage extends ConsumerWidget {
             ].join(' · '),
             trailing: [
               Icon(
-                progress['${record.s('series_id')}#${e.i('episode') ?? i + 1}']?.state == 'done'
+                done(i, e)
                     ? Icons.check_circle_rounded
                     : Icons.chevron_right_rounded,
               ),
             ],
             onTap: () => _open(context, e, i),
           ),
+        if (seasonTwo case final s2?) ...[
+          const SizedBox(height: Space.md),
+          MaterialTile(
+            key: const Key('learnStorySeasonTwo'),
+            text: context.l10n.learnStorySeason(2),
+            tag: args.tag,
+            caption: [
+              ?s2.cefr,
+              context.l10n.packItemCount(s2.maps('episodes').length),
+            ].join(' · '),
+            trailing: const [Icon(Icons.auto_stories_rounded)],
+            onTap: () =>
+                openDetail(context, _SeriesPage(args: args, record: s2)),
+          ),
+        ],
       ],
     );
   }

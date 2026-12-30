@@ -1618,6 +1618,7 @@
   "learnPathToday": "Pla d'avui",
   "learnPathMinutesPerDay": "{count, plural, =1{1 minut al dia} other{{count} minuts al dia}}",
   "learnStoryEpisode": "Episodi {n}",
+  "learnStorySeason": "Temporada {n}",
   "learnGoalDailyLife": "Vida quotidiana",
   "learnPathReadyForLevel": "Has dominat bé la major part d'aquest nivell. Prova el nivell {level} quan et sentis a punt.",
   "learnPathConsiderLevel": "Aquest nivell pot ser massa difícil ara mateix. El nivell {level} et pot resultar més fàcil.",

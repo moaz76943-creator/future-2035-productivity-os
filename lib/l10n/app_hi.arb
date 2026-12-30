@@ -1618,6 +1618,7 @@
   "learnPathToday": "आज की योजना",
   "learnPathMinutesPerDay": "{count, plural, =0{{count} मिनट रोज़} =1{रोज़ 1 मिनट} other{{count} मिनट रोज़}}",
   "learnStoryEpisode": "कड़ी {n}",
+  "learnStorySeason": "सीज़न {n}",
   "learnGoalDailyLife": "रोज़मर्रा की ज़िंदगी",
   "learnPathReadyForLevel": "आपने इस स्तर का ज़्यादातर हिस्सा अच्छी तरह सीख लिया है। जब तैयार लगें, तो {level} स्तर आज़माएँ।",
   "learnPathConsiderLevel": "यह स्तर अभी बहुत कठिन हो सकता है। {level} स्तर आसान लग सकता है।",

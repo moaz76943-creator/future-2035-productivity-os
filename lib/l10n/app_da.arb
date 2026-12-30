@@ -1618,6 +1618,7 @@
   "learnPathToday": "Plan for i dag",
   "learnPathMinutesPerDay": "{count, plural, =1{1 minut om dagen} other{{count} minutter om dagen}}",
   "learnStoryEpisode": "Afsnit {n}",
+  "learnStorySeason": "Sæson {n}",
   "learnGoalDailyLife": "Hverdagsliv",
   "learnPathReadyForLevel": "Du har godt styr på det meste af dette niveau. Prøv niveau {level}, når du føler dig klar.",
   "learnPathConsiderLevel": "Dette niveau er måske for svært lige nu. Niveau {level} kan føles lettere.",

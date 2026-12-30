@@ -1618,6 +1618,7 @@
   "learnPathToday": "Piano di oggi",
   "learnPathMinutesPerDay": "{count, plural, =1{1 minuto al giorno} other{{count} minuti al giorno}}",
   "learnStoryEpisode": "Episodio {n}",
+  "learnStorySeason": "Stagione {n}",
   "learnGoalDailyLife": "Vita quotidiana",
   "learnPathReadyForLevel": "Hai imparato bene la maggior parte di questo livello. Prova il livello {level} quando te la senti.",
   "learnPathConsiderLevel": "Questo livello può essere troppo difficile per ora. Il livello {level} può sembrarti più facile.",
