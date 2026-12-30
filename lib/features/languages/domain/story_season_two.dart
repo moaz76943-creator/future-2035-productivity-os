@@ -69,7 +69,7 @@ const _refusedTokens = {
 };
 
 bool _refused(Rec series) {
-  final meta = [
+  final meta = <String?>[
     series.s('title_en'),
     series.s('scenario_title_en'),
     series.s('section_main'),
@@ -160,7 +160,7 @@ Rec _chapter(int number, List<Rec> source, String? cefr, int offset) {
         ? null
         : sum + e.i('word_count')!,
   );
-  final titles = [
+  final titles = <String>[
     for (final e in source)
       if (e.s('title') case final t?) t,
   ];
@@ -197,10 +197,10 @@ Set<int> seasonTwoDoneChapters(Rec seasonTwo, Set<String> doneItemIds) {
   for (final (i, chapter) in seasonTwo.maps('episodes').indexed) {
     final number = chapter.i('episode') ?? i + 1;
     final own = doneItemIds.contains('$id#$number');
-    final source = chapter['source_episodes'];
+    final Object? source = chapter['source_episodes'];
     final inherited =
         sourceId != null &&
-        source is List<dynamic> &&
+        source is List<Object?> &&
         source.isNotEmpty &&
         source.every(
           (n) => n is int && doneItemIds.contains('$sourceId#$n'),
