@@ -1618,6 +1618,7 @@
   "learnPathToday": "අද සැලසුම",
   "learnPathMinutesPerDay": "{count, plural, =0{දිනකට මිනිත්තු {count}ක්} =1{දිනකට මිනිත්තු 1ක්} other{දිනකට මිනිත්තු {count}ක්}}",
   "learnStoryEpisode": "පරිච්ඡේදය {n}",
+  "learnStorySeason": "වාරය {n}",
   "learnGoalDailyLife": "එදිනෙදා ජීවිතය",
   "learnPathReadyForLevel": "ඔබ මෙම මට්ටමේ වැඩි කොටස හොඳින් ඉගෙනගෙන ඇත. සූදානම් යැයි හැඟෙන විට {level} මට්ටම උත්සාහ කරන්න.",
   "learnPathConsiderLevel": "මෙම මට්ටම දැනට ඉතා අමාරු විය හැකිය. {level} මට්ටම පහසු යැයි හැඟිය හැකිය.",

@@ -1618,6 +1618,7 @@
   "learnPathToday": "برنامهٔ امروز",
   "learnPathMinutesPerDay": "{count, plural, =0{{count} دقیقه در روز} =1{روزی 1 دقیقه} other{{count} دقیقه در روز}}",
   "learnStoryEpisode": "قسمت {n}",
+  "learnStorySeason": "فصل {n}",
   "learnGoalDailyLife": "زندگی روزانه",
   "learnPathReadyForLevel": "بیشتر این سطح را خوب یاد گرفته‌اید. هر وقت آماده بودید، سطح {level} را امتحان کنید.",
   "learnPathConsiderLevel": "این سطح شاید فعلاً خیلی سخت باشد. سطح {level} شاید آسان‌تر باشد.",
