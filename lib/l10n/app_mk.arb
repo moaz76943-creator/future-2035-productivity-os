@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, one{{count} минута дневно} other{{count} минути дневно}}",
   "learnStoryEpisode": "Епизода {n}",
   "learnStorySeason": "Сезона {n}",
+  "learnFamilySafeStories": "Приказни безбедни за семејството",
+  "learnFamilySafeStoriesHint": "Само приказни за почетници (A1–A2). Прво се прикажуваат ликовите и местото.",
   "learnGoalDailyLife": "Секојдневен живот",
   "learnPathReadyForLevel": "Добро го совладавте поголемиот дел од ова ниво. Пробајте го нивото {level} кога ќе се чувствувате подготвени.",
   "learnPathConsiderLevel": "Ова ниво засега може да е претешко. Нивото {level} може да биде полесно.",

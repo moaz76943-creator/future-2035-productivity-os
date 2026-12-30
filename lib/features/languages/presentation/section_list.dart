@@ -33,6 +33,7 @@ class SectionList extends ConsumerStatefulWidget {
     this.levelOf,
     this.header,
     this.groupOf,
+    this.filter,
   });
 
   final SectionArgs args;
@@ -48,6 +49,13 @@ class SectionList extends ConsumerStatefulWidget {
   /// keep the data's own order; sorting numbers alphabetically would put
   /// currency before counting.
   final String? Function(Rec)? groupOf;
+
+  /// A hard narrowing applied before search and levels, unlike the
+  /// level chip search deliberately looks past. Family-safe stories
+  /// are the case: a guard a search box can walk around is not a
+  /// guard, so a filtered-out record is absent from search results,
+  /// level counts and the list alike. Null keeps every record.
+  final bool Function(Rec)? filter;
 
   @override
   ConsumerState<SectionList> createState() => _SectionListState();
@@ -85,7 +93,11 @@ class _SectionListState extends ConsumerState<SectionList> {
         sectionPageSliver(
         SliverAsyncValueView<List<Rec>>(
           value: records,
-          data: (all) {
+          data: (records) {
+            final filter = widget.filter;
+            final all = filter == null
+                ? records
+                : [for (final r in records) if (filter(r)) r];
             final levelOf = widget.levelOf ?? (r) => r.cefr;
             final cefr = <String>{for (final r in all) ?levelOf(r)}.toList()..sort();
             final browse = levels == null

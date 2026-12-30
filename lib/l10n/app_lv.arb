@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, zero{{count} minūšu dienā} one{{count} minūte dienā} other{{count} minūtes dienā}}",
   "learnStoryEpisode": "{n}. sērija",
   "learnStorySeason": "Sezona {n}",
+  "learnFamilySafeStories": "Ģimenei droši stāsti",
+  "learnFamilySafeStoriesHint": "Tikai stāsti iesācējiem (A1–A2). Vispirms tiek rādīti varoņi un vieta.",
   "learnGoalDailyLife": "Ikdienas dzīve",
   "learnPathReadyForLevel": "Lielāko šī līmeņa daļu jūs jau labi protat. Izmēģiniet {level} līmeni, kad vēlaties.",
   "learnPathConsiderLevel": "Šis līmenis pagaidām var būt par grūtu. {level} līmenis var šķist vieglāks.",

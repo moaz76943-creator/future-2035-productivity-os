@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, =1{Minutu 1 egunean} other{{count} minutu egunean}}",
   "learnStoryEpisode": "{n}. atala",
   "learnStorySeason": "Denboraldia {n}",
+  "learnFamilySafeStories": "Familientzat seguruak diren ipuinak",
+  "learnFamilySafeStoriesHint": "Hasiberrientzako ipuinak bakarrik (A1–A2). Lehenik pertsonaiak eta lekua erakusten dira.",
   "learnGoalDailyLife": "Eguneroko bizitza",
   "learnPathReadyForLevel": "Maila honen zati handiena ondo menderatzen duzu. Probatu {level} maila prest sentitzen zarenean.",
   "learnPathConsiderLevel": "Maila hau zailegia izan daiteke oraingoz. {level} maila errazagoa izan daiteke.",

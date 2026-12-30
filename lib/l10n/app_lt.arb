@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, one{{count} minutė per dieną} few{{count} minutės per dieną} many{{count} minučių per dieną} other{{count} minutės per dieną}}",
   "learnStoryEpisode": "{n} dalis",
   "learnStorySeason": "Sezonas {n}",
+  "learnFamilySafeStories": "Šeimai saugios istorijos",
+  "learnFamilySafeStoriesHint": "Tik pradedančiųjų istorijos (A1–A2). Pirmiausia rodomi veikėjai ir vieta.",
   "learnGoalDailyLife": "Kasdienis gyvenimas",
   "learnPathReadyForLevel": "Didžiąją šio lygio dalį jau gerai mokate. Išbandykite {level} lygį, kai norėsite.",
   "learnPathConsiderLevel": "Šis lygis dabar gali būti per sunkus. {level} lygis gali atrodyti lengvesnis.",

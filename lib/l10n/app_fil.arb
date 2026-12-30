@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, =0{{count} minuto bawat araw} one{{count} minuto bawat araw} other{{count} minuto bawat araw}}",
   "learnStoryEpisode": "Kabanata {n}",
   "learnStorySeason": "Panahon {n}",
+  "learnFamilySafeStories": "Mga kuwentong ligtas para sa pamilya",
+  "learnFamilySafeStoriesHint": "Mga kuwento para sa baguhan lamang (A1–A2). Ipinapakita muna ang mga tauhan at lugar.",
   "learnGoalDailyLife": "Pang-araw-araw na buhay",
   "learnPathReadyForLevel": "Maayos mo nang natutunan ang karamihan sa antas na ito. Subukan ang antas {level} kapag handa ka na.",
   "learnPathConsiderLevel": "Baka masyadong mahirap ang antas na ito sa ngayon. Baka mas madali ang antas {level}.",

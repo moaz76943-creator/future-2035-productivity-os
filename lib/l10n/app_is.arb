@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, one{{count} mínúta á dag} other{{count} mínútur á dag}}",
   "learnStoryEpisode": "{n}. þáttur",
   "learnStorySeason": "Sería {n}",
+  "learnFamilySafeStories": "Fjölskylduvænar sögur",
+  "learnFamilySafeStoriesHint": "Aðeins sögur fyrir byrjendur (A1–A2). Persónur og staður eru sýnd fyrst.",
   "learnGoalDailyLife": "Daglegt líf",
   "learnPathReadyForLevel": "Þú hefur náð góðum tökum á mestu á þessu stigi. Prófaðu stig {level} þegar þú vilt.",
   "learnPathConsiderLevel": "Þetta stig er kannski of erfitt núna. Stig {level} getur virst auðveldara.",

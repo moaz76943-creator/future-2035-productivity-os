@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, other{하루 {count}분}}",
   "learnStoryEpisode": "{n}화",
   "learnStorySeason": "시즌 {n}",
+  "learnFamilySafeStories": "가족에게 안전한 이야기",
+  "learnFamilySafeStoriesHint": "초보자 이야기만 (A1–A2). 등장인물과 장소를 먼저 보여줍니다.",
   "learnGoalDailyLife": "일상생활",
   "learnPathReadyForLevel": "이 단계의 대부분을 잘 익혔어요. 준비됐다고 느낄 때 {level} 단계를 시도해 보세요.",
   "learnPathConsiderLevel": "이 단계는 지금 너무 어려울 수 있어요. {level} 단계가 더 쉽게 느껴질 수 있어요.",

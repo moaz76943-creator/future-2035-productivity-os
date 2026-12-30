@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, =1{1 minuut per dag} other{{count} minuten per dag}}",
   "learnStoryEpisode": "Aflevering {n}",
   "learnStorySeason": "Seizoen {n}",
+  "learnFamilySafeStories": "Verhalen die veilig zijn voor het gezin",
+  "learnFamilySafeStoriesHint": "Alleen verhalen voor beginners (A1–A2). Personages en plaats worden eerst getoond.",
   "learnGoalDailyLife": "Dagelijks leven",
   "learnPathReadyForLevel": "Je beheerst het grootste deel van dit niveau al goed. Probeer niveau {level} wanneer je je er klaar voor voelt.",
   "learnPathConsiderLevel": "Dit niveau is nu misschien te moeilijk. Niveau {level} kan makkelijker voelen.",

@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, =1{நாளுக்கு 1 நிமிடம்} other{நாளுக்கு {count} நிமிடங்கள்}}",
   "learnStoryEpisode": "அத்தியாயம் {n}",
   "learnStorySeason": "சீசன் {n}",
+  "learnFamilySafeStories": "குடும்பத்திற்கு பாதுகாப்பான கதைகள்",
+  "learnFamilySafeStoriesHint": "தொடக்கநிலை கதைகள் மட்டும் (A1–A2). முதலில் கதாபாத்திரங்களும் இடமும் காட்டப்படும்.",
   "learnGoalDailyLife": "அன்றாட வாழ்க்கை",
   "learnPathReadyForLevel": "இந்த நிலையின் பெரும்பகுதியை நீங்கள் நன்றாகக் கற்றுவிட்டீர்கள். தயாராக இருப்பதாக உணரும்போது {level} நிலையை முயற்சிக்கவும்.",
   "learnPathConsiderLevel": "இந்த நிலை இப்போது மிகவும் கடினமாக இருக்கலாம். {level} நிலை எளிதாகத் தோன்றலாம்.",

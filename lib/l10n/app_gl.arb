@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, =1{1 minuto ao día} other{{count} minutos ao día}}",
   "learnStoryEpisode": "Episodio {n}",
   "learnStorySeason": "Tempada {n}",
+  "learnFamilySafeStories": "Historias seguras para a familia",
+  "learnFamilySafeStoriesHint": "Só historias para principiantes (A1–A2), con personaxes e escenario para ver primeiro.",
   "learnGoalDailyLife": "Vida cotiá",
   "learnPathReadyForLevel": "Xa dominas ben a maior parte deste nivel. Proba o nivel {level} cando queiras.",
   "learnPathConsiderLevel": "Este nivel pode ser demasiado difícil por agora. O nivel {level} pode resultarche máis doado.",

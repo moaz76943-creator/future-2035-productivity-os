@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, =1{Күніне 1 минут} other{Күніне {count} минут}}",
   "learnStoryEpisode": "{n}-бөлім",
   "learnStorySeason": "Маусым {n}",
+  "learnFamilySafeStories": "Отбасы үшін қауіпсіз әңгімелер",
+  "learnFamilySafeStoriesHint": "Тек бастаушыларға арналған әңгімелер (A1–A2). Алдымен кейіпкерлер мен орын көрсетіледі.",
   "learnGoalDailyLife": "Күнделікті өмір",
   "learnPathReadyForLevel": "Бұл деңгейдің көп бөлігін жақсы меңгердіңіз. Дайын екеніңізді сезгенде {level} деңгейін байқап көріңіз.",
   "learnPathConsiderLevel": "Бұл деңгей қазір тым қиын болуы мүмкін. {level} деңгейі оңайырақ көрінуі мүмкін.",

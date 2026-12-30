@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, =1{రోజుకు 1 నిమిషం} other{రోజుకు {count} నిమిషాలు}}",
   "learnStoryEpisode": "భాగం {n}",
   "learnStorySeason": "సీజన్ {n}",
+  "learnFamilySafeStories": "కుటుంబానికి సురక్షితమైన కథలు",
+  "learnFamilySafeStoriesHint": "ప్రారంభకుల కథలు మాత్రమే (A1–A2). ముందుగా పాత్రలు మరియు ప్రదేశం చూపబడతాయి.",
   "learnGoalDailyLife": "దైనందిన జీవితం",
   "learnPathReadyForLevel": "ఈ స్థాయిలో ఎక్కువ భాగాన్ని మీరు బాగా నేర్చుకున్నారు. సిద్ధంగా ఉన్నట్లు అనిపించినప్పుడు {level} స్థాయిని ప్రయత్నించండి.",
   "learnPathConsiderLevel": "ఈ స్థాయి ప్రస్తుతం చాలా కష్టంగా ఉండవచ్చు. {level} స్థాయి సులభంగా అనిపించవచ్చు.",

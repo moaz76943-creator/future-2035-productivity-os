@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, =1{დღეში 1 წუთი} other{დღეში {count} წუთი}}",
   "learnStoryEpisode": "ნაწილი {n}",
   "learnStorySeason": "სეზონი {n}",
+  "learnFamilySafeStories": "ოჯახისთვის უსაფრთხო მოთხრობები",
+  "learnFamilySafeStoriesHint": "მხოლოდ დამწყებთათვის მოთხრობები (A1–A2). ჯერ ნაჩვენებია პერსონაჟები და ადგილი.",
   "learnGoalDailyLife": "ყოველდღიური ცხოვრება",
   "learnPathReadyForLevel": "ამ დონის დიდი ნაწილი კარგად გაქვთ ათვისებული. სცადეთ დონე {level}, როცა თავს მზად იგრძნობთ.",
   "learnPathConsiderLevel": "ეს დონე ახლა შეიძლება ძალიან რთული იყოს. დონე {level} შეიძლება უფრო ადვილი მოგეჩვენოთ.",

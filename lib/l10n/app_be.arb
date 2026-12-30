@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, one{{count} хвіліна ў дзень} few{{count} хвіліны ў дзень} many{{count} хвілін у дзень} other{{count} хвіліны ў дзень}}",
   "learnStoryEpisode": "Эпізод {n}",
   "learnStorySeason": "Сезон {n}",
+  "learnFamilySafeStories": "Гісторыі, бяспечныя для сям'і",
+  "learnFamilySafeStoriesHint": "Толькі гісторыі для пачаткоўцаў (A1–A2). Спачатку паказваюцца персанажы і месца.",
   "learnGoalDailyLife": "Паўсядзённае жыццё",
   "learnPathReadyForLevel": "Вы добра асвоілі большую частку гэтага ўзроўню. Паспрабуйце ўзровень {level}, калі адчуеце гатоўнасць.",
   "learnPathConsiderLevel": "Гэты ўзровень можа быць цяпер занадта цяжкім. Узровень {level} можа быць лягчэйшым.",

@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, other{每天 {count} 分鐘}}",
   "learnStoryEpisode": "第 {n} 集",
   "learnStorySeason": "第{n}季",
+  "learnFamilySafeStories": "適合家庭的安全故事",
+  "learnFamilySafeStoriesHint": "僅限初學者故事（A1–A2）。先顯示人物和地點。",
   "learnGoalDailyLife": "日常生活",
   "learnPathReadyForLevel": "你已經很好地掌握了這個級別的大部分內容。覺得準備好時，可以試試 {level} 級別。",
   "learnPathConsiderLevel": "這個級別現在可能太難了。{level} 級別可能會更容易一些。",
