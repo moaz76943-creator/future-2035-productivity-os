@@ -34,6 +34,7 @@ class SectionList extends ConsumerStatefulWidget {
     this.header,
     this.groupOf,
     this.filter,
+    this.recordsOverride,
   });
 
   final SectionArgs args;
@@ -57,6 +58,11 @@ class SectionList extends ConsumerStatefulWidget {
   /// level counts and the list alike. Null keeps every record.
   final bool Function(Rec)? filter;
 
+  /// Records the caller already composed (listening derives its pool
+  /// from two packs), instead of the section file read here. Null keeps
+  /// the file, with its loading and error states, exactly as before.
+  final List<Rec>? recordsOverride;
+
   @override
   ConsumerState<SectionList> createState() => _SectionListState();
 }
@@ -78,12 +84,14 @@ class _SectionListState extends ConsumerState<SectionList> {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
-    final records = ref.watch(
-      sectionRecordsProvider((
-        code: widget.args.contentCode,
-        file: widget.file ?? widget.section.id,
-      )),
-    );
+    final records = widget.recordsOverride != null
+        ? AsyncData(widget.recordsOverride!)
+        : ref.watch(
+            sectionRecordsProvider((
+              code: widget.args.contentCode,
+              file: widget.file ?? widget.section.id,
+            )),
+          );
     final levels = ref.watch(levelIndexProvider(widget.args.contentCode)).value;
     final chosen = ref.watch(browseLevelProvider(widget.args.contentCode)).value;
     return ModuleScaffold(

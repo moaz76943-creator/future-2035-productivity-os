@@ -13,6 +13,7 @@ import '../application/learn_providers.dart';
 import '../domain/answer_scoring.dart';
 import '../domain/code_labels.dart';
 import '../domain/content_manifest.dart';
+import '../domain/listening_deep.dart';
 import '../domain/record_access.dart';
 import 'dialogue_listening.dart';
 import 'learn_widgets.dart';
@@ -35,6 +36,23 @@ class ListeningScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final args = SectionArgs(contentCode, backTag);
     final voice = ref.watch(voiceAvailableProvider(args.tag));
+    // The deep pool: every downloaded sentence becomes dictation, gap
+    // variants overlaid. No sentences pack, no change from before.
+    final listening = ref.watch(
+      sectionRecordsProvider((code: contentCode, file: 'listening')),
+    );
+    final sentences = ref.watch(
+      presentRecordsProvider((code: contentCode, file: 'sentences')),
+    );
+    final pool = listening.value == null || sentences.isLoading
+        ? null
+        : deriveListeningPool(
+            contentCode: contentCode,
+            sentences: sentences.value ?? const [],
+            listening: listening.value!,
+          );
+    final counts = pool == null ? null : dictationLevelCounts(pool);
+    final fmt = context.fmt;
     return voice.when(
       loading: () => ModuleScaffold(
         title: context.l10n.secListening,
@@ -47,12 +65,30 @@ class ListeningScreen extends ConsumerWidget {
               args: args,
               section: ContentSection.listening,
               title: context.l10n.secListening,
+              recordsOverride: pool,
               levelOf: (r) => r.s('level'),
               searchText: (r) => '${r.s('topic') ?? ''} ${r.s('title') ?? ''}',
               groupOf: (r) => r.s('mode') == 'dialogue_listening'
                   ? context.l10n.secConversations
                   : codeLabel('topic', r.s('topic'), args.backCode),
-              header: Text(context.l10n.learnDictationHint),
+              header: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(context.l10n.learnDictationHint),
+                  if (counts != null) ...[
+                    const SizedBox(height: Space.xs),
+                    // The ladder's size, level by level.
+                    Text(
+                      [
+                        for (final l in dictationLevels)
+                          '$l ${fmt.number(counts[l] ?? 0)}',
+                      ].join(' · '),
+                      key: const Key('learnDictationLevels'),
+                      style: context.text.labelLarge,
+                    ),
+                  ],
+                ],
+              ),
               tile: (c, ref, r) => MaterialTile(
                 key: Key('learnDictation_${r.s('item_id')}'),
                 // The sentence is the answer, so the row cannot show it. A
@@ -120,6 +156,15 @@ class _DictationBodyState extends ConsumerState<DictationBody> {
   var _playing = false;
   var _voiceFailed = false;
 
+  /// Whole hearings so far against the level's budget. Past it the
+  /// exercise is practice: checked and shown, never recorded.
+  var _plays = 0;
+  int get _budget =>
+      dictationReplayBudget[widget.record.s('level')] ??
+      widget.record.i('replays') ??
+      3;
+  bool get _practice => _plays > _budget;
+
   // Taken while the widget is alive: ref itself is unsafe in dispose,
   // and the stop below is the one call that has to happen there.
   late final TtsService _tts;
@@ -128,6 +173,10 @@ class _DictationBodyState extends ConsumerState<DictationBody> {
   void initState() {
     super.initState();
     _tts = ref.read(ttsServiceProvider);
+    // A1/A2 start from the gap scaffold; B1/B2 from the whole sentence.
+    _gap =
+        widget.record.nested('gap_variant') != null &&
+        dictationStartsWithGap(widget.record.s('level'));
   }
 
   @override
@@ -165,6 +214,9 @@ class _DictationBodyState extends ConsumerState<DictationBody> {
       if (result == TtsResult.ok) {
         _heard = true;
         _voiceFailed = false;
+        // Only a whole hearing counts against the budget. A stopped or
+        // refused utterance was not heard, so it spends nothing.
+        _plays++;
       } else if (!_heard &&
           (result == TtsResult.unavailable || result == TtsResult.languageUnavailable)) {
         _voiceFailed = true;
@@ -209,6 +261,12 @@ class _DictationBodyState extends ConsumerState<DictationBody> {
               key: const Key('learnDictationSlow'),
               onPressed: _playing ? null : () => unawaited(_play(0.75)),
               child: Text(l10n.learnSlowPlayback),
+            ),
+            // Hearings used against the level's budget.
+            Chip(
+              key: const Key('learnDictationBudget'),
+              avatar: const Icon(Icons.headphones_rounded, size: 18),
+              label: Text('${context.fmt.number(_plays)}/${context.fmt.number(_budget)}'),
             ),
           ],
         ),
@@ -267,7 +325,10 @@ class _DictationBodyState extends ConsumerState<DictationBody> {
                       ContentSection.listening,
                       widget.record.s('item_id') ?? '',
                       correct: ok ? 1 : 0,
-                      total: 1,
+                      // Past the replay budget this was practice: the
+                      // answer is checked and shown, but total 0
+                      // records no grade and moves no schedule.
+                      total: _practice ? 0 : 1,
                       srsRef: widget.record.nested('srs_ref'),
                     );
                     widget.onGraded?.call(ok);
@@ -283,7 +344,41 @@ class _DictationBodyState extends ConsumerState<DictationBody> {
                   color: _ok! ? context.lux.success : context.lux.danger,
                 ),
                 const SizedBox(width: Space.xs),
-                Expanded(child: Directed(_text, tag: widget.args.tag)),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      Directed(_text, tag: widget.args.tag),
+                      const SizedBox(height: Space.xs),
+                      // Word by word: missed words in danger colour.
+                      // No score number; the words are the feedback.
+                      Directionality(
+                        textDirection: directionOfTag(widget.args.tag),
+                        child: Wrap(
+                          key: const Key('learnDictationWords'),
+                          spacing: Space.xxs,
+                          runSpacing: Space.xxs,
+                          children: [
+                            for (final w in dictationWords(
+                              _gap ? gap?.s('answer') ?? _text : _text,
+                              _typed.text,
+                              lang: widget.args.tag,
+                            ))
+                              Chip(
+                                label: Text(
+                                  w.word,
+                                  style: TextStyle(
+                                    color: w.caught ? null : context.lux.danger,
+                                  ),
+                                ),
+                                visualDensity: VisualDensity.compact,
+                              ),
+                          ],
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
                 SpeakButton(text: _text, tag: widget.args.tag, slow: true),
               ],
             ),
