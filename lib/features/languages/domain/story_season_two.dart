@@ -200,9 +200,11 @@ Set<int> seasonTwoDoneChapters(Rec seasonTwo, Set<String> doneItemIds) {
     final source = chapter['source_episodes'];
     final inherited =
         sourceId != null &&
-        source is List &&
+        source is List<dynamic> &&
         source.isNotEmpty &&
-        source.every((n) => doneItemIds.contains('$sourceId#$n'));
+        source.every(
+          (n) => n is int && doneItemIds.contains('$sourceId#$n'),
+        );
     if (own || inherited) done.add(number);
   }
   return done;

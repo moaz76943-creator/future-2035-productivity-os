@@ -107,7 +107,7 @@ void main() {
 
     test('target words union without repeating a shared word', () {
       final chapters = storySeasonTwo(series(5))!.maps('episodes');
-      final words = [
+      final words = <Object?>[
         for (final w in chapters[0].maps('target_words')) w['word'],
       ];
       expect(words, ['word1', 'shared', 'word2']);
@@ -126,7 +126,7 @@ void main() {
     test('absence stays absence: short, holed or unnamed series', () {
       expect(storySeasonTwo(series(3)), isNull);
       final holed = series(5);
-      (holed['episodes'] as List)[2] = episode(3, body: '  ');
+      (holed['episodes'] as List<dynamic>)[2] = episode(3, body: '  ');
       expect(storySeasonTwo(holed), isNull);
       final unnamed = series(5)..remove('series_id');
       expect(storySeasonTwo(unnamed), isNull);
@@ -136,7 +136,7 @@ void main() {
       final dating = series(5)..['title_en'] = 'A dating story';
       expect(storySeasonTwo(dating), isNull);
       final worship = series(5);
-      ((worship['episodes'] as List).first as Rec)['values'] = ['prayer'];
+      ((worship['episodes'] as List<dynamic>).first as Rec)['values'] = ['prayer'];
       expect(storySeasonTwo(worship), isNull);
       // Whole tokens only: a barcode is not a bar.
       final barcode = series(5)..['title_en'] = 'The barcode on the crate';
