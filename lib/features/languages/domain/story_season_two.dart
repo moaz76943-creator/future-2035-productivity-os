@@ -138,7 +138,7 @@ Rec? storySeasonTwo(Rec series) {
     'series_id': '$id-S2',
     'source_series_id': id,
     'season': 2,
-    if (cefr != null) 'cefr': cefr,
+    'cefr': ?cefr,
     if (cefr != null && series.containsKey('cefr_level'))
       'cefr_level': cefr,
     'episodes': chapters,
@@ -162,7 +162,7 @@ Rec _chapter(int number, List<Rec> source, String? cefr, int offset) {
   );
   final titles = <String>[
     for (final e in source)
-      if (e.s('title') case final t?) t,
+      ?e.s('title'),
   ];
   return {
     'episode': number,
@@ -173,15 +173,15 @@ Rec _chapter(int number, List<Rec> source, String? cefr, int offset) {
     if (titles.isNotEmpty) 'title': titles.join(' · '),
     // The first source episode's recap recaps what came before the
     // chapter; the later ones recap inside it and would spoil it.
-    if (source.first.s('recap') case final recap?) 'recap': recap,
+    'recap': ?source.first.s('recap'),
     'body': [for (final e in source) e.s('body')!.trim()].join('\n\n'),
     // Only the last source episode's hook closes the chapter; the
     // earlier hooks are answered inside it.
-    if (source.last.s('cliffhanger') case final hook?) 'cliffhanger': hook,
+    'cliffhanger': ?source.last.s('cliffhanger'),
     'questions': [for (final e in source) ...e.maps('questions')],
     'target_words': words,
-    if (wordCount != null) 'word_count': wordCount,
-    if (cefr != null) 'cefr': cefr,
+    'word_count': ?wordCount,
+    'cefr': ?cefr,
   };
 }
 
