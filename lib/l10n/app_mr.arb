@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, =1{रोज 1 मिनिट} other{{count} मिनिटे रोज}}",
   "learnStoryEpisode": "भाग {n}",
   "learnStorySeason": "सीझन {n}",
+  "learnFamilySafeStories": "कुटुंबासाठी सुरक्षित कथा",
+  "learnFamilySafeStoriesHint": "फक्त नवशिक्यांसाठी कथा (A1–A2). आधी पात्रे आणि ठिकाण दाखवले जाते.",
   "learnGoalDailyLife": "रोजचे जीवन",
   "learnPathReadyForLevel": "तुम्ही या पातळीचा बहुतेक भाग चांगला शिकलात. तयार वाटेल तेव्हा {level} पातळी वापरून पाहा.",
   "learnPathConsiderLevel": "ही पातळी सध्या खूप अवघड असू शकते. {level} पातळी सोपी वाटू शकते.",

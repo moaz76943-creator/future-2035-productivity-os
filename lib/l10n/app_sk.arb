@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, one{{count} minúta denne} few{{count} minúty denne} many{{count} minút denne} other{{count} minút denne}}",
   "learnStoryEpisode": "Diel {n}",
   "learnStorySeason": "Séria {n}",
+  "learnFamilySafeStories": "Príbehy bezpečné pre rodinu",
+  "learnFamilySafeStoriesHint": "Len príbehy pre začiatočníkov (A1–A2). Najskôr sa zobrazia postavy a prostredie.",
   "learnGoalDailyLife": "Každodenný život",
   "learnPathReadyForLevel": "Väčšinu tejto úrovne už dobre ovládate. Vyskúšajte úroveň {level}, keď sa na ňu budete cítiť.",
   "learnPathConsiderLevel": "Táto úroveň môže byť zatiaľ príliš ťažká. Úroveň {level} môže byť ľahšia.",

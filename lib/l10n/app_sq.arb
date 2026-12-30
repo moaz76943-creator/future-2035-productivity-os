@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, =1{1 minutë në ditë} other{{count} minuta në ditë}}",
   "learnStoryEpisode": "Pjesa {n}",
   "learnStorySeason": "Sezoni {n}",
+  "learnFamilySafeStories": "Tregime të sigurta për familjen",
+  "learnFamilySafeStoriesHint": "Vetëm tregime për fillestarë (A1–A2). Së pari tregohen personazhet dhe vendi.",
   "learnGoalDailyLife": "Jeta e përditshme",
   "learnPathReadyForLevel": "E ke mësuar mirë pjesën më të madhe të këtij niveli. Provo nivelin {level} kur të ndihesh gati.",
   "learnPathConsiderLevel": "Ky nivel mund të jetë shumë i vështirë për momentin. Niveli {level} mund të të duket më i lehtë.",

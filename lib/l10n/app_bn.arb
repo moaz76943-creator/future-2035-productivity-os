@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, =0{{count} মিনিট রোজ} =1{রোজ 1 মিনিট} other{{count} মিনিট রোজ}}",
   "learnStoryEpisode": "পর্ব {n}",
   "learnStorySeason": "সিজন {n}",
+  "learnFamilySafeStories": "পরিবারের জন্য নিরাপদ গল্প",
+  "learnFamilySafeStoriesHint": "শুধু শিক্ষানবিশদের গল্প (A1–A2)। প্রথমে চরিত্র ও স্থান দেখানো হয়।",
   "learnGoalDailyLife": "দৈনন্দিন জীবন",
   "learnPathReadyForLevel": "এই স্তরের বেশিরভাগই আপনি ভালোভাবে শিখেছেন। প্রস্তুত মনে হলে {level} স্তরটি চেষ্টা করুন।",
   "learnPathConsiderLevel": "এই স্তরটি এখন খুব কঠিন হতে পারে। {level} স্তরটি সহজ লাগতে পারে।",

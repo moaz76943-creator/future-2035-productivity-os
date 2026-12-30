@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, =1{Күнүнө 1 мүнөт} other{Күнүнө {count} мүнөт}}",
   "learnStoryEpisode": "{n}-бөлүк",
   "learnStorySeason": "Сезон {n}",
+  "learnFamilySafeStories": "Үй-бүлө үчүн коопсуз аңгемелер",
+  "learnFamilySafeStoriesHint": "Жаңы баштагандар үчүн гана аңгемелер (A1–A2). Адегенде каармандар жана жай көрсөтүлөт.",
   "learnGoalDailyLife": "Күнүмдүк жашоо",
   "learnPathReadyForLevel": "Бул деңгээлдин көбүн жакшы өздөштүрдүңүз. Даяр экениңизди сезгенде {level} деңгээлин байкап көрүңүз.",
   "learnPathConsiderLevel": "Бул деңгээл азыр өтө оор болушу мүмкүн. {level} деңгээли жеңилирээк болушу мүмкүн.",

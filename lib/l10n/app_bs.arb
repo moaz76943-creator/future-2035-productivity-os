@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, one{{count} minuta dnevno} few{{count} minute dnevno} other{{count} minuta dnevno}}",
   "learnStoryEpisode": "Epizoda {n}",
   "learnStorySeason": "Sezona {n}",
+  "learnFamilySafeStories": "Priče sigurne za porodicu",
+  "learnFamilySafeStoriesHint": "Samo priče za početnike (A1–A2). Prvo se prikazuju likovi i mjesto.",
   "learnGoalDailyLife": "Svakodnevni život",
   "learnPathReadyForLevel": "Veći dio ovog nivoa već dobro poznajete. Probajte nivo {level} kad želite.",
   "learnPathConsiderLevel": "Ovaj nivo možda je zasad pretežak. Nivo {level} može biti lakši.",

@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, other{{count} minit sehari}}",
   "learnStoryEpisode": "Episod {n}",
   "learnStorySeason": "Musim {n}",
+  "learnFamilySafeStories": "Cerita selamat untuk keluarga",
+  "learnFamilySafeStoriesHint": "Cerita untuk pemula sahaja (A1–A2). Watak dan latar ditunjukkan terlebih dahulu.",
   "learnGoalDailyLife": "Kehidupan harian",
   "learnPathReadyForLevel": "Anda sudah menguasai sebahagian besar tahap ini dengan baik. Cuba tahap {level} apabila anda rasa bersedia.",
   "learnPathConsiderLevel": "Tahap ini mungkin terlalu sukar buat masa ini. Tahap {level} mungkin terasa lebih mudah.",

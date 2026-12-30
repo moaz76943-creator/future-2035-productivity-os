@@ -7767,6 +7767,14 @@
       }
     }
   },
+  "learnFamilySafeStories": "Family-safe stories",
+  "learnFamilySafeStoriesHint": "Beginner stories only (A1–A2), with cast and setting to preview first.",
+  "@learnFamilySafeStories": {
+    "description": "Toggle on the stories list that narrows it to beginner series a parent can preview for a child. Device-wide, off by default."
+  },
+  "@learnFamilySafeStoriesHint": {
+    "description": "Under the family-safe stories toggle: only A1-A2 series stay, and their cast and setting can be read before an episode is opened."
+  },
   "learnGoalDailyLife": "Daily life",
   "@learnGoalDailyLife": {
     "description": "Daily-path goal: home, food, shopping, health and family. It is a path goal, not one of the five goal tracks, so it cannot borrow a track name."

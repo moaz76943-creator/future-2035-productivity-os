@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, =0{ਰੋਜ਼ {count} ਮਿੰਟ} =1{ਰੋਜ਼ 1 ਮਿੰਟ} other{ਰੋਜ਼ {count} ਮਿੰਟ}}",
   "learnStoryEpisode": "ਕੜੀ {n}",
   "learnStorySeason": "ਸੀਜ਼ਨ {n}",
+  "learnFamilySafeStories": "ਪਰਿਵਾਰ ਲਈ ਸੁਰੱਖਿਅਤ ਕਹਾਣੀਆਂ",
+  "learnFamilySafeStoriesHint": "ਸਿਰਫ਼ ਸ਼ੁਰੂਆਤੀ ਕਹਾਣੀਆਂ (A1–A2)। ਪਹਿਲਾਂ ਪਾਤਰ ਅਤੇ ਥਾਂ ਦਿਖਾਈ ਜਾਂਦੀ ਹੈ।",
   "learnGoalDailyLife": "ਰੋਜ਼ਾਨਾ ਜ਼ਿੰਦਗੀ",
   "learnPathReadyForLevel": "ਤੁਸੀਂ ਇਸ ਪੱਧਰ ਦਾ ਬਹੁਤਾ ਹਿੱਸਾ ਚੰਗੀ ਤਰ੍ਹਾਂ ਸਿੱਖ ਲਿਆ ਹੈ। ਜਦੋਂ ਤਿਆਰ ਲੱਗੇ, {level} ਪੱਧਰ ਅਜ਼ਮਾਓ।",
   "learnPathConsiderLevel": "ਇਹ ਪੱਧਰ ਹੁਣ ਬਹੁਤ ਔਖਾ ਹੋ ਸਕਦਾ ਹੈ। {level} ਪੱਧਰ ਸੌਖਾ ਲੱਗ ਸਕਦਾ ਹੈ।",

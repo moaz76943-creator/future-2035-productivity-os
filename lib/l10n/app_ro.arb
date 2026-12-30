@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, one{{count} minut pe zi} few{{count} minute pe zi} other{{count} de minute pe zi}}",
   "learnStoryEpisode": "Episodul {n}",
   "learnStorySeason": "Sezonul {n}",
+  "learnFamilySafeStories": "Povești sigure pentru familie",
+  "learnFamilySafeStoriesHint": "Doar povești pentru începători (A1–A2). Mai întâi sunt arătate personajele și locul.",
   "learnGoalDailyLife": "Viața de zi cu zi",
   "learnPathReadyForLevel": "Ai învățat bine cea mai mare parte a acestui nivel. Încearcă nivelul {level} când vrei.",
   "learnPathConsiderLevel": "Nivelul acesta poate fi prea greu deocamdată. Nivelul {level} ți se poate părea mai ușor.",

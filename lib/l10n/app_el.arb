@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, =1{1 λεπτό την ημέρα} other{{count} λεπτά την ημέρα}}",
   "learnStoryEpisode": "Επεισόδιο {n}",
   "learnStorySeason": "Σεζόν {n}",
+  "learnFamilySafeStories": "Ιστορίες ασφαλείς για την οικογένεια",
+  "learnFamilySafeStoriesHint": "Μόνο ιστορίες για αρχάριους (A1–A2). Πρώτα εμφανίζονται οι χαρακτήρες και ο τόπος.",
   "learnGoalDailyLife": "Καθημερινή ζωή",
   "learnPathReadyForLevel": "Έχετε καλύψει καλά το μεγαλύτερο μέρος αυτού του επιπέδου. Δοκιμάστε το επίπεδο {level} όποτε θέλετε.",
   "learnPathConsiderLevel": "Αυτό το επίπεδο μπορεί να είναι πολύ δύσκολο προς το παρόν. Το επίπεδο {level} μπορεί να σας φανεί πιο εύκολο.",

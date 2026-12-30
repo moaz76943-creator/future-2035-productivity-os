@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -6,9 +8,11 @@ import '../../../app/localization/app_format.dart';
 import '../../../app/routing/routes.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../../l10n/gen/app_localizations.dart';
+import '../application/family_safe_provider.dart';
 import '../application/learn_providers.dart';
 import '../domain/content_manifest.dart';
 import '../domain/record_access.dart';
+import '../domain/story_family_safe.dart';
 import '../domain/story_season_two.dart';
 import 'learn_widgets.dart';
 import 'reading_screens.dart';
@@ -33,10 +37,22 @@ class StoriesScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final args = SectionArgs(contentCode, backTag);
+    // Family-safe is a parent's device-wide choice, read here so the
+    // list, its search and its level counts all narrow together.
+    final familySafe = ref.watch(familySafeStoriesProvider).value ?? false;
     return SectionList(
       args: args,
       section: ContentSection.stories,
       title: context.l10n.secStories,
+      filter: familySafe ? isFamilySafeStory : null,
+      header: SwitchListTile(
+        key: const Key('learnFamilySafeToggle'),
+        secondary: const Icon(Icons.family_restroom_rounded),
+        title: Text(context.l10n.learnFamilySafeStories),
+        subtitle: Text(context.l10n.learnFamilySafeStoriesHint),
+        value: familySafe,
+        onChanged: (on) => unawaited(saveFamilySafeStories(ref, on)),
+      ),
       searchText: (r) => r.s('title') ?? '',
       tile: (c, ref, r) => MaterialTile(
         key: Key('learnSeries_${r.s('series_id')}'),
@@ -85,7 +101,13 @@ class _SeriesPage extends ConsumerWidget {
         .firstOrNull;
     // The longer second season of this series, when it can honestly
     // be built from the downloaded episodes; absent stays absent.
-    final seasonTwo = record.i('season') == 2 ? null : storySeasonTwo(record);
+    // While family-safe mode is on it stays hidden: a chapter is two
+    // or three episodes in one sitting, one band up, which is the
+    // opposite of the short beginner sitting the mode promises.
+    final familySafe = ref.watch(familySafeStoriesProvider).value ?? false;
+    final seasonTwo = record.i('season') == 2 || familySafe
+        ? null
+        : storySeasonTwo(record);
     return DetailPage(
       title: record.i('season') == 2
           ? '${record.s('title') ?? ''} · ${context.l10n.learnStorySeason(2)}'

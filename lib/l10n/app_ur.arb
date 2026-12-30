@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, =1{روزانہ 1 منٹ} other{{count} منٹ روزانہ}}",
   "learnStoryEpisode": "قسط {n}",
   "learnStorySeason": "سیزن {n}",
+  "learnFamilySafeStories": "خاندان کے لیے محفوظ کہانیاں",
+  "learnFamilySafeStoriesHint": "صرف ابتدائی کہانیاں (A1–A2)۔ پہلے کردار اور جگہ دکھائی جاتی ہے۔",
   "learnGoalDailyLife": "روزمرہ زندگی",
   "learnPathReadyForLevel": "آپ نے اس سطح کا زیادہ تر حصہ اچھی طرح سیکھ لیا ہے۔ جب تیار محسوس کریں تو {level} سطح آزمائیں۔",
   "learnPathConsiderLevel": "یہ سطح ابھی بہت مشکل ہو سکتی ہے۔ {level} سطح آسان لگ سکتی ہے۔",

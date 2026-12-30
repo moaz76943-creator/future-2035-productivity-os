@@ -1619,6 +1619,8 @@
   "learnPathMinutesPerDay": "{count, plural, other{{count} phút mỗi ngày}}",
   "learnStoryEpisode": "Tập {n}",
   "learnStorySeason": "Mùa {n}",
+  "learnFamilySafeStories": "Truyện an toàn cho gia đình",
+  "learnFamilySafeStoriesHint": "Chỉ truyện cho người mới bắt đầu (A1–A2). Nhân vật và bối cảnh được hiển thị trước.",
   "learnGoalDailyLife": "Cuộc sống hằng ngày",
   "learnPathReadyForLevel": "Bạn đã học tốt phần lớn trình độ này. Hãy thử trình độ {level} khi bạn cảm thấy sẵn sàng.",
   "learnPathConsiderLevel": "Trình độ này có thể quá khó lúc này. Trình độ {level} có thể dễ hơn.",
