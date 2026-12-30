@@ -1618,6 +1618,7 @@
   "learnPathToday": "План на сегодня",
   "learnPathMinutesPerDay": "{count, plural, one{{count} минута в день} few{{count} минуты в день} many{{count} минут в день} other{{count} минуты в день}}",
   "learnStoryEpisode": "Эпизод {n}",
+  "learnStorySeason": "Сезон {n}",
   "learnGoalDailyLife": "Повседневная жизнь",
   "learnPathReadyForLevel": "Вы хорошо освоили большую часть этого уровня. Попробуйте уровень {level}, когда почувствуете готовность.",
   "learnPathConsiderLevel": "Этот уровень пока может быть слишком трудным. Уровень {level} может показаться легче.",

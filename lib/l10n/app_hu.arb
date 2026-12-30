@@ -1618,6 +1618,7 @@
   "learnPathToday": "A mai terv",
   "learnPathMinutesPerDay": "{count, plural, =1{Napi 1 perc} other{Napi {count} perc}}",
   "learnStoryEpisode": "{n}. rész",
+  "learnStorySeason": "Évad {n}",
   "learnGoalDailyLife": "Mindennapi élet",
   "learnPathReadyForLevel": "Ennek a szintnek a nagy részét már jól tudod. Próbáld ki a {level} szintet, amikor készen állsz.",
   "learnPathConsiderLevel": "Ez a szint most talán túl nehéz. A {level} szint könnyebbnek tűnhet.",

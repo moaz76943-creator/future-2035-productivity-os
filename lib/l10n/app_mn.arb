@@ -1618,6 +1618,7 @@
   "learnPathToday": "Өнөөдрийн төлөвлөгөө",
   "learnPathMinutesPerDay": "{count, plural, =1{Өдөрт 1 минут} other{Өдөрт {count} минут}}",
   "learnStoryEpisode": "{n}-р хэсэг",
+  "learnStorySeason": "Улирал {n}",
   "learnGoalDailyLife": "Өдөр тутмын амьдрал",
   "learnPathReadyForLevel": "Энэ түвшний ихэнхийг та сайн эзэмшжээ. Бэлэн болсон гэж мэдрэх үедээ {level} түвшнийг туршаарай.",
   "learnPathConsiderLevel": "Энэ түвшин одоохондоо хэтэрхий хэцүү байж магадгүй. {level} түвшин арай хялбар санагдаж магадгүй.",

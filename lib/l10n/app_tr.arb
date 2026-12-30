@@ -1618,6 +1618,7 @@
   "learnPathToday": "Bugünün planı",
   "learnPathMinutesPerDay": "{count, plural, =1{Günde 1 dakika} other{Günde {count} dakika}}",
   "learnStoryEpisode": "{n}. bölüm",
+  "learnStorySeason": "Sezon {n}",
   "learnGoalDailyLife": "Günlük hayat",
   "learnPathReadyForLevel": "Bu seviyenin çoğunu iyi öğrendiniz. Hazır hissettiğinizde {level} seviyesini deneyin.",
   "learnPathConsiderLevel": "Bu seviye şimdilik çok zor olabilir. {level} seviyesi daha kolay gelebilir.",

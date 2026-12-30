@@ -7758,6 +7758,15 @@
       }
     }
   },
+  "learnStorySeason": "Season {n}",
+  "@learnStorySeason": {
+    "description": "Season label on a story series page, above the longer second-season chapters built from the same series. The number is the season, never an episode count.",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "learnGoalDailyLife": "Daily life",
   "@learnGoalDailyLife": {
     "description": "Daily-path goal: home, food, shopping, health and family. It is a path goal, not one of the five goal tracks, so it cannot borrow a track name."

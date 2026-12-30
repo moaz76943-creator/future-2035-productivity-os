@@ -1618,6 +1618,7 @@
   "learnPathToday": "今天的計畫",
   "learnPathMinutesPerDay": "{count, plural, other{每天 {count} 分鐘}}",
   "learnStoryEpisode": "第 {n} 集",
+  "learnStorySeason": "第{n}季",
   "learnGoalDailyLife": "日常生活",
   "learnPathReadyForLevel": "你已經很好地掌握了這個級別的大部分內容。覺得準備好時，可以試試 {level} 級別。",
   "learnPathConsiderLevel": "這個級別現在可能太難了。{level} 級別可能會更容易一些。",
