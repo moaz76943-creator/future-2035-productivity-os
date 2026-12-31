@@ -84,6 +84,7 @@ class _GoalsScreenState extends ConsumerState<GoalsScreen> {
         ],
         SliverAsyncValueView<List<GoalRow>>(
           value: goals,
+          onRetry: () => ref.invalidate(goalsListProvider(_status)),
           data: (rows) {
             final shown = _period == null
                 ? rows

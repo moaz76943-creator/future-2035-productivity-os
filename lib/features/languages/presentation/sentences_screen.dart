@@ -84,6 +84,8 @@ class _SentencesScreenState extends ConsumerState<SentencesScreen> {
         sectionPageSliver(
         SliverAsyncValueView<List<SentenceItem>>(
           value: sentences,
+          onRetry: () =>
+              ref.invalidate(sentencesProvider((learn: widget.contentCode, back: backCode))),
           data: (all) {
             final cefr = <String>{
               for (final s in all)

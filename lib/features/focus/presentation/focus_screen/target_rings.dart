@@ -9,6 +9,7 @@ class _HistorySliver extends ConsumerWidget {
     final l10n = context.l10n;
     return SliverAsyncValueView<List<FocusSessionRow>>(
       value: ref.watch(focusHistoryProvider),
+      onRetry: () => ref.invalidate(focusHistoryProvider),
       data: (rows) {
         if (rows.isEmpty) {
           return SliverToBoxAdapter(

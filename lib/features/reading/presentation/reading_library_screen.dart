@@ -36,6 +36,7 @@ class ReadingLibraryScreen extends ConsumerWidget {
       slivers: [
         SliverAsyncValueView<List<ReadingSummary>>(
           value: library,
+          onRetry: () => ref.invalidate(readingLibraryProvider),
           data: (items) {
             if (items.isEmpty) {
               return SliverFillRemaining(

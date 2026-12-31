@@ -7,6 +7,7 @@ extension _DeckCards on _DeckScreenState {
     return [
       SliverAsyncValueView<List<CardRow>>(
         value: cards,
+        onRetry: () => ref.invalidate(deckCardsProvider(deck.id)),
         data: (all) {
           if (all.isEmpty) {
             return SliverToBoxAdapter(

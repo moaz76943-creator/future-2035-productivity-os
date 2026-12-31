@@ -73,6 +73,7 @@ class DecksScreen extends ConsumerWidget {
       slivers: [
         SliverAsyncValueView<List<DeckRow>>(
           value: decks,
+          onRetry: () => ref.invalidate(decksProvider),
           data: (list) => list.isEmpty
               ? const SliverToBoxAdapter(child: _EmptyDecks())
               : _filledDecks(context, ref, list),

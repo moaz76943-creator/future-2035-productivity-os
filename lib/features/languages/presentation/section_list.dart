@@ -101,6 +101,14 @@ class _SectionListState extends ConsumerState<SectionList> {
         sectionPageSliver(
         SliverAsyncValueView<List<Rec>>(
           value: records,
+          onRetry: widget.recordsOverride != null
+              ? null
+              : () => ref.invalidate(
+                  sectionRecordsProvider((
+                    code: widget.args.contentCode,
+                    file: widget.file ?? widget.section.id,
+                  )),
+                ),
           data: (records) {
             final filter = widget.filter;
             final all = filter == null
