@@ -271,3 +271,62 @@ abstract final class TreatmentResult {
       ? succeeded
       : failed;
 }
+
+/// The automatic remedial dose inside today's lesson.
+///
+/// Treatment used to wait for the learner to open the card and start a
+/// session by hand, which means the words that fail most were also the
+/// words easiest to keep postponing. The planner now serves a small
+/// dose itself: the neediest due leech *words* — the section this
+/// treatment was asked for — at the head of the lesson, record whole
+/// before anything is asked, exactly as a manual session plays them.
+/// Other sections keep the card and the manual session; widening the
+/// automatic dose to texts and dialogues would spend a short day on one
+/// long record, which is the trap the set-aside exists to avoid.
+///
+/// The dose cannot break the day. At most [remedialMaxItems] words, and
+/// their planned seconds may not pass a fifth of the chosen minutes, so
+/// a five-minute learner meets at most two words for fifty planned
+/// seconds and keeps the rest of the day. The planner takes those
+/// seconds and slots out of new material rather than adding them on
+/// top, and nothing here touches stability, difficulty, lapses or the
+/// due date: the graded answer inside the lesson is the one review,
+/// recorded by the same body a manual session uses, and a success
+/// acknowledges the lapses through the same repository.
+const remedialMaxItems = 2;
+
+/// One day's automatic dose: the words, and what they are planned to cost.
+typedef RemedialDose = ({List<ContentState> items, int plannedSeconds});
+
+/// The dose for [now], neediest first, inside [budgetSeconds].
+///
+/// Only due leeches count, for the same reason the card counts only
+/// due ones: a word treated yesterday and scheduled for next week is
+/// not today's problem, and serving it early would spend the dose on
+/// the word that just succeeded. Suspended words stay suspended — the
+/// learner put them aside themselves, and automatic must never mean
+/// overriding that. [newCostOf] prices a word at the daily path's
+/// new-material cost, because treatment shows the record whole.
+RemedialDose remedialDose(
+  Iterable<ContentState> states,
+  DateTime now, {
+  required int budgetSeconds,
+  required int Function(String section) newCostOf,
+  String policy = leechTreatmentPolicy,
+}) {
+  if (!leechSurfaceOn(policy) || budgetSeconds <= 0) {
+    return (items: const [], plannedSeconds: 0);
+  }
+  final ceiling = budgetSeconds ~/ 5;
+  final items = <ContentState>[];
+  var spent = 0;
+  for (final s in leechList(states)) {
+    if (items.length >= remedialMaxItems) break;
+    if (s.ref.section != 'words' || !s.card.isDue(now)) continue;
+    final cost = newCostOf(s.ref.section);
+    if (spent + cost > ceiling) continue;
+    items.add(s);
+    spent += cost;
+  }
+  return (items: items, plannedSeconds: spent);
+}
