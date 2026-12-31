@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "ആദ്യം മറ്റൊരു ഡെക്ക് സൃഷ്‌ടിക്കുക.",
   "flashcardsMoved": "{count, plural, =1{കാർഡ് നീക്കി} other{{count} കാർഡുകൾ നീക്കി}}",
   "flashcardsAddTag": "ടാഗ് ചേർക്കുക",
+  "flashcardsTagAdded": "{count, plural, =1{ടാഗ് {tag} 1 കാർഡിൽ ചേർത്തു} other{ടാഗ് {tag} {count} കാർഡുകളിൽ ചേർത്തു}}",
   "flashcardsTagHint": "ഉദാ. ക്രിയകൾ",
   "flashcardsSelected": "{count} തിരഞ്ഞെടുത്തു",
   "flashcardsSelectAll": "കാണിച്ചവയെല്ലാം തിരഞ്ഞെടുക്കുക",

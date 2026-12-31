@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "اول یک دسته دیگر بسازید.",
   "flashcardsMoved": "{count, plural, =0{{count} کارت منتقل شد} =1{کارت منتقل شد} other{{count} کارت منتقل شد}}",
   "flashcardsAddTag": "افزودن برچسب",
+  "flashcardsTagAdded": "{count, plural, =0{برچسب {tag} به {count} کارت افزوده شد} =1{برچسب {tag} به 1 کارت افزوده شد} other{برچسب {tag} به {count} کارت افزوده شد}}",
   "flashcardsTagHint": "مثلاً فعل‌ها",
   "flashcardsSelected": "{count} انتخاب‌شده",
   "flashcardsSelectAll": "انتخاب همه موارد نمایش‌داده‌شده",

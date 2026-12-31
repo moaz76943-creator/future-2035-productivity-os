@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Նախ ստեղծեք մեկ այլ կապուկ։",
   "flashcardsMoved": "{count, plural, one{Տեղափոխվեց {count} քարտ} other{Տեղափոխվեց {count} քարտ}}",
   "flashcardsAddTag": "Ավելացնել պիտակ",
+  "flashcardsTagAdded": "{count, plural, one{{tag} պիտակը ավելացվեց {count} քարտի} other{{tag} պիտակը ավելացվեց {count} քարտի}}",
   "flashcardsTagHint": "օր. բայեր",
   "flashcardsSelected": "Ընտրված է {count}",
   "flashcardsSelectAll": "Ընտրել բոլոր ցուցադրվածները",

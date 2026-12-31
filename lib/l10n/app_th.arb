@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "สร้างสำรับอื่นก่อน",
   "flashcardsMoved": "{count, plural, other{ย้ายบัตร {count} ใบแล้ว}}",
   "flashcardsAddTag": "เพิ่มแท็ก",
+  "flashcardsTagAdded": "{count, plural, other{เพิ่มแท็ก {tag} ในบัตร {count} ใบแล้ว}}",
   "flashcardsTagHint": "เช่น คำกริยา",
   "flashcardsSelected": "เลือกแล้ว {count}",
   "flashcardsSelectAll": "เลือกทั้งหมดที่แสดง",

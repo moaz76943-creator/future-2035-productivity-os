@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Cipta dek lain dahulu.",
   "flashcardsMoved": "{count, plural, =1{Kad dialihkan} other{{count} kad dialihkan}}",
   "flashcardsAddTag": "Tambah tag",
+  "flashcardsTagAdded": "{count, plural, =1{Tag {tag} ditambah pada 1 kad} other{Tag {tag} ditambah pada {count} kad}}",
   "flashcardsTagHint": "cth. kata kerja",
   "flashcardsSelected": "{count} dipilih",
   "flashcardsSelectAll": "Pilih semua yang dipaparkan",

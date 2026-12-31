@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Эхлээд өөр багц үүсгэнэ үү.",
   "flashcardsMoved": "{count, plural, =1{Карт зөөгдлөө} other{{count} карт зөөгдлөө}}",
   "flashcardsAddTag": "Шошго нэмэх",
+  "flashcardsTagAdded": "{count, plural, =1{{tag} шошго 1 картад нэмэгдлээ} other{{tag} шошго {count} картад нэмэгдлээ}}",
   "flashcardsTagHint": "ж.нь үйл үг",
   "flashcardsSelected": "{count} сонгосон",
   "flashcardsSelectAll": "Харагдаж буй бүгдийг сонгох",

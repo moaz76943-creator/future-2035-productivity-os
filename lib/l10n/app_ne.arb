@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "पहिले अर्को डेक बनाउनुहोस्।",
   "flashcardsMoved": "{count, plural, =1{कार्ड सारियो} other{{count} कार्ड सारिए}}",
   "flashcardsAddTag": "ट्याग थप्नुहोस्",
+  "flashcardsTagAdded": "{count, plural, =1{ट्याग {tag} 1 कार्डमा थपियो} other{ट्याग {tag} {count} कार्डमा थपियो}}",
   "flashcardsTagHint": "जस्तै क्रियापदहरू",
   "flashcardsSelected": "{count} छानिएको",
   "flashcardsSelectAll": "देखाइएका सबै छान्नुहोस्",

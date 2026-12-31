@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Lag en annen kortstokk først.",
   "flashcardsMoved": "{count, plural, =1{Kortet er flyttet} other{{count} kort er flyttet}}",
   "flashcardsAddTag": "Legg til emneknagg",
+  "flashcardsTagAdded": "{count, plural, =1{Emneknaggen {tag} er lagt til på 1 kort} other{Emneknaggen {tag} er lagt til på {count} kort}}",
   "flashcardsTagHint": "f.eks. verb",
   "flashcardsSelected": "{count} valgt",
   "flashcardsSelectAll": "Velg alle som vises",

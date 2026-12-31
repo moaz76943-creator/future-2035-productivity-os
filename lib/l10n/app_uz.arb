@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Avval boshqa toʻplam yarating.",
   "flashcardsMoved": "{count, plural, =1{Kartochka koʻchirildi} other{{count} ta kartochka koʻchirildi}}",
   "flashcardsAddTag": "Teg qoʻshish",
+  "flashcardsTagAdded": "{count, plural, =1{{tag} tegi 1 ta kartochkaga qoʻshildi} other{{tag} tegi {count} ta kartochkaga qoʻshildi}}",
   "flashcardsTagHint": "masalan, feʼllar",
   "flashcardsSelected": "{count} ta tanlandi",
   "flashcardsSelectAll": "Koʻrsatilganlarning hammasini tanlash",

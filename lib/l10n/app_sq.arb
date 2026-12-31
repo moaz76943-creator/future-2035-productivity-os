@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Krijo fillimisht një paketë tjetër.",
   "flashcardsMoved": "{count, plural, =1{Karta u zhvendos} other{U zhvendosën {count} karta}}",
   "flashcardsAddTag": "Shto etiketë",
+  "flashcardsTagAdded": "{count, plural, =1{Etiketa {tag} u shtua në 1 kartë} other{Etiketa {tag} u shtua në {count} karta}}",
   "flashcardsTagHint": "p.sh. folje",
   "flashcardsSelected": "{count} të zgjedhura",
   "flashcardsSelectAll": "Zgjidh të gjitha të shfaqurat",

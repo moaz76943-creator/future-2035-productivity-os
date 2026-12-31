@@ -308,7 +308,24 @@ extension _DeckActions on _DeckScreenState {
           hint: l10n.flashcardsTagHint,
         );
         if (tag == null || tag.trim().isEmpty) return;
+        // Snapshot who already carried the (normalised) tag before adding it,
+        // so undo removes it only from cards this tap actually tagged.
+        final normalized = repo.normalizeTag(tag);
+        final already = <String>{
+          for (final c in all)
+            if (_selected.contains(c.id) &&
+                c.tags.split(RegExp(r'[,\s]+')).contains(normalized))
+              c.id,
+        };
         await repo.addTag(ids, tag);
+        if (mounted) {
+          final added = ids.where((id) => !already.contains(id)).toList();
+          showUndoSnack(
+            context,
+            l10n.flashcardsTagAdded(added.length, normalized),
+            onUndo: added.isEmpty ? null : () => repo.removeTag(added, tag),
+          );
+        }
       case 'move':
         final to = await _pickDeck(widget.deckId);
         if (to == null) return;
@@ -323,8 +340,26 @@ extension _DeckActions on _DeckScreenState {
       case 'section':
         final uid = await _pickSection();
         if (uid == null) return;
+        // Snapshot each card's previous section (null = none) before the move,
+        // so one wrong tap on a large selection can be undone exactly.
+        final prior = <String, String?>{
+          for (final c in all)
+            if (_selected.contains(c.id)) c.id: sectionTagOf(c.tags),
+        };
         await repo.setSection(ids, uid.substring(2));
-        if (mounted) showUndoSnack(context, l10n.flashcardsMoved(ids.length));
+        if (mounted) {
+          showUndoSnack(
+            context,
+            l10n.flashcardsMoved(ids.length),
+            onUndo: () {
+              final bySection = <String?, List<String>>{};
+              prior.forEach((id, section) => bySection.putIfAbsent(section, () => []).add(id));
+              for (final entry in bySection.entries) {
+                repo.setSection(entry.value, entry.key);
+              }
+            },
+          );
+        }
       case 'delete':
         await repo.deleteCards(ids);
         if (mounted) {

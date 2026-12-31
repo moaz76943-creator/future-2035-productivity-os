@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Hãy tạo một bộ thẻ khác trước.",
   "flashcardsMoved": "{count, plural, other{Đã chuyển {count} thẻ}}",
   "flashcardsAddTag": "Thêm nhãn",
+  "flashcardsTagAdded": "{count, plural, other{Đã thêm nhãn {tag} vào {count} thẻ}}",
   "flashcardsTagHint": "vd: động từ",
   "flashcardsSelected": "Đã chọn {count}",
   "flashcardsSelectAll": "Chọn tất cả đang hiện",

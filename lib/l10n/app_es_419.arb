@@ -30,6 +30,7 @@
   "milestonesEmpty": "Aún no hay hitos. Agrega fechas clave para seguir el avance del proyecto en el calendario.",
   "flashcardsFavorite": "Agregar a favoritas",
   "flashcardsAddTag": "Agregar etiqueta",
+  "flashcardsTagAdded": "{count, plural, =1{Etiqueta {tag} agregada a 1 tarjeta} other{Etiqueta {tag} agregada a {count} tarjetas}}",
   "flashcardsAddImage": "Agregar imagen",
   "flashcardsAddAudio": "Agregar audio",
   "flashcardsAddField": "Agregar campo",

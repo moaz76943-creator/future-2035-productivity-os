@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "ਪਹਿਲਾਂ ਕੋਈ ਹੋਰ ਡੈੱਕ ਬਣਾਓ।",
   "flashcardsMoved": "{count, plural, =0{{count} ਕਾਰਡ ਭੇਜੇ} =1{ਕਾਰਡ ਭੇਜਿਆ} other{{count} ਕਾਰਡ ਭੇਜੇ}}",
   "flashcardsAddTag": "ਟੈਗ ਸ਼ਾਮਲ ਕਰੋ",
+  "flashcardsTagAdded": "{count, plural, =0{{count} ਕਾਰਡਾਂ ਵਿੱਚ ਟੈਗ {tag} ਸ਼ਾਮਲ ਕੀਤਾ} =1{1 ਕਾਰਡ ਵਿੱਚ ਟੈਗ {tag} ਸ਼ਾਮਲ ਕੀਤਾ} other{{count} ਕਾਰਡਾਂ ਵਿੱਚ ਟੈਗ {tag} ਸ਼ਾਮਲ ਕੀਤਾ}}",
   "flashcardsTagHint": "ਜਿਵੇਂ ਕਿਰਿਆਵਾਂ",
   "flashcardsSelected": "{count} ਚੁਣੇ",
   "flashcardsSelectAll": "ਦਿਖਾਏ ਸਾਰੇ ਚੁਣੋ",

@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Looge esmalt teine pakk.",
   "flashcardsMoved": "{count, plural, =1{Kaart teisaldatud} other{{count} kaarti teisaldatud}}",
   "flashcardsAddTag": "Lisa silt",
+  "flashcardsTagAdded": "{count, plural, =1{Silt {tag} lisatud 1 kaardile} other{Silt {tag} lisatud {count} kaardile}}",
   "flashcardsTagHint": "nt tegusõnad",
   "flashcardsSelected": "{count} valitud",
   "flashcardsSelectAll": "Vali kõik kuvatud",

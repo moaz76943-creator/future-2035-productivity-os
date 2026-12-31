@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "ಮೊದಲು ಇನ್ನೊಂದು ಡೆಕ್ ರಚಿಸಿ.",
   "flashcardsMoved": "{count, plural, =0{{count} ಕಾರ್ಡ್‌ಗಳನ್ನು ಸರಿಸಲಾಗಿದೆ} =1{ಕಾರ್ಡ್ ಸರಿಸಲಾಗಿದೆ} other{{count} ಕಾರ್ಡ್‌ಗಳನ್ನು ಸರಿಸಲಾಗಿದೆ}}",
   "flashcardsAddTag": "ಟ್ಯಾಗ್ ಸೇರಿಸಿ",
+  "flashcardsTagAdded": "{count, plural, =0{{count} ಕಾರ್ಡ್‌ಗಳಿಗೆ ಟ್ಯಾಗ್ {tag} ಸೇರಿಸಲಾಗಿದೆ} =1{1 ಕಾರ್ಡ್‌ಗೆ ಟ್ಯಾಗ್ {tag} ಸೇರಿಸಲಾಗಿದೆ} other{{count} ಕಾರ್ಡ್‌ಗಳಿಗೆ ಟ್ಯಾಗ್ {tag} ಸೇರಿಸಲಾಗಿದೆ}}",
   "flashcardsTagHint": "ಉದಾ. ಕ್ರಿಯಾಪದಗಳು",
   "flashcardsSelected": "{count} ಆಯ್ಕೆಯಾಗಿದೆ",
   "flashcardsSelectAll": "ತೋರಿಸಿದ ಎಲ್ಲವನ್ನೂ ಆಯ್ಕೆಮಾಡಿ",

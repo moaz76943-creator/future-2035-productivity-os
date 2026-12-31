@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Najpierw utwórz inną talię.",
   "flashcardsMoved": "{count, plural, =1{Fiszkę przeniesiono} other{Przeniesiono fiszki: {count}}}",
   "flashcardsAddTag": "Dodaj tag",
+  "flashcardsTagAdded": "{count, plural, =1{Dodano tag {tag} do 1 fiszki} other{Dodano tag {tag} do fiszek: {count}}}",
   "flashcardsTagHint": "np. czasowniki",
   "flashcardsSelected": "Zaznaczono: {count}",
   "flashcardsSelectAll": "Zaznacz wszystkie widoczne",

@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Δημιουργήστε πρώτα άλλη τράπουλα.",
   "flashcardsMoved": "{count, plural, =1{Η κάρτα μετακινήθηκε} other{Μετακινήθηκαν {count} κάρτες}}",
   "flashcardsAddTag": "Προσθήκη ετικέτας",
+  "flashcardsTagAdded": "{count, plural, =1{Η ετικέτα {tag} προστέθηκε σε 1 κάρτα} other{Η ετικέτα {tag} προστέθηκε σε {count} κάρτες}}",
   "flashcardsTagHint": "π.χ. ρήματα",
   "flashcardsSelected": "Επιλέχθηκαν {count}",
   "flashcardsSelectAll": "Επιλογή όλων των εμφανιζόμενων",

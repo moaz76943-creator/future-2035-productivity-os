@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Алдымен басқа жинақ жасаңыз.",
   "flashcardsMoved": "{count, plural, =1{Карточка жылжытылды} other{{count} карточка жылжытылды}}",
   "flashcardsAddTag": "Тег қосу",
+  "flashcardsTagAdded": "{count, plural, =1{{tag} тегі 1 карточкаға қосылды} other{{tag} тегі {count} карточкаға қосылды}}",
   "flashcardsTagHint": "мыс. етістіктер",
   "flashcardsSelected": "{count} таңдалды",
   "flashcardsSelectAll": "Көрсетілгендердің барлығын таңдау",

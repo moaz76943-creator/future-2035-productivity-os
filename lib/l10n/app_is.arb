@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Búðu fyrst til annan stokk.",
   "flashcardsMoved": "{count, plural, one{{count} spjald fært} other{{count} spjöld færð}}",
   "flashcardsAddTag": "Bæta við merki",
+  "flashcardsTagAdded": "{count, plural, one{Merkinu {tag} bætt við {count} spjald} other{Merkinu {tag} bætt við {count} spjöld}}",
   "flashcardsTagHint": "t.d. sagnorð",
   "flashcardsSelected": "{count} valin",
   "flashcardsSelectAll": "Velja öll sýnd",

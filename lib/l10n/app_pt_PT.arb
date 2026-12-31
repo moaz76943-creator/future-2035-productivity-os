@@ -316,5 +316,6 @@
   "reminderLessonBody": "Uma lição curta quando lhe der jeito hoje.",
   "settingsReminderNote": "Um lembrete por dia à hora que escolher, e nenhum nos dias em que já estudou ou que reservou para descansar.",
   "learnLevelExpandingHint": "Opiniões, motivos e planos; desenrasca-se com o desconhecido, não só com o que memorizou",
-  "learnLevelLibraryHint": "Tudo o que fica fora do caminho, aberto para explorar e procurar quando quiser"
+  "learnLevelLibraryHint": "Tudo o que fica fora do caminho, aberto para explorar e procurar quando quiser",
+  "flashcardsTagAdded": "{count, plural, =0{A etiqueta {tag} foi adicionada a {count} cartões} =1{A etiqueta {tag} foi adicionada a 1 cartão} other{A etiqueta {tag} foi adicionada a {count} cartões}}"
 }

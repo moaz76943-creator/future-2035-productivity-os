@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "आधी दुसरा संच तयार करा.",
   "flashcardsMoved": "{count, plural, =1{कार्ड हलवले} other{{count} कार्ड हलवले}}",
   "flashcardsAddTag": "टॅग जोडा",
+  "flashcardsTagAdded": "{count, plural, =1{टॅग {tag} 1 कार्डवर जोडला} other{टॅग {tag} {count} कार्डवर जोडला}}",
   "flashcardsTagHint": "उदा. क्रियापदे",
   "flashcardsSelected": "{count} निवडले",
   "flashcardsSelectAll": "दाखवलेले सर्व निवडा",

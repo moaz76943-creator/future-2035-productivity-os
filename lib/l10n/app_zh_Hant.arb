@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "請先建立另一副卡組。",
   "flashcardsMoved": "{count, plural, other{已移動 {count} 張卡片}}",
   "flashcardsAddTag": "新增標籤",
+  "flashcardsTagAdded": "{count, plural, other{已將標籤 {tag} 新增到 {count} 張卡片}}",
   "flashcardsTagHint": "例如：動詞",
   "flashcardsSelected": "已選取 {count} 項",
   "flashcardsSelectAll": "全選顯示的項目",

@@ -4535,6 +4535,18 @@
     }
   },
   "flashcardsAddTag": "Add tag",
+  "flashcardsTagAdded": "{count, plural, =1{Tag {tag} added to 1 card} other{Tag {tag} added to {count} cards}}",
+  "@flashcardsTagAdded": {
+    "description": "Snackbar after adding a tag to selected cards",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "tag": {
+        "type": "String"
+      }
+    }
+  },
   "@flashcardsAddTag": {
     "description": "flashcardsAddTag"
   },

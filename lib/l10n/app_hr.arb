@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Najprije izradi drugi špil.",
   "flashcardsMoved": "{count, plural, one{{count} kartica premještena} few{{count} kartice premještene} other{{count} kartica premješteno}}",
   "flashcardsAddTag": "Dodaj oznaku",
+  "flashcardsTagAdded": "{count, plural, one{Oznaka {tag} dodana na {count} karticu} few{Oznaka {tag} dodana na {count} kartice} other{Oznaka {tag} dodana na {count} kartica}}",
   "flashcardsTagHint": "npr. glagoli",
   "flashcardsSelected": "Odabrano: {count}",
   "flashcardsSelectAll": "Odaberi sve prikazane",

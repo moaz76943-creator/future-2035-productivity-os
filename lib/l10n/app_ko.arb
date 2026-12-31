@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "먼저 다른 덱을 만드세요.",
   "flashcardsMoved": "{count, plural, =1{카드를 옮겼어요} other{카드 {count}장을 옮겼어요}}",
   "flashcardsAddTag": "태그 추가",
+  "flashcardsTagAdded": "{count, plural, =1{태그 {tag}를 카드 1장에 추가했어요} other{태그 {tag}를 카드 {count}장에 추가했어요}}",
   "flashcardsTagHint": "예: 동사",
   "flashcardsSelected": "{count}개 선택됨",
   "flashcardsSelectAll": "보이는 항목 모두 선택",

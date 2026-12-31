@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Първо създайте друго тесте.",
   "flashcardsMoved": "{count, plural, =1{Картата е преместена} other{Преместени са {count} карти}}",
   "flashcardsAddTag": "Добавяне на таг",
+  "flashcardsTagAdded": "{count, plural, =1{Тагът {tag} е добавен към 1 карта} other{Тагът {tag} е добавен към {count} карти}}",
   "flashcardsTagHint": "напр. глаголи",
   "flashcardsSelected": "Избрани: {count}",
   "flashcardsSelectAll": "Избиране на всички показани",

@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Vispirms izveidojiet citu komplektu.",
   "flashcardsMoved": "{count, plural, zero{Pārvietotas {count} kartītes} one{Pārvietota {count} kartīte} other{Pārvietotas {count} kartītes}}",
   "flashcardsAddTag": "Pievienot birku",
+  "flashcardsTagAdded": "{count, plural, zero{Birka {tag} pievienota {count} kartītēm} one{Birka {tag} pievienota {count} kartītei} other{Birka {tag} pievienota {count} kartītēm}}",
   "flashcardsTagHint": "piem., darbības vārdi",
   "flashcardsSelected": "Atlasīti: {count}",
   "flashcardsSelectAll": "Atlasīt visas redzamās",

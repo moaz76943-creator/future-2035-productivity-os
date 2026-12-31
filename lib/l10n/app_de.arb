@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Lege zuerst einen weiteren Stapel an.",
   "flashcardsMoved": "{count, plural, =1{Karte verschoben} other{{count} Karten verschoben}}",
   "flashcardsAddTag": "Tag hinzufügen",
+  "flashcardsTagAdded": "{count, plural, =1{Tag {tag} zu 1 Karte hinzugefügt} other{Tag {tag} zu {count} Karten hinzugefügt}}",
   "flashcardsTagHint": "z. B. Verben",
   "flashcardsSelected": "{count} ausgewählt",
   "flashcardsSelectAll": "Alle angezeigten auswählen",

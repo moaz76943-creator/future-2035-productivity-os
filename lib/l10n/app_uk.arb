@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Спершу створіть іншу колоду.",
   "flashcardsMoved": "{count, plural, one{Переміщено {count} картку} few{Переміщено {count} картки} many{Переміщено {count} карток} other{Переміщено {count} картки}}",
   "flashcardsAddTag": "Додати тег",
+  "flashcardsTagAdded": "{count, plural, one{Тег {tag} додано до {count} картки} few{Тег {tag} додано до {count} карток} many{Тег {tag} додано до {count} карток} other{Тег {tag} додано до {count} картки}}",
   "flashcardsTagHint": "напр. дієслова",
   "flashcardsSelected": "Вибрано: {count}",
   "flashcardsSelectAll": "Вибрати всі показані",

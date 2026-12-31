@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Unda kifurushi kingine kwanza.",
   "flashcardsMoved": "{count, plural, =1{Kadi imehamishwa} other{Kadi {count} zimehamishwa}}",
   "flashcardsAddTag": "Ongeza lebo",
+  "flashcardsTagAdded": "{count, plural, =1{Lebo {tag} imeongezwa kwenye kadi 1} other{Lebo {tag} imeongezwa kwenye kadi {count}}}",
   "flashcardsTagHint": "k.m. vitenzi",
   "flashcardsSelected": "{count} zimechaguliwa",
   "flashcardsSelectAll": "Chagua zote zinazoonyeshwa",

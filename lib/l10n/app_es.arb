@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Crea otro mazo primero.",
   "flashcardsMoved": "{count, plural, =1{Tarjeta movida} other{{count} tarjetas movidas}}",
   "flashcardsAddTag": "Añadir etiqueta",
+  "flashcardsTagAdded": "{count, plural, =1{Etiqueta {tag} añadida a 1 tarjeta} other{Etiqueta {tag} añadida a {count} tarjetas}}",
   "flashcardsTagHint": "p. ej., verbos",
   "flashcardsSelected": "{count} seleccionadas",
   "flashcardsSelectAll": "Seleccionar todo lo visible",

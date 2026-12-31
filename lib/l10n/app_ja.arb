@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "先に別のデッキを作成してください。",
   "flashcardsMoved": "{count, plural, =1{カードを移動しました} other{{count}枚のカードを移動しました}}",
   "flashcardsAddTag": "タグを追加",
+  "flashcardsTagAdded": "{count, plural, =1{タグ {tag} を1枚のカードに追加しました} other{タグ {tag} を{count}枚のカードに追加しました}}",
   "flashcardsTagHint": "例：動詞",
   "flashcardsSelected": "{count}件選択中",
   "flashcardsSelectAll": "表示中をすべて選択",
