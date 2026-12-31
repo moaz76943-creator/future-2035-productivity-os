@@ -206,7 +206,25 @@ class _FocusPlansSheet extends ConsumerWidget {
                       key: Key('focusPlanDelete_${p.id}'),
                       tooltip: l10n.actionDelete,
                       icon: const Icon(Icons.delete_outline_rounded),
-                      onPressed: () => unawaited(notifier.remove(p)),
+                      // One tap next to the heart, so a miss must not be final:
+                      // the snack names the plan and offers undo in place.
+                      onPressed: () async {
+                        final index = plans.saved.indexOf(p);
+                        final wasDefault = plans.isDefault(p);
+                        final label = p.minutes > 0
+                            ? '${name(p.mode)} · ${l10n.focusMinutesShort(fmt.number(p.minutes))}'
+                            : name(p.mode);
+                        await notifier.remove(p);
+                        if (context.mounted) {
+                          showUndoSnack(
+                            context,
+                            label,
+                            onUndo: () => unawaited(
+                              notifier.restore(p, index: index, wasDefault: wasDefault),
+                            ),
+                          );
+                        }
+                      },
                     ),
                   ],
                 ),
@@ -232,7 +250,15 @@ extension _FocusScreenActions on _FocusScreenState {
   /// discard, like Stop); then the pomodoro cycle starts over from the first focus.
   Future<void> _reset() async {
     if (ref.read(focusControllerProvider).active != null) await _confirmStop();
-    await _ctrl.resetCycle();
+    final forgotten = await _ctrl.resetCycle();
+    // Resetting an idle cycle is one tap with no dialog, so offer undo.
+    if (forgotten != null && mounted) {
+      showUndoSnack(
+        context,
+        context.l10n.focusReset,
+        onUndo: () => unawaited(_ctrl.restorePending(forgotten)),
+      );
+    }
   }
 }
 

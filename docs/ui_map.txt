@@ -309,10 +309,10 @@
    101 lib/features/focus/application/focus_controller/chain.dart  [FocusChain]
     47 lib/features/focus/application/focus_controller/focus_controller_state.dart  [FocusControllerState]
     92 lib/features/focus/application/focus_controller/restore_sync.dart  [FocusRestoreSync]
-   312 lib/features/focus/application/focus_controller.dart  [FocusNotice,FocusController]
+   324 lib/features/focus/application/focus_controller.dart  [FocusNotice,FocusController]
     37 lib/features/focus/application/focus_dnd_link.dart
     76 lib/features/focus/application/focus_draft.dart  [FocusDraft,FocusDraftNotifier]
-   129 lib/features/focus/application/focus_plans.dart  [FocusPlan,FocusPlans,FocusPlansNotifier]
+   143 lib/features/focus/application/focus_plans.dart  [FocusPlan,FocusPlans,FocusPlansNotifier]
     68 lib/features/focus/application/focus_prefs.dart  [FocusPrefs,FocusPrefsNotifier]
     18 lib/features/focus/application/focus_providers.dart
     66 lib/features/focus/data/dnd_platform.dart  [DndPlatform,ChannelDnd,MemoryDnd]
@@ -324,7 +324,7 @@
     64 lib/features/focus/presentation/focus_screen/end_tone_strip.dart  [EndToneStrip]
    162 lib/features/focus/presentation/focus_screen/focus_controls.dart  [_Controls,_SideButton]
    313 lib/features/focus/presentation/focus_screen/focus_screen_state.dart  [_FocusScreenState]
-   243 lib/features/focus/presentation/focus_screen/focus_tools.dart  [_FocusCorner,_FocusTools,_FocusPlansSheet]
+   269 lib/features/focus/presentation/focus_screen/focus_tools.dart  [_FocusCorner,_FocusTools,_FocusPlansSheet]
     61 lib/features/focus/presentation/focus_screen/linked_task.dart  [_LinkedTask]
     68 lib/features/focus/presentation/focus_screen/notice_cards.dart  [_NoticeCard,_InfoBanner]
    177 lib/features/focus/presentation/focus_screen/target_rings.dart  [_HistorySliver,_HistoryRow,_SessionNoteDialog]
