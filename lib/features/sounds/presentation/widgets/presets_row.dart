@@ -1,8 +1,11 @@
+import 'dart:async';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../../../app/localization/app_format.dart';
 import '../../../../core/design_system/tokens.dart';
+import '../../../../shared/widgets/dialogs.dart';
 import '../../../settings/application/settings_providers.dart';
 import '../../application/sound_presets.dart';
 import '../../application/sounds_controller.dart';
@@ -70,7 +73,19 @@ class SoundsExtras extends ConsumerWidget {
         ],
       ),
     );
-    if (ok == true) await ref.read(soundPresetsProvider.notifier).delete(p);
+    if (ok != true) return;
+    // Confirmed, but a named mix is still the user's work: offer undo in
+    // place, like a deleted focus plan or reading text.
+    final index = ref.read(soundPresetsProvider).indexWhere((e) => e.name == p.name);
+    final notifier = ref.read(soundPresetsProvider.notifier);
+    await notifier.delete(p);
+    if (context.mounted) {
+      showUndoSnack(
+        context,
+        p.name,
+        onUndo: () => unawaited(notifier.restore(p, index: index)),
+      );
+    }
   }
 }
 
