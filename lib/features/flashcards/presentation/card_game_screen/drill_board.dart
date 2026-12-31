@@ -37,6 +37,12 @@ class _DrillBoardState extends State<_DrillBoard> {
   late int _left = widget.timeLimit?.inSeconds ?? 0;
   bool _done = false;
 
+  /// Listening only: the word has been heard whole at least once.
+  /// Options stay closed until then, so a stopped or refused utterance
+  /// is never graded as if it had been heard.
+  bool _heard = false;
+  int _speakRun = 0;
+
   CardRow get _card => widget.cards[_index];
   String get _correct => GameRules.tileText(_card.back);
   bool get _timed => widget.timeLimit != null;
@@ -64,6 +70,7 @@ class _DrillBoardState extends State<_DrillBoard> {
 
   void _show() {
     _picked = null;
+    _heard = false;
     _options = StudyRules.choices(_correct, [
       for (final c in widget.cards)
         if (c.id != _card.id) GameRules.tileText(c.back),
@@ -71,10 +78,30 @@ class _DrillBoardState extends State<_DrillBoard> {
     _speak();
   }
 
-  void _speak() => unawaited(widget.speaker.say(_card.front, front: true, deck: _card.deckId));
+  void _speak() {
+    if (!widget.listenOnly) {
+      unawaited(widget.speaker.say(_card.front, front: true, deck: _card.deckId));
+      return;
+    }
+    final run = ++_speakRun;
+    final index = _index;
+    unawaited(() async {
+      final result = await widget.speaker.say(
+        _card.front,
+        front: true,
+        deck: _card.deckId,
+        awaitDone: true,
+      );
+      if (!mounted || run != _speakRun || index != _index) return;
+      // Only a whole hearing opens the options. A replay cut short
+      // after that does not un-hear the first one.
+      if (result == TtsResult.ok && !_heard) setState(() => _heard = true);
+    }());
+  }
 
   void _pick(String option) {
     if (_picked != null || _done) return;
+    if (widget.listenOnly && !_heard) return;
     final ok = option == _correct;
     if (!ok) _missed.add(_card);
     _answered++;
@@ -150,7 +177,7 @@ class _DrillBoardState extends State<_DrillBoard> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                if (_index == 0 && !canSpeak)
+                if ((_index == 0 || widget.listenOnly) && !canSpeak)
                   Padding(
                     padding: const EdgeInsets.only(bottom: Space.sm),
                     child: Text(
@@ -194,7 +221,9 @@ class _DrillBoardState extends State<_DrillBoard> {
                       key: Key('drillOption_$i'),
                       text: o,
                       state: _state(o),
-                      onTap: _picked == null ? () => _pick(o) : null,
+                      onTap: _picked == null && (!widget.listenOnly || _heard)
+                          ? () => _pick(o)
+                          : null,
                     ),
                   ),
               ],

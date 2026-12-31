@@ -99,36 +99,52 @@ class TtsBridge(private val activity: Activity, messenger: BinaryMessenger) {
             if (engine == null) { result.success("unavailable"); return@withEngine }
             if (tag != null) {
                 val wanted = Locale.forLanguageTag(tag)
-                var lang = engine.setLanguage(wanted)
-                // Fallback within the same language only (es-MX -> es); never another language,
-                // and never across a script. A tag that names one (pa-Arab-PK, zh-Hant) is asking
-                // for that writing system: dropping to the base language handed Shahmukhi to a
-                // Gurmukhi voice and called it success. Dart proves the voice before content
-                // speaks, but flashcards and the reader reach this bridge on their own, so the
-                // last guard has to live here.
-                if ((lang == TextToSpeech.LANG_MISSING_DATA || lang == TextToSpeech.LANG_NOT_SUPPORTED) &&
-                    wanted.country.isNotEmpty() && wanted.script.isEmpty()) {
-                    lang = engine.setLanguage(Locale.forLanguageTag(wanted.language))
-                }
+                val lang = engine.setLanguage(wanted)
                 if (lang == TextToSpeech.LANG_MISSING_DATA || lang == TextToSpeech.LANG_NOT_SUPPORTED) {
                     result.success("language_unavailable"); return@withEngine
                 }
-            }
-            if (!voiceName.isNullOrEmpty()) {
-                // A chosen voice is used only if it still exists and speaks this
-                // language in this script. Chosen voices are stored per language
-                // code, so a Gurmukhi pa-IN voice chosen for one deck used to be
-                // handed Shahmukhi (pa-Arab-PK) from another and read it wrong or
-                // not at all while the call reported success. A script the tag
-                // names must be named by the voice too; region stays the caller's
-                // call, as it is for the learner's own cards.
-                val v = try { engine.voices?.firstOrNull { it.name == voiceName } } catch (e: Exception) { null }
-                val wanted = tag?.let { Locale.forLanguageTag(it) }
-                if (v != null && (wanted == null ||
-                        (v.locale.language == wanted.language &&
-                            (wanted.script.isEmpty() || v.locale.script == wanted.script)))) {
-                    engine.voice = v
+                // No fallback to the base language, and LANG_AVAILABLE is
+                // not proof: it means the language exists but the country
+                // does not, so en-CA material would be read in whatever
+                // English accent the phone has and still answer "ok".
+                // Dart proves the voice before language content speaks,
+                // but flashcards and the reader reach this bridge on
+                // their own, so the last guard has to live here, mirroring
+                // voice_fairness.dart: a named script needs that script,
+                // a named region needs that region (or a script that
+                // proves it), and a bare listing proves no accent for a
+                // language shipped in more than one variety.
+                val voices = try {
+                    engine.voices?.filter {
+                        !it.features.contains(TextToSpeech.Engine.KEY_FEATURE_NOT_INSTALLED)
+                    } ?: emptyList()
+                } catch (e: Exception) { emptyList() }
+                val fair = voices.filter { isFairVoice(it.locale, wanted) }
+                val countryProven = lang >= TextToSpeech.LANG_COUNTRY_AVAILABLE
+                val needsCountry = wanted.script.isNotEmpty() ||
+                    (wanted.country.isNotEmpty() &&
+                        wanted.language in setOf("en", "es", "pt", "fr", "zh")) ||
+                    // No documented voice: a substitute listing (nb for
+                    // nn, fil for ceb, ru for mn) must not pass on a
+                    // language-level claim alone.
+                    wanted.language in setOf("nn", "ceb", "mn")
+                if (fair.isEmpty() && needsCountry && !countryProven) {
+                    result.success("language_unavailable"); return@withEngine
                 }
+                if (fair.isNotEmpty()) {
+                    // A chosen voice is used only when it is fair for this
+                    // tag: chosen voices are stored per language code, so
+                    // a Gurmukhi or US voice chosen for one deck used to be
+                    // handed Shahmukhi or Canadian material from another.
+                    // Setting a fair voice on every tagged call also stops
+                    // the previous call's voice leaking into this one.
+                    engine.voice = fair.firstOrNull { it.name == voiceName }
+                        ?: fair.firstOrNull { it.locale == wanted }
+                        ?: fair.first()
+                }
+            } else if (!voiceName.isNullOrEmpty()) {
+                val v = try { engine.voices?.firstOrNull { it.name == voiceName } } catch (e: Exception) { null }
+                if (v != null) engine.voice = v
             }
             emitRanges = ranges
             engine.setSpeechRate(rate)
@@ -166,6 +182,39 @@ class TtsBridge(private val activity: Activity, messenger: BinaryMessenger) {
                 else -> result.success("ok")
             }
         }
+    }
+
+    /** Legacy ISO codes some engines still report (in for id, iw for he). */
+    private fun languageOf(locale: Locale): String = when (locale.language) {
+        "in" -> "id"
+        "iw" -> "he"
+        "ji" -> "yi"
+        else -> locale.language
+    }
+
+    /** Mirrors voiceFairFor in lib/core/speech/voice_fairness.dart. */
+    private fun isFairVoice(voice: Locale, wanted: Locale): Boolean {
+        if (languageOf(voice) != languageOf(wanted)) return false
+        if (wanted.script.isNotEmpty()) {
+            if (voice.script.equals(wanted.script, ignoreCase = true)) return true
+            val proves = mapOf(
+                "zh-TW" to "Hant", "zh-CN" to "Hans", "pa-IN" to "Guru",
+            )["${languageOf(voice)}-${voice.country}"]
+            return voice.script.isEmpty() && proves.equals(wanted.script, ignoreCase = true)
+        }
+        if (wanted.country.isEmpty()) {
+            if (languageOf(wanted) == "pa" && voice.script.equals("Arab", true)) return false
+            if (languageOf(wanted) == "sr" && voice.script.equals("Latn", true)) return false
+            return true
+        }
+        if (voice.country.equals(wanted.country, ignoreCase = true)) return true
+        val scriptProves = mapOf("zh-TW" to "Hant", "zh-CN" to "Hans")[
+            "${languageOf(wanted)}-${wanted.country}"]
+        if (scriptProves != null && voice.script.equals(scriptProves, ignoreCase = true)) {
+            return true
+        }
+        return voice.country.isEmpty() && voice.script.isEmpty() &&
+            languageOf(wanted) !in setOf("en", "es", "pt", "fr", "zh")
     }
 
     private fun boundaries(text: String, tag: String?): IntArray {

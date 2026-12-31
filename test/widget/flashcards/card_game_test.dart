@@ -161,6 +161,8 @@ void main() {
 }
 
 class _VoiceTts implements TtsService {
+  _VoiceTts([this.result = TtsResult.ok]);
+  final TtsResult result;
   final spoken = <String>[];
   @override
   Future<TtsResult> speak(
@@ -174,7 +176,7 @@ class _VoiceTts implements TtsService {
     bool awaitDone = false,
   }) async {
     spoken.add(text);
-    return TtsResult.ok;
+    return result;
   }
 
   @override
@@ -211,6 +213,28 @@ void gamesV2() {
     }
     await settle(tester);
     expect(find.byKey(const Key('gameLevel')), findsOneWidget); // 100% = gold
+    await closeEnv(tester, env);
+  });
+
+  testWidgets('listening game never grades a cut-short utterance', (tester) async {
+    final env = TestEnv();
+    final deck = await _deck(tester, env, _pairs);
+    final tts = _VoiceTts(TtsResult.stopped);
+    await pumpScreen(
+      tester,
+      CardGameScreen(deckId: deck, kind: GameKind.listen),
+      env: env,
+      overrides: [ttsServiceProvider.overrideWithValue(tts)],
+    );
+    await settle(tester);
+    expect(find.byKey(const Key('drillWord')), findsNothing);
+    final word = tts.spoken.last;
+    await tester.tap(find.text(_pairs[word]!));
+    await tester.pump();
+    // Still hidden and unanswered: nothing was heard whole, so nothing
+    // may be graded, however right the guess would have been.
+    expect(find.byKey(const Key('drillWord')), findsNothing);
+    expect(find.byKey(const Key('gameLevel')), findsNothing);
     await closeEnv(tester, env);
   });
 
