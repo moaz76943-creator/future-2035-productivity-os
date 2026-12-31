@@ -150,6 +150,6 @@ class Lesson {
       reviews.fold(0, (a, r) => a + DailyPath.costOf(r.section).$2) +
       // Treatment shows the record whole, so it is priced as new
       // material, the same price the dose was capped by.
-      remedial.fold(0, (a, r) => a + DailyPath.costOf(r.section).$1) +
+      remedial.fold<int>(0, (a, r) => a + DailyPath.costOf(r.section).$1) +
       newItems.fold(0, (a, r) => a + DailyPath.costOf(r.section).$1);
 }
