@@ -107,6 +107,12 @@ class _GoalsScreenState extends ConsumerState<GoalsScreen> {
                   hue: ModuleHue.goals,
                   title: l10n.goalsEmptyFiltered,
                   message: l10n.goalsEmptyMessage,
+                  actionLabel: l10n.tasksFilterReset,
+                  actionIcon: Icons.filter_alt_off_rounded,
+                  onAction: () => setState(() {
+                    _period = null;
+                    _status = null;
+                  }),
                 ),
               );
             }

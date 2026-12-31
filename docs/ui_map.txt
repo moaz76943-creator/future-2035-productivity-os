@@ -37,7 +37,7 @@
    129 lib/core/design_system/components/landscape.dart  [LandscapeMood,LandscapePainter]
     85 lib/core/design_system/components/luminous_choice_chip.dart  [ChipInk,LuminousChoiceChip]
    130 lib/core/design_system/components/luminous_glass_card.dart  [LuminousGlassCard]
-   267 lib/core/design_system/components/states.dart  [SectionHeader,EmptyState,_OrbitPainter]
+   269 lib/core/design_system/components/states.dart  [SectionHeader,EmptyState,_OrbitPainter]
    350 lib/core/design_system/components/surfaces.dart  [MotionScope,MotionX,AuroraBackground]
    198 lib/core/design_system/tokens.dart  [Palette,ModuleHue,Space]
     74 lib/core/diagnostics/error_log.dart  [ErrorLog]
@@ -338,7 +338,7 @@
    236 lib/features/goals/data/goals_repository.dart  [GoalPeriod,GoalStatus,GoalProgress]
    304 lib/features/goals/presentation/goal_detail_screen/progress_hero.dart  [_ProgressHero,_LinkedTasksSection,_HistorySection]
    125 lib/features/goals/presentation/goal_detail_screen.dart  [_GoalAction,GoalDetailScreen]
-   294 lib/features/goals/presentation/goals_screen.dart  [GoalsScreen,_GoalsScreenState,_FilterRow]
+   300 lib/features/goals/presentation/goals_screen.dart  [GoalsScreen,_GoalsScreenState,_FilterRow]
    108 lib/features/goals/presentation/widgets/goal_editor_sheet/log_progress_sheet.dart  [_LogProgressSheet,_LogProgressSheetState]
    268 lib/features/goals/presentation/widgets/goal_editor_sheet.dart  [GoalEditorSheet,_GoalEditorSheetState]
     58 lib/features/goals/presentation/widgets/goal_visuals.dart
