@@ -13,7 +13,14 @@ final _flakyProvider = FutureProvider.autoDispose<int>((ref) async {
   return attempt;
 });
 
-final _attemptsProvider = StateProvider<int>((ref) => 0);
+class _Attempts extends Notifier<int> {
+  @override
+  int build() => 0;
+
+  void bump() => state++;
+}
+
+final _attemptsProvider = NotifierProvider<_Attempts, int>(_Attempts.new);
 
 class _Harness extends ConsumerWidget {
   const _Harness({required this.sliver, required this.withRetry});
@@ -24,7 +31,7 @@ class _Harness extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     void retry() {
-      ref.read(_attemptsProvider.notifier).state++;
+      ref.read(_attemptsProvider.notifier).bump();
       ref.invalidate(_flakyProvider);
     }
 
