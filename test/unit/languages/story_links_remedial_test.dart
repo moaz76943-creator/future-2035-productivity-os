@@ -208,7 +208,7 @@ void main() {
         'words': [for (var i = 0; i < 40; i++) CatalogItem('words', 'N$i', 0)],
         'sentences': [for (var i = 0; i < 40; i++) CatalogItem('sentences', 'T$i', 0)],
       };
-      const profile = PathProfile(lang: 'en', minutes: 15);
+      const profile = PathProfile(lang: 'en');
       final plain = DailyPath.plan(profile, catalog, const [], now, 0);
       final withLeeches = DailyPath.plan(profile, catalog, [
         state('words', 'W1', lapses: 12),
