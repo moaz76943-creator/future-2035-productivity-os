@@ -105,6 +105,9 @@ class VerbTablePage extends ConsumerWidget {
       children: [
         AsyncValueView<Rec?>(
           value: table,
+          onRetry: () => ref.invalidate(
+            verbTableProvider((code: args.contentCode, verbId: entry.id, tierFile: entry.tierFile)),
+          ),
           data: (r) => r == null
               ? Text(l10n.learnNoResults)
               : Column(

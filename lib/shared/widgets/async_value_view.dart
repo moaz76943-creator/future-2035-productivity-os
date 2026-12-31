@@ -42,9 +42,10 @@ class AsyncValueView<T> extends StatelessWidget {
 
 /// Sliver variant for use inside CustomScrollView.
 class SliverAsyncValueView<T> extends StatelessWidget {
-  const SliverAsyncValueView({super.key, required this.value, required this.data});
+  const SliverAsyncValueView({super.key, required this.value, required this.data, this.onRetry});
   final AsyncValue<T> value;
   final Widget Function(T data) data;
+  final VoidCallback? onRetry;
 
   @override
   Widget build(BuildContext context) {
@@ -56,6 +57,8 @@ class SliverAsyncValueView<T> extends StatelessWidget {
         child: ErrorState(
           title: context.l10n.errorGenericTitle,
           message: context.l10n.errorLoadFailed,
+          retryLabel: onRetry == null ? null : context.l10n.actionRetry,
+          onRetry: onRetry,
         ),
       ),
     );

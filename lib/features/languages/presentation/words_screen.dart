@@ -92,6 +92,8 @@ class _WordsScreenState extends ConsumerState<WordsScreen> {
         sectionPageSliver(
         SliverAsyncValueView<List<WordItem>>(
           value: words,
+          onRetry: () =>
+              ref.invalidate(wordsProvider((learn: widget.contentCode, back: backCode))),
           data: (all) {
             final browse = levels == null
                 ? null

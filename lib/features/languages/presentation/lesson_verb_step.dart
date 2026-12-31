@@ -63,6 +63,9 @@ class LessonVerbStep extends ConsumerWidget {
     );
     return AsyncValueView<Rec?>(
       value: table,
+      onRetry: () => ref.invalidate(
+        verbTableProvider((code: args.contentCode, verbId: entry.id, tierFile: entry.tierFile)),
+      ),
       data: (r) {
         if (r == null) return Text(context.l10n.learnNoResults);
         final view = VerbTableView(args: args, entry: entry, record: r);

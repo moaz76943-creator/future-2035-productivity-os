@@ -138,6 +138,7 @@ class _NotesScreenState extends ConsumerState<NotesScreen> {
           ),
         SliverAsyncValueView<List<NoteRow>>(
           value: notes,
+          onRetry: () => ref.invalidate(notesListProvider(query)),
           data: (list) => list.isEmpty
               ? SliverToBoxAdapter(child: _empty(context))
               : SliverToBoxAdapter(

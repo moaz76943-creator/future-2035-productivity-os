@@ -128,6 +128,7 @@ class TasksScreen extends ConsumerWidget {
               ),
               SliverAsyncValueView(
                 value: tasks,
+                onRetry: () => ref.invalidate(tasksProvider(filter)),
                 data: (list) => _TaskList(tab: tab, tasks: list, projects: byId),
               ),
               SliverToBoxAdapter(
