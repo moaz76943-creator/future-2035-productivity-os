@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "ჯერ შექმენით სხვა დასტა.",
   "flashcardsMoved": "{count, plural, =1{ბარათი გადაიტანეს} other{გადაიტანეს {count} ბარათი}}",
   "flashcardsAddTag": "ტეგის დამატება",
+  "flashcardsTagAdded": "{count, plural, =1{ტეგი {tag} დაემატا 1 ბარათს} other{ტეგი {tag} დაემატა {count} ბარათს}}",
   "flashcardsTagHint": "მაგ. ზმნები",
   "flashcardsSelected": "არჩეულია {count}",
   "flashcardsSelectAll": "ყველა ნაჩვენების არჩევა",

@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Аввал дастаи дигар созед.",
   "flashcardsMoved": "{count, plural, =1{Корт кӯчонида шуд} other{{count} корт кӯчонида шуд}}",
   "flashcardsAddTag": "Тег илова кардан",
+  "flashcardsTagAdded": "{count, plural, =1{Теги {tag} ба 1 корт илова карда шуд} other{Теги {tag} ба {count} корт илова карда шуд}}",
   "flashcardsTagHint": "масалан, феълҳо",
   "flashcardsSelected": "{count} интихобшуда",
   "flashcardsSelectAll": "Ҳамаи нишондодашударо интихоб кардан",

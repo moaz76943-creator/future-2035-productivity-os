@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Najprej ustvarite drug komplet.",
   "flashcardsMoved": "{count, plural, one{Premaknjena je {count} kartica} two{Premaknjeni sta {count} kartici} few{Premaknjene so {count} kartice} other{Premaknjenih je {count} kartic}}",
   "flashcardsAddTag": "Dodaj oznako",
+  "flashcardsTagAdded": "{count, plural, one{Oznaka {tag} je dodana na {count} kartico} two{Oznaka {tag} je dodana na {count} kartici} few{Oznaka {tag} je dodana na {count} kartice} other{Oznaka {tag} je dodana na {count} kartic}}",
   "flashcardsTagHint": "npr. glagoli",
   "flashcardsSelected": "Izbrano: {count}",
   "flashcardsSelectAll": "Izberi vse prikazane",

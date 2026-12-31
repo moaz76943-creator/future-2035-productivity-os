@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "پہلے ایک اور ڈیک بنائیں۔",
   "flashcardsMoved": "{count, plural, =1{کارڈ منتقل ہو گیا} other{{count} کارڈ منتقل ہو گئے}}",
   "flashcardsAddTag": "ٹیگ شامل کریں",
+  "flashcardsTagAdded": "{count, plural, =1{ٹیگ {tag} 1 کارڈ میں شامل کر دیا گیا} other{ٹیگ {tag} {count} کارڈز میں شامل کر دیا گیا}}",
   "flashcardsTagHint": "مثلاً افعال",
   "flashcardsSelected": "{count} منتخب",
   "flashcardsSelectAll": "دکھائے گئے سب منتخب کریں",

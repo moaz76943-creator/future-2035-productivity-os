@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Crea primeiro outra baralla.",
   "flashcardsMoved": "{count, plural, =1{Tarxeta movida} other{{count} tarxetas movidas}}",
   "flashcardsAddTag": "Engadir unha etiqueta",
+  "flashcardsTagAdded": "{count, plural, =1{Etiqueta {tag} engadida a 1 tarxeta} other{Etiqueta {tag} engadida a {count} tarxetas}}",
   "flashcardsTagHint": "p. ex. verbos",
   "flashcardsSelected": "{count} seleccionadas",
   "flashcardsSelectAll": "Seleccionar todas as visibles",

@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Opret først et andet kortsæt.",
   "flashcardsMoved": "{count, plural, =1{Kort flyttet} other{{count} kort flyttet}}",
   "flashcardsAddTag": "Tilføj tag",
+  "flashcardsTagAdded": "{count, plural, =1{Tagget {tag} tilføjet til 1 kort} other{Tagget {tag} tilføjet til {count} kort}}",
   "flashcardsTagHint": "fx verber",
   "flashcardsSelected": "{count} valgt",
   "flashcardsSelectAll": "Vælg alle viste",

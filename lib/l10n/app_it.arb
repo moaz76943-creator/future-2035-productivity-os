@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Crea prima un altro mazzo.",
   "flashcardsMoved": "{count, plural, =1{Carta spostata} other{{count} carte spostate}}",
   "flashcardsAddTag": "Aggiungi tag",
+  "flashcardsTagAdded": "{count, plural, =1{Tag {tag} aggiunto a 1 carta} other{Tag {tag} aggiunto a {count} carte}}",
   "flashcardsTagHint": "es. verbi",
   "flashcardsSelected": "{count} selezionate",
   "flashcardsSelectAll": "Seleziona tutte quelle mostrate",

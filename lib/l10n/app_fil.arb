@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Gumawa muna ng ibang deck.",
   "flashcardsMoved": "{count, plural, one{{count} card ang nailipat} other{{count} card ang nailipat}}",
   "flashcardsAddTag": "Magdagdag ng tag",
+  "flashcardsTagAdded": "{count, plural, one{Naidagdag ang tag na {tag} sa {count} card} other{Naidagdag ang tag na {tag} sa {count} card}}",
   "flashcardsTagHint": "hal. pandiwa",
   "flashcardsSelected": "{count} ang napili",
   "flashcardsSelectAll": "Piliin ang lahat ng nakikita",

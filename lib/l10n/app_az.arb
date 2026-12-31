@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Əvvəlcə başqa dəstə yaradın.",
   "flashcardsMoved": "{count, plural, =1{Kart köçürüldü} other{{count} kart köçürüldü}}",
   "flashcardsAddTag": "Etiket əlavə et",
+  "flashcardsTagAdded": "{count, plural, =1{{tag} etiketi 1 karta əlavə edildi} other{{tag} etiketi {count} karta əlavə edildi}}",
   "flashcardsTagHint": "məs. fellər",
   "flashcardsSelected": "{count} seçilib",
   "flashcardsSelectAll": "Göstərilənlərin hamısını seç",

@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Creează mai întâi alt pachet.",
   "flashcardsMoved": "{count, plural, =1{Cartonaș mutat} few{{count} cartonașe mutate} other{{count} de cartonașe mutate}}",
   "flashcardsAddTag": "Adaugă etichetă",
+  "flashcardsTagAdded": "{count, plural, =1{Eticheta {tag} adăugată la 1 cartonaș} few{Eticheta {tag} adăugată la {count} cartonașe} other{Eticheta {tag} adăugată la {count} de cartonașe}}",
   "flashcardsTagHint": "de ex. verbe",
   "flashcardsSelected": "{count} selectate",
   "flashcardsSelectAll": "Selectează tot ce e afișat",

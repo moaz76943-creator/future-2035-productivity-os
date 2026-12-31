@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "પહેલાં બીજો ડેક બનાવો.",
   "flashcardsMoved": "{count, plural, =0{{count} કાર્ડ ખસેડ્યાં} =1{કાર્ડ ખસેડ્યું} other{{count} કાર્ડ ખસેડ્યાં}}",
   "flashcardsAddTag": "ટૅગ ઉમેરો",
+  "flashcardsTagAdded": "{count, plural, =0{{count} કાર્ડમાં ટૅગ {tag} ઉમેર્યો} =1{1 કાર્ડમાં ટૅગ {tag} ઉમેર્યો} other{{count} કાર્ડમાં ટૅગ {tag} ઉમેર્યો}}",
   "flashcardsTagHint": "દા.ત. ક્રિયાપદો",
   "flashcardsSelected": "{count} પસંદ કર્યાં",
   "flashcardsSelectAll": "બતાવેલાં બધાં પસંદ કરો",

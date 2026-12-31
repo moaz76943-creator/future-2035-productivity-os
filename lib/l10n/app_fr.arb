@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Créez d’abord un autre paquet.",
   "flashcardsMoved": "{count, plural, =0{{count} cartes déplacées} =1{Carte déplacée} other{{count} cartes déplacées}}",
   "flashcardsAddTag": "Ajouter une étiquette",
+  "flashcardsTagAdded": "{count, plural, =0{Étiquette {tag} ajoutée à {count} cartes} =1{Étiquette {tag} ajoutée à 1 carte} other{Étiquette {tag} ajoutée à {count} cartes}}",
   "flashcardsTagHint": "ex. verbes",
   "flashcardsSelected": "{count} sélectionnées",
   "flashcardsSelectAll": "Tout sélectionner",

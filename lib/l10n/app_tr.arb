@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Önce başka bir deste oluşturun.",
   "flashcardsMoved": "{count, plural, =1{Kart taşındı} other{{count} kart taşındı}}",
   "flashcardsAddTag": "Etiket ekle",
+  "flashcardsTagAdded": "{count, plural, =1{{tag} etiketi 1 karta eklendi} other{{tag} etiketi {count} karta eklendi}}",
   "flashcardsTagHint": "ör. fiiller",
   "flashcardsSelected": "{count} seçildi",
   "flashcardsSelectAll": "Görünenlerin tümünü seç",

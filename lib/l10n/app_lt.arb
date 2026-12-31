@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Pirmiausia sukurkite kitą rinkinį.",
   "flashcardsMoved": "{count, plural, one{Perkelta {count} kortelė} few{Perkeltos {count} kortelės} other{Perkelta {count} kortelių}}",
   "flashcardsAddTag": "Pridėti žymą",
+  "flashcardsTagAdded": "{count, plural, one{Žyma {tag} pridėta prie {count} kortelės} few{Žyma {tag} pridėta prie {count} kortelių} other{Žyma {tag} pridėta prie {count} kortelių}}",
   "flashcardsTagHint": "pvz., veiksmažodžiai",
   "flashcardsSelected": "Pasirinkta: {count}",
   "flashcardsSelectAll": "Pasirinkti visas rodomas",

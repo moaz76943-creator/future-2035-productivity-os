@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "පළමුව වෙනත් කට්ටලයක් සාදන්න.",
   "flashcardsMoved": "{count, plural, =0{කාඩ් {count}ක් ගෙන ගියා} =1{කාඩ්පත ගෙන ගියා} other{කාඩ් {count}ක් ගෙන ගියා}}",
   "flashcardsAddTag": "ටැගයක් එක් කරන්න",
+  "flashcardsTagAdded": "{count, plural, =0{කාඩ් {count}කට ටැග් {tag} එක් කළා} =1{කාඩ්පතට ටැග් {tag} එක් කළා} other{කාඩ් {count}කට ටැග් {tag} එක් කළා}}",
   "flashcardsTagHint": "උදා. ක්‍රියා පද",
   "flashcardsSelected": "{count}ක් තෝරා ඇත",
   "flashcardsSelectAll": "පෙන්වා ඇති සියල්ල තෝරන්න",

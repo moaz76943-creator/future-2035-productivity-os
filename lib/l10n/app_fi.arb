@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Luo ensin toinen pakka.",
   "flashcardsMoved": "{count, plural, =1{Kortti siirretty} other{{count} korttia siirretty}}",
   "flashcardsAddTag": "Lisää tunniste",
+  "flashcardsTagAdded": "{count, plural, =1{Tunniste {tag} lisätty 1 korttiin} other{Tunniste {tag} lisätty {count} korttiin}}",
   "flashcardsTagHint": "esim. verbit",
   "flashcardsSelected": "{count} valittu",
   "flashcardsSelectAll": "Valitse kaikki näytetyt",

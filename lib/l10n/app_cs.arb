@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Nejdřív vytvořte jiný balíček.",
   "flashcardsMoved": "{count, plural, =1{Kartička přesunuta} few{{count} kartičky přesunuty} other{{count} kartiček přesunuto}}",
   "flashcardsAddTag": "Přidat štítek",
+  "flashcardsTagAdded": "{count, plural, =1{Štítek {tag} přidán k 1 kartičce} few{Štítek {tag} přidán ke {count} kartičkám} other{Štítek {tag} přidán ke {count} kartičkám}}",
   "flashcardsTagHint": "např. slovesa",
   "flashcardsSelected": "Vybráno: {count}",
   "flashcardsSelectAll": "Vybrat vše zobrazené",

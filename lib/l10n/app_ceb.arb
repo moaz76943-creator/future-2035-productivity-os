@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Paghimo una og laing deck.",
   "flashcardsMoved": "{count, plural, =1{Nabalhin ang card} other{{count} ka card ang nabalhin}}",
   "flashcardsAddTag": "Pagdugang og tag",
+  "flashcardsTagAdded": "{count, plural, =1{Gidugang ang tag nga {tag} sa 1 ka card} other{Gidugang ang tag nga {tag} sa {count} ka card}}",
   "flashcardsTagHint": "pananglit mga berbo",
   "flashcardsSelected": "{count} ang gipili",
   "flashcardsSelectAll": "Pilia ang tanang gipakita",

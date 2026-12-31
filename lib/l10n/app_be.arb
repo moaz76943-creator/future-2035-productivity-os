@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Спачатку стварыце іншую калоду.",
   "flashcardsMoved": "{count, plural, one{Перамешчана {count} картка} few{Перамешчана {count} карткі} many{Перамешчана {count} картак} other{Перамешчана {count} карткі}}",
   "flashcardsAddTag": "Дадаць метку",
+  "flashcardsTagAdded": "{count, plural, one{Метка {tag} дададзена да {count} карткі} few{Метка {tag} дададзена да {count} картак} many{Метка {tag} дададзена да {count} картак} other{Метка {tag} дададзена да {count} карткі}}",
   "flashcardsTagHint": "напр. дзеясловы",
   "flashcardsSelected": "Выбрана: {count}",
   "flashcardsSelectAll": "Выбраць усе паказаныя",

@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Прво направите други шпил.",
   "flashcardsMoved": "{count, plural, one{{count} картица је премештена} few{{count} картице су премештене} other{{count} картица је премештено}}",
   "flashcardsAddTag": "Додај ознаку",
+  "flashcardsTagAdded": "{count, plural, one{Ознака {tag} је додата на {count} картицу} few{Ознака {tag} је додата на {count} картице} other{Ознака {tag} је додата на {count} картица}}",
   "flashcardsTagHint": "нпр. глаголи",
   "flashcardsSelected": "Изабрано: {count}",
   "flashcardsSelectAll": "Изабери све приказане",

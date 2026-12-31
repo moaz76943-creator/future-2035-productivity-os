@@ -74,18 +74,48 @@ extension FlashcardsBulk on FlashcardsRepository {
     });
   }
 
+  /// The stored form of a hand-typed [tag]: trimmed, with every run of commas
+  /// or spaces turned into one hyphen (no lower-casing, no prefix). Shared by
+  /// [addTag], [removeTag] and the deck screen's undo snapshot so they can
+  /// never disagree about which tag was written.
+  String normalizeTag(String tag) => tag.trim().replaceAll(RegExp(r'[,\s]+'), '-');
+
+  List<String> _splitTags(String tags) =>
+      tags.split(RegExp(r'[,\s]+')).where((x) => x.isNotEmpty).toList();
+
   /// Adds [tag] to each card (no duplicates).
   Future<void> addTag(Iterable<String> ids, String tag) async {
-    final t = tag.trim().replaceAll(RegExp(r'[,\s]+'), '-');
+    final t = normalizeTag(tag);
     if (t.isEmpty) return;
     await _db.transaction(() async {
       final rows = await (_db.select(_db.flashcards)..where((c) => c.id.isIn(ids))).get();
       for (final r in rows) {
-        final tags = r.tags.split(RegExp(r'[,\s]+')).where((x) => x.isNotEmpty).toList();
+        final tags = _splitTags(r.tags);
         if (tags.contains(t)) continue;
         await (_db.update(_db.flashcards)..where((c) => c.id.equals(r.id))).write(
           FlashcardsCompanion(
             tags: Value([...tags, t].join(' ')),
+            updatedAt: Value(_clock.nowUtc()),
+          ),
+        );
+      }
+    });
+  }
+
+  /// Removes [tag] (same normalisation as [addTag]) from each card, keeping
+  /// every other tag in its order. A card without the tag, and an unknown id,
+  /// are left untouched. This is how a bulk tag is undone.
+  Future<void> removeTag(Iterable<String> ids, String tag) async {
+    final t = normalizeTag(tag);
+    if (t.isEmpty) return;
+    await _db.transaction(() async {
+      final rows = await (_db.select(_db.flashcards)..where((c) => c.id.isIn(ids))).get();
+      for (final r in rows) {
+        final tags = _splitTags(r.tags);
+        if (!tags.contains(t)) continue;
+        await (_db.update(_db.flashcards)..where((c) => c.id.equals(r.id))).write(
+          FlashcardsCompanion(
+            tags: Value(tags.where((x) => x != t).join(' ')),
             updatedAt: Value(_clock.nowUtc()),
           ),
         );

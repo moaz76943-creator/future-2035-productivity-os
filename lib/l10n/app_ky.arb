@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Адегенде башка топтом түзүңүз.",
   "flashcardsMoved": "{count, plural, =1{Карточка жылдырылды} other{{count} карточка жылдырылды}}",
   "flashcardsAddTag": "Тег кошуу",
+  "flashcardsTagAdded": "{count, plural, =1{{tag} теги 1 карточкага кошулду} other{{tag} теги {count} карточкага кошулду}}",
   "flashcardsTagHint": "мис. этиштер",
   "flashcardsSelected": "{count} тандалды",
   "flashcardsSelectAll": "Көрсөтүлгөндөрдүн баарын тандоо",

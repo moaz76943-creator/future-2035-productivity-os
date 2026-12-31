@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "আগে আরেকটি ডেক তৈরি করুন।",
   "flashcardsMoved": "{count, plural, =0{{count}টি কার্ড সরানো হয়েছে} =1{কার্ড সরানো হয়েছে} other{{count}টি কার্ড সরানো হয়েছে}}",
   "flashcardsAddTag": "ট্যাগ যোগ করুন",
+  "flashcardsTagAdded": "{count, plural, =0{{count}টি কার্ডে ট্যাগ {tag} যোগ করা হয়েছে} =1{1টি কার্ডে ট্যাগ {tag} যোগ করা হয়েছে} other{{count}টি কার্ডে ট্যাগ {tag} যোগ করা হয়েছে}}",
   "flashcardsTagHint": "যেমন ক্রিয়া",
   "flashcardsSelected": "{count}টি বাছাই",
   "flashcardsSelectAll": "দেখানো সবগুলো বাছাই করুন",
