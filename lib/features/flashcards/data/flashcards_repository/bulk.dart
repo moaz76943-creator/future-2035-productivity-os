@@ -57,8 +57,10 @@ extension FlashcardsBulk on FlashcardsRepository {
       );
 
   /// Puts the cards in a section by hand (tag `sec_<id>`, id = a fixed section, one the user
-  /// made, or 'other' for "my words"); the card's other tags stay as they are.
-  Future<void> setSection(Iterable<String> ids, String sectionId) async {
+  /// made, or 'other' for "my words"); the card's other tags stay as they are. A null
+  /// [sectionId] removes the hand-made section, which is how a bulk move is undone for a
+  /// card that had no section before.
+  Future<void> setSection(Iterable<String> ids, String? sectionId) async {
     await _db.transaction(() async {
       final rows = await (_db.select(_db.flashcards)..where((c) => c.id.isIn(ids))).get();
       for (final r in rows) {
