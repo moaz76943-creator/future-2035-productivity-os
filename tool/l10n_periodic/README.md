@@ -23,6 +23,25 @@ python3 tool/l10n_periodic/review.py
 python3 -m unittest discover -s tool/l10n_periodic -p 'test_*.py'
 ```
 
+## How it is gated without touching any schedule
+
+- `test/unit/languages/l10n_periodic_gate_test.dart` runs the CI
+  form inside the unit-test shards CI already runs on every PR; a
+  BLOCKER in any locale fails the shard with the report attached.
+- `tool/check_all.sh` (and therefore `tool/fast_check.sh`) runs it
+  locally before a commit.
+- The existing periodic app cycle calls the full form with
+  `--content-dir` and appends the ledger entry; its timing is the
+  cycle's own and is not changed here.
+- Adding the same two commands as a step in
+  `.github/workflows/df-muse-ci.yml` is BLOCKED for the GitHub App
+  integration (verified 2026-12-31: pushing that path returns
+  `403 Resource not accessible by integration`). Whoever next
+  pushes with workflow permission may add, after the native-review
+  lines: `python3 tool/l10n_periodic/review.py` and the unittest
+  discover line above. Until then the Dart gate above is the CI
+  enforcement, and it is sufficient.
+
 Exit code is 1 exactly when a BLOCKER exists; the last line prints
 `L10N_PERIODIC_OK` or `L10N_PERIODIC_BLOCKED <n>`.
 

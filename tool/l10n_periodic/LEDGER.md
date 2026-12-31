@@ -40,6 +40,10 @@ severity ceiling: `README.md` beside this file.
 - Naturalness: **UNKNOWN in 81/81** — no native speaker reviewed
   anything. Mechanical integrity only; one language's clean result
   says nothing about another.
-- Guard: 14 negative-mutation tests pass
-  (`test_review.py`); CI runs the ARB + hand form plus the tests in
-  `df-muse-ci.yml`. No existing cycle or schedule was touched.
+- Guard: 14 negative-mutation tests pass (`test_review.py`); the
+  ARB + hand form runs in CI through
+  `test/unit/languages/l10n_periodic_gate_test.dart` and locally
+  through `tool/check_all.sh`. A direct step in `df-muse-ci.yml`
+  is BLOCKED for the GitHub App integration (403 on the workflows
+  path, verified); the exact two lines are in `README.md`. No
+  existing cycle or schedule was touched.
