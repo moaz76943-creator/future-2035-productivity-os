@@ -81,6 +81,8 @@ jobs:
           python3 tool/check_l10n.py
           python3 tool/l10n_candidates/check_candidates.py
           python3 -m unittest discover -s tool/l10n_candidates -p 'test_*.py'
+          python3 tool/native_review/check_native_review.py
+          python3 -m unittest discover -s tool/native_review -p 'test_*.py'
           python3 tool/third_party_licenses.py --check
           python3 tool/check_file_size.py
           python3 tool/check_data_safety.py
