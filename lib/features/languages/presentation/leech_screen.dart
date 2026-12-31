@@ -6,7 +6,6 @@ import 'package:material_ui/material_ui.dart';
 import '../../../app/localization/app_format.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
-import '../../../core/providers/core_providers.dart';
 import '../../../shared/widgets/dialogs.dart';
 import '../../../shared/widgets/module_scaffold.dart';
 import '../application/learn_providers.dart';
@@ -18,6 +17,7 @@ import 'daily_path_catalog.dart';
 import 'learn_widgets.dart';
 import 'lesson_player.dart';
 import 'section_common.dart';
+import 'treatment_play.dart';
 
 /// Items that need a different approach, and the approach itself.
 ///
@@ -206,14 +206,7 @@ class LeechScreen extends ConsumerWidget {
     List<ContentState> items,
   ) {
     final l10n = context.l10n;
-    final repo = ref.read(leechTreatmentRepositoryProvider);
-    final clock = ref.read(clockProvider);
-    final session = repo.newSession();
-    final logs = <String, String?>{};
-    final opened = <String, DateTime>{};
-    int? elapsed(ContentRef item) => opened[item.key] == null
-        ? null
-        : clock.now().difference(opened[item.key]!).inMilliseconds;
+    final treatment = TreatmentCallbacks(ref);
     openDetail(
       context,
       LessonPlayer(
@@ -225,20 +218,9 @@ class LeechScreen extends ConsumerWidget {
         // differently; the other half is the context the packs already
         // link to it, which the ordinary lesson has no reason to show.
         treatment: true,
-        onItemShown: (item) {
-          opened[item.key] = clock.now();
-          unawaited(repo.start(session, item).then((id) => logs[item.key] = id));
-        },
-        onItemFinished: (item, correct, total) {
-          final rating = total <= 0
-              ? null
-              : total == 1
-              ? ContentSrs.ratingFromAnswer(correct: correct == 1)
-              : ContentSrs.ratingFromExposure(questionsTotal: total, questionsCorrect: correct);
-          unawaited(repo.finish(logs[item.key], item, rating, elapsedMs: elapsed(item)));
-        },
-        onItemSkipped: (item) =>
-            unawaited(repo.skip(logs[item.key], item, elapsedMs: elapsed(item))),
+        onItemShown: treatment.onShown,
+        onItemFinished: treatment.onFinished,
+        onItemSkipped: treatment.onSkipped,
       ),
     );
   }

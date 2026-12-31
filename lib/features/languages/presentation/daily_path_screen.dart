@@ -17,6 +17,7 @@ import 'leech_screen.dart';
 import 'lesson_player.dart';
 import 'section_common.dart';
 import 'stories_tracks.dart';
+import 'treatment_play.dart';
 
 export 'daily_path_catalog.dart' show stageOf;
 
@@ -220,7 +221,13 @@ class _DailyPathScreenState extends ConsumerState<DailyPathScreen> {
                                 }.length /
                               atStage,
                   );
+                  // The automatic remedial dose heads the lesson: due
+                  // leech words, record whole first, same accounting as
+                  // a manual session, under their own heading below.
+                  final remedial = [for (final item in lesson.remedial)
+                    if (ContentSection.byId(item.section) != null) item];
                   final items = <LessonItem>[
+                    for (final item in remedial) (item: item, review: false),
                     for (final item in lesson.reviews)
                       if (ContentSection.byId(item.section) != null)
                         (item: item, review: true),
@@ -229,15 +236,16 @@ class _DailyPathScreenState extends ConsumerState<DailyPathScreen> {
                         (item: item, review: false),
                   ];
                   final reviewCount = items.where((i) => i.review).length;
-                  void play(int from) => openDetail(
-                    context,
-                    LessonPlayer(
-                      args: args,
-                      catalog: c,
-                      items: items,
-                      initialIndex: from,
-                    ),
-                  );
+                  void play(int from) {
+                    final treatment = TreatmentCallbacks(ref);
+                    openDetail(context, LessonPlayer(
+                      args: args, catalog: c, items: items, initialIndex: from,
+                      treatmentItems: {for (final item in remedial) item.key},
+                      onItemShown: treatment.onShown,
+                      onItemFinished: treatment.onFinished,
+                      onItemSkipped: treatment.onSkipped,
+                    ));
+                  }
                   Widget row(int index) {
                     final item = items[index].item;
                     final review = items[index].review;
@@ -288,15 +296,19 @@ class _DailyPathScreenState extends ConsumerState<DailyPathScreen> {
                           label: Text(l10n.actionStart),
                         ),
                       ],
+                      if (remedial.isNotEmpty) ...[
+                        DetailHeading(l10n.learnLeechTitle),
+                        for (var i = 0; i < remedial.length; i++) row(i),
+                      ],
                       // Reviews first, most forgotten first, then new
                       // material: the order B1 simulated, not a preference.
                       if (reviewCount > 0) ...[
                         DetailHeading(l10n.dashReview),
-                        for (var i = 0; i < reviewCount; i++) row(i),
+                        for (var i = remedial.length; i < remedial.length + reviewCount; i++) row(i),
                       ],
-                      if (items.length > reviewCount) ...[
+                      if (items.length > remedial.length + reviewCount) ...[
                         DetailHeading(l10n.deckNewCards),
-                        for (var i = reviewCount; i < items.length; i++) row(i),
+                        for (var i = remedial.length + reviewCount; i < items.length; i++) row(i),
                       ],
                       // Sections with nothing at this stage say so, because a
                       // plan that silently drops grammar looks like a plan

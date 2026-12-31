@@ -92,6 +92,16 @@ class Lesson {
   /// because nothing is held back then.
   var setAsideLeeches = <ContentRef>[];
 
+  /// The automatic remedial dose: due leech words the planner serves at
+  /// the head of today's lesson itself, record whole before anything is
+  /// asked, instead of waiting for a manual session. A subset of
+  /// [setAsideLeeches] by construction — words only, at most two, a
+  /// fifth of the minutes at most — and their seconds and slots come
+  /// out of new material, never on top of the day. Empty under an
+  /// explicit 'current', on a reviews-only day, and whenever no due
+  /// word leech exists, which is most days for most learners.
+  var remedial = <ContentRef>[];
+
   /// Due items that did not fit today's minutes and stay due tomorrow.
   var carriedDueCount = 0;
 
@@ -138,5 +148,8 @@ class Lesson {
 
   int get seconds =>
       reviews.fold(0, (a, r) => a + DailyPath.costOf(r.section).$2) +
+      // Treatment shows the record whole, so it is priced as new
+      // material, the same price the dose was capped by.
+      remedial.fold(0, (a, r) => a + DailyPath.costOf(r.section).$1) +
       newItems.fold(0, (a, r) => a + DailyPath.costOf(r.section).$1);
 }
