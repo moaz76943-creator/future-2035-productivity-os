@@ -222,7 +222,7 @@ void main() {
       expect(withLeeches.seconds, lessThanOrEqualTo(15 * 60));
     });
 
-    test('a reviews-only day keeps the card, not a dose on top', () {
+    test('a backlog day keeps the card, not a dose on top', () {
       final catalog = <String, List<CatalogItem>>{
         'words': [for (var i = 0; i < 40; i++) CatalogItem('words', 'N$i', 0)],
       };
@@ -237,7 +237,7 @@ void main() {
         now,
         0,
       );
-      expect(lesson.mode, 'reviews_only');
+      expect(lesson.mode, 'backlog');
       expect(lesson.remedial, isEmpty);
       expect(lesson.setAsideLeeches.map((r) => r.itemId), ['W1']);
     });
