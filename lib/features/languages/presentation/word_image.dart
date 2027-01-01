@@ -57,21 +57,29 @@ class WordImage extends ConsumerWidget {
           image: true,
           label: label,
           button: true,
-          child: InkWell(
-            key: Key('wordImage_$key'),
-            borderRadius: BorderRadius.circular(Radii.md),
-            onTap: () => _zoom(context, ref, key, bytes),
-            child: ClipRRect(
+          // Fixed 56dp box: while bytes decode (or if they prove
+          // corrupt) the image alone collapses to zero, taking the
+          // tap target and the row layout with it (shard-1 failure:
+          // thumbnail width 0 after settle, tap missed).
+          child: SizedBox(
+            width: 56,
+            height: 56,
+            child: InkWell(
+              key: Key('wordImage_$key'),
               borderRadius: BorderRadius.circular(Radii.md),
-              child: Image.memory(
-                bytes,
-                width: 56,
-                height: 56,
-                // Decode at display size: the 256px file shown at 56dp
-                // otherwise costs a full bitmap per recycled row.
-                cacheWidth: (56 * MediaQuery.devicePixelRatioOf(context)).round(),
-                fit: BoxFit.cover,
-                errorBuilder: (_, _, _) => const SizedBox.shrink(),
+              onTap: () => _zoom(context, ref, key, bytes),
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(Radii.md),
+                child: Image.memory(
+                  bytes,
+                  width: 56,
+                  height: 56,
+                  // Decode at display size: the 256px file shown at 56dp
+                  // otherwise costs a full bitmap per recycled row.
+                  cacheWidth: (56 * MediaQuery.devicePixelRatioOf(context)).round(),
+                  fit: BoxFit.cover,
+                  errorBuilder: (_, _, _) => const SizedBox.shrink(),
+                ),
               ),
             ),
           ),
