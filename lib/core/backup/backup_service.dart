@@ -351,11 +351,14 @@ class BackupService {
         }
         try {
           final row = Map<String, Object?>.from(raw);
+          // An empty row would vanish while restore reported success.
+          if (row.isEmpty) throw const BackupException(BackupError.corrupted);
           if (row.keys.any((key) => !allowed.contains(key))) {
             // Unknown columns are rejected rather than silently ignored. A
             // future schema needs an explicit migration/backup version.
             throw const BackupException(BackupError.corrupted);
           }
+          row.values.forEach(backupVariable);
         } on BackupException {
           rethrow;
         } on Object {

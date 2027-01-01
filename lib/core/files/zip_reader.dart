@@ -35,6 +35,7 @@ class ZipReader {
       final extraLen = d.getUint16(p + 30, Endian.little);
       final commentLen = d.getUint16(p + 32, Endian.little);
       final local = d.getUint32(p + 42, Endian.little);
+      if (p + 46 + nameLen + extraLen + commentLen > bytes.length) return null;
       final name = utf8.decode(bytes.sublist(p + 46, p + 46 + nameLen), allowMalformed: true);
       entries[name] = _Entry(method, compressed, size, local);
       p += 46 + nameLen + extraLen + commentLen;
@@ -57,13 +58,38 @@ class ZipReader {
     final data = Uint8List.sublistView(_bytes, start, start + e.compressed);
     try {
       return switch (e.method) {
-        0 => Uint8List.fromList(data),
-        8 => Uint8List.fromList(ZLibDecoder(raw: true).convert(data)),
+        0 => data.length <= maxBytes ? Uint8List.fromList(data) : null,
+        8 => _inflateCapped(data, maxBytes),
         _ => null,
       };
     } on Object {
       return null;
     }
+  }
+
+  /// Inflate with a hard output cap: the declared size in the central
+  /// directory is the file's own claim, so a lying size field must not
+  /// turn into an unbounded expansion. Null the moment output passes
+  /// [maxBytes], without materialising the rest.
+  static Uint8List? _inflateCapped(Uint8List data, int maxBytes) {
+    final out = BytesBuilder(copy: false);
+    var total = 0;
+    var over = false;
+    final sink = ZLibDecoder(raw: true).startChunkedConversion(
+      ChunkedConversionSink<List<int>>.withCallback((chunks) {
+        for (final chunk in chunks) {
+          total += chunk.length;
+          if (total > maxBytes) {
+            over = true;
+            return;
+          }
+          out.add(chunk);
+        }
+      }),
+    );
+    sink.add(data);
+    sink.close();
+    return over ? null : out.takeBytes();
   }
 
   String? readText(String name) {

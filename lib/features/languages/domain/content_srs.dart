@@ -99,6 +99,7 @@ class ContentRef {
 
   static ContentRef parse(String key) {
     final parts = key.split('|');
+    if (parts.length < 3) return ContentRef(parts[0], '', '');
     return ContentRef(parts[0], parts[1], parts[2], parts.sublist(3).join('|'));
   }
 
@@ -229,7 +230,7 @@ abstract final class ContentSrs {
     bool selfEasy = false,
   }) {
     if (questionsTotal <= 0) return null;
-    final ratio = questionsCorrect / questionsTotal;
+    final ratio = (questionsCorrect / questionsTotal).clamp(0.0, 1.0);
     if (ratio < 0.5) return ReviewRating.again;
     if (ratio < 1.0) return ReviewRating.hard;
     return selfEasy ? ReviewRating.easy : ReviewRating.good;
@@ -277,7 +278,7 @@ abstract final class ContentSrs {
     });
     if (daysAway > 0) due = ComebackPacing.dose(due, daysAway, isNew: (_) => false);
     due = interleave(due, maxRun: maxRun, key: (s) => s.ref.section);
-    return limit == null ? due : due.take(limit).toList();
+    return limit == null ? due : due.take(limit < 0 ? 0 : limit).toList();
   }
 
   /// Reorder as little as possible so no section runs longer than [maxRun].
@@ -309,7 +310,7 @@ abstract final class ContentSrs {
     // Calendar fields in UTC, not local midnights: a 23-hour DST day is
     // still one day, and local difference().inDays calls it zero.
     final start = DateTime.utc(now.year, now.month, now.day);
-    final counts = List<int>.filled(days, 0);
+    final counts = List<int>.filled(days < 0 ? 0 : days, 0);
     for (final s in states) {
       final due = s.card.dueAt;
       if (s.suspended || s.isNew || due == null) continue;

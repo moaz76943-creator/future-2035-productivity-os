@@ -52,7 +52,7 @@ class ListenBar extends ConsumerWidget {
                   key: const Key('listenPlayPause'),
                   tooltip: s.playing ? l10n.actionPause : l10n.actionResume,
                   style: IconButton.styleFrom(
-                    backgroundColor: ModuleHue.flashcards.a,
+                    backgroundColor: fillForWhiteText(ModuleHue.flashcards.a),
                     minimumSize: const Size(52, 52),
                   ),
                   icon: Icon(s.playing ? Icons.pause_rounded : Icons.play_arrow_rounded),
