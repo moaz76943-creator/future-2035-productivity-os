@@ -3,6 +3,7 @@ import 'dart:typed_data';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../../app/localization/app_format.dart';
 import '../../../core/design_system/tokens.dart';
 import '../../flashcards/data/curated_word_media.dart';
 
@@ -50,6 +51,7 @@ class WordImage extends ConsumerWidget {
         image: true,
         label: label,
         button: true,
+        onTap: () => _zoom(context, ref, key, bytes),
         child: InkWell(
           key: Key('wordImage_$key'),
           borderRadius: BorderRadius.circular(Radii.md),
@@ -60,6 +62,9 @@ class WordImage extends ConsumerWidget {
               bytes,
               width: 56,
               height: 56,
+              // Decode at display size: the 256px file shown at 56dp
+              // otherwise costs a full bitmap per recycled row.
+              cacheWidth: (56 * MediaQuery.devicePixelRatioOf(context)).round(),
               fit: BoxFit.cover,
               errorBuilder: (_, _, _) => const SizedBox.shrink(),
             ),
@@ -74,25 +79,43 @@ class WordImage extends ConsumerWidget {
     showDialog<void>(
       context: context,
       builder: (context) => Dialog(
-        child: Semantics(
-          image: true,
-          label: label,
-          child: ClipRRect(
-            borderRadius: BorderRadius.circular(Radii.lg),
-            child: FutureBuilder<Uint8List?>(
-              future: media.imageFor(
-                key,
-                frontLocale: frontTag,
-                backLocale: backTag,
-                large: true,
-              ),
-              builder: (_, snapshot) => Image.memory(
-                snapshot.data ?? thumb,
-                fit: BoxFit.contain,
-                errorBuilder: (_, _, _) => const SizedBox.shrink(),
+        child: Stack(
+          children: [
+            Semantics(
+              image: true,
+              label: label,
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(Radii.lg),
+                child: FutureBuilder<Uint8List?>(
+                  future: media.imageFor(
+                    key,
+                    frontLocale: frontTag,
+                    backLocale: backTag,
+                    large: true,
+                  ),
+                  builder: (_, snapshot) => Image.memory(
+                    snapshot.data ?? thumb,
+                    fit: BoxFit.contain,
+                    // A corrupt large file falls back to the thumbnail
+                    // that already proved itself, never a blank dialog.
+                    errorBuilder: (_, _, _) => Image.memory(thumb, fit: BoxFit.contain),
+                  ),
+                ),
               ),
             ),
-          ),
+            // A visible, named exit: barrier tap and system back are
+            // undiscoverable for beginners and unnamed for TalkBack.
+            PositionedDirectional(
+              top: Space.xs,
+              end: Space.xs,
+              child: IconButton.filledTonal(
+                key: const Key('wordImageZoomClose'),
+                tooltip: context.l10n.actionClose,
+                onPressed: () => Navigator.of(context).pop(),
+                icon: const Icon(Icons.close_rounded),
+              ),
+            ),
+          ],
         ),
       ),
     );

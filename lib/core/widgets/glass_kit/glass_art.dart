@@ -72,12 +72,20 @@ class GlassArtImage extends StatelessWidget {
   Widget build(BuildContext context) {
     final w = width ?? (height == null ? null : height! * art.aspectRatio);
     final h = height ?? (width == null ? null : width! / art.aspectRatio);
+    // Decode near display size, never above the file: a 512px nav icon
+    // shown at 48dp or a 1600px banner on a small phone otherwise holds
+    // a full bitmap in the image cache for every live surface.
+    final dpr = MediaQuery.devicePixelRatioOf(context);
+    int? cachePx(double? display, int filePx) =>
+        display == null ? null : (display * dpr).round().clamp(1, filePx);
     return SizedBox(
       width: w,
       height: h,
       child: Image.asset(
         art.asset,
         fit: fit,
+        cacheWidth: cachePx(w, art.width),
+        cacheHeight: cachePx(h, art.height),
         matchTextDirection: mirrorInRtl,
         filterQuality: FilterQuality.high,
         isAntiAlias: true,

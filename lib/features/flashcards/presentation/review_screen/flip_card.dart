@@ -112,6 +112,7 @@ class _FlipCard extends StatelessWidget {
           child: Image.memory(
             bytes,
             key: Key(key),
+            semanticLabel: showBack ? back : front,
             fit: BoxFit.contain,
             gaplessPlayback: true,
             errorBuilder: (_, _, _) => Icon(Icons.broken_image_outlined, color: lux.ink3),
@@ -138,7 +139,7 @@ class _FlipCard extends StatelessWidget {
                 key: Key(key),
                 tooltip: tip,
                 onPressed: play,
-                icon: Icon(Icons.volume_up_rounded, color: _hue.a),
+                icon: const Icon(Icons.volume_up_rounded, color: Palette.lagoonInk),
               ),
             ],
           );
@@ -203,10 +204,15 @@ class _FlipCard extends StatelessWidget {
                 if (answerImage != null) ...[
                   const SizedBox(height: Space.md),
                   if (onZoomAnswerImage != null)
-                    InkWell(
-                      key: const Key('zoomAnswerImage'),
+                    Semantics(
+                      button: true,
+                      label: l10n.flashcardsAnswerA11y(back),
                       onTap: onZoomAnswerImage,
-                      child: image(answerImage!, 'answerImage'),
+                      child: InkWell(
+                        key: const Key('zoomAnswerImage'),
+                        onTap: onZoomAnswerImage,
+                        child: image(answerImage!, 'answerImage'),
+                      ),
                     )
                   else
                     image(answerImage!, 'answerImage'),
@@ -311,7 +317,10 @@ class _FlipCard extends StatelessWidget {
           : l10n.flashcardsQuestionA11y(front),
       hint: onFlip == null ? null : (flipped ? l10n.flashcardsShowQuestion : l10n.reviewTapToFlip),
       onTap: onFlip,
-      excludeSemantics: true,
+      // Inner controls (speak, play audio, zoom, reveal) keep their own
+      // nodes: excluding them made the core study actions unreachable
+      // by TalkBack and switch access.
+      explicitChildNodes: true,
       child: GestureDetector(behavior: HitTestBehavior.opaque, onTap: onFlip, child: visual),
     );
   }
