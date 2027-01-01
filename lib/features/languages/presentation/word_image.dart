@@ -114,4 +114,3 @@ class WordImage extends ConsumerWidget {
     );
   }
 }
-}
