@@ -138,9 +138,17 @@ class TtsBridge(private val activity: Activity, messenger: BinaryMessenger) {
                     // handed Shahmukhi or Canadian material from another.
                     // Setting a fair voice on every tagged call also stops
                     // the previous call's voice leaking into this one.
-                    engine.voice = fair.firstOrNull { it.name == voiceName }
-                        ?: fair.firstOrNull { it.locale == wanted }
-                        ?: fair.first()
+                    // Among fair voices prefer one that works offline:
+                    // replacing a working default with a network-required
+                    // voice makes speech fail without connectivity even
+                    // though an offline voice for the accent is installed.
+                    val offline = fair.filter { !it.isNetworkConnectionRequired }
+                    val pool = offline.ifEmpty { fair }
+                    engine.voice = pool.firstOrNull { it.name == voiceName }
+                        ?: fair.firstOrNull { it.name == voiceName }
+                        ?: pool.firstOrNull { it == engine.voice }
+                        ?: pool.firstOrNull { it.locale == wanted }
+                        ?: pool.first()
                 }
             } else if (!voiceName.isNullOrEmpty()) {
                 val v = try { engine.voices?.firstOrNull { it.name == voiceName } } catch (e: Exception) { null }

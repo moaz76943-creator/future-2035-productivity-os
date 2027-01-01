@@ -238,6 +238,32 @@ void gamesV2() {
     await closeEnv(tester, env);
   });
 
+  testWidgets('listening game playback failure offers retry and ungraded skip', (tester) async {
+    final env = TestEnv();
+    final deck = await _deck(tester, env, _pairs);
+    final tts = _VoiceTts(TtsResult.unavailable);
+    await pumpScreen(
+      tester,
+      CardGameScreen(deckId: deck, kind: GameKind.listen),
+      env: env,
+      overrides: [ttsServiceProvider.overrideWithValue(tts)],
+    );
+    await settle(tester);
+    final l10n = AppLocalizations.of(tester.element(find.byType(CardGameScreen)));
+    expect(find.text(l10n.flashcardsTtsUnavailable), findsOneWidget);
+    expect(find.byKey(const Key('drillRetry')), findsOneWidget);
+    expect(find.byKey(const Key('drillWord')), findsNothing);
+    // Skip every card: the round completes with nothing graded.
+    for (var i = 0; i < _pairs.length; i++) {
+      await tester.tap(find.byKey(const Key('drillSkip')));
+      await tester.pump();
+      await settle(tester);
+    }
+    expect(find.byKey(const Key('gameLevel')), findsNothing);
+    expect(find.byKey(const Key('gamePlayAgain')), findsOneWidget);
+    await closeEnv(tester, env);
+  });
+
   testWidgets('listening game without a voice explains it instead of breaking', (tester) async {
     final env = TestEnv();
     final deck = await _deck(tester, env, _pairs);

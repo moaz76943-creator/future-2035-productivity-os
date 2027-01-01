@@ -41,6 +41,8 @@ class _DrillBoardState extends State<_DrillBoard> {
   /// Options stay closed until then, so a stopped or refused utterance
   /// is never graded as if it had been heard.
   bool _heard = false;
+  bool _speakFailed = false;
+  final List<CardRow> _played = [];
   int _speakRun = 0;
 
   CardRow get _card => widget.cards[_index];
@@ -71,6 +73,7 @@ class _DrillBoardState extends State<_DrillBoard> {
   void _show() {
     _picked = null;
     _heard = false;
+    _speakFailed = false;
     _options = StudyRules.choices(_correct, [
       for (final c in widget.cards)
         if (c.id != _card.id) GameRules.tileText(c.back),
@@ -95,7 +98,19 @@ class _DrillBoardState extends State<_DrillBoard> {
       if (!mounted || run != _speakRun || index != _index) return;
       // Only a whole hearing opens the options. A replay cut short
       // after that does not un-hear the first one.
-      if (result == TtsResult.ok && !_heard) setState(() => _heard = true);
+      if (result == TtsResult.ok && !_heard) {
+        setState(() {
+          _heard = true;
+          _speakFailed = false;
+        });
+      } else if (!_heard &&
+          (result == TtsResult.unavailable ||
+              result == TtsResult.languageUnavailable)) {
+        // Playback itself failed (e.g. a network voice with no
+        // connection): say so and offer retry or an ungraded skip,
+        // never a round that cannot be completed.
+        setState(() => _speakFailed = true);
+      }
     }());
   }
 
@@ -105,9 +120,18 @@ class _DrillBoardState extends State<_DrillBoard> {
     final ok = option == _correct;
     if (!ok) _missed.add(_card);
     _answered++;
+    _played.add(_card);
     setState(() => _picked = option);
     final pause = _timed ? (ok ? 350 : 900) : (ok ? 700 : 1500);
     _timer = Timer(Duration(milliseconds: pause), _next);
+  }
+
+  /// Skips a card whose playback failed: not answered, not missed,
+  /// never graded as heard or as right.
+  void _skip() {
+    if (_done || _picked != null) return;
+    _timer?.cancel();
+    _next();
   }
 
   /// Ends the round once: with the cards answered so far (a timed round may stop early).
@@ -116,7 +140,7 @@ class _DrillBoardState extends State<_DrillBoard> {
     _done = true;
     _timer?.cancel();
     _clock?.cancel();
-    widget.onFinished(_GameResult(widget.cards.take(_answered).toList(), List.of(_missed)));
+    widget.onFinished(_GameResult(List.of(_played), List.of(_missed)));
   }
 
   void _next() {
@@ -213,6 +237,36 @@ class _DrillBoardState extends State<_DrillBoard> {
                     ],
                   ),
                 ),
+                if (widget.listenOnly && _speakFailed && _picked == null) ...[
+                  const SizedBox(height: Space.md),
+                  Text(
+                    l10n.flashcardsTtsUnavailable,
+                    style: context.text.bodySmall?.copyWith(color: context.lux.ink2),
+                  ),
+                  const SizedBox(height: Space.sm),
+                  Row(
+                    children: [
+                      Expanded(
+                        child: FilledButton(
+                          key: const Key('drillRetry'),
+                          onPressed: () {
+                            setState(() => _speakFailed = false);
+                            _speak();
+                          },
+                          child: Text(l10n.actionRetry),
+                        ),
+                      ),
+                      const SizedBox(width: Space.sm),
+                      Expanded(
+                        child: OutlinedButton(
+                          key: const Key('drillSkip'),
+                          onPressed: _skip,
+                          child: Text(l10n.actionSkip),
+                        ),
+                      ),
+                    ],
+                  ),
+                ],
                 const SizedBox(height: Space.lg),
                 for (final (i, o) in _options.indexed)
                   Padding(
