@@ -97,9 +97,10 @@ class ContentRef {
 
   String get key => '$lang|$section|$itemId|$facet';
 
-  static ContentRef parse(String key) {
+  /// Null for a malformed key: absence, never a guessed identity.
+  static ContentRef? parse(String key) {
     final parts = key.split('|');
-    if (parts.length < 3) return ContentRef(parts[0], '', '');
+    if (parts.length < 3 || parts[0].isEmpty || parts[2].isEmpty) return null;
     return ContentRef(parts[0], parts[1], parts[2], parts.sublist(3).join('|'));
   }
 

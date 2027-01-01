@@ -175,7 +175,8 @@ void main() {
     });
 
     test('content SRS boundaries clamp instead of throwing', () {
-      expect(ContentRef.parse('en').itemId, '');
+      expect(ContentRef.parse('en'), isNull);
+      expect(ContentRef.parse('en|words|W1')!.itemId, 'W1');
       expect(
         ContentSrs.ratingFromExposure(questionsTotal: 3, questionsCorrect: 9),
         ReviewRating.good,
