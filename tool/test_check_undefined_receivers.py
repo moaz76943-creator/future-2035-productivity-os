@@ -16,6 +16,11 @@ class Repo {
     final old = await find();
     return old?.total ?? 0;
   }
+  bool isWebp(List<int> bytes) =>
+      ascii.decode(bytes.sublist(0, 4), allowInvalid: true) == "RIFF" &&
+      utf8.decode(bytes).isNotEmpty &&
+      base64.encode(bytes).isNotEmpty &&
+      json.encode(bytes).isNotEmpty;
 }
 """
 BAD = GOOD.replace("contentVersion > 0 ? contentVersion : 0",
