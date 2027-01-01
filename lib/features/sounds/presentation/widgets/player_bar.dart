@@ -49,7 +49,7 @@ class SoundPlayerBar extends ConsumerWidget {
                   key: const Key('soundsPlayPause'),
                   tooltip: mix.playing ? l10n.actionPause : l10n.soundsPlay,
                   style: IconButton.styleFrom(
-                    backgroundColor: ModuleHue.sounds.a,
+                    backgroundColor: fillForWhiteText(ModuleHue.sounds.a),
                     minimumSize: const Size(56, 56),
                   ),
                   icon: Icon(

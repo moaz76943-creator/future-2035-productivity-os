@@ -39,8 +39,22 @@ class _QuestionsState extends State<Questions> {
   /// the set permanently unfinished. It is dropped from the set entirely.
   List<Rec> get _usable => [
     for (final q in widget.questions)
-      if (q.strings('options').isNotEmpty) q,
+      if (_answerable(q)) q,
   ];
+
+  /// A question is answerable only when its key points at a real option
+  /// and no two options read the same: an out-of-range key can never be
+  /// picked correctly, and identical options would grade identical taps
+  /// differently. Both leave the score and the total together.
+  static bool _answerable(Rec q) {
+    final options = q.strings('options');
+    final answer = q.i('answer_index');
+    if (options.isEmpty || answer == null || answer < 0 || answer >= options.length) {
+      return false;
+    }
+    final seen = <String>{};
+    return options.every((o) => seen.add(o.trim()));
+  }
 
   int get _correct => [
     for (final e in _picked.entries)

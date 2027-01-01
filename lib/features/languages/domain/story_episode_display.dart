@@ -52,8 +52,9 @@ List<EpisodeWord> storyWords(Rec episode, String backCode) {
   final seen = <String>{};
   return [
     for (final w in episode.maps('target_words'))
-      if (w.s('word') case final word?)
-        if (seen.add(word)) (word: word, meaning: w.explained('meaning', backCode)),
+      if (w.s('word')?.trim() case final word?)
+        if (word.isNotEmpty && seen.add(word))
+          (word: word, meaning: w.explained('meaning', backCode)),
   ];
 }
 
@@ -63,4 +64,7 @@ List<EpisodeWord> storyWords(Rec episode, String backCode) {
 /// series ships without a cliffhanger on purpose, so the screen shows no
 /// card and no invented "the end" in its place; the story's own last
 /// paragraph is the ending.
-String? storyCliffhanger(Rec episode) => episode.s('cliffhanger')?.trim();
+String? storyCliffhanger(Rec episode) {
+  final line = episode.s('cliffhanger')?.trim();
+  return line == null || line.isEmpty ? null : line;
+}

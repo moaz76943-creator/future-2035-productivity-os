@@ -6,6 +6,12 @@ import sys
 
 FORBIDDEN_PATTERNS = [
     "AccessibilityService",
+    # Unbounded decompression of untrusted files (zip/PDF bombs). Use
+    # inflateCapped (lib/core/files/zip_reader.dart) with an explicit cap.
+    "ZLibDecoder(raw: true).convert",
+    "ZLibDecoder().convert",
+    "zlib.decoder.convert",
+    "GZipDecoder().convert",
 ]
 
 # AdMob ids allowed anywhere in lib/ and android/app/src. They are pinned on purpose: the

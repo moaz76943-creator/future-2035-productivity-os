@@ -87,6 +87,12 @@ jobs:
           python3 tool/check_file_size.py
           python3 tool/check_data_safety.py
           python3 tool/check_qa_release_gate.py
+      # Same guardrails the signed release workflow runs (tool/check_all.sh).
+      # Release run 75 failed there on a guard false positive no PR CI had
+      # ever executed; running it here catches that class before merge.
+      - name: Release guardrails (check_all)
+        if: ${{ !cancelled() && matrix.shard == 0 }}
+        run: bash tool/check_all.sh
       - name: Run unit tests
         if: ${{ !cancelled() && matrix.shard == 0 }}
         run: flutter test test/unit --reporter expanded --concurrency=2 --timeout=2m

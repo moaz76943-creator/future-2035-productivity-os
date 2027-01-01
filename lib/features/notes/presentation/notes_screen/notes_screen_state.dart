@@ -61,7 +61,7 @@ class _NotesScreenState extends ConsumerState<NotesScreen> {
       floatingActionButton: FloatingActionButton.extended(
         heroTag: 'notes-fab',
         onPressed: _create,
-        backgroundColor: hue.a,
+        backgroundColor: fillForWhiteText(hue.a),
         foregroundColor: Colors.white,
         icon: const Icon(Icons.edit_note_rounded),
         label: Text(l10n.quickAddNote),

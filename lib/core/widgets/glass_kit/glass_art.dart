@@ -77,6 +77,7 @@ class GlassArtImage extends StatelessWidget {
       height: h,
       child: Image.asset(
         art.asset,
+        cacheWidth: w == null ? null : (w * MediaQuery.devicePixelRatioOf(context)).round(),
         fit: fit,
         matchTextDirection: mirrorInRtl,
         filterQuality: FilterQuality.high,

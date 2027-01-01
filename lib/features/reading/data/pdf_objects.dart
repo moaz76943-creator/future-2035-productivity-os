@@ -1,6 +1,7 @@
 import 'dart:convert';
-import 'dart:io' show zlib;
 import 'dart:typed_data';
+
+import '../../../core/files/zip_reader.dart' show inflateCapped;
 
 class PdfName {
   const PdfName(this.value);
@@ -16,6 +17,10 @@ class PdfRef {
 /// damaged files still open), reads dictionaries, and unpacks Flate streams
 /// and object streams. Strings are kept as Latin-1 text (one char per byte).
 class PdfFile {
+  /// Cap for one decoded stream. Extracted text stops at 4M characters, so
+  /// an honest content/object/ToUnicode stream stays far below this.
+  static const maxStreamBytes = 32 * 1024 * 1024;
+
   PdfFile(Uint8List bytes) : _s = latin1.decode(bytes) {
     _scan();
   }
@@ -98,13 +103,16 @@ class PdfFile {
     for (final f in filters.whereType<String>()) {
       switch (f) {
         case 'FlateDecode' || 'Fl':
-          try {
-            data = Uint8List.fromList(zlib.decoder.convert(data));
-          } on Object {
-            return null;
-          }
+          // Capped while inflating: a crafted stream must not expand
+          // without bound (the whole book's text is capped far below this).
+          final inflated = inflateCapped(data, maxStreamBytes, raw: false);
+          if (inflated == null) return null;
+          data = inflated;
         case 'ASCII85Decode' || 'A85':
-          data = _ascii85(data);
+          // 'z' expands one byte to four, so this needs the same cap.
+          final decoded = _ascii85(data);
+          if (decoded == null) return null;
+          data = decoded;
         case 'ASCIIHexDecode' || 'AHx':
           data = _asciiHex(data);
         default:
@@ -114,7 +122,7 @@ class PdfFile {
     return latin1.decode(data, allowInvalid: true);
   }
 
-  static Uint8List _ascii85(Uint8List src) {
+  static Uint8List? _ascii85(Uint8List src) {
     final out = <int>[];
     final group = <int>[];
     void flush(int count) {
@@ -128,6 +136,7 @@ class PdfFile {
     }
 
     for (var i = 0; i < src.length; i++) {
+      if (out.length > maxStreamBytes) return null;
       final c = src[i];
       if (c == 0x7E) break; // "~>"
       if (c <= 32) continue;
