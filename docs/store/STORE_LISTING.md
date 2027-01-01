@@ -7,6 +7,7 @@ distraction guard / AccessibilityService (absent from the current
 manifest), and the pure-black clock (conflicts with the light-only rule).
 Nothing here is submitted; category, audience, price, countries, developer
 name and contact email are the owner's decisions in Play Console.
+Ordered pre-upload gates and owner-only steps: `CLOSED_TEST_GATES.md`.
 
 **App name:** Deep Focus (10 characters; Play title limit 30)
 
@@ -15,9 +16,9 @@ calendar, notes are the core); Education is the alternative (81-language
 learning is large). Only one category can be chosen; tags (max 5) are
 picked from Play Console's own list at setup time.
 
-**Short description (en, 71/80 chars):** Tasks, focus timer, calendar, notes and flashcards in one private app.
+**Short description (en, 70/80 chars):** Tasks, focus timer, calendar, notes and flashcards in one private app.
 
-**Short description (ar):** المهام والتركيز والتقويم والملاحظات والبطاقات في تطبيق واحد خاص بك.
+**Short description (ar, 67/80 chars):** المهام والتركيز والتقويم والملاحظات والبطاقات في تطبيق واحد خاص بك.
 
 **Full description (en):**
 Deep Focus brings planning, focus and language learning together on your
