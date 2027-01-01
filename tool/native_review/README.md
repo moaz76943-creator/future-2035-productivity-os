@@ -77,6 +77,22 @@ Both run in DF Muse CI beside the language-candidate gate. The gate
 builds a pack for every locale and probes every guard; it fails if a
 pack ever arrives pre-filled or claims a review happened.
 
+## Highest-priority pack (periodic-review items)
+
+`priority_pack.py` re-extracts every item behind the periodic
+localization review counts (2026-12-31: 719 identical-to-English + 308
+UNKNOWN) into one ranked pack per locale (81/81, CSV+JSON), each row
+with a specific accept/replace/reject/note question. Shipped-content
+clean-filter flags rank first, then sentence-like identical-to-English,
+then short labels; non-live hand items go to a separate owner file, not
+to a reviewer. It contacts nobody; sending is the owner's later call.
+
+```bash
+python3 tool/native_review/priority_pack.py \
+    --content-dir <content-v2 checkout> --out <dir> \
+    --base-label <commit> --expect-periodic
+```
+
 ## Limits, stated plainly
 
 - Guards prove form, not correctness. A fluent but wrong replacement
