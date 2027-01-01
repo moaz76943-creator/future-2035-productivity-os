@@ -28,7 +28,6 @@ class _DrillBoard extends StatefulWidget {
 
 class _DrillBoardState extends State<_DrillBoard> {
   int _index = 0;
-  int _answered = 0;
   String? _picked;
   late List<String> _options;
   final List<CardRow> _missed = [];
@@ -119,7 +118,6 @@ class _DrillBoardState extends State<_DrillBoard> {
     if (widget.listenOnly && !_heard) return;
     final ok = option == _correct;
     if (!ok) _missed.add(_card);
-    _answered++;
     _played.add(_card);
     setState(() => _picked = option);
     final pause = _timed ? (ok ? 350 : 900) : (ok ? 700 : 1500);
