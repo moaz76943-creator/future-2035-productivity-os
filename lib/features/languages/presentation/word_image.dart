@@ -47,31 +47,39 @@ class WordImage extends ConsumerWidget {
     if (bytes == null) return const SizedBox.shrink();
     return Padding(
       padding: const EdgeInsetsDirectional.only(end: Space.sm),
-      child: Semantics(
-        image: true,
-        label: label,
-        button: true,
-        child: InkWell(
-          key: Key('wordImage_$key'),
-          borderRadius: BorderRadius.circular(Radii.md),
-          onTap: () => _zoom(context, ref, key, bytes),
-          // The slot is fixed at 56x56 whether or not the bytes have
-          // decoded yet: Image.memory reports zero size until its first
-          // frame, so without this the tap target (and the row layout)
-          // collapses to nothing while decoding and jumps when it lands
-          // (release runs 76/77: this thumbnail measured 0 wide).
+      // One TalkBack node: the word as label, image+button flags, and
+      // the InkWell tap action merged into it. Semantics(onTap:) over
+      // an excluded InkWell swallowed the pointer tap (CI shard 1:
+      // the zoom dialog never opened), and two separate nodes left
+      // an unlabelled tappable beside a labelled non-action.
+      child: MergeSemantics(
+        child: Semantics(
+          image: true,
+          label: label,
+          button: true,
+          // Fixed 56dp box: while bytes decode (or if they prove
+          // corrupt) the image alone collapses to zero, taking the
+          // tap target and the row layout with it (shard-1 failure:
+          // thumbnail width 0 after settle, tap missed).
           child: SizedBox(
             width: 56,
             height: 56,
-            child: ClipRRect(
+            child: InkWell(
+              key: Key('wordImage_$key'),
               borderRadius: BorderRadius.circular(Radii.md),
-              child: Image.memory(
-                bytes,
-                width: 56,
-                height: 56,
-                cacheWidth: (56 * MediaQuery.devicePixelRatioOf(context)).round(),
-                fit: BoxFit.cover,
-                errorBuilder: (_, _, _) => const SizedBox.shrink(),
+              onTap: () => _zoom(context, ref, key, bytes),
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(Radii.md),
+                child: Image.memory(
+                  bytes,
+                  width: 56,
+                  height: 56,
+                  // Decode at display size: the 256px file shown at 56dp
+                  // otherwise costs a full bitmap per recycled row.
+                  cacheWidth: (56 * MediaQuery.devicePixelRatioOf(context)).round(),
+                  fit: BoxFit.cover,
+                  errorBuilder: (_, _, _) => const SizedBox.shrink(),
+                ),
               ),
             ),
           ),

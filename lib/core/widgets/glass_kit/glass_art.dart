@@ -72,13 +72,35 @@ class GlassArtImage extends StatelessWidget {
   Widget build(BuildContext context) {
     final w = width ?? (height == null ? null : height! * art.aspectRatio);
     final h = height ?? (width == null ? null : width! / art.aspectRatio);
+    // Decode near display size, never above the file: a 512px nav icon
+    // shown at 48dp or a 1600px banner on a small phone otherwise holds
+    // a full bitmap in the image cache for every live surface.
+    final dpr = MediaQuery.devicePixelRatioOf(context);
+    // Below dpr 2 the scaled decode visibly softens the art (goldens at
+    // dpr 1: tasks 13.47% pixels, focus 2.10%) and the bitmap is already
+    // small; the memory win lives on the dpr 2-3 phones that decode the
+    // full file today, so only they take the resized decode.
+    int? cachePx(double? display, int filePx) =>
+        display == null || dpr < 2 ? null : (display * dpr).round().clamp(1, filePx);
+    // The decode must cover what the fit actually paints: cover driven
+    // by height paints wider than the box (cropped sides), so decoding
+    // at box width upscales and blurs (goldens tasks/focus caught it).
+    final neededWidth = (w != null && h != null)
+        ? (fit == BoxFit.cover
+              ? (w > h * art.aspectRatio ? w : h * art.aspectRatio)
+              : (w < h * art.aspectRatio ? w : h * art.aspectRatio))
+        : w;
     return SizedBox(
       width: w,
       height: h,
       child: Image.asset(
         art.asset,
-        cacheWidth: w == null ? null : (w * MediaQuery.devicePixelRatioOf(context)).round(),
         fit: fit,
+        // One dimension only: setting both stretches the decode to the
+        // box ratio and breaks letterboxing when the caller gave a box
+        // whose ratio differs from the art (golden tasks/focus caught it).
+        cacheWidth: neededWidth == null ? null : cachePx(neededWidth, art.width),
+        cacheHeight: neededWidth == null ? cachePx(h, art.height) : null,
         matchTextDirection: mirrorInRtl,
         filterQuality: FilterQuality.high,
         isAntiAlias: true,

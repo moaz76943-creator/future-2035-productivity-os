@@ -34,8 +34,11 @@ class ListenBar extends ConsumerWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Row(
-              mainAxisSize: MainAxisSize.min,
+            // Wrap, not Row: at 200% text the progress label and three
+            // 48dp+ buttons must flow to a second line, never overflow.
+            Wrap(
+              alignment: WrapAlignment.center,
+              crossAxisAlignment: WrapCrossAlignment.center,
               children: [
                 Padding(
                   padding: const EdgeInsets.symmetric(horizontal: Space.xs),
