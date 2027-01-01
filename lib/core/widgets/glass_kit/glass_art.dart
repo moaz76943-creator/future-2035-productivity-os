@@ -78,6 +78,14 @@ class GlassArtImage extends StatelessWidget {
     final dpr = MediaQuery.devicePixelRatioOf(context);
     int? cachePx(double? display, int filePx) =>
         display == null ? null : (display * dpr).round().clamp(1, filePx);
+    // The decode must cover what the fit actually paints: cover driven
+    // by height paints wider than the box (cropped sides), so decoding
+    // at box width upscales and blurs (goldens tasks/focus caught it).
+    final neededWidth = (w != null && h != null)
+        ? (fit == BoxFit.cover
+              ? (w > h * art.aspectRatio ? w : h * art.aspectRatio)
+              : (w < h * art.aspectRatio ? w : h * art.aspectRatio))
+        : w;
     return SizedBox(
       width: w,
       height: h,
@@ -87,8 +95,8 @@ class GlassArtImage extends StatelessWidget {
         // One dimension only: setting both stretches the decode to the
         // box ratio and breaks letterboxing when the caller gave a box
         // whose ratio differs from the art (golden tasks/focus caught it).
-        cacheWidth: w == null ? null : cachePx(w, art.width),
-        cacheHeight: w == null ? cachePx(h, art.height) : null,
+        cacheWidth: neededWidth == null ? null : cachePx(neededWidth, art.width),
+        cacheHeight: neededWidth == null ? cachePx(h, art.height) : null,
         matchTextDirection: mirrorInRtl,
         filterQuality: FilterQuality.high,
         isAntiAlias: true,
