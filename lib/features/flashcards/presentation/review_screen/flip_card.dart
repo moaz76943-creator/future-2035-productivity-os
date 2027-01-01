@@ -317,7 +317,15 @@ class _FlipCard extends StatelessWidget {
           : l10n.flashcardsQuestionA11y(front),
       hint: onFlip == null ? null : (flipped ? l10n.flashcardsShowQuestion : l10n.reviewTapToFlip),
       onTap: onFlip,
-      child: GestureDetector(behavior: HitTestBehavior.opaque, onTap: onFlip, child: visual),
+      child: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        // The outer Semantics node is the labelled flip button; the raw
+        // gesture would add a second, unlabelled tappable node. Inner
+        // controls keep their own semantics either way.
+        excludeFromSemantics: true,
+        onTap: onFlip,
+        child: visual,
+      ),
     );
   }
 }
