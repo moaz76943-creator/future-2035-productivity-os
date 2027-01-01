@@ -68,8 +68,8 @@ jobs:
       - name: Upload signed APK, AAB and checksums to the release
         run: |
           set -euo pipefail
-          cp "$ARTIFACT_DIR/build/app/outputs/flutter-apk/app-release.apk "$PREFIX.apk"
-          cp "$ARTIFACT_DIR/build/app/outputs/bundle/release/app-release.aab "$PREFIX.aab"
+          cp "$ARTIFACT_DIR/build/app/outputs/flutter-apk/app-release.apk" "$PREFIX.apk"
+          cp "$ARTIFACT_DIR/build/app/outputs/bundle/release/app-release.aab" "$PREFIX.aab"
           cp "$ARTIFACT_DIR/SHA256SUMS" SHA256SUMS
           ls -la "$PREFIX.apk" "$PREFIX.aab" SHA256SUMS
           gh release upload "$TAG" "$PREFIX.apk" "$PREFIX.aab" SHA256SUMS --clobber
