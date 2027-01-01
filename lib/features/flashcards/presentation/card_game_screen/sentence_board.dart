@@ -59,7 +59,7 @@ class _SentenceBoardState extends State<_SentenceBoard> {
     if (!ok) _missed.add(_item.card);
     setState(() => _picked = option);
     unawaited(
-      widget.speaker.say(_item.full, front: true, deck: _item.card.deckId).catchError((Object _) {}),
+      widget.speaker.say(_item.full, front: true, deck: _item.card.deckId).catchError((Object _) => TtsResult.unavailable),
     );
     _timer = Timer(Duration(milliseconds: ok ? 1400 : 2200), _next);
   }

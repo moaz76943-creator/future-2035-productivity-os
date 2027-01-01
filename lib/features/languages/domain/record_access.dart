@@ -8,6 +8,8 @@
 /// absence as absence instead of inventing a value to fill a row.
 library;
 
+import '../../../core/speech/voice_fairness.dart';
+
 typedef Rec = Map<String, dynamic>;
 
 extension RecordAccess on Rec {
@@ -93,35 +95,8 @@ String recordId(String sectionId, Rec r) => r.s(sectionIdKeys[sectionId] ?? 'id'
 
 /// Whether the phone can actually speak [tag], given the engine's languages.
 ///
-/// Base-language matching is not enough, and Shahmukhi is why: a phone with
-/// a Gurmukhi `pa-IN` voice would pass a base check for `pa-Arab-PK` and
-/// then read Arabic script with the wrong voice, or not at all. A tag that
-/// names a script needs that script; a tag that names a region accepts its
-/// own region or an unregioned voice, never another region's accent. That
-/// last rule hides listening for varieties whose only voice has a different
-/// accent, which B3 flagged as Omran's call; hiding is the honest default
-/// until he makes it.
-bool voiceFor(String tag, List<String> available) {
-  List<String> parts(String t) => t.replaceAll('_', '-').toLowerCase().split('-');
-  final want = parts(tag);
-  for (final a in available) {
-    final have = parts(a);
-    if (have.isEmpty || have.first != want.first) continue;
-    // Script is the 4-letter part; region is 2 letters or 3 digits.
-    String? pick(List<String> p, bool Function(String) f) {
-      for (final x in p.skip(1)) {
-        if (f(x)) return x;
-      }
-      return null;
-    }
-
-    final wantScript = pick(want, (x) => x.length == 4);
-    final haveScript = pick(have, (x) => x.length == 4);
-    if (wantScript != null && wantScript != haveScript) continue;
-    final wantRegion = pick(want, (x) => x.length != 4);
-    final haveRegion = pick(have, (x) => x.length != 4);
-    if (wantRegion != null && haveRegion != null && wantRegion != haveRegion) continue;
-    return true;
-  }
-  return false;
-}
+/// The rule itself lives in voice_fairness.dart, shared with the flashcard
+/// listening game so no surface grades by ear in a substitute accent while
+/// another hides it. Hiding is the honest default for a variety whose only
+/// listed voice has a different accent or script.
+bool voiceFor(String tag, List<String> available) => voiceFairFor(tag, available);
