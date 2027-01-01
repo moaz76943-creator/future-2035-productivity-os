@@ -89,6 +89,7 @@ class EmptyState extends StatelessWidget {
                   ? orbit
                   : Image.asset(
                       assetPath!,
+                      cacheWidth: (size * MediaQuery.devicePixelRatioOf(context)).round(),
                       filterQuality: FilterQuality.high,
                       isAntiAlias: true,
                       fit: BoxFit.contain,
@@ -107,7 +108,7 @@ class EmptyState extends StatelessWidget {
             if (actionLabel != null) ...[
               const SizedBox(height: Space.lg),
               FilledButton.icon(
-                style: FilledButton.styleFrom(backgroundColor: DeepFocusVisuals.tealPrimary),
+                style: FilledButton.styleFrom(backgroundColor: fillForWhiteText(DeepFocusVisuals.tealPrimary)),
                 onPressed: onAction,
                 icon: const Icon(Icons.add_rounded),
                 label: Text(actionLabel!),
