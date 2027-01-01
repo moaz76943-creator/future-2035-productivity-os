@@ -115,7 +115,14 @@ void main() {
       final semantics = tester.ensureSemantics();
       expect(
         tester.getSemantics(thumb),
-        matchesSemantics(label: 'chair', isImage: true, isButton: true, hasTapAction: true),
+        matchesSemantics(
+          label: 'chair',
+          isImage: true,
+          isButton: true,
+          isFocusable: true,
+          hasTapAction: true,
+          hasFocusAction: true,
+        ),
       );
       semantics.dispose();
       await tester.ensureVisible(thumb);
