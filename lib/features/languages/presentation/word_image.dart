@@ -55,15 +55,24 @@ class WordImage extends ConsumerWidget {
           key: Key('wordImage_$key'),
           borderRadius: BorderRadius.circular(Radii.md),
           onTap: () => _zoom(context, ref, key, bytes),
-          child: ClipRRect(
-            borderRadius: BorderRadius.circular(Radii.md),
-            child: Image.memory(
-              bytes,
-              width: 56,
-              height: 56,
-              cacheWidth: (56 * MediaQuery.devicePixelRatioOf(context)).round(),
-              fit: BoxFit.cover,
-              errorBuilder: (_, _, _) => const SizedBox.shrink(),
+          // The slot is fixed at 56x56 whether or not the bytes have
+          // decoded yet: Image.memory reports zero size until its first
+          // frame, so without this the tap target (and the row layout)
+          // collapses to nothing while decoding and jumps when it lands
+          // (release runs 76/77: this thumbnail measured 0 wide).
+          child: SizedBox(
+            width: 56,
+            height: 56,
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(Radii.md),
+              child: Image.memory(
+                bytes,
+                width: 56,
+                height: 56,
+                cacheWidth: (56 * MediaQuery.devicePixelRatioOf(context)).round(),
+                fit: BoxFit.cover,
+                errorBuilder: (_, _, _) => const SizedBox.shrink(),
+              ),
             ),
           ),
         ),
