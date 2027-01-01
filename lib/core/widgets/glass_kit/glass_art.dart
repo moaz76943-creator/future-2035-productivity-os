@@ -76,8 +76,12 @@ class GlassArtImage extends StatelessWidget {
     // shown at 48dp or a 1600px banner on a small phone otherwise holds
     // a full bitmap in the image cache for every live surface.
     final dpr = MediaQuery.devicePixelRatioOf(context);
+    // Below dpr 2 the scaled decode visibly softens the art (goldens at
+    // dpr 1: tasks 13.47% pixels, focus 2.10%) and the bitmap is already
+    // small; the memory win lives on the dpr 2-3 phones that decode the
+    // full file today, so only they take the resized decode.
     int? cachePx(double? display, int filePx) =>
-        display == null ? null : (display * dpr).round().clamp(1, filePx);
+        display == null || dpr < 2 ? null : (display * dpr).round().clamp(1, filePx);
     // The decode must cover what the fit actually paints: cover driven
     // by height paints wider than the box (cropped sides), so decoding
     // at box width upscales and blurs (goldens tasks/focus caught it).
