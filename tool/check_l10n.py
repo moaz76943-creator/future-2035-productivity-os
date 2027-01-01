@@ -27,6 +27,10 @@ Checks every lib/l10n/app_*.arb against the English template:
     branch name cannot silently fall through to 'other'
   * no control characters, and no space at either end beyond the two the
     English text itself intends
+  * no duplicate JSON keys, no character from a writing system the locale
+    does not use, no stale same_as_english.json record, and the checked-in
+    lib/l10n/gen mirrors the template keys and all 81 locales
+    (tool/l10n_integrity.py)
 
 What needs a reader rather than a rule is printed as REVIEW and does not
 fail the gate: gendered parentheses and slashes, a backslash that is not
@@ -38,10 +42,12 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from gen_languages import problems  # noqa: E402
 from l10n_common import (PLURAL_CATS, android_folder, android_strings, base_code, languages,  # noqa: E402
                          load_arb, load_manifest, overlays, support_data)
+from l10n_integrity import duplicate_keys, gen_staleness, stale_same_as_english, wrong_script  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 L10N = ROOT / 'lib' / 'l10n'
 REQUIRED = languages()
+SCRIPTS = {row['code']: row['script'] for row in load_manifest()}
 OVERLAYS = overlays()
 INTL_PLURALS = set(support_data()['intl_plurals'])
 # Keys that may legitimately equal English in some locales.
@@ -282,7 +288,7 @@ def same_ok(loc):
         return set()
     return set(json.loads(p.read_text(encoding='utf-8')).get(loc, []))
 
-def project_checks(keys):
+def project_checks(keys, english=None, arbs=None):
     """Everything outside the ARB files that a language needs."""
     errors = []
     langs = set(REQUIRED)
@@ -302,6 +308,9 @@ def project_checks(keys):
     for k in keys:
         if k not in used:
             errors.append(f'unused key {k}: remove it with python3 tool/l10n_remove_keys.py {k}')
+    errors += gen_staleness(ROOT, keys, REQUIRED)
+    if english is not None and arbs is not None:
+        errors += stale_same_as_english(ROOT, english, arbs)
     return errors
 
 def denominator(counts, overlays, template_keys):
@@ -332,7 +341,7 @@ def denominator(counts, overlays, template_keys):
             f"Not {len(counts)} x {template_keys:,}.")
 
 def main():
-    errors, reviews, counts = [], [], {}
+    errors, reviews, counts, arbs = [], [], {}, {}
     en = json.loads((L10N / 'app_en.arb').read_text(encoding='utf-8'))
     keys = [k for k in en if not k.startswith('@')]
     english_icu = {k: icu(en[k])[0] if isinstance(en[k], str) else [] for k in keys}
@@ -342,9 +351,13 @@ def main():
             errors.append(f'missing locale file app_{loc}.arb')
     for loc, path in sorted(present.items()):
         try:
-            data = json.loads(path.read_text(encoding='utf-8'))
+            raw = path.read_text(encoding='utf-8')
+            data = json.loads(raw)
+            for dup in duplicate_keys(raw):
+                errors.append(f'{path.name}: duplicate JSON key {dup}: json.loads keeps only the last value')
         except Exception as e:
             errors.append(f'{path.name}: invalid JSON: {e}'); continue
+        arbs[loc] = data
         if data.get('@@locale') != loc:
             errors.append(f'{path.name}: @@locale must be "{loc}"')
         vals = {k: v for k, v in data.items() if not k.startswith('@')}
@@ -385,13 +398,14 @@ def main():
                 errors.append(f'{path.name}:{k}: identical to English (untranslated?)')
             if k == 'weekdaysShort' and len(v.split(',')) != 7:
                 errors.append(f'{path.name}:{k}: must have 7 comma-separated items')
+            errors += wrong_script(loc, SCRIPTS.get(loc, 'Latn'), k, v)
             found, look = literal_checks(loc, k, v, ev, english_icu[k])
             errors += [f'{path.name}:{k}: {e}' for e in found]
             reviews += [f'REVIEW {path.name}:{k}: {r}' for r in look]
         for k in vals:
             if k not in en:
                 errors.append(f'{path.name}: unknown key {k}')
-    errors += project_checks(keys)
+    errors += project_checks(keys, en, arbs)
     if reviews:
         print('\n'.join(reviews))
         print(f'{len(reviews)} string(s) want a reader. REVIEW does not fail this gate.\n')
