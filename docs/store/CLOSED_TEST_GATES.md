@@ -115,12 +115,14 @@ and Google accounts, no fake accounts, no paid tester services.
    (Settings), fixes the stale manifest network comment; CI green.
 5. Owner records the FGS `mediaPlayback` demo video on a real
    device and compares store screenshots against the real device.
-6. Owner builds the signed AAB from his device via `dfrel` only
-   (upload key / Play App Signing are his; release signing refuses
-   to build without them). versionCode higher than any previous,
-   targetSdk ≥36 confirmed from the bundle. Note: `pubspec.yaml`
-   version `667.0.0+41405` is what the release path stamps from —
-   confirm the store-facing versionName is intended.
+6. Signed APK + AAB are built on GitHub by the existing
+   `android-release.yml` workflow (owner order 2027-01-01), which
+   uses the same upload key from repository secrets and fails if
+   the certificate fingerprint differs from the expected one.
+   versionName comes from `pubspec.yaml` (`668.0.0+41477`); the
+   workflow stamps versionCode 41402 + run number, higher than
+   any previous release build. targetSdk ≥36 is confirmed from
+   the built bundle before upload.
 7. Merged-manifest audit of that AAB; update `DATA_SAFETY.md` and
    declarations if SDKs added anything; only then upload.
 8. Complete App content declarations (list above), store listing
@@ -139,13 +141,14 @@ and Google accounts, no fake accounts, no paid tester services.
 Play account and any fee; identity verification; category/audience/
 price/countries/developer-name/contact decisions; privacy hosting,
 effective date and contact email; FGS demo video; real-device
-screenshot comparison; signed AAB via `dfrel` and the upload itself
+screenshot comparison; the upload itself
 (or explicit delegation of the upload); recruiting testers and
 sending invites; production-access application.
 
 ## Explicitly not done here
 
 No Play upload, no track created, no account created, no spending,
-no tester contacted, no `main` / `release/play-store` /
-`android-release.yml` touched. Naturalness of translations,
+no tester contacted, no `main` / `release/play-store` touched.
+`android-release.yml` is dispatched (not edited) on the owner's
+2027-01-01 order to build the signed APK + AAB on GitHub. Naturalness of translations,
 TalkBack, and real-device behaviour remain UNKNOWN.
