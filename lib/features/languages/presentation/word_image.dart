@@ -47,27 +47,32 @@ class WordImage extends ConsumerWidget {
     if (bytes == null) return const SizedBox.shrink();
     return Padding(
       padding: const EdgeInsetsDirectional.only(end: Space.sm),
-      child: Semantics(
-        image: true,
-        label: label,
-        button: true,
-        onTap: () => _zoom(context, ref, key, bytes),
-        child: InkWell(
-          key: Key('wordImage_$key'),
-          excludeFromSemantics: true,
-          borderRadius: BorderRadius.circular(Radii.md),
-          onTap: () => _zoom(context, ref, key, bytes),
-          child: ClipRRect(
+      // One TalkBack node: the word as label, image+button flags, and
+      // the InkWell tap action merged into it. Semantics(onTap:) over
+      // an excluded InkWell swallowed the pointer tap (CI shard 1:
+      // the zoom dialog never opened), and two separate nodes left
+      // an unlabelled tappable beside a labelled non-action.
+      child: MergeSemantics(
+        child: Semantics(
+          image: true,
+          label: label,
+          button: true,
+          child: InkWell(
+            key: Key('wordImage_$key'),
             borderRadius: BorderRadius.circular(Radii.md),
-            child: Image.memory(
-              bytes,
-              width: 56,
-              height: 56,
-              // Decode at display size: the 256px file shown at 56dp
-              // otherwise costs a full bitmap per recycled row.
-              cacheWidth: (56 * MediaQuery.devicePixelRatioOf(context)).round(),
-              fit: BoxFit.cover,
-              errorBuilder: (_, _, _) => const SizedBox.shrink(),
+            onTap: () => _zoom(context, ref, key, bytes),
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(Radii.md),
+              child: Image.memory(
+                bytes,
+                width: 56,
+                height: 56,
+                // Decode at display size: the 256px file shown at 56dp
+                // otherwise costs a full bitmap per recycled row.
+                cacheWidth: (56 * MediaQuery.devicePixelRatioOf(context)).round(),
+                fit: BoxFit.cover,
+                errorBuilder: (_, _, _) => const SizedBox.shrink(),
+              ),
             ),
           ),
         ),
@@ -97,20 +102,16 @@ class WordImage extends ConsumerWidget {
                   builder: (_, snapshot) => Image.memory(
                     snapshot.data ?? thumb,
                     fit: BoxFit.contain,
-                    // A corrupt large file falls back to the thumbnail
-                    // that already proved itself, never a blank dialog.
                     errorBuilder: (_, _, _) => Image.memory(thumb, fit: BoxFit.contain),
                   ),
                 ),
               ),
             ),
-            // A visible, named exit: barrier tap and system back are
-            // undiscoverable for beginners and unnamed for TalkBack.
             PositionedDirectional(
               top: Space.xs,
               end: Space.xs,
               child: IconButton.filledTonal(
-                key: const Key('wordImageZoomClose'),
+                key: const Key('wordImageClose'),
                 tooltip: context.l10n.actionClose,
                 onPressed: () => Navigator.of(context).pop(),
                 icon: const Icon(Icons.close_rounded),

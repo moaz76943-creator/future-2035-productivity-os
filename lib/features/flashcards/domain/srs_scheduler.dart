@@ -114,7 +114,10 @@ abstract final class Fsrs {
   /// Days until recall probability drops to [retention].
   static double interval(double stability, double retention) {
     if (stability <= 0) return 0;
-    return stability / factor * (math.pow(retention, 1 / decay) - 1);
+    // Outside (0, 1) the formula yields zero, negative or infinite days;
+    // clamp to the sane band instead of throwing on round().
+    final r = retention.clamp(0.5, 0.99);
+    return stability / factor * (math.pow(r, 1 / decay) - 1);
   }
 
   static double initStability(ReviewRating g) => w[g.value - 1];
@@ -290,7 +293,7 @@ class SrsScheduler {
 
   SrsCard _review(SrsCard c, ReviewRating r, DateTime now) {
     final s = c.stability > 0 ? c.stability : math.max(c.intervalDays, 1).toDouble();
-    final d = c.difficulty > 0 ? c.difficulty : 5.0;
+    final d = c.difficulty > 0 ? c.difficulty.clamp(1.0, 10.0) : 5.0;
     final last = c.lastReviewAt ?? now.subtract(Duration(days: math.max(c.intervalDays, 1)));
     final elapsed = math.max(0, now.difference(last).inMinutes) / (60 * 24);
     final rNow = Fsrs.retrievability(elapsed, s);
@@ -302,6 +305,7 @@ class SrsScheduler {
         stability: math.max(0.1, Fsrs.forgetStability(d, s, rNow)),
         difficulty: nd,
         intervalDays: c.intervalDays,
+        repetitions: c.repetitions,
         lapses: c.lapses + 1,
         dueAt: now.add(Duration(minutes: _safeRelearningSteps.first)),
         lastReviewAt: now,

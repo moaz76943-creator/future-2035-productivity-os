@@ -12,6 +12,7 @@ import json, pathlib, sys, unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from check_l10n import OVERLAYS, ROOT, denominator, icu, literal_checks  # noqa: E402
+from l10n_integrity import duplicate_keys, gen_staleness, stale_same_as_english, wrong_script  # noqa: E402
 
 L10N = ROOT / 'lib' / 'l10n'
 ARB = {p.stem[4:]: json.loads(p.read_text(encoding='utf-8')) for p in L10N.glob('app_*.arb')}
@@ -224,6 +225,77 @@ class Denominator(unittest.TestCase):
         line = denominator({'en': 10, 'de': 10}, {}, 10)
         self.assertIn("2 files = 2 full x 10 template keys; 20 stored values, 0 inherited", line)
         self.assertNotIn("deltas holding", line)
+
+
+class Integrity(unittest.TestCase):
+    """Mutations for the 2027-01-01 blind spots, each paired with its
+    nearest legitimate string so the guard cannot learn to say no to all."""
+
+    def test_duplicate_json_key_is_named(self):
+        self.assertEqual(duplicate_keys('{"a": "1", "b": "2", "a": "3"}'), ['a'])
+        self.assertEqual(duplicate_keys('{"a": "1", "b": "2"}'), [])
+
+    def test_wrong_script_contamination(self):
+        # The live defect: Arabic U+0627 inside a Georgian word.
+        bad = '{count, plural, =1{ტეგი {tag} დაემატا 1 ბარათს} other{ტეგი {tag} დაემატა {count} ბარათს}}'
+        self.assertTrue(wrong_script('ka', 'Geor', 'flashcardsTagAdded', bad))
+        self.assertEqual(wrong_script('ka', 'Geor', 'flashcardsTagAdded',
+                                      ARB['ka']['flashcardsTagAdded']), [])
+        # Latin brand text is legitimate in every script; danda is shared.
+        self.assertEqual(wrong_script('ar', 'Arab', 'appName', 'Deep Focus'), [])
+        self.assertEqual(wrong_script('bn', 'Beng', 'x', 'শেষ।'), [])
+        # Banned scripts are wrong everywhere, including in Latin locales.
+        self.assertTrue(wrong_script('en', 'Latn', 'x', 'שלום'))
+        self.assertTrue(wrong_script('de', 'Latn', 'x', 'ሰላም'))
+
+    def test_uzbek_apostrophe_codepoint(self):
+        self.assertTrue(wrong_script('uz', 'Latn', 'x', 'Maʼlumot'))
+        self.assertEqual(wrong_script('uz', 'Latn', 'x', 'Maʻlumot'), [])
+
+    def test_stale_allowlist_records(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as td:
+            p = pathlib.Path(td) / 'lib' / 'l10n'
+            p.mkdir(parents=True)
+            (p / 'same_as_english.json').write_text(json.dumps(
+                {'de': ['gone', 'nowTranslated', 'stillSame'], 'xx': ['a']}),
+                encoding='utf-8')
+            errors = stale_same_as_english(
+                td, {'nowTranslated': 'Yes', 'stillSame': 'No'},
+                {'de': {'nowTranslated': 'Ja', 'stillSame': 'No'}})
+        self.assertEqual(len(errors), 3, errors)
+
+    def test_gen_staleness(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as td:
+            gen = pathlib.Path(td) / 'lib' / 'l10n' / 'gen'
+            gen.mkdir(parents=True)
+            (gen / 'app_localizations.dart').write_text(
+                "abstract class AppLocalizations {\n"
+                "  static const List<Locale> supportedLocales = <Locale>[\n"
+                "    Locale('en'), Locale('en', 'GB'),\n"
+                "    Locale.fromSubtags(languageCode: 'zh', scriptCode: 'Hant'),\n"
+                "  ];\n"
+                "  String get appName;\n"
+                "  String navHome(String x);\n}\n", encoding='utf-8')
+            self.assertEqual(gen_staleness(td, ['appName', 'navHome'],
+                                           ['en', 'en_GB', 'zh_Hant']), [])
+            errors = gen_staleness(td, ['appName', 'navHome', 'newKey'],
+                                   ['en', 'en_GB', 'zh_Hant', 'ceb'])
+            self.assertEqual(len(errors), 2, errors)
+
+    def test_real_corpus_has_no_contamination(self):
+        manifest = json.loads((L10N / 'languages.json').read_text(encoding='utf-8'))
+        scripts = {row['code']: row['script'] for row in manifest}
+        errors = []
+        for loc, data in sorted(ARB.items()):
+            raw = (L10N / f'app_{loc}.arb').read_text(encoding='utf-8')
+            errors += [f'{loc} duplicate {k}' for k in duplicate_keys(raw)]
+            for key, value in data.items():
+                if not key.startswith('@') and isinstance(value, str):
+                    errors += wrong_script(loc, scripts[loc], key, value)
+        self.assertEqual(errors, [])
+        self.assertEqual(stale_same_as_english(ROOT, EN, ARB), [])
 
 
 if __name__ == '__main__':

@@ -6,7 +6,7 @@ PDF, no login, worldwide), link it in Play Console and inside the app, and
 re-check every line against the final AAB merged manifest. Corrected
 2026-12-31 against claude-dev ecc011fa: app name Deep Focus (not FUTURE
 2035), no AccessibilityService / installed-apps claims (absent from the
-current manifest), foreground service and Do Not Disturb added._
+current manifest), foreground service, Do Not Disturb and content downloads added._
 
 Effective date: [OWNER: set on release]
 Contact: [OWNER: public contact email]
@@ -43,6 +43,15 @@ for your consent; declining sends nothing. Your API key is stored in
 Android secure storage, never in backups or logs. The provider you choose
 processes the text under its own privacy policy.
 
+## Language content downloads
+Language packs, word media and similar learning content are downloaded
+over HTTPS from the project's public GitHub repository when you open or
+refresh that content. The request carries no account, no identifier we
+assign, and none of your tasks, notes or cards; like any web request,
+the hosting service sees your IP address and standard request details
+under its own privacy policy. Downloaded content is stored on your
+device and can be removed in the app.
+
 ## Backups you create
 Backups are files you export yourself, encrypted with a password you
 choose. The app cannot recover a lost backup password. You decide where
@@ -66,7 +75,8 @@ the file is saved or shared.
 - Microphone (only when you tap Record on a flashcard): recordings are
   stored only in the app's encrypted database and in backups you create;
   never uploaded.
-- Internet: banner ads and the optional cloud assistant described above.
+- Internet: banner ads, language content downloads, and the optional
+  cloud assistant described above.
 - Advertising ID (added by the Google Mobile Ads SDK): ads, measurement,
   fraud prevention by Google.
 - Text-to-speech: flashcards can be read aloud by the speech engine

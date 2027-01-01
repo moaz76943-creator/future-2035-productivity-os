@@ -23,7 +23,8 @@ KW = set("if else for while do switch case return break continue new const final
 # Inherited members (State/ConsumerState/Notifier/Drift) and package globals:
 # these never have a declaration in the unit, so the heuristic must know them.
 GLOBALS = {"stdout", "stdin", "stderr", "widget", "ref", "context", "state",
-           "mounted", "rootBundle", "utf8", "latin1", "gzip", "sqlite3", "allTables"}
+           "mounted", "rootBundle", "utf8", "latin1", "ascii", "base64", "json",
+           "gzip", "zlib", "sqlite3", "allTables"}  # utf8/latin1/ascii/base64/json: dart:convert; gzip/zlib: dart:io
 
 def strip(s):
     """Blank comments and string literals, keeping ${...} interpolation code."""

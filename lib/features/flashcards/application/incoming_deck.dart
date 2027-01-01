@@ -31,6 +31,7 @@ final incomingDeckProvider = Provider<void>((ref) {
     if (!ref.mounted || text == null || text.trim().isEmpty) return;
     final context = rootNavigatorKey.currentContext;
     String? deckId;
+    FlashcardsRepository? repo;
     var added = 0, similar = 0;
     try {
       final info = parseDeckFile(
@@ -41,20 +42,30 @@ final incomingDeckProvider = Provider<void>((ref) {
             .untitled,
       );
       if (info == null) throw const FormatException('not a deck');
-      final repo = ref.read(flashcardsRepositoryProvider);
-      deckId = await repo.createDeck(
+      final repository = ref.read(flashcardsRepositoryProvider);
+      repo = repository;
+      deckId = await repository.createDeck(
         info.name,
         description: info.description,
         color: Palette.swatches[(info.name.hashCode & 0x7fffffff) % Palette.swatches.length]
             .toARGB32(),
       );
       if (info.frontLang.isNotEmpty || info.backLang.isNotEmpty) {
-        await repo.setDeckLanguages(deckId, front: info.frontLang, back: info.backLang);
+        await repository.setDeckLanguages(deckId, front: info.frontLang, back: info.backLang);
       }
-      final r = await repo.importCards(deckId, text);
+      final r = await repository.importCards(deckId, text);
       added = r.added;
       similar = r.similar;
     } on Object {
+      // Roll the new deck back: a failed import must not leave an empty or
+      // half-filled deck behind while telling the user it failed.
+      if (deckId != null && repo != null) {
+        try {
+          await repo.deleteDeck(deckId);
+        } on Object {
+          // Nothing more can be done; the failure notice still shows.
+        }
+      }
       deckId = null;
     }
     if (!ref.mounted || context == null || !context.mounted) return;

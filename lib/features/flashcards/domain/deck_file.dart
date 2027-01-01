@@ -28,7 +28,8 @@ DeckFileInfo? parseDeckFile(String text, {required String fallbackName}) {
     final name = '${j['name'] ?? ''}'.trim();
     return DeckFileInfo(
       name: name.isEmpty ? fallbackName : (name.length > 80 ? name.substring(0, 80) : name),
-      description: '${j['description'] ?? ''}',
+      // Capped like the name: a sent file must not store megabytes of text.
+      description: _capped('${j['description'] ?? ''}'.trim(), 500),
       frontLang: _tag(j['frontLang']),
       backLang: _tag(j['backLang']),
     );
@@ -36,6 +37,8 @@ DeckFileInfo? parseDeckFile(String text, {required String fallbackName}) {
     return null;
   }
 }
+
+String _capped(String s, int max) => s.length > max ? s.substring(0, max) : s;
 
 /// A language tag from a file: letters, digits, `-` and `_` only, at most 16 characters.
 String _tag(Object? v) {

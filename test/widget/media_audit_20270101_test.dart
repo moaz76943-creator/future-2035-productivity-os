@@ -104,12 +104,31 @@ void main() {
           ),
         ),
       );
-      await tester.pump();
-      await tester.tap(find.byKey(const Key('wordImage_home.furniture.chair')));
+      // Settle first: one pump can leave the thumbnail at zero size
+      // while its bytes decode, and a tap then misses entirely (the
+      // shard-1 failure; same root cause #675 fixed in word_image_test).
       await tester.pumpAndSettle();
-      expect(find.byKey(const Key('wordImageZoomClose')), findsOneWidget);
+      final thumb = find.byKey(const Key('wordImage_home.furniture.chair'));
+      expect(thumb, findsOneWidget);
+      expect(tester.getSize(thumb).width, greaterThan(0));
+      // One merged TalkBack node: word label, image+button, tap action.
+      final semantics = tester.ensureSemantics();
+      expect(
+        tester.getSemantics(thumb),
+        matchesSemantics(label: 'chair', isImage: true, isButton: true, hasTapAction: true),
+      );
+      semantics.dispose();
+      await tester.ensureVisible(thumb);
+      await tester.pumpAndSettle();
+      await tester.tap(thumb);
+      await tester.pumpAndSettle();
+      expect(find.byKey(const Key('wordImageClose')), findsOneWidget);
+      expect(
+        tester.widget<IconButton>(find.byKey(const Key('wordImageClose'))).tooltip,
+        isNotEmpty,
+      );
       expect(find.byType(Dialog), findsOneWidget);
-      await tester.tap(find.byKey(const Key('wordImageZoomClose')));
+      await tester.tap(find.byKey(const Key('wordImageClose')));
       await tester.pumpAndSettle();
       expect(find.byType(Dialog), findsNothing);
     });

@@ -145,7 +145,6 @@
     "readingFontSerif",
     "settingsVersion",
     "sortSmart",
-    "studyModeChoice",
     "themeSystem"
   ],
   "de": [
@@ -162,7 +161,6 @@
     "readingModePhrase",
     "settingsVersion",
     "taskLabels",
-    "taskMoreDetails",
     "tasksFilterLabel",
     "themeSystem",
     "transferColBody",
@@ -174,8 +172,7 @@
   "et": [
     "focusMinutesShort",
     "noteFormatLink",
-    "prayerMethodIsna",
-    "readingFont"
+    "prayerMethodIsna"
   ],
   "eu": [
     "dashAgenda",
@@ -193,9 +190,7 @@
     "prayerFajr",
     "prayerIsha",
     "prayerMaghrib",
-    "prayerMethodIsna",
-    "readingFontSans",
-    "readingFontSerif"
+    "prayerMethodIsna"
   ],
   "fil": [
     "accentAmber",
@@ -212,10 +207,8 @@
     "dashSectionAgenda",
     "dashSectionFocus",
     "eventKindEvent",
-    "eventKindTimeBlock",
     "flashMenuDeck",
     "flashcardsNewFieldName",
-    "focusImmersive",
     "focusMinutesShort",
     "focusModeCountUp",
     "focusModeCountdown",
@@ -234,7 +227,6 @@
     "noteFormatHeading",
     "noteFormatItalic",
     "noteFormatLink",
-    "notifChannelFocus",
     "prayerDhuhr",
     "prayerFajr",
     "prayerIsha",
@@ -251,10 +243,7 @@
     "projectDeadline",
     "projectIcon",
     "quickStartFocus",
-    "readingFont",
-    "readingHighlight",
     "settingsAssistant",
-    "settingsFocus",
     "shortcutFocus",
     "soundBrown",
     "soundPink",
@@ -371,8 +360,6 @@
     "themeSystem"
   ],
   "nl": [
-    "accentAmber",
-    "accentViolet",
     "assistantModel",
     "calendarWeek",
     "cardTags",
@@ -403,12 +390,10 @@
     "shortcutFocus",
     "taskChecklist",
     "taskLabels",
-    "taskMoreDetails",
     "taskPlanning",
     "taskProject",
     "tasksFilterLabel",
     "tasksViewInbox",
-    "transferColProject",
     "trashCount"
   ],
   "nn": [
@@ -443,7 +428,6 @@
     "assistantModel",
     "calendarTitle",
     "focusMinutesShort",
-    "navCalendar",
     "noteFormatLink",
     "prayerDhuhr",
     "prayerFajr",
@@ -489,8 +473,6 @@
     "prayerMaghrib",
     "prayerMethodIsna",
     "projectDeadline",
-    "readingFontSans",
-    "readingFontSerif",
     "settingsVersion",
     "sortSmart",
     "themeSystem",
@@ -505,9 +487,6 @@
   "tr": [
     "assistantModel",
     "prayerMethodTurkey"
-  ],
-  "uk": [
-    "prayerMethodIsna"
   ],
   "uz": [
     "assistantModel"

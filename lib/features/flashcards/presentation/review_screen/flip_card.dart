@@ -204,15 +204,18 @@ class _FlipCard extends StatelessWidget {
                 if (answerImage != null) ...[
                   const SizedBox(height: Space.md),
                   if (onZoomAnswerImage != null)
-                    Semantics(
-                      button: true,
-                      label: l10n.flashcardsAnswerA11y(back),
-                      onTap: onZoomAnswerImage,
-                      child: InkWell(
-                        key: const Key('zoomAnswerImage'),
-                        excludeFromSemantics: true,
-                        onTap: onZoomAnswerImage,
-                        child: image(answerImage!, 'answerImage'),
+                    // One TalkBack node naming the answer, with the
+                    // InkWell tap merged in; the picture itself is
+                    // excluded so its label is not read twice.
+                    MergeSemantics(
+                      child: Semantics(
+                        button: true,
+                        label: l10n.flashcardsAnswerA11y(back),
+                        child: InkWell(
+                          key: const Key('zoomAnswerImage'),
+                          onTap: onZoomAnswerImage,
+                          child: ExcludeSemantics(child: image(answerImage!, 'answerImage')),
+                        ),
                       ),
                     )
                   else
@@ -319,13 +322,14 @@ class _FlipCard extends StatelessWidget {
       hint: onFlip == null ? null : (flipped ? l10n.flashcardsShowQuestion : l10n.reviewTapToFlip),
       onTap: onFlip,
       // Inner controls (speak, play audio, zoom, reveal) keep their own
-      // nodes: excluding them made the core study actions unreachable
-      // by TalkBack and switch access.
+      // nodes instead of merging into the card label: excluding or
+      // merging them made core study actions unreachable by TalkBack.
       explicitChildNodes: true,
       child: GestureDetector(
         behavior: HitTestBehavior.opaque,
-        // The Semantics above is the labelled flip node; the detector's
-        // own node would be an unlabelled tappable over the whole card.
+        // The outer Semantics node is the labelled flip button; the raw
+        // gesture would add a second, unlabelled tappable node. Inner
+        // controls keep their own semantics either way.
         excludeFromSemantics: true,
         onTap: onFlip,
         child: visual,
