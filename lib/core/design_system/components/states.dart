@@ -56,6 +56,7 @@ class EmptyState extends StatelessWidget {
     this.assetPath,
     this.actionLabel,
     this.onAction,
+    this.actionIcon = Icons.add_rounded,
     this.compact = false,
   });
   final IconData icon;
@@ -65,6 +66,7 @@ class EmptyState extends StatelessWidget {
   final String? assetPath;
   final String? actionLabel;
   final VoidCallback? onAction;
+  final IconData actionIcon;
   final bool compact;
 
   @override
@@ -110,7 +112,7 @@ class EmptyState extends StatelessWidget {
               FilledButton.icon(
                 style: FilledButton.styleFrom(backgroundColor: fillForWhiteText(DeepFocusVisuals.tealPrimary)),
                 onPressed: onAction,
-                icon: const Icon(Icons.add_rounded),
+                icon: Icon(actionIcon),
                 label: Text(actionLabel!),
               ),
             ],
