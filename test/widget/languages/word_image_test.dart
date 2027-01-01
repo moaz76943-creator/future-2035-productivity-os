@@ -166,8 +166,16 @@ void main() {
         ),
       ),
     );
-    await tester.pump();
-    await tester.tap(find.byKey(const Key('wordImage_home.furniture.chair')));
+    // Settle first: one pump can leave the thumbnail at zero size while
+    // its bytes decode, and a tap then lands at Offset(0, 0) and misses
+    // (release run 76: 1646 passed, this one failed; sharded CI passed).
+    await tester.pumpAndSettle();
+    final thumb = find.byKey(const Key('wordImage_home.furniture.chair'));
+    expect(thumb, findsOneWidget);
+    expect(tester.getSize(thumb).width, greaterThan(0));
+    await tester.ensureVisible(thumb);
+    await tester.pumpAndSettle();
+    await tester.tap(thumb);
     await tester.pumpAndSettle();
     expect(find.byKey(const Key('wordImageClose')), findsOneWidget);
     await tester.tap(find.byKey(const Key('wordImageClose')));
