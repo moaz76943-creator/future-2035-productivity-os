@@ -166,13 +166,15 @@ void main() {
         ),
       ),
     );
-    // Settle first: one pump can leave the thumbnail at zero size while
-    // its bytes decode, and a tap then lands at Offset(0, 0) and misses
-    // (release run 76: 1646 passed, this one failed; sharded CI passed).
+    // The thumbnail slot is a fixed 56x56 even before its bytes decode:
+    // Image.memory alone measures zero until its first frame, which is
+    // how release runs 76/77 failed here (1646 passed, this one at width
+    // 0) while sharded CI happened to decode in time. No settle can wait
+    // for a decode, so the size must not depend on one.
     await tester.pumpAndSettle();
     final thumb = find.byKey(const Key('wordImage_home.furniture.chair'));
     expect(thumb, findsOneWidget);
-    expect(tester.getSize(thumb).width, greaterThan(0));
+    expect(tester.getSize(thumb), const Size(56, 56));
     await tester.ensureVisible(thumb);
     await tester.pumpAndSettle();
     await tester.tap(thumb);
