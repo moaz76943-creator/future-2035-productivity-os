@@ -40,10 +40,9 @@ class ErrorLog {
       );
       final len = f.lengthSync();
       if (len > maxBytes) {
-        // Keep the newest half, cut at an entry boundary.
-        final text = f.readAsStringSync();
-        final cut = text.indexOf('\n[', text.length - maxBytes ~/ 2);
-        f.writeAsStringSync(cut < 0 ? '' : text.substring(cut + 1), flush: true);
+        // Keep the newest half, cut at an entry boundary. Only the tail is
+        // read, so a log grown by something else cannot load unbounded.
+        f.writeAsStringSync(_tail(f, maxBytes ~/ 2), flush: true);
       }
     } on FileSystemException {
       // Logging must never cause another error.
@@ -54,9 +53,25 @@ class ErrorLog {
     final f = file;
     if (f == null || !f.existsSync()) return '';
     try {
-      return f.readAsStringSync();
+      return _tail(f, maxBytes);
     } on FileSystemException {
       return '';
+    }
+  }
+
+  /// The last [bytes] of [f] as text, cut at an entry boundary when the
+  /// file was longer (so a partial first entry is never shown or counted).
+  static String _tail(File f, int bytes) {
+    final len = f.lengthSync();
+    if (len <= bytes) return f.readAsStringSync();
+    final raf = f.openSync();
+    try {
+      raf.setPositionSync(len - bytes);
+      final text = String.fromCharCodes(raf.readSync(bytes));
+      final cut = text.indexOf('\n[');
+      return cut < 0 ? '' : text.substring(cut + 1);
+    } finally {
+      raf.closeSync();
     }
   }
 

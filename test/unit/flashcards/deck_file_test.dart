@@ -18,6 +18,11 @@ void main() {
     expect(parseDeckFile(deck({'name': 'x' * 200}), fallbackName: 'مجموعة')!.name, hasLength(80));
   });
 
+  test('a huge description is capped at 500', () {
+    final i = parseDeckFile(deck({'name': 'x', 'description': 'y' * 100000}), fallbackName: 'مجموعة')!;
+    expect(i.description, hasLength(500));
+  });
+
   test('anything else is rejected', () {
     expect(parseDeckFile('not json', fallbackName: 'مجموعة'), isNull);
     expect(parseDeckFile('[1,2]', fallbackName: 'مجموعة'), isNull);

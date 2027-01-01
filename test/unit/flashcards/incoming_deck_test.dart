@@ -61,4 +61,29 @@ void main() {
     expect(copy.name, 'Shared');
     expect(await repo.practiceCards(copy.id), hasLength(2));
   });
+
+  test('a deck whose import fails after creation leaves no orphan deck', () async {
+    final env = TestEnv();
+    addTearDown(env.dispose);
+    final platform = MemoryIncomingFile();
+    final c = ProviderContainer(
+      overrides: [
+        databaseProvider.overrideWithValue(env.db),
+        clockProvider.overrideWithValue(env.clock),
+        incomingFilePlatformProvider.overrideWithValue(platform),
+      ],
+    );
+    addTearDown(c.dispose);
+    final repo = c.read(flashcardsRepositoryProvider);
+    c.read(incomingDeckProvider);
+    // Parses as a deck, so the deck is created, then importCards refuses
+    // the oversized source: the created deck must be rolled back.
+    platform.receive(
+      '{"format":"future-os-deck","name":"Big","description":"${'x' * 8400000}","cards":[]}',
+    );
+    for (var i = 0; i < 50; i++) {
+      await Future<void>.delayed(const Duration(milliseconds: 20));
+    }
+    expect(await repo.watchDecks().first, isEmpty);
+  });
 }

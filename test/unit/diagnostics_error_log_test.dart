@@ -21,6 +21,10 @@ void main() {
     }
     expect(File('${dir.path}/errors.log').lengthSync(), lessThanOrEqualTo(ErrorLog.maxBytes));
     expect(log.read(), startsWith('['), reason: 'trimmed at an entry boundary');
+    // A log grown far past the cap by something else reads back bounded.
+    File('${dir.path}/errors.log').writeAsStringSync('[t] app: StateError\n  frame\n' * 10000);
+    expect(log.read().length, lessThanOrEqualTo(ErrorLog.maxBytes));
+    expect(log.read(), startsWith('['));
     log.clear();
     expect(log.count(), 0);
     expect(ErrorLog(null).read(), isEmpty);
