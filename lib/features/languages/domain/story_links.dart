@@ -87,8 +87,13 @@ StoryLinks resolveStoryLinks(
     if (recordHeld(w)) continue;
     final id = w.s('id');
     final value = w.s('value');
-    if (id == null || value == null) continue;
-    (byValue[storyLinkKey(value)] ??= []).add(id);
+    if (id == null || id.isEmpty || value == null) continue;
+    final key = storyLinkKey(value);
+    if (key.isEmpty) continue;
+    // The same record listed twice is one candidate, not an ambiguity:
+    // a duplicated row in a pack must not unlink a word it proves.
+    final candidates = byValue[key] ??= [];
+    if (!candidates.contains(id)) candidates.add(id);
   }
   // Gloss values by concept id, per gloss language, for disambiguation.
   final glossById = <String, Map<String, String>>{};
@@ -104,11 +109,17 @@ StoryLinks resolveStoryLinks(
   }
   final verbByBase = <String, List<Rec>>{};
   final verbByConcept = <String, List<Rec>>{};
+  final seenVerbIds = <String>{};
   for (final v in verbIndex ?? const <Rec>[]) {
     if (recordHeld(v)) continue;
-    if (v.s('verb_id') == null || v.s('base_form') == null) continue;
-    (verbByBase[storyLinkKey(v.s('base_form')!)] ??= []).add(v);
-    for (final concept in v.strings('concept_ids')) {
+    final verbId = v.s('verb_id');
+    if (verbId == null || verbId.isEmpty || v.s('base_form') == null) continue;
+    // One verb, however many times the index repeats it (or repeats a
+    // concept inside its own concept_ids): repetition is not ambiguity.
+    if (!seenVerbIds.add(verbId)) continue;
+    final baseKey = storyLinkKey(v.s('base_form')!);
+    if (baseKey.isNotEmpty) (verbByBase[baseKey] ??= []).add(v);
+    for (final concept in v.strings('concept_ids').toSet()) {
       (verbByConcept[concept] ??= []).add(v);
     }
   }
@@ -124,8 +135,11 @@ StoryLinks resolveStoryLinks(
   final display = storyWords(episode, backCode);
   final rawByWord = <String, Rec>{};
   for (final t in targets) {
-    final word = t.s('word');
-    if (word != null) rawByWord.putIfAbsent(word, () => t);
+    // Keyed by the trimmed word storyWords displays: a target written
+    // with surrounding space otherwise loses its gloss, and with it the
+    // only evidence that could resolve an ambiguous value.
+    final word = t.s('word')?.trim();
+    if (word != null && word.isNotEmpty) rawByWord.putIfAbsent(word, () => t);
   }
   for (final shown in display) {
     final key = storyLinkKey(shown.word);
@@ -189,16 +203,21 @@ String? _glossResolved(
   Map<String, Map<String, String>> glossById,
 ) {
   if (target == null) return null;
+  // Either gloss may be the one that proves the sense: an Arabic gloss
+  // that matches nothing (or matches two) does not cancel an English
+  // gloss that matches exactly one, and a missing Arabic section does
+  // not cancel the English one that is on the phone. Only a gloss that
+  // singles out one candidate resolves, whichever language it is in.
   for (final (field, code) in const [('meaning_ar', 'ar'), ('meaning_en', 'en')]) {
     final gloss = target.s(field);
-    if (gloss == null) continue;
+    if (gloss == null || gloss.trim().isEmpty) continue;
     final values = glossById[code];
-    if (values == null) return null;
+    if (values == null) continue;
     final hits = [
       for (final id in candidates)
         if (values[id] == storyLinkKey(gloss)) id,
     ];
-    return hits.length == 1 ? hits.single : null;
+    if (hits.length == 1) return hits.single;
   }
   return null;
 }

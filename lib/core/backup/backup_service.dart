@@ -5,9 +5,11 @@ import 'dart:math' show Random;
 import 'dart:typed_data';
 
 import 'package:cryptography/cryptography.dart';
+import 'package:sqlite3/sqlite3.dart' show SqliteException;
 
 import '../database/app_database.dart';
 import 'backup_errors.dart';
+import 'backup_restore_validation.dart';
 import 'backup_values.dart';
 
 export 'backup_errors.dart' show BackupError, BackupException;
@@ -69,22 +71,28 @@ class BackupService {
   static const int minPasswordLength = 8;
 
   Future<Map<String, Object?>> _snapshot() async {
-    final tables = <String, Object?>{};
-    for (final t in _db.allTables) {
-      final rows = await _db.customSelect('SELECT * FROM "${t.actualTableName}"').get();
-      // Binary columns (card images/audio) travel as {"\$b64": "..."}.
-      tables[t.actualTableName] = rows
-          .map(
-            (r) => {
-              for (final e in r.data.entries)
-                e.key: e.value is Uint8List
-                    ? {r'$b64': base64Encode(e.value as Uint8List)}
-                    : e.value,
-            },
-          )
-          .toList();
-    }
-    return {'app': 'future-os', 'schemaVersion': _db.schemaVersion, 'tables': tables};
+    // One transaction for the whole snapshot: reading table by table while
+    // the app writes could pair a child row with a parent that the same
+    // backup does not contain, and that backup would then refuse to
+    // restore. The snapshot is one moment or it is not a backup.
+    return _db.transaction(() async {
+      final tables = <String, Object?>{};
+      for (final t in _db.allTables) {
+        final rows = await _db.customSelect('SELECT * FROM "${t.actualTableName}"').get();
+        // Binary columns (card images/audio) travel as {"\$b64": "..."}.
+        tables[t.actualTableName] = rows
+            .map(
+              (r) => {
+                for (final e in r.data.entries)
+                  e.key: e.value is Uint8List
+                      ? {r'$b64': base64Encode(e.value as Uint8List)}
+                      : e.value,
+              },
+            )
+            .toList();
+      }
+      return {'app': 'future-os', 'schemaVersion': _db.schemaVersion, 'tables': tables};
+    });
   }
 
   /// Creates a backup. A null or empty [password] makes a copy without
@@ -339,58 +347,44 @@ class BackupService {
         known.keys.toSet().difference(tables.keys.toSet()).difference(mayBeAbsent).isNotEmpty) {
       throw const BackupException(BackupError.corrupted);
     }
-    for (final entry in tables.entries) {
-      final rows = entry.value;
-      if (rows is! List) {
+    validateBackupRows(_db, tables);
+    var count = 0;
+    try {
+      await _db.transaction(() async {
+        await _db.customStatement('PRAGMA defer_foreign_keys = ON');
+        for (final t in _db.allTables.toList().reversed) {
+          await _db.customStatement('DELETE FROM "${t.actualTableName}"');
+        }
+        // Insert in declaration order (parents before children).
+        for (final t in _db.allTables) {
+          final rows = (tables[t.actualTableName] as List?) ?? const [];
+          final allowed = t.$columns.map((c) => c.name).toSet();
+          for (final raw in rows) {
+            final row = (raw as Map).cast<String, Object?>();
+            final cols = row.keys.where(allowed.contains).toList();
+            if (cols.isEmpty) continue;
+            final placeholders = List.filled(cols.length, '?').join(', ');
+            await _db.customInsert(
+              'INSERT INTO "${t.actualTableName}" '
+              '(${cols.map((c) => '"$c"').join(', ')}) VALUES ($placeholders)',
+              variables: [for (final c in cols) backupVariable(row[c])],
+              updates: {t},
+            );
+            count++;
+          }
+        }
+      });
+    } on SqliteException catch (e) {
+      // A duplicate primary key, an orphaned foreign key or a CHECK the
+      // row-level validation cannot see is a corrupted backup, not a raw
+      // database error: the transaction has already rolled back, so the
+      // current data is exactly as it was. Anything else (a locked or
+      // full disk) keeps its own name.
+      if (e.resultCode == 19) {
         throw const BackupException(BackupError.corrupted);
       }
-      final allowed = known[entry.key]!.$columns.map((c) => c.name).toSet();
-      for (final raw in rows) {
-        if (raw is! Map) {
-          throw const BackupException(BackupError.corrupted);
-        }
-        try {
-          final row = Map<String, Object?>.from(raw);
-          // An empty row would vanish while restore reported success.
-          if (row.isEmpty) throw const BackupException(BackupError.corrupted);
-          if (row.keys.any((key) => !allowed.contains(key))) {
-            // Unknown columns are rejected rather than silently ignored. A
-            // future schema needs an explicit migration/backup version.
-            throw const BackupException(BackupError.corrupted);
-          }
-          row.values.forEach(backupVariable);
-        } on BackupException {
-          rethrow;
-        } on Object {
-          throw const BackupException(BackupError.corrupted);
-        }
-      }
+      rethrow;
     }
-    var count = 0;
-    await _db.transaction(() async {
-      await _db.customStatement('PRAGMA defer_foreign_keys = ON');
-      for (final t in _db.allTables.toList().reversed) {
-        await _db.customStatement('DELETE FROM "${t.actualTableName}"');
-      }
-      // Insert in declaration order (parents before children).
-      for (final t in _db.allTables) {
-        final rows = (tables[t.actualTableName] as List?) ?? const [];
-        final allowed = t.$columns.map((c) => c.name).toSet();
-        for (final raw in rows) {
-          final row = (raw as Map).cast<String, Object?>();
-          final cols = row.keys.where(allowed.contains).toList();
-          if (cols.isEmpty) continue;
-          final placeholders = List.filled(cols.length, '?').join(', ');
-          await _db.customInsert(
-            'INSERT INTO "${t.actualTableName}" '
-            '(${cols.map((c) => '"$c"').join(', ')}) VALUES ($placeholders)',
-            variables: [for (final c in cols) backupVariable(row[c])],
-            updates: {t},
-          );
-          count++;
-        }
-      }
-    });
     // The tables were emptied with plain statements: tell every open screen to read again.
     _db.markTablesUpdated(_db.allTables);
     return count;
