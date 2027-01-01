@@ -58,15 +58,19 @@ jobs:
           set -euo pipefail
           gh run download "$RUN_ID" --dir artifact
           find artifact -type f | sort
-          cd artifact
+          # gh run download nests each artifact under its own name.
+          sums=$(find artifact -name SHA256SUMS -print -quit)
+          [ -n "$sums" ] || { echo "::error::SHA256SUMS not in artifact"; exit 1; }
+          echo "ARTIFACT_DIR=$(dirname "$sums")" >> "$GITHUB_ENV"
+          cd "$(dirname "$sums")"
           sha256sum -c SHA256SUMS
 
       - name: Upload signed APK, AAB and checksums to the release
         run: |
           set -euo pipefail
-          cp artifact/build/app/outputs/flutter-apk/app-release.apk "$PREFIX.apk"
-          cp artifact/build/app/outputs/bundle/release/app-release.aab "$PREFIX.aab"
-          cp artifact/SHA256SUMS SHA256SUMS
+          cp "$ARTIFACT_DIR/build/app/outputs/flutter-apk/app-release.apk "$PREFIX.apk"
+          cp "$ARTIFACT_DIR/build/app/outputs/bundle/release/app-release.aab "$PREFIX.aab"
+          cp "$ARTIFACT_DIR/SHA256SUMS" SHA256SUMS
           ls -la "$PREFIX.apk" "$PREFIX.aab" SHA256SUMS
           gh release upload "$TAG" "$PREFIX.apk" "$PREFIX.aab" SHA256SUMS --clobber
           gh release view "$TAG" --json assets --jq '.assets[] | "\(.name) \(.size) \(.url)"'
