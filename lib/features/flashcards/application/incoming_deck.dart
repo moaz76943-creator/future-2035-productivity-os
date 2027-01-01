@@ -42,17 +42,18 @@ final incomingDeckProvider = Provider<void>((ref) {
             .untitled,
       );
       if (info == null) throw const FormatException('not a deck');
-      repo = ref.read(flashcardsRepositoryProvider);
-      deckId = await repo.createDeck(
+      final repository = ref.read(flashcardsRepositoryProvider);
+      repo = repository;
+      deckId = await repository.createDeck(
         info.name,
         description: info.description,
         color: Palette.swatches[(info.name.hashCode & 0x7fffffff) % Palette.swatches.length]
             .toARGB32(),
       );
       if (info.frontLang.isNotEmpty || info.backLang.isNotEmpty) {
-        await repo.setDeckLanguages(deckId, front: info.frontLang, back: info.backLang);
+        await repository.setDeckLanguages(deckId, front: info.frontLang, back: info.backLang);
       }
-      final r = await repo.importCards(deckId, text);
+      final r = await repository.importCards(deckId, text);
       added = r.added;
       similar = r.similar;
     } on Object {
