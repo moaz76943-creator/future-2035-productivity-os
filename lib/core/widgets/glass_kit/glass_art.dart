@@ -84,8 +84,11 @@ class GlassArtImage extends StatelessWidget {
       child: Image.asset(
         art.asset,
         fit: fit,
-        cacheWidth: cachePx(w, art.width),
-        cacheHeight: cachePx(h, art.height),
+        // One dimension only: setting both stretches the decode to the
+        // box ratio and breaks letterboxing when the caller gave a box
+        // whose ratio differs from the art (golden tasks/focus caught it).
+        cacheWidth: w == null ? null : cachePx(w, art.width),
+        cacheHeight: w == null ? cachePx(h, art.height) : null,
         matchTextDirection: mirrorInRtl,
         filterQuality: FilterQuality.high,
         isAntiAlias: true,

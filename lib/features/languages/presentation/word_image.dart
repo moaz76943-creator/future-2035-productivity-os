@@ -54,6 +54,7 @@ class WordImage extends ConsumerWidget {
         onTap: () => _zoom(context, ref, key, bytes),
         child: InkWell(
           key: Key('wordImage_$key'),
+          excludeFromSemantics: true,
           borderRadius: BorderRadius.circular(Radii.md),
           onTap: () => _zoom(context, ref, key, bytes),
           child: ClipRRect(

@@ -210,6 +210,7 @@ class _FlipCard extends StatelessWidget {
                       onTap: onZoomAnswerImage,
                       child: InkWell(
                         key: const Key('zoomAnswerImage'),
+                        excludeFromSemantics: true,
                         onTap: onZoomAnswerImage,
                         child: image(answerImage!, 'answerImage'),
                       ),
@@ -321,7 +322,14 @@ class _FlipCard extends StatelessWidget {
       // nodes: excluding them made the core study actions unreachable
       // by TalkBack and switch access.
       explicitChildNodes: true,
-      child: GestureDetector(behavior: HitTestBehavior.opaque, onTap: onFlip, child: visual),
+      child: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        // The Semantics above is the labelled flip node; the detector's
+        // own node would be an unlabelled tappable over the whole card.
+        excludeFromSemantics: true,
+        onTap: onFlip,
+        child: visual,
+      ),
     );
   }
 }
