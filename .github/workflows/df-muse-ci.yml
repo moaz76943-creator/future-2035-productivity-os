@@ -169,7 +169,7 @@ jobs:
       - name: Build QA APK (profile, AOT)
         run: flutter build apk --profile --split-per-abi
       # Artifact only. This workflow never creates a release or a tag.
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: muse-qa-apk-${{ github.ref_name }}
           path: build/app/outputs/flutter-apk/app-*-profile.apk
@@ -195,7 +195,7 @@ jobs:
           flutter gen-l10n
           python3 tool/gen_l10n_custom.py && python3 tool/check_custom_l10n.py && python3 tool/gen_l10n_custom.py
           flutter test --reporter compact --dart-define=TAG=${{ matrix.tag }} test/_preview/preview_shell_test.dart
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: screens-${{ matrix.tag }}
@@ -228,7 +228,7 @@ jobs:
         run: |
           if [ ! -d test/golden/goldens/${{ matrix.tag }} ]; then echo "No reference images for ${{ matrix.tag }} yet" >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
           flutter test --reporter compact --dart-define=GOLDEN=true --dart-define=TAG=${{ matrix.tag }} test/golden
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: failure()
         with:
           name: golden-diff-${{ matrix.tag }}
