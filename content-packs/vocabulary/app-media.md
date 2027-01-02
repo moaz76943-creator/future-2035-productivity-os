@@ -16,7 +16,7 @@ Archive entries describe byte ranges of the verified WebP member in the exact
 ZIP, compression method 0 (stored) or 8 (deflate), and decoded byte length.
 The five original approved ZIPs are referenced by their verified immutable
 commit rather than copied. New approved ZIPs may be stored next to the manifest.
-Current primary/zoom index: 1,561 independently curated Dot concepts, including 96 approved sentences
+Current primary/zoom index: 2,519 independently curated Dot concepts, including 96 approved sentences
 and 61 further word/verb images restored from verified archives. Existing
 bindings were retained; 81 awaiting provenance review are not added. All locale holds remain.
 Do not overwrite an archive in place; use a new name for a new revision.
