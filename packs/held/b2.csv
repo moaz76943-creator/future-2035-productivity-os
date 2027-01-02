@@ -1,0 +1,466 @@
+kind,lang,branch,en,word,reason
+word,nb,study.adjectives,clear,klar,same word as another concept in the topic
+word,da,study.adjectives,clear,klar,same word as another concept in the topic
+word,ca,study.adjectives,sure,segur,same word as another concept in the topic
+word,da,study.adjectives,sure,sikker,same word as another concept in the topic
+word,fil,study.opposites,loud,malakas,same word as another concept in the topic
+word,ca,study.opposites,slow,lent,blocked by content rules
+word,fil,study.opposites,poor,mahirap,same word as another concept in the topic
+word,sk,study.adverbs,nowadays,dnes,same word as another concept in the topic
+word,fil,study.adverbs,nowadays,ngayon,same word as another concept in the topic
+word,da,study.calendar,dusk,tusmørke,same word as another concept in the topic
+word,lv,study.calendar,dusk,krēsla,same word as another concept in the topic
+word,sl,study.calendar,dusk,mrak,same word as another concept in the topic
+word,lt,study.calendar,dusk,prieblanda,same word as another concept in the topic
+word,ca,study.calendar,midday,migdia,same word as another concept in the topic
+word,sk,study.calendar,midday,poludnie,same word as another concept in the topic
+word,sl,study.calendar,midday,poldne,same word as another concept in the topic
+word,lt,study.calendar,midday,vidurdienis,same word as another concept in the topic
+word,fil,study.calendar,midday,tanghali,same word as another concept in the topic
+word,sk,study.calendar,leap year,priestupný rok,blocked by content rules
+word,lv,study.numbers_time,timeline,laika josla,same word as another concept in the topic
+word,lt,study.numbers_time,timeline,laiko juosta,same word as another concept in the topic
+word,nb,study.calendar,annual,årlig,same word as another concept in the topic
+word,ca,study.calendar,annual,anual,same word as another concept in the topic
+word,sk,study.calendar,annual,ročný,same word as another concept in the topic
+word,da,study.calendar,annual,årlig,same word as another concept in the topic
+word,lv,study.calendar,annual,ikgadējs,same word as another concept in the topic
+word,sl,study.calendar,annual,letni,same word as another concept in the topic
+word,lt,study.calendar,annual,metinis,same word as another concept in the topic
+word,fil,study.language_learning,synonym,singkahulugan,blocked by content rules
+word,sk,study.math,diameter,priemer,same word as another concept in the topic
+word,ca,study.media_news,weather report,previsió del temps,same word as another concept in the topic
+word,sk,study.media_news,weather report,predpoveď počasia,same word as another concept in the topic
+word,da,study.media_news,weather report,vejrudsigt,same word as another concept in the topic
+word,lv,study.media_news,weather report,laika prognoze,same word as another concept in the topic
+word,sl,study.media_news,weather report,vremenska napoved,same word as another concept in the topic
+word,lt,study.media_news,weather report,orų prognozė,same word as another concept in the topic
+word,fil,study.prepositions,despite,sa kabila ng,same word as another concept in the topic
+word,ca,study.prepositions,since,des de,same word as another concept in the topic
+word,ca,study.prepositions,into,dins,same word as another concept in the topic
+word,sk,study.prepositions,into,do,same word as another concept in the topic
+word,lv,study.prepositions,into,iekšā,same word as another concept in the topic
+word,sl,study.prepositions,into,v,same word as another concept in the topic
+word,lt,study.prepositions,into,į,same word as another concept in the topic
+word,fil,study.prepositions,into,sa loob ng,same word as another concept in the topic
+word,nb,study.prepositions,against,mot,same word as another concept in the topic
+word,da,study.prepositions,against,mod,same word as another concept in the topic
+word,sl,study.prepositions,against,proti,same word as another concept in the topic
+word,lt,study.prepositions,against,prieš,same word as another concept in the topic
+word,lt,study.prepositions,because of,dėl,same word as another concept in the topic
+word,sl,study.quantities,several,več,same word as another concept in the topic
+word,lt,study.quantities,several,keli,same word as another concept in the topic
+word,lv,study.questions_pron,another,cits,same word as another concept in the topic
+word,sl,study.questions_pron,another,drug,blocked by content rules
+word,lt,study.questions_pron,another,kitas,same word as another concept in the topic
+word,nb,study.quantities,plenty,mye,same word as another concept in the topic
+word,ca,study.quantities,plenty,molt,same word as another concept in the topic
+word,sk,study.quantities,plenty,veľa,same word as another concept in the topic
+word,lv,study.quantities,plenty,daudz,same word as another concept in the topic
+word,sl,study.quantities,plenty,veliko,same word as another concept in the topic
+word,lt,study.quantities,plenty,daug,same word as another concept in the topic
+word,fil,study.quantities,plenty,marami,same word as another concept in the topic
+word,nb,study.quantities,couple,par,same word as another concept in the topic
+word,ca,study.quantities,couple,parella,same word as another concept in the topic
+word,sk,study.quantities,couple,pár,same word as another concept in the topic
+word,da,study.quantities,couple,par,same word as another concept in the topic
+word,lv,study.quantities,couple,pāris,same word as another concept in the topic
+word,sl,study.quantities,couple,par,same word as another concept in the topic
+word,lt,study.quantities,couple,pora,same word as another concept in the topic
+word,nb,study.questions_pron,other,annen,same word as another concept in the topic
+word,ca,study.questions_pron,other,altre,same word as another concept in the topic
+word,sk,study.questions_pron,other,iný,same word as another concept in the topic
+word,da,study.questions_pron,other,anden,same word as another concept in the topic
+word,lv,study.questions_pron,other,cits,same word as another concept in the topic
+word,sl,study.questions_pron,other,drugi,blocked by content rules
+word,lt,study.questions_pron,other,kitas,same word as another concept in the topic
+word,ca,study.grammar_links,additionally,a més,same word as another concept in the topic
+word,sk,study.grammar_links,additionally,navyše,same word as another concept in the topic
+word,da,study.grammar_links,additionally,desuden,same word as another concept in the topic
+word,lv,study.grammar_links,additionally,turklāt,same word as another concept in the topic
+word,sl,study.grammar_links,additionally,poleg tega,same word as another concept in the topic
+word,lt,study.grammar_links,additionally,be to,same word as another concept in the topic
+word,fil,study.grammar_links,additionally,bukod dito,same word as another concept in the topic
+word,lv,study.grammar_links,consequently,līdz ar to,same word as another concept in the topic
+word,lt,study.grammar_links,consequently,todėl,same word as another concept in the topic
+word,fil,study.grammar_links,consequently,samakatuwid,same word as another concept in the topic
+word,ca,study.grammar_links,nevertheless,tanmateix,same word as another concept in the topic
+word,lv,study.grammar_links,nevertheless,tomēr,same word as another concept in the topic
+word,lt,study.grammar_links,nevertheless,vis dėlto,same word as another concept in the topic
+word,fil,study.grammar_links,nevertheless,gayunpaman,same word as another concept in the topic
+word,sl,study.grammar_links,previously,prej,same word as another concept in the topic
+word,lt,study.grammar_links,previously,anksčiau,same word as another concept in the topic
+word,sl,study.phone_comm,ringtone,melodija zvonjenja,blocked by content rules
+word,fil,study.phone_comm,missed call,hindi nasagot na tawag,not a short term
+word,sl,study.documents,passport photo,fotografija za potni list,not a short term
+word,nb,study.documents,photocopy,kopi,same word as another concept in the topic
+word,ca,life.feelings,gloomy,trist,same word as another concept in the topic
+word,fil,life.feelings,gloomy,malungkot,same word as another concept in the topic
+word,sk,life.feelings,irritable,podráždený,same word as another concept in the topic
+word,ca,life.family_traits,affectionate,afectuós,same word as another concept in the topic
+word,sk,life.family_traits,affectionate,láskavý,same word as another concept in the topic
+word,ca,life.family_traits,candid,sincer,same word as another concept in the topic
+word,sk,life.family_traits,candid,úprimný,same word as another concept in the topic
+word,da,life.family_traits,candid,oprigtig,same word as another concept in the topic
+word,sl,life.family_traits,candid,iskren,same word as another concept in the topic
+word,lt,life.family_traits,candid,nuoširdus,same word as another concept in the topic
+word,fil,life.family_traits,candid,tapat,same word as another concept in the topic
+word,ca,life.family_traits,considerate,considerat,same word as another concept in the topic
+word,sk,life.family_traits,considerate,ohľaduplný,same word as another concept in the topic
+word,sl,life.family_traits,considerate,obziren,same word as another concept in the topic
+word,lt,life.family_traits,considerate,dėmesingas,same word as another concept in the topic
+word,nb,life.family_traits,dependable,pålitelig,same word as another concept in the topic
+word,ca,life.family_traits,dependable,fiable,same word as another concept in the topic
+word,sk,life.family_traits,dependable,spoľahlivý,same word as another concept in the topic
+word,da,life.family_traits,dependable,pålidelig,same word as another concept in the topic
+word,lv,life.family_traits,dependable,uzticams,same word as another concept in the topic
+word,sl,life.family_traits,dependable,zanesljiv,same word as another concept in the topic
+word,lt,life.family_traits,dependable,patikimas,same word as another concept in the topic
+word,fil,life.family_traits,dependable,maaasahan,same word as another concept in the topic
+word,fil,life.family_traits,hospitable,magiliw,same word as another concept in the topic
+word,nb,life.family_traits,industrious,flittig,same word as another concept in the topic
+word,ca,life.family_traits,industrious,treballador,same word as another concept in the topic
+word,sk,life.family_traits,industrious,usilovný,same word as another concept in the topic
+word,da,life.family_traits,industrious,flittig,same word as another concept in the topic
+word,lv,life.family_traits,industrious,strādīgs,same word as another concept in the topic
+word,sl,life.family_traits,industrious,marljiv,same word as another concept in the topic
+word,lt,life.family_traits,industrious,darbštus,same word as another concept in the topic
+word,fil,life.family_traits,industrious,masipag,same word as another concept in the topic
+word,ca,life.family_traits,thoughtful,atent,same word as another concept in the topic
+word,sl,life.clothing,tracksuit,trenirka,same word as another concept in the topic
+word,lt,life.clothing,sportswear,sportinė apranga,same word as another concept in the topic
+word,nb,life.sweets_snacks,crackers,kjeks,same word as another concept in the topic
+word,nb,life.cooking_methods,blend,blande,same word as another concept in the topic
+word,ca,life.cooking_methods,blend,barrejar,same word as another concept in the topic
+word,sk,life.cooking_methods,blend,miešať,same word as another concept in the topic
+word,da,life.cooking_methods,blend,blande,same word as another concept in the topic
+word,sl,life.cooking_methods,blend,mešati,same word as another concept in the topic
+word,lt,life.cooking_methods,blend,maišyti,same word as another concept in the topic
+concept,-,life.senses,warm,warm,screen: content rules
+word,ca,life.spices_grains,caraway,comí,same word as another concept in the topic
+word,sk,life.spices_grains,caraway,rasca,same word as another concept in the topic
+word,lv,life.spices_grains,caraway,ķimenes,same word as another concept in the topic
+word,sl,life.spices_grains,caraway,kumina,same word as another concept in the topic
+word,lt,life.spices_grains,caraway,kmynai,same word as another concept in the topic
+word,nb,study.office_tech,desk lamp,skrivebordslampe,spelling doubt: unknown to the dictionary and the frequency list
+word,nb,life.drinks,ginger tea,ingefærte,spelling doubt: unknown to the dictionary and the frequency list
+word,ca,study.office_tech,hole punch,foradadora,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.opposites,competent,kompetentný,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.calendar,millennium,tisícročie,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.calendar,monsoon,monzún,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.calendar,equinox,rovnodennosť,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.exams_study,thesis,dizertácia,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.school,chalk,krieda,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.school,lunch break,obedňajšia prestávka,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.school,field trip,exkurzia,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.language_learning,adverb,príslovka,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.language_learning,antonym,antonymum,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.language_learning,dialect,dialekt,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.language_learning,plural,množné číslo,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.language_learning,pronoun,zámeno,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.language_learning,punctuation,interpunkcia,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.language_learning,idiom,idióm,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.math,prime number,prvočíslo,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.math,square root,odmocnina,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.quantities,hectare,hektár,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.quantities,milliliter,mililiter,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.quantities,tonne,tona,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.quantities,gallon,galón,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.phone_comm,ringtone,vyzváňací tón,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.phone_comm,recharge,nabíjať,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.phone_comm,emoji,emoji,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.phone_comm,missed call,zmeškaný hovor,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.phone_comm,voice message,hlasová správa,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.office_tech,desk lamp,stolná lampa,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.office_tech,hole punch,dierkovač,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.office_tech,ink cartridge,atramentová kazeta,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.office_tech,video conference,videokonferencia,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.documents,passport photo,pasová fotografia,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.documents,photocopy,fotokópia,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,life.feelings,compassionate,súcitný,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,life.feelings,gloomy,ponurý,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,life.feelings,melancholic,melancholický,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,life.feelings,relieved,uľavený,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,life.feelings,remorseful,ľútostivý,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,life.family_traits,altruistic,altruistický,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,life.family_traits,consistent,dôsledný,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,life.family_traits,empathetic,empatický,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,life.family_traits,hospitable,pohostinný,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,life.family_traits,idealistic,idealistický,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,life.family_traits,impartial,nestranný,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,life.clothing,tracksuit,tepláková súprava,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,life.sweets_snacks,brownie,brownie,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,life.sweets_snacks,cheesecake,tvarohový koláč,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,life.sweets_snacks,chewing gum,žuvačka,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,life.sweets_snacks,lollipop,lízanka,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,life.food_drink,marinate,marinovať,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,life.drinks,ginger tea,zázvorový čaj,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,life.drinks,instant coffee,instantná káva,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,life.senses,sticky,lepkavý,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,life.hobbies,sketching,skicovanie,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,life.spices_grains,aniseed,aníz,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,life.spices_grains,sorghum,cirok,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,life.appearance,bangs,ofina,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,life.appearance,gray hair,šedivé vlasy,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.opposites,optional,valgfri,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.calendar,monsoon,monsun,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.calendar,solstice,solhverv,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.calendar,equinox,jævndøgn,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.calendar,leap year,skudår,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.computing,screenshot,skærmbillede,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.school,field trip,ekskursion,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.language_learning,adjective,adjektiv,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.language_learning,adverb,adverbium,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.language_learning,antonym,antonym,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.language_learning,verb,udsagnsord,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.language_learning,pronoun,stedord,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.language_learning,punctuation,tegnsætning,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.language_learning,idiom,idiom,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.language_learning,subtitle,undertekst,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.math,square root,kvadratrod,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.math,whole number,heltal,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.quantities,milliliter,milliliter,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.quantities,gallon,gallon,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.phone_comm,ringtone,ringetone,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.phone_comm,recharge,oplade,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.phone_comm,emoji,emoji,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.phone_comm,missed call,ubesvaret opkald,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.phone_comm,voice message,talebesked,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.phone_comm,mobile data,mobildata,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.office_tech,desk lamp,skrivebordslampe,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.office_tech,hole punch,hulapparat,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.office_tech,ink cartridge,blækpatron,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.office_tech,video conference,videokonference,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.documents,passport photo,pasfoto,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.documents,photocopy,fotokopi,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.documents,birth certificate,fødselsattest,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.documents,visa application,visumansøgning,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.feelings,compassionate,medfølende,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.feelings,melancholic,melankolsk,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.feelings,remorseful,angrende,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.feelings,triumphant,triumferende,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.family_traits,altruistic,altruistisk,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.family_traits,balanced,afbalanceret,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.family_traits,considerate,hensynsfuld,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.family_traits,hospitable,gæstfri,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.family_traits,idealistic,idealistisk,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.family_traits,thoughtful,omtenksom,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.clothing,tracksuit,træningsdragt,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.clothing,sportswear,sportstøj,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.clothing,school uniform,skoleuniform,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.clothing,outerwear,overtøj,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.clothing,garment,beklædningsgenstand,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.sweets_snacks,brownie,brownie,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.sweets_snacks,cheesecake,ostekage,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.sweets_snacks,cotton candy,sukkervat,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.sweets_snacks,lollipop,slikkepind,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.food_drink,marinate,marinere,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.daily_routine,reset,nulstille,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.drinks,energy drink,energidrik,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.drinks,ginger tea,ingefærte,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.drinks,iced tea,iste,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.drinks,instant coffee,pulverkaffe,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.senses,tasteless,smagløs,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.hobbies,sketching,skitsering,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.spices_grains,aniseed,anis,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.spices_grains,sorghum,sorghum,spelling doubt: unknown to the dictionary and the frequency list
+word,da,life.appearance,bangs,pandehår,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.opposites,productive,produktīvs,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.opposites,subjective,subjektīvs,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.opposites,competent,kompetents,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.opposites,authentic,autentisks,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.calendar,decade,desmitgade,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.calendar,millennium,tūkstošgade,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.calendar,monsoon,musons,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.calendar,equinox,ekvinokcija,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.computing,browser,pārlūks,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.computing,screenshot,ekrānuzņēmums,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.computing,encryption,šifrēšana,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.school,chalk,krīts,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.language_learning,adverb,apstākļa vārds,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.language_learning,antonym,antonīms,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.language_learning,dialect,dialekts,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.language_learning,noun,lietvārds,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.language_learning,plural,daudzskaitlis,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.language_learning,pronoun,vietniekvārds,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.language_learning,proverb,paruna,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.language_learning,punctuation,pieturzīmes,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.language_learning,idiom,idioma,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.language_learning,subtitle,subtitri,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.math,cone,konuss,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.math,prime number,pirmskaitlis,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.math,square root,kvadrātsakne,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.quantities,hectare,hektārs,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.quantities,inch,colla,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.quantities,milliliter,mililitrs,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.quantities,tonne,tonna,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.quantities,gallon,galons,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.quantities,square meter,kvadrātmetrs,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.phone_comm,emoji,emoji,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.phone_comm,missed call,neatbildēts zvans,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.office_tech,hole punch,caurumotājs,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.office_tech,ink cartridge,tintes kasetne,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.office_tech,video conference,videokonference,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.documents,photocopy,fotokopija,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.feelings,compassionate,līdzjūtīgs,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.feelings,melancholic,melanholisks,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.feelings,relieved,atvieglots,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.feelings,remorseful,nožēlojošs,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.feelings,triumphant,triumfējošs,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.feelings,irritable,aizkaitināms,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.family_traits,altruistic,altruistisks,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.family_traits,balanced,līdzsvarots,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.family_traits,charismatic,harismātisks,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.family_traits,considerate,iejūtīgs,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.family_traits,consistent,konsekvents,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.family_traits,empathetic,empātisks,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.family_traits,harmonious,harmonisks,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.family_traits,hospitable,viesmīlīgs,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.family_traits,supportive,atbalstošs,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.clothing,outerwear,virsdrēbes,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.sweets_snacks,chewing gum,košļājamā gumija,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.sweets_snacks,crackers,krekeri,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.food_drink,marinate,marinēt,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.daily_routine,reset,atiestatīt,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.drinks,instant coffee,šķīstošā kafija,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.drinks,espresso,espreso,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.senses,tasteless,bezgaršīgs,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.kids_play,cartoon,multfilma,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.hobbies,sketching,skicēšana,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.spices_grains,aniseed,anīss,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.spices_grains,sorghum,sorgo,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.appearance,gray hair,sirmi mati,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.opposites,optional,izbiren,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.opposites,abstract,abstrakten,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.opposites,subjective,subjektiven,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.opposites,competent,kompetenten,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.opposites,authentic,avtentičen,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.calendar,monsoon,monsun,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.calendar,equinox,enakonočje,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.calendar,leap year,prestopno leto,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.numbers_time,timer,časovnik,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.exams_study,thesis,disertacija,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.school,chalk,kreda,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.school,field trip,ekskurzija,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.language_learning,adverb,prislov,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.language_learning,antonym,antonim,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.language_learning,idiom,idiom,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.language_learning,subtitle,podnapis,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.math,cone,stožec,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.math,prime number,praštevilo,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.math,radius,polmer,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.quantities,milliliter,mililiter,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.quantities,gallon,galona,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.phone_comm,emoji,emoji,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.office_tech,hole punch,luknjač,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.office_tech,ink cartridge,kartuša s črnilom,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.office_tech,video conference,videokonferenca,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.documents,photocopy,fotokopija,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.feelings,compassionate,sočuten,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.feelings,gloomy,mračen,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.feelings,melancholic,melanholičen,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.feelings,relieved,olajšan,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.feelings,remorseful,obžalujoč,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.feelings,triumphant,zmagoslaven,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.feelings,irritable,razdražljiv,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.family_traits,altruistic,altruističen,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.family_traits,balanced,uravnotežen,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.family_traits,charismatic,karizmatičen,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.family_traits,empathetic,empatičen,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.family_traits,harmonious,harmoničen,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.family_traits,hospitable,gostoljuben,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.family_traits,idealistic,idealističen,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.family_traits,supportive,podporen,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.sweets_snacks,brownie,brownie,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.sweets_snacks,cheesecake,skutna torta,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.sweets_snacks,crackers,krekerji,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.sweets_snacks,french fries,pomfri,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.sweets_snacks,lollipop,lizika,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.food_drink,marinate,marinirati,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.daily_routine,reset,ponastaviti,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.daily_routine,allocate,dodeliti,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.drinks,ginger tea,ingverjev čaj,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.senses,sticky,lepljiv,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.hobbies,sketching,skiciranje,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.spices_grains,sorghum,sirek,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.opposites,competent,kompetentingas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.calendar,millennium,tūkstantmetis,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.calendar,monsoon,musonas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.calendar,solstice,saulėgrįža,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.calendar,leap year,keliamieji metai,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.computing,encryption,šifravimas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.language_learning,adverb,prieveiksmis,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.language_learning,antonym,antonimas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.language_learning,pronoun,įvardis,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.language_learning,punctuation,skyryba,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.language_learning,idiom,idioma,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.math,cone,kūgis,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.math,maximum,maksimumas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.math,minimum,minimumas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.math,whole number,sveikasis skaičius,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.quantities,hectare,hektaras,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.quantities,inch,colis,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.quantities,milliliter,mililitras,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.quantities,gallon,galonas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.phone_comm,emoji,emoji,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.office_tech,desk lamp,stalinė lempa,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.office_tech,hole punch,skylamušis,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.documents,photocopy,fotokopija,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.feelings,compassionate,užjaučiantis,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.feelings,melancholic,melancholiškas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.feelings,relieved,palengvėjęs,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.feelings,triumphant,triumfuojantis,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.family_traits,altruistic,altruistiškas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.family_traits,balanced,subalansuotas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.family_traits,charismatic,charizmatiškas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.family_traits,empathetic,empatiškas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.family_traits,hospitable,svetingas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.family_traits,idealistic,idealistiškas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.family_traits,impartial,nešališkas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.clothing,school uniform,mokyklinė uniforma,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.sweets_snacks,chewing gum,kramtomoji guma,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.sweets_snacks,crackers,krekeriai,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.sweets_snacks,lollipop,ledinukas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.food_drink,marinate,marinuoti,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.drinks,energy drink,energinis gėrimas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.drinks,iced tea,šaltoji arbata,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.drinks,instant coffee,tirpioji kava,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.drinks,espresso,espresas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.senses,tasteless,beskonis,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.hobbies,sketching,eskizavimas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.spices_grains,aniseed,anyžius,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.spices_grains,sorghum,sorgas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.appearance,gray hair,žili plaukai,spelling doubt: unknown to the dictionary and the frequency list
+word,fil,study.opposites,abstract,abstrakto,unverified: no independent check available for this language yet
+word,fil,study.opposites,objective,obhetibo,unverified: no independent check available for this language yet
+word,fil,study.opposites,subjective,subhetibo,unverified: no independent check available for this language yet
+word,fil,study.calendar,solstice,solstisyo,unverified: no independent check available for this language yet
+word,fil,study.calendar,equinox,ekinoks,unverified: no independent check available for this language yet
+word,fil,study.calendar,leap year,taong bisyesto,unverified: no independent check available for this language yet
+word,fil,study.language_learning,antonym,antonimo,unverified: no independent check available for this language yet
+word,fil,study.language_learning,dialect,dayalekto,unverified: no independent check available for this language yet
+word,fil,study.math,diameter,diyametro,unverified: no independent check available for this language yet
+word,fil,study.math,radius,radyus,unverified: no independent check available for this language yet
+word,fil,study.math,sphere,esperya,unverified: no independent check available for this language yet
+word,fil,study.quantities,milliliter,mililitro,unverified: no independent check available for this language yet
+word,fil,life.sweets_snacks,brownie,brownie,unverified: no independent check available for this language yet
+word,fil,life.sweets_snacks,cheesecake,cheesecake,unverified: no independent check available for this language yet
+word,fil,life.cooking_methods,blend,haluin,unverified: no independent check available for this language yet
+word,fil,life.drinks,espresso,espresso,unverified: no independent check available for this language yet
+word,fil,life.spices_grains,sorghum,sorghum,unverified: no independent check available for this language yet
+word,id,study.opposites,authentic,autentik,spelling doubt: unknown to the dictionary and the frequency list
+word,id,study.calendar,monsoon,muson,spelling doubt: unknown to the dictionary and the frequency list
+word,id,study.calendar,solstice,solstis,spelling doubt: unknown to the dictionary and the frequency list
+word,id,study.calendar,equinox,ekuinoks,spelling doubt: unknown to the dictionary and the frequency list
+word,id,study.school,field trip,karyawisata,spelling doubt: unknown to the dictionary and the frequency list
+word,id,study.language_learning,antonym,antonim,spelling doubt: unknown to the dictionary and the frequency list
+word,id,study.quantities,milliliter,mililiter,spelling doubt: unknown to the dictionary and the frequency list
+word,id,study.office_tech,hole punch,pelubang kertas,spelling doubt: unknown to the dictionary and the frequency list
+word,id,study.office_tech,ink cartridge,kartrid tinta,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.family_traits,altruistic,altruis,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.family_traits,empathetic,empatik,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.family_traits,supportive,suportif,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.sweets_snacks,brownie,brownie,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.drinks,espresso,espreso,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.kids_play,see-saw,jungkat-jungkit,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.spices_grains,sorghum,sorgum,spelling doubt: unknown to the dictionary and the frequency list

@@ -56,6 +56,16 @@ class SoundPresetsController extends Notifier<List<SoundPreset>> {
     await _save(state.where((e) => e.name != p.name).toList());
   }
 
+  /// Undo of [delete]: puts [p] back where it was. No-op when a mix with the
+  /// same name exists again or the list refilled to the cap meanwhile (a
+  /// restore past the cap would silently vanish on the next load).
+  Future<void> restore(SoundPreset p, {required int index}) async {
+    await _loaded;
+    if (state.any((e) => e.name == p.name)) return;
+    if (state.length >= SoundPreset.maxPresets) return;
+    await _save([...state]..insert(index.clamp(0, state.length), p));
+  }
+
   /// Replaces the current mix with [p] and plays it.
   Future<void> apply(SoundPreset p, Map<String, String> labels) =>
       ref.read(soundsControllerProvider.notifier).playMix(p.volumes, labels);

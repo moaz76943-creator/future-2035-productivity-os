@@ -1,0 +1,672 @@
+{
+  "status": "non_live_staging",
+  "complete_list": true,
+  "note": "Preparation only. No candidate is in the live 81, has an ARB file, or has any learning content. A candidate enters the live scope only after its own gates (full UI translation with zero English fallback, 15000 concepts, 5000 sentences, verbs, sections, V2 QA, font coverage and on-device TTS checks) are complete. Syriac, Hebrew and Amazigh are banned and absent. Pilot: km was prepared and checked first (1/1, gates all present), then the full approved list was prepared the same way.",
+  "candidates": [
+    {
+      "code": "yue_HK",
+      "tag": "yue-Hant-HK",
+      "english": "Cantonese (Hong Kong)",
+      "native": "粵語",
+      "script": "Hant",
+      "direction": "ltr",
+      "kind": "new_language",
+      "intl": "yue_HK",
+      "dialect_scope": "Hong Kong Cantonese in Traditional characters. Mandarin and Simplified-character varieties are different live languages (zh, zh_Hant) and are not this candidate.",
+      "register": {
+        "status": "blocked",
+        "note": "Written-form choice is undecided: written Cantonese (colloquial particles and characters) versus standard written Chinese read aloud in Cantonese. Learning content cannot start until Omran/Gemini decide which written register the course teaches."
+      },
+      "tts": {
+        "locale_tag": "yue-Hant-HK",
+        "status": "unknown_device_dependent",
+        "gate": "Probe the phone engine voice list for yue-Hant-HK on a real device before any listening feature is enabled; app TTS is the device engine, so availability cannot be claimed from this repo."
+      },
+      "font": "phone_font_required: no bundled font covers this script; gen_languages.py falls back to the phone font for uncovered scripts, and shaping must be checked on device.",
+      "gates": {
+        "intl_dates": false,
+        "material_texts": false,
+        "plural_cats": false
+      },
+      "blockers": [
+        "register_blocked: written Cantonese versus standard written Chinese is an undecided product choice; no content until decided.",
+        "intl_dates: no yue_HK date data in tool/data/l10n_support.json; needs a custom date table (custom_date_data.dart + CUSTOM_DATE_LOCALES) or an explicit decision to reuse a base intl locale, never a silent fallback.",
+        "material_texts: the framework has no yue Material/Cupertino texts, so framework widgets would fall back to English; needs custom framework texts like nn/ceb/tg/pa-Arab before it can be live with zero English fallback.",
+        "plural_cats: yue has no CLDR cardinal categories in tool/l10n_common.py PLURAL_CATS; verify against CLDR and add before any plural-bearing UI text is written."
+      ],
+      "live": false,
+      "content_status": "not_started"
+    },
+    {
+      "code": "km",
+      "tag": "km-KH",
+      "english": "Khmer",
+      "native": "ភាសាខ្មែរ",
+      "script": "Khmr",
+      "direction": "ltr",
+      "kind": "new_language",
+      "intl": "km",
+      "dialect_scope": "Standard Khmer as used in Cambodia; regional and diaspora varieties are out of scope until separately defined.",
+      "register": {
+        "status": "defined",
+        "note": "Neutral-to-formal standard written Khmer. Pronoun and address choices are register-sensitive in Khmer, so every future sentence must carry register and register_note; no sentence is written in this staging step."
+      },
+      "tts": {
+        "locale_tag": "km-KH",
+        "status": "unknown_device_dependent",
+        "gate": "Probe the phone engine voice list for km-KH on a real device before any listening feature is enabled; app TTS is the device engine, so availability cannot be claimed from this repo."
+      },
+      "font": "phone_font_required: no bundled font covers this script; gen_languages.py falls back to the phone font for uncovered scripts, and shaping must be checked on device.",
+      "gates": {
+        "intl_dates": true,
+        "material_texts": true,
+        "plural_cats": true
+      },
+      "blockers": [],
+      "live": false,
+      "content_status": "not_started"
+    },
+    {
+      "code": "my",
+      "tag": "my-MM",
+      "english": "Burmese",
+      "native": "မြန်မာဘာသာ",
+      "script": "Mymr",
+      "direction": "ltr",
+      "kind": "new_language",
+      "intl": "my",
+      "dialect_scope": "Standard Burmese of Myanmar, Unicode encoding only; legacy Zawgyi-encoded text must never be imported as if it were Unicode.",
+      "register": {
+        "status": "blocked",
+        "note": "Written and spoken Burmese use different particles and pronouns. Whether the course teaches the colloquial spoken register, the literary written register, or both labelled, is undecided; content cannot start until decided."
+      },
+      "tts": {
+        "locale_tag": "my-MM",
+        "status": "unknown_device_dependent",
+        "gate": "Probe the phone engine voice list for my-MM on a real device before any listening feature is enabled; app TTS is the device engine, so availability cannot be claimed from this repo."
+      },
+      "font": "phone_font_required: no bundled font covers this script; gen_languages.py falls back to the phone font for uncovered scripts, and shaping must be checked on device.",
+      "gates": {
+        "intl_dates": true,
+        "material_texts": true,
+        "plural_cats": true
+      },
+      "blockers": [
+        "register_blocked: colloquial spoken versus literary written register is an undecided product choice; no content until decided."
+      ],
+      "live": false,
+      "content_status": "not_started"
+    },
+    {
+      "code": "lo",
+      "tag": "lo-LA",
+      "english": "Lao",
+      "native": "ພາສາລາວ",
+      "script": "Laoo",
+      "direction": "ltr",
+      "kind": "new_language",
+      "intl": "lo",
+      "dialect_scope": "Standard Lao as used in Laos (Vientiane-based standard).",
+      "register": {
+        "status": "defined",
+        "note": "Neutral standard Lao. Lao is written without spaces between words, so word-segmentation for exercises and search must be designed before content, not assumed from spaced scripts."
+      },
+      "tts": {
+        "locale_tag": "lo-LA",
+        "status": "unknown_device_dependent",
+        "gate": "Probe the phone engine voice list for lo-LA on a real device before any listening feature is enabled; app TTS is the device engine, so availability cannot be claimed from this repo."
+      },
+      "font": "phone_font_required: no bundled font covers this script; gen_languages.py falls back to the phone font for uncovered scripts, and shaping must be checked on device.",
+      "gates": {
+        "intl_dates": true,
+        "material_texts": true,
+        "plural_cats": true
+      },
+      "blockers": [],
+      "live": false,
+      "content_status": "not_started"
+    },
+    {
+      "code": "ps",
+      "tag": "ps-AF",
+      "english": "Pashto",
+      "native": "پښتو",
+      "script": "Arab",
+      "direction": "rtl",
+      "kind": "new_language",
+      "intl": "ps",
+      "dialect_scope": "Proposed scope is Afghan Pashto (ps-AF). Pakistani Pashto differs in dialect and some spelling conventions and is not silently included.",
+      "register": {
+        "status": "blocked",
+        "note": "Dialect scope AF versus PK, and the spelling conventions that follow from it, are undecided. The proposed ps-AF tag is a placeholder for that decision, not a launch definition."
+      },
+      "tts": {
+        "locale_tag": "ps-AF",
+        "status": "unknown_device_dependent",
+        "gate": "Probe the phone engine voice list for ps-AF on a real device before any listening feature is enabled; app TTS is the device engine, so availability cannot be claimed from this repo."
+      },
+      "font": "bundled_font_coverage_unknown: ReadexPro is the Arab font, but coverage of this language's extra letters must be measured against real texts before launch; uncovered letters fall back to the phone font.",
+      "gates": {
+        "intl_dates": true,
+        "material_texts": true,
+        "plural_cats": true
+      },
+      "blockers": [
+        "register_blocked: Afghan versus Pakistani Pashto scope is undecided; no content until decided."
+      ],
+      "live": false,
+      "content_status": "not_started"
+    },
+    {
+      "code": "am",
+      "tag": "am-ET",
+      "english": "Amharic",
+      "native": "አማርኛ",
+      "script": "Ethi",
+      "direction": "ltr",
+      "kind": "new_language",
+      "intl": "am",
+      "dialect_scope": "Standard Amharic as used in Ethiopia.",
+      "register": {
+        "status": "defined",
+        "note": "Neutral-to-formal standard Amharic. Second-person forms distinguish familiar masculine, familiar feminine and formal address, so future sentences must carry register and register_note and must not guess the addressee."
+      },
+      "tts": {
+        "locale_tag": "am-ET",
+        "status": "unknown_device_dependent",
+        "gate": "Probe the phone engine voice list for am-ET on a real device before any listening feature is enabled; app TTS is the device engine, so availability cannot be claimed from this repo."
+      },
+      "font": "phone_font_required: no bundled font covers this script; gen_languages.py falls back to the phone font for uncovered scripts, and shaping must be checked on device.",
+      "gates": {
+        "intl_dates": true,
+        "material_texts": true,
+        "plural_cats": true
+      },
+      "blockers": [],
+      "live": false,
+      "content_status": "not_started"
+    },
+    {
+      "code": "ha",
+      "tag": "ha-NG",
+      "english": "Hausa",
+      "native": "Hausa",
+      "script": "Latn",
+      "direction": "ltr",
+      "kind": "new_language",
+      "intl": "ha",
+      "dialect_scope": "Standard Hausa of Nigeria in the Latin-based Boko orthography. Hausa in Arabic-based Ajami script is a different writing system and is out of scope unless separately approved and defined.",
+      "register": {
+        "status": "defined",
+        "note": "Neutral standard written Hausa (Boko). Whether hooked letters are written in full in learning texts must follow one stated orthography rule before content starts."
+      },
+      "tts": {
+        "locale_tag": "ha-NG",
+        "status": "unknown_device_dependent",
+        "gate": "Probe the phone engine voice list for ha-NG on a real device before any listening feature is enabled; app TTS is the device engine, so availability cannot be claimed from this repo."
+      },
+      "font": "bundled_font_coverage_unknown: Manrope is the Latn font, but coverage of this language's special letters must be measured against real texts before launch; uncovered letters fall back to the phone font.",
+      "gates": {
+        "intl_dates": false,
+        "material_texts": false,
+        "plural_cats": true
+      },
+      "blockers": [
+        "intl_dates: no ha date data in tool/data/l10n_support.json; needs a custom date table (custom_date_data.dart + CUSTOM_DATE_LOCALES) or an explicit decision to reuse a base intl locale, never a silent fallback.",
+        "material_texts: the framework has no ha Material/Cupertino texts, so framework widgets would fall back to English; needs custom framework texts like nn/ceb/tg/pa-Arab before it can be live with zero English fallback."
+      ],
+      "live": false,
+      "content_status": "not_started"
+    },
+    {
+      "code": "yo",
+      "tag": "yo-NG",
+      "english": "Yoruba",
+      "native": "Èdè Yorùbá",
+      "script": "Latn",
+      "direction": "ltr",
+      "kind": "new_language",
+      "intl": "yo",
+      "dialect_scope": "Standard Yoruba as used in Nigeria.",
+      "register": {
+        "status": "defined",
+        "note": "Neutral standard Yoruba with full tone and underdot diacritics. Undiacritised text is ambiguous in Yoruba and must never be shipped as learning content."
+      },
+      "tts": {
+        "locale_tag": "yo-NG",
+        "status": "unknown_device_dependent",
+        "gate": "Probe the phone engine voice list for yo-NG on a real device before any listening feature is enabled; app TTS is the device engine, so availability cannot be claimed from this repo."
+      },
+      "font": "bundled_font_coverage_unknown: Manrope is the Latn font, but coverage of this language's special letters must be measured against real texts before launch; uncovered letters fall back to the phone font.",
+      "gates": {
+        "intl_dates": false,
+        "material_texts": false,
+        "plural_cats": true
+      },
+      "blockers": [
+        "intl_dates: no yo date data in tool/data/l10n_support.json; needs a custom date table (custom_date_data.dart + CUSTOM_DATE_LOCALES) or an explicit decision to reuse a base intl locale, never a silent fallback.",
+        "material_texts: the framework has no yo Material/Cupertino texts, so framework widgets would fall back to English; needs custom framework texts like nn/ceb/tg/pa-Arab before it can be live with zero English fallback."
+      ],
+      "live": false,
+      "content_status": "not_started"
+    },
+    {
+      "code": "so",
+      "tag": "so-SO",
+      "english": "Somali",
+      "native": "Soomaali",
+      "script": "Latn",
+      "direction": "ltr",
+      "kind": "new_language",
+      "intl": "so",
+      "dialect_scope": "Standard Somali (Maxaa) in the Latin orthography as used in Somalia.",
+      "register": {
+        "status": "defined",
+        "note": "Neutral standard written Somali. Long vowels written with doubled letters must be preserved exactly in every future record."
+      },
+      "tts": {
+        "locale_tag": "so-SO",
+        "status": "unknown_device_dependent",
+        "gate": "Probe the phone engine voice list for so-SO on a real device before any listening feature is enabled; app TTS is the device engine, so availability cannot be claimed from this repo."
+      },
+      "font": "bundled_font_coverage_unknown: Manrope is the Latn font, but coverage of this language's special letters must be measured against real texts before launch; uncovered letters fall back to the phone font.",
+      "gates": {
+        "intl_dates": false,
+        "material_texts": false,
+        "plural_cats": true
+      },
+      "blockers": [
+        "intl_dates: no so date data in tool/data/l10n_support.json; needs a custom date table (custom_date_data.dart + CUSTOM_DATE_LOCALES) or an explicit decision to reuse a base intl locale, never a silent fallback.",
+        "material_texts: the framework has no so Material/Cupertino texts, so framework widgets would fall back to English; needs custom framework texts like nn/ceb/tg/pa-Arab before it can be live with zero English fallback."
+      ],
+      "live": false,
+      "content_status": "not_started"
+    },
+    {
+      "code": "jv",
+      "tag": "jv-ID",
+      "english": "Javanese",
+      "native": "Basa Jawa",
+      "script": "Latn",
+      "direction": "ltr",
+      "kind": "new_language",
+      "intl": "jv",
+      "dialect_scope": "Javanese in Latin script as used in Indonesia. The Javanese script is a different writing system and is out of scope unless separately approved and defined.",
+      "register": {
+        "status": "blocked",
+        "note": "Javanese speech levels (ngoko versus krama and their mixes) decide almost every sentence's wording. Which level the course teaches first, and how the other is labelled, is undecided; content cannot start until decided."
+      },
+      "tts": {
+        "locale_tag": "jv-ID",
+        "status": "unknown_device_dependent",
+        "gate": "Probe the phone engine voice list for jv-ID on a real device before any listening feature is enabled; app TTS is the device engine, so availability cannot be claimed from this repo."
+      },
+      "font": "bundled_font_coverage_unknown: Manrope is the Latn font, but coverage of this language's special letters must be measured against real texts before launch; uncovered letters fall back to the phone font.",
+      "gates": {
+        "intl_dates": false,
+        "material_texts": false,
+        "plural_cats": false
+      },
+      "blockers": [
+        "register_blocked: ngoko versus krama speech-level policy is undecided; no content until decided.",
+        "intl_dates: no jv date data in tool/data/l10n_support.json; needs a custom date table (custom_date_data.dart + CUSTOM_DATE_LOCALES) or an explicit decision to reuse a base intl locale, never a silent fallback.",
+        "material_texts: the framework has no jv Material/Cupertino texts, so framework widgets would fall back to English; needs custom framework texts like nn/ceb/tg/pa-Arab before it can be live with zero English fallback.",
+        "plural_cats: jv has no CLDR cardinal categories in tool/l10n_common.py PLURAL_CATS; verify against CLDR and add before any plural-bearing UI text is written."
+      ],
+      "live": false,
+      "content_status": "not_started"
+    },
+    {
+      "code": "su",
+      "tag": "su-ID",
+      "english": "Sundanese",
+      "native": "Basa Sunda",
+      "script": "Latn",
+      "direction": "ltr",
+      "kind": "new_language",
+      "intl": "su",
+      "dialect_scope": "Sundanese in Latin script as used in Indonesia. The Sundanese script is out of scope unless separately approved and defined.",
+      "register": {
+        "status": "blocked",
+        "note": "Sundanese speech levels (undak-usuk basa) decide pronoun and verb choices. Which level the course teaches first, and how the others are labelled, is undecided; content cannot start until decided."
+      },
+      "tts": {
+        "locale_tag": "su-ID",
+        "status": "unknown_device_dependent",
+        "gate": "Probe the phone engine voice list for su-ID on a real device before any listening feature is enabled; app TTS is the device engine, so availability cannot be claimed from this repo."
+      },
+      "font": "bundled_font_coverage_unknown: Manrope is the Latn font, but coverage of this language's special letters must be measured against real texts before launch; uncovered letters fall back to the phone font.",
+      "gates": {
+        "intl_dates": false,
+        "material_texts": false,
+        "plural_cats": false
+      },
+      "blockers": [
+        "register_blocked: undak-usuk speech-level policy is undecided; no content until decided.",
+        "intl_dates: no su date data in tool/data/l10n_support.json; needs a custom date table (custom_date_data.dart + CUSTOM_DATE_LOCALES) or an explicit decision to reuse a base intl locale, never a silent fallback.",
+        "material_texts: the framework has no su Material/Cupertino texts, so framework widgets would fall back to English; needs custom framework texts like nn/ceb/tg/pa-Arab before it can be live with zero English fallback.",
+        "plural_cats: su has no CLDR cardinal categories in tool/l10n_common.py PLURAL_CATS; verify against CLDR and add before any plural-bearing UI text is written."
+      ],
+      "live": false,
+      "content_status": "not_started"
+    },
+    {
+      "code": "ku",
+      "tag": "ku-Latn-TR",
+      "english": "Kurdish (Kurmanji)",
+      "native": "Kurmancî",
+      "script": "Latn",
+      "direction": "ltr",
+      "kind": "new_language",
+      "intl": "ku",
+      "dialect_scope": "Kurmanji Kurdish in the Latin-based Hawar alphabet. This is one of the two approved Kurdish candidates; Sorani (ckb) is the other and neither may borrow the other's texts.",
+      "register": {
+        "status": "defined",
+        "note": "Neutral standard written Kurmanji. Regional scope is not narrowed to one country in this staging step; the tag is a probe tag for TTS and locale data, not a claim that one country's variety is the course standard."
+      },
+      "tts": {
+        "locale_tag": "ku-Latn-TR",
+        "status": "unknown_device_dependent",
+        "gate": "Probe the phone engine voice list for ku-Latn-TR on a real device before any listening feature is enabled; app TTS is the device engine, so availability cannot be claimed from this repo."
+      },
+      "font": "bundled_font_coverage_unknown: Manrope is the Latn font, but coverage of this language's special letters must be measured against real texts before launch; uncovered letters fall back to the phone font.",
+      "gates": {
+        "intl_dates": false,
+        "material_texts": false,
+        "plural_cats": true
+      },
+      "blockers": [
+        "intl_dates: no ku date data in tool/data/l10n_support.json; needs a custom date table (custom_date_data.dart + CUSTOM_DATE_LOCALES) or an explicit decision to reuse a base intl locale, never a silent fallback.",
+        "material_texts: the framework has no ku Material/Cupertino texts, so framework widgets would fall back to English; needs custom framework texts like nn/ceb/tg/pa-Arab before it can be live with zero English fallback."
+      ],
+      "live": false,
+      "content_status": "not_started"
+    },
+    {
+      "code": "ckb",
+      "tag": "ckb-IQ",
+      "english": "Kurdish (Sorani)",
+      "native": "کوردیی ناوەندی",
+      "script": "Arab",
+      "direction": "rtl",
+      "kind": "new_language",
+      "intl": "ckb",
+      "dialect_scope": "Sorani (Central Kurdish) in Arabic-based script as used in Iraq. This is one of the two approved Kurdish candidates; Kurmanji (ku) is the other and neither may borrow the other's texts.",
+      "register": {
+        "status": "defined",
+        "note": "Neutral standard written Sorani. Sorani spelling conventions differ from Arabic and Persian, so no text may be derived from ar or fa by script similarity."
+      },
+      "tts": {
+        "locale_tag": "ckb-IQ",
+        "status": "unknown_device_dependent",
+        "gate": "Probe the phone engine voice list for ckb-IQ on a real device before any listening feature is enabled; app TTS is the device engine, so availability cannot be claimed from this repo."
+      },
+      "font": "bundled_font_coverage_unknown: ReadexPro is the Arab font, but coverage of this language's extra letters must be measured against real texts before launch; uncovered letters fall back to the phone font.",
+      "gates": {
+        "intl_dates": false,
+        "material_texts": false,
+        "plural_cats": true
+      },
+      "blockers": [
+        "intl_dates: no ckb date data in tool/data/l10n_support.json; needs a custom date table (custom_date_data.dart + CUSTOM_DATE_LOCALES) or an explicit decision to reuse a base intl locale, never a silent fallback.",
+        "material_texts: the framework has no ckb Material/Cupertino texts, so framework widgets would fall back to English; needs custom framework texts like nn/ceb/tg/pa-Arab before it can be live with zero English fallback."
+      ],
+      "live": false,
+      "content_status": "not_started"
+    },
+    {
+      "code": "sd_Arab",
+      "tag": "sd-Arab-PK",
+      "english": "Sindhi (Arabic script)",
+      "native": "سنڌي",
+      "script": "Arab",
+      "direction": "rtl",
+      "kind": "new_language",
+      "intl": "sd",
+      "dialect_scope": "Proposed scope is Sindhi in Arabic-based script as used in Pakistan, mirroring how pa_Arab is separated from Gurmukhi pa. Sindhi in Devanagari in India is a different writing system.",
+      "register": {
+        "status": "blocked",
+        "note": "Script and region scope (Arabic-based sd-Arab-PK versus Devanagari sd-Deva-IN, or both as separate candidates) is undecided. The proposed sd_Arab code is a placeholder for that decision."
+      },
+      "tts": {
+        "locale_tag": "sd-Arab-PK",
+        "status": "unknown_device_dependent",
+        "gate": "Probe the phone engine voice list for sd-Arab-PK on a real device before any listening feature is enabled; app TTS is the device engine, so availability cannot be claimed from this repo."
+      },
+      "font": "bundled_font_coverage_unknown: ReadexPro is the Arab font, but coverage of this language's extra letters must be measured against real texts before launch; uncovered letters fall back to the phone font.",
+      "gates": {
+        "intl_dates": false,
+        "material_texts": false,
+        "plural_cats": true
+      },
+      "blockers": [
+        "register_blocked: Sindhi script/region scope is undecided; no content until decided.",
+        "intl_dates: no sd date data in tool/data/l10n_support.json; needs a custom date table (custom_date_data.dart + CUSTOM_DATE_LOCALES) or an explicit decision to reuse a base intl locale, never a silent fallback.",
+        "material_texts: the framework has no sd Material/Cupertino texts, so framework widgets would fall back to English; needs custom framework texts like nn/ceb/tg/pa-Arab before it can be live with zero English fallback."
+      ],
+      "live": false,
+      "content_status": "not_started"
+    },
+    {
+      "code": "tk",
+      "tag": "tk-TM",
+      "english": "Turkmen",
+      "native": "Türkmençe",
+      "script": "Latn",
+      "direction": "ltr",
+      "kind": "new_language",
+      "intl": "tk",
+      "dialect_scope": "Standard Turkmen in Latin script as used in Turkmenistan.",
+      "register": {
+        "status": "defined",
+        "note": "Neutral standard written Turkmen. Turkmen Latin letters must not be normalised toward Turkish spelling; the two are different live/candidate languages."
+      },
+      "tts": {
+        "locale_tag": "tk-TM",
+        "status": "unknown_device_dependent",
+        "gate": "Probe the phone engine voice list for tk-TM on a real device before any listening feature is enabled; app TTS is the device engine, so availability cannot be claimed from this repo."
+      },
+      "font": "bundled_font_coverage_unknown: Manrope is the Latn font, but coverage of this language's special letters must be measured against real texts before launch; uncovered letters fall back to the phone font.",
+      "gates": {
+        "intl_dates": false,
+        "material_texts": false,
+        "plural_cats": true
+      },
+      "blockers": [
+        "intl_dates: no tk date data in tool/data/l10n_support.json; needs a custom date table (custom_date_data.dart + CUSTOM_DATE_LOCALES) or an explicit decision to reuse a base intl locale, never a silent fallback.",
+        "material_texts: the framework has no tk Material/Cupertino texts, so framework widgets would fall back to English; needs custom framework texts like nn/ceb/tg/pa-Arab before it can be live with zero English fallback."
+      ],
+      "live": false,
+      "content_status": "not_started"
+    },
+    {
+      "code": "de_CH",
+      "tag": "de-CH",
+      "english": "German (Switzerland)",
+      "native": "Deutsch (Schweiz)",
+      "script": "Latn",
+      "direction": "ltr",
+      "kind": "regional_delta",
+      "intl": "de_CH",
+      "dialect_scope": "Swiss Standard German as a delta over live de: only texts that differ from de belong in a future variant ARB, following the en_GB/fr_CA overlay pattern.",
+      "register": {
+        "status": "defined",
+        "note": "Same register policy as live de. Swiss orthography writes ss where de writes the sharp s, and Swiss vocabulary and number/date conventions differ; each delta must be a real difference, never a copied de text."
+      },
+      "tts": {
+        "locale_tag": "de-CH",
+        "status": "unknown_device_dependent",
+        "gate": "Probe the phone engine voice list for de-CH on a real device before any listening feature is enabled; app TTS is the device engine, so availability cannot be claimed from this repo."
+      },
+      "font": "bundled_font_coverage_unknown: Manrope is the Latn font, but coverage of this language's special letters must be measured against real texts before launch; uncovered letters fall back to the phone font.",
+      "gates": {
+        "intl_dates": true,
+        "material_texts": true,
+        "plural_cats": true
+      },
+      "blockers": [],
+      "live": false,
+      "content_status": "not_started",
+      "base": "de"
+    },
+    {
+      "code": "de_AT",
+      "tag": "de-AT",
+      "english": "German (Austria)",
+      "native": "Deutsch (Österreich)",
+      "script": "Latn",
+      "direction": "ltr",
+      "kind": "regional_delta",
+      "intl": "de_AT",
+      "dialect_scope": "Austrian Standard German as a delta over live de: only texts that differ from de belong in a future variant ARB.",
+      "register": {
+        "status": "defined",
+        "note": "Same register policy as live de. Austrian vocabulary and conventions differ from de in specific words; each delta must be verified as Austrian usage, not guessed from de."
+      },
+      "tts": {
+        "locale_tag": "de-AT",
+        "status": "unknown_device_dependent",
+        "gate": "Probe the phone engine voice list for de-AT on a real device before any listening feature is enabled; app TTS is the device engine, so availability cannot be claimed from this repo."
+      },
+      "font": "bundled_font_coverage_unknown: Manrope is the Latn font, but coverage of this language's special letters must be measured against real texts before launch; uncovered letters fall back to the phone font.",
+      "gates": {
+        "intl_dates": true,
+        "material_texts": true,
+        "plural_cats": true
+      },
+      "blockers": [],
+      "live": false,
+      "content_status": "not_started",
+      "base": "de"
+    },
+    {
+      "code": "es_MX",
+      "tag": "es-MX",
+      "english": "Spanish (Mexico)",
+      "native": "Español (México)",
+      "script": "Latn",
+      "direction": "ltr",
+      "kind": "regional_delta",
+      "intl": "es_MX",
+      "dialect_scope": "Mexican Spanish as a proposed delta over live es.",
+      "register": {
+        "status": "defined",
+        "note": "Same register policy as live es, with Mexican vocabulary where it genuinely differs."
+      },
+      "tts": {
+        "locale_tag": "es-MX",
+        "status": "unknown_device_dependent",
+        "gate": "Probe the phone engine voice list for es-MX on a real device before any listening feature is enabled; app TTS is the device engine, so availability cannot be claimed from this repo."
+      },
+      "font": "bundled_font_coverage_unknown: Manrope is the Latn font, but coverage of this language's special letters must be measured against real texts before launch; uncovered letters fall back to the phone font.",
+      "gates": {
+        "intl_dates": true,
+        "material_texts": true,
+        "plural_cats": true
+      },
+      "blockers": [
+        "duplicate_region_coverage: live es_419 already claims region MX and already uses intl es_MX, so a separate es_MX variant would double-serve Mexican phones. Splitting MX out of es_419 is a product decision with region reassignment; do not add es_MX in parallel."
+      ],
+      "live": false,
+      "content_status": "not_started",
+      "base": "es"
+    },
+    {
+      "code": "fr_BE",
+      "tag": "fr-BE",
+      "english": "French (Belgium)",
+      "native": "Français (Belgique)",
+      "script": "Latn",
+      "direction": "ltr",
+      "kind": "regional_delta",
+      "intl": "fr_BE",
+      "dialect_scope": "Belgian French as a delta over live fr: only texts that differ from fr belong in a future variant ARB.",
+      "register": {
+        "status": "defined",
+        "note": "Same register policy as live fr. Belgian number words and vocabulary differ from fr in known places; each delta must be verified Belgian usage."
+      },
+      "tts": {
+        "locale_tag": "fr-BE",
+        "status": "unknown_device_dependent",
+        "gate": "Probe the phone engine voice list for fr-BE on a real device before any listening feature is enabled; app TTS is the device engine, so availability cannot be claimed from this repo."
+      },
+      "font": "bundled_font_coverage_unknown: Manrope is the Latn font, but coverage of this language's special letters must be measured against real texts before launch; uncovered letters fall back to the phone font.",
+      "gates": {
+        "intl_dates": false,
+        "material_texts": true,
+        "plural_cats": true
+      },
+      "blockers": [
+        "intl_dates: no fr_BE date data in tool/data/l10n_support.json; needs a custom date table (custom_date_data.dart + CUSTOM_DATE_LOCALES) or an explicit decision to reuse a base intl locale, never a silent fallback."
+      ],
+      "live": false,
+      "content_status": "not_started",
+      "base": "fr"
+    },
+    {
+      "code": "nl_BE",
+      "tag": "nl-BE",
+      "english": "Dutch (Belgium)",
+      "native": "Nederlands (België)",
+      "script": "Latn",
+      "direction": "ltr",
+      "kind": "regional_delta",
+      "intl": "nl_BE",
+      "dialect_scope": "Belgian Dutch as a delta over live nl: only texts that differ from nl belong in a future variant ARB.",
+      "register": {
+        "status": "defined",
+        "note": "Same register policy as live nl. Belgian vocabulary differs from Netherlands Dutch in specific words; each delta must be verified Belgian usage, not derived from nl."
+      },
+      "tts": {
+        "locale_tag": "nl-BE",
+        "status": "unknown_device_dependent",
+        "gate": "Probe the phone engine voice list for nl-BE on a real device before any listening feature is enabled; app TTS is the device engine, so availability cannot be claimed from this repo."
+      },
+      "font": "bundled_font_coverage_unknown: Manrope is the Latn font, but coverage of this language's special letters must be measured against real texts before launch; uncovered letters fall back to the phone font.",
+      "gates": {
+        "intl_dates": false,
+        "material_texts": true,
+        "plural_cats": true
+      },
+      "blockers": [
+        "intl_dates: no nl_BE date data in tool/data/l10n_support.json; needs a custom date table (custom_date_data.dart + CUSTOM_DATE_LOCALES) or an explicit decision to reuse a base intl locale, never a silent fallback."
+      ],
+      "live": false,
+      "content_status": "not_started",
+      "base": "nl"
+    },
+    {
+      "code": "sw_KE",
+      "tag": "sw-KE",
+      "english": "Swahili (Kenya)",
+      "native": "Kiswahili (Kenya)",
+      "script": "Latn",
+      "direction": "ltr",
+      "kind": "regional_delta",
+      "intl": "sw_KE",
+      "dialect_scope": "Kenyan Swahili as a proposed delta over live sw.",
+      "register": {
+        "status": "unknown",
+        "note": "The live sw entry names no region or standard, so what a Kenyan delta differs from is currently undefined. The base scope of sw must be documented before sw_KE deltas can be judged."
+      },
+      "tts": {
+        "locale_tag": "sw-KE",
+        "status": "unknown_device_dependent",
+        "gate": "Probe the phone engine voice list for sw-KE on a real device before any listening feature is enabled; app TTS is the device engine, so availability cannot be claimed from this repo."
+      },
+      "font": "bundled_font_coverage_unknown: Manrope is the Latn font, but coverage of this language's special letters must be measured against real texts before launch; uncovered letters fall back to the phone font.",
+      "gates": {
+        "intl_dates": false,
+        "material_texts": true,
+        "plural_cats": true
+      },
+      "blockers": [
+        "register_unknown: live sw has no documented regional standard, so the sw_KE delta baseline is UNKNOWN until sw scope is named.",
+        "intl_dates: no sw_KE date data in tool/data/l10n_support.json; needs a custom date table (custom_date_data.dart + CUSTOM_DATE_LOCALES) or an explicit decision to reuse a base intl locale, never a silent fallback."
+      ],
+      "live": false,
+      "content_status": "not_started",
+      "base": "sw"
+    }
+  ]
+}

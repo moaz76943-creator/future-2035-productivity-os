@@ -158,6 +158,7 @@ class _LinkedTasksSection extends ConsumerWidget {
         const SizedBox(height: Space.sm),
         AsyncValueView<List<TaskRow>>(
           value: linked,
+          onRetry: () => ref.invalidate(goalLinkedTasksProvider(goal.id)),
           data: (tasks) {
             if (tasks.isEmpty) {
               return Padding(
@@ -244,6 +245,7 @@ class _HistorySection extends ConsumerWidget {
           ),
         AsyncValueView<List<GoalEntryRow>>(
           value: entries,
+          onRetry: () => ref.invalidate(goalEntriesProvider(goal.id)),
           data: (rows) {
             if (rows.isEmpty) {
               return Padding(

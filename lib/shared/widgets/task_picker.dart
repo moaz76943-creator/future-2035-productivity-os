@@ -60,6 +60,7 @@ class _TaskPickerSheetState extends ConsumerState<_TaskPickerSheet> {
             Expanded(
               child: AsyncValueView(
                 value: tasks,
+                onRetry: () => ref.invalidate(openTasksProvider),
                 data: (list) {
                   final items = list
                       .where((t) => !widget.exclude.contains(t.id))

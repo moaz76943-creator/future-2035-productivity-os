@@ -40,6 +40,14 @@ void main() {
     final body = tester.widgetList<TextField>(find.byType(TextField)).last.controller!.text;
     expect(body, 'Intro\n${NoteImageRefs.markdown(images.single.id)}\n');
     expect(find.byType(NoteImageView), findsOneWidget);
+
+    // The picture's options sheet: every icon button names itself.
+    await tester.tap(find.byType(NoteImageView));
+    await settle(tester);
+    for (final tip in ['Align to start', 'Center', 'Align to end', 'Move up', 'Move down']) {
+      expect(find.byTooltip(tip), findsOneWidget, reason: tip);
+    }
+    expect(find.bySemanticsLabel(RegExp('Picture width')), findsOneWidget);
     await closeEnv(tester, env);
   });
 

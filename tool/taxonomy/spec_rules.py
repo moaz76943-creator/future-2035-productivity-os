@@ -3,6 +3,15 @@
 Tokens are fnmatch patterns on the concept id."""
 
 R = {
+ # ---- common words (frequency pilot): ideas & society get their own section ----
+ 'world.common_01': [
+  ('ideas_society', 'culture district industry information population production property region technology construction movement performance position public social style peace director life'),
+  ('adj_everyday', 'additional available bad best crazy different favorite final large little local main medical modern natural nice perfect personal positive private quick real same similar specific western alone'),
+  ('nature_weather', 'air'), ('hobbies_creative', 'album'), ('body_head', 'body'), ('kitchen_dishes', 'box'),
+  ('relatives_family', 'children female human'), ('food_ingredients', 'food'), ('house_rooms', 'home'),
+  ('media_news', 'movie picture'), ('geography', 'rock'), ('professions', 'job king'),
+  ('transport_travel', 'station track'), ('city_directions', 'place site'), ('shopping_store', 'store'),
+  ('ideas_core', None)],
  # ---- basics / time ----
  'basics.greetings': 'greetings',
  'basics.numbers': 'numbers_basic',
@@ -172,4 +181,31 @@ R = {
   ('links_addition', 'accordingly additionally also alternatively and besides consequently furthermore hence henceforth moreover plus similarly likewise so then therefore thereby thus equally correspondingly comparatively notably specifically explicitly precisely evidently indeed namely'),
   ('links_time', 'after always before during eventually finally first firstly formerly meanwhile never next now often previously since sometimes subsequently thereafter ultimately until when whenever while quickly slowly incidentally'),
   ('links_other', None)],
+}
+
+# Branches that exist only in some languages' packs (not in concepts.json): branch -> section id.
+# build.py copies them into alias.json 'defaults' so those words land in a section, not in "other".
+EXTRA_DEFAULTS = {
+ 'study_and_work.career_and_travel': 'jobs', 'advanced_topics.society_and_tech': 'tech',
+ 'core_basics.actions_and_movement': 'verbs_basic', 'daily_life.food_and_shopping': 'shopping',
+ 'daily_life.home_and_city': 'city', 'life.shopping_and_money': 'shopping',
+ 'home.food_and_drink': 'pantry', 'life.transport_and_directions': 'transport',
+ 'travel.hotel_and_airport': 'trip', 'life.hobbies_and_sports': 'hobbies',
+ 'study.abstract_and_academic': 'adjectives', 'work.technology_and_tools': 'tech',
+ 'world.countries_and_places': 'countries', 'life.emotions_and_traits': 'feelings',
+ 'health.body_and_wellbeing': 'body', 'home.clothing': 'clothing',
+ 'home.rooms_and_furniture': 'rooms', 'basics.courtesy': 'greet',
+ 'life.weather_and_nature': 'weather_env', 'life.family_and_people': 'family',
+ 'life.polite_phrases': 'polite_ask', 'basics.questions': 'asking',
+ 'basics.numbers_and_time': 'numbers', 'verbs.present': 'verbs_daily',
+ 'verbs.future': 'verbs_daily', 'verbs.past': 'verbs_daily', 'home.core_verbs': 'verbs_daily',
+ 'common.people': 'jobs', 'common.objects': 'garden_tools', 'common.verbs': 'verbs_daily',
+ 'common.qualities': 'adjectives', 'common.ideas': 'ideas',
+ 'health.body_and_wellbeing.general': 'body', 'home.food_and_drink.general': 'pantry',
+ 'basics.numbers_and_time.general': 'numbers', 'basics.questions.general': 'asking',
+ 'life.weather_and_nature.pt-BR.life.2': 'weather_env', 'life.weather_and_nature.de.life.2': 'weather_env',
+ 'life.weather_and_nature.es.life.2': 'weather_env', 'life.weather_and_nature.it.life.2': 'weather_env',
+ 'life.family_and_people.pt-BR.life.2': 'family', 'life.family_and_people.es.life.2': 'family',
+ 'life.family_and_people.de.life.2': 'family', 'life.family_and_people.it.life.2': 'family',
+ 'life.family_and_people.fr.life.2': 'family',
 }

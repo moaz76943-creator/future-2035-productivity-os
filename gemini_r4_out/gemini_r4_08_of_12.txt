@@ -1,0 +1,163 @@
+PART 8 of 12
+
+# Task: write vocabulary translations (CSV file)
+
+Below is a CSV. Columns: `english`, `arabic`, `topic`, then one column per language code:
+- `pa` = Punjabi (Gurmukhi script, India)
+- `te` = Telugu
+- `mr` = Marathi
+- `ta` = Tamil
+- `kn` = Kannada
+- `gu` = Gujarati
+- `ml` = Malayalam
+- `uz` = Uzbek (Latin)
+- `kk` = Kazakh (Cyrillic)
+- `ne` = Nepali
+- `hy` = Armenian (Eastern)
+- `ka` = Georgian
+- `mn` = Mongolian (Cyrillic, Khalkha)
+
+The ENGLISH text is the source of truth. The `arabic` column is only a hint; if it disagrees with the English, ignore it and translate the English. `topic` tells you the domain (e.g. study.business, phrases.shop_price).
+
+## How to translate (important)
+- Do NOT translate word by word. Give the natural, correct word or expression a native speaker would really use for that meaning in that topic. Respect each language's own grammar, idioms, politeness level, word order, and natural collocations (e.g. a phrase like "i would like a return ticket" must sound like what a native says at a ticket counter).
+- Pick the right sense using `topic` (a "bank" in study.geography is a river bank, "bat" in sports is not the animal).
+- Use the everyday, common, modern standard word. Avoid rare, literary, dialectal, or machine-sounding forms. Established loanwords are fine when that is what native speakers really say.
+- If you are not sure the word or phrase is correct and natural, LEAVE THE CELL EMPTY. Never guess and never fill a similar but different meaning. An empty cell is better than a wrong one.
+
+## Rules (strict)
+0. Never give two different English words the same translation unless they are true synonyms; if only one fits, leave the other empty. Never use a question mark of any kind (including the Armenian mark ՞). Use only each language's own script: no Hebrew, Telugu, Latin letters inside other scripts.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+
+## OUTPUT FORMAT
+Return the completed table as a downloadable **CSV file** (UTF-8) named `gemini_r4_08_of_12_completed.csv`. If you cannot attach a file, output only one CSV code block.
+
+## The CSV to complete
+
+english,arabic,topic,pa,te,mr,ta,kn,gu,ml,uz,kk,ne,hy,ka,mn
+shopping centre,مركز تسوق,world.buildings_places,,,,,,,,,,,,,
+town hall,دار البلدية,world.buildings_places,,,,,,,,,,,,,
+bus stop,موقف حافلات,world.city_directions,,,,,,,,,,,,,
+main road,الطريق الرئيسي,world.city_directions,,,,,,,,,,,,,
+one way,اتجاه واحد,world.city_directions,,,,,,,,,,,,,
+side street,شارع جانبي,world.city_directions,,,,,,,,,,,,,
+taxi stand,موقف سيارات الأجرة,world.city_directions,,,,,,,,,,,,,
+new zealand,نيوزيلندا,world.countries,,,,,,,,,,,,,
+south africa,جنوب أفريقيا,world.countries,,,,,,,,,,,,,
+south korea,كوريا الجنوبية,world.countries,,,,,,,,,,,,,
+sri lanka,سريلانكا,world.countries,,,,,,,,,,,,,
+united arab emirates,الإمارات العربية المتحدة,world.countries,,,,,,,,,,,,,
+air pollution,تلوث الهواء,world.environment,,,,,,,,,,,,,
+endangered species,أنواع مهددة,world.environment,,,,,,,,,,,,,
+fossil fuel,وقود أحفوري,world.environment,,,,,,,,,,,,,
+global warming,احتباس حراري,world.environment,,,,,,,,,,,,,
+greenhouse effect,تأثير الصوبة,world.environment,,,,,,,,,,,,,
+national park,حديقة وطنية,world.environment,,,,,,,,,,,,,
+noise pollution,تلوث ضوضائي,world.environment,,,,,,,,,,,,,
+ozone layer,طبقة الأوزون,world.environment,,,,,,,,,,,,,
+plant a tree,زراعة شجرة,world.environment,,,,,,,,,,,,,
+renewable energy,طاقة متجددة,world.environment,,,,,,,,,,,,,
+water pollution,تلوث المياه,world.environment,,,,,,,,,,,,,
+bullock cart,عربة ثيران,world.farm,,,,,,,,,,,,,
+cut crops,يحصد المحصول,world.farm,,,,,,,,,,,,,
+dairy farm,مزرعة ألبان,world.farm,,,,,,,,,,,,,
+farm land,أرض زراعية,world.farm,,,,,,,,,,,,,
+organic farming,زراعة عضوية,world.farm,,,,,,,,,,,,,
+poultry farm,مزرعة دواجن,world.farm,,,,,,,,,,,,,
+sow seeds,يبذر البذور,world.farm,,,,,,,,,,,,,
+village farmer,مزارع قروي,world.farm,,,,,,,,,,,,,
+water the field,يسقي الحقل,world.farm,,,,,,,,,,,,,
+bird cage,قفص طيور,world.farm_pets,,,,,,,,,,,,,
+cat meow,مواء,world.farm_pets,,,,,,,,,,,,,
+dog bark,نباح,world.farm_pets,,,,,,,,,,,,,
+feed the animals,يطعم الحيوانات,world.farm_pets,,,,,,,,,,,,,
+fish tank,حوض سمك,world.farm_pets,,,,,,,,,,,,,
+milk the cow,يحلب البقرة,world.farm_pets,,,,,,,,,,,,,
+pet cat,قطة أليفة,world.farm_pets,,,,,,,,,,,,,
+pet dog,كلب أليف,world.farm_pets,,,,,,,,,,,,,
+pet shop,محل حيوانات أليفة,world.farm_pets,,,,,,,,,,,,,
+rabbit pet,أرنب أليف,world.farm_pets,,,,,,,,,,,,,
+turtle pet,سلحفاة أليفة,world.farm_pets,,,,,,,,,,,,,
+north pole,القطب الشمالي,world.geography,,,,,,,,,,,,,
+rapids,منحدرات مائية,world.geography,,,,,,,,,,,,,
+river bank,ضفة النهر,world.geography,,,,,,,,,,,,,
+sand dune,كثيب رملي,world.geography,,,,,,,,,,,,,
+south pole,القطب الجنوبي,world.geography,,,,,,,,,,,,,
+stalactite,صاعدة كهفية,world.geography,,,,,,,,,,,,,
+valley floor,قاع الوادي,world.geography,,,,,,,,,,,,,
+bill payment,دفع الفاتورة,world.hotel_tourism,,,,,,,,,,,,,
+check in,تسجيل الوصول,world.hotel_tourism,,,,,,,,,,,,,
+city tour,جولة المدينة,world.hotel_tourism,,,,,,,,,,,,,
+currency exchange,صرف العملات,world.hotel_tourism,,,,,,,,,,,,,
+extra bed,سرير إضافي,world.hotel_tourism,,,,,,,,,,,,,
+hotel manager,مدير الفندق,world.hotel_tourism,,,,,,,,,,,,,
+local food,طعام محلي,world.hotel_tourism,,,,,,,,,,,,,
+room service,خدمة الغرف,world.hotel_tourism,,,,,,,,,,,,,
+swimming pool,مسبح,world.hotel_tourism,,,,,,,,,,,,,
+ticket counter,شباك التذاكر,world.hotel_tourism,,,,,,,,,,,,,
+tour guide,مرشد سياحي,world.hotel_tourism,,,,,,,,,,,,,
+travel agency,وكالة سفر,world.hotel_tourism,,,,,,,,,,,,,
+architect designer,مصمم معماري,world.jobs_sports,,,,,,,,,,,,,
+cricket bat,مضرب كريكيت,world.jobs_sports,,,,,,,,,,,,,
+race track,مضمار سباق,world.jobs_sports,,,,,,,,,,,,,
+referee whistle,صافرة,world.jobs_sports,,,,,,,,,,,,,
+security guard,حارس أمن,world.jobs_sports,,,,,,,,,,,,,
+swimming pool lane,حارة سباحة,world.jobs_sports,,,,,,,,,,,,,
+veterinary doctor,بيطري,world.jobs_sports,,,,,,,,,,,,,
+waiter job,نادل,world.jobs_sports,,,,,,,,,,,,,
+bamboo material,خيزران,world.materials,,,,,,,,,,,,,
+fabric cloth,قماش,world.materials,,,,,,,,,,,,,
+natural gas,غاز طبيعي,world.materials,,,,,,,,,,,,,
+oil crude,نفط,world.materials,,,,,,,,,,,,,
+pearl material,لؤلؤ,world.materials,,,,,,,,,,,,,
+cash counter,صندوق الدفع,world.materials_shop,,,,,,,,,,,,,
+fabric shop,محل أقمشة,world.materials_shop,,,,,,,,,,,,,
+goldsmith ring,خاتم ذهب,world.materials_shop,,,,,,,,,,,,,
+hardware shop,محل أدوات,world.materials_shop,,,,,,,,,,,,,
+packing,تغليف,world.materials_shop,,,,,,,,,,,,,
+shop owner,صاحب المحل,world.materials_shop,,,,,,,,,,,,,
+cold wave,موجة برد,world.nature_weather,,,,,,,,,,,,,
+season change,تغير الفصول,world.nature_weather,,,,,,,,,,,,,
+temperature degree,درجة حرارة,world.nature_weather,,,,,,,,,,,,,
+forest tree,شجرة غابة,world.plants_trees,,,,,,,,,,,,,
+cashier job,أمين صندوق,world.professions,,,,,,,,,,,,,
+principal teacher,ناظر,world.professions,,,,,,,,,,,,,
+zookeeper,حارس حديقة حيوان,world.professions,,,,,,,,,,,,,
+be careful,احذر,world.safety,,,,,,,,,,,,,
+danger sign,علامة خطر,world.safety,,,,,,,,,,,,,
+electric shock,صعقة كهربائية,world.safety,,,,,,,,,,,,,
+emergency number call,اتصال بالطوارئ,world.safety,,,,,,,,,,,,,
+fire alarm,إنذار حريق,world.safety,,,,,,,,,,,,,
+first aider,مسعف,world.safety,,,,,,,,,,,,,
+helmet required,الخوذة إلزامية,world.safety,,,,,,,,,,,,,
+keep out,ممنوع الدخول,world.safety,,,,,,,,,,,,,
+life jacket,سترة نجاة,world.safety,,,,,,,,,,,,,
+speed bump,مطب,world.safety,,,,,,,,,,,,,
+stay calm,ابق هادئا,world.safety,,,,,,,,,,,,,
+wet floor,أرضية مبللة,world.safety,,,,,,,,,,,,,
+zebra crossing,ممر المشاة,world.safety,,,,,,,,,,,,,
+coral reef,شعاب مرجانية,world.sea_life,,,,,,,,,,,,,
+crab claw,كماشة,world.sea_life,,,,,,,,,,,,,
+fisherman net,شبكة صياد,world.sea_life,,,,,,,,,,,,,
+fishing boat,قارب صيد,world.sea_life,,,,,,,,,,,,,
+sea cucumber,خيار البحر,world.sea_life,,,,,,,,,,,,,
+sea turtle,سلحفاة بحرية,world.sea_life,,,,,,,,,,,,,
+sea urchin,قنفذ البحر,world.sea_life,,,,,,,,,,,,,
+tuna fish,تونة,world.sea_life,,,,,,,,,,,,,
+whale shark,قرش الحوت,world.sea_life,,,,,,,,,,,,,
+cone shape,شكل مخروطي,world.shapes_sizes,,,,,,,,,,,,,
+cube shape,شكل مكعب,world.shapes_sizes,,,,,,,,,,,,,
+cylinder shape,شكل أسطواني,world.shapes_sizes,,,,,,,,,,,,,
+extra large,كبير جدا,world.shapes_sizes,,,,,,,,,,,,,
+heart shape,شكل قلب,world.shapes_sizes,,,,,,,,,,,,,
+petite,صغير الحجم,world.shapes_sizes,,,,,,,,,,,,,
+rectangle shape,شكل مستطيل,world.shapes_sizes,,,,,,,,,,,,,
+short rope,حبل قصير,world.shapes_sizes,,,,,,,,,,,,,
+slim shape,رفيع,world.shapes_sizes,,,,,,,,,,,,,
+sphere shape,شكل كروي,world.shapes_sizes,,,,,,,,,,,,,

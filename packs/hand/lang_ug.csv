@@ -286,7 +286,7 @@ life.cooking_methods,peel,
 life.cooking_methods,mix,ئارىلاشتۇرۇش
 life.cooking_methods,knead,
 life.cooking_methods,pour,قۇيۇش
-life.cooking_methods,season,پەسىل
+life.cooking_methods,season,تەم تەڭشەش
 life.cooking_methods,wash vegetables,
 life.cooking_methods,cook,پىشۇرۇش
 life.cooking_methods,heat,قىزىتىش
@@ -474,9 +474,9 @@ life.kids_play,doll,قونچاق
 life.kids_play,puzzle piece,
 life.kids_play,building blocks,
 life.kids_play,slide,
-life.kids_play,swing,ئورۇندۇق ئېرىق
+life.kids_play,swing,ئىلەڭگۈچ
 life.kids_play,playground,
-life.kids_play,kite,ياسىما كەپتەر
+life.kids_play,kite,لەگلەك
 life.kids_play,balloon,شار
 life.kids_play,crayon,
 life.kids_play,coloring book,
@@ -680,9 +680,9 @@ study.adverbs,very,بەك
 study.adverbs,too,
 study.adverbs,almost,
 study.adverbs,only,پەقەت
-study.adverbs,here,بۇ يەر
-study.adverbs,there,ئۇ يەر
-study.adverbs,everywhere,ھەممە يەر
+study.adverbs,here,بۇ يەردە
+study.adverbs,there,ئۇ يەردە
+study.adverbs,everywhere,ھەممە يەردە
 study.adverbs,today,بۈگۈن
 study.adverbs,tomorrow,ئەتە
 study.adverbs,yesterday,تۈنۈگۈن
@@ -695,7 +695,7 @@ study.prepositions,behind,كەينىدە
 study.prepositions,in front of,ئالدىدا
 study.prepositions,next to,يېنىدا
 study.prepositions,near,يېقىن
-study.prepositions,inside,ئىچى
+study.prepositions,inside,ئىچىدە
 study.prepositions,outside,سىرتىدا
 study.prepositions,with,بىلەن
 study.prepositions,without,
@@ -931,7 +931,7 @@ study.calendar,September,سېنتەبىر
 study.calendar,October,ئۆكتەبىر
 study.calendar,November,نويابىر
 study.calendar,December,دېكابىر
-study.calendar,season,پەسىل
+study.calendar,season,تەم تەڭشەش
 study.calendar,spring,باھار
 study.calendar,summer,ياز
 study.calendar,autumn,كۈز
@@ -1025,7 +1025,7 @@ world.countries,Canada,كانادا
 world.countries,Brazil,برازىلىيە
 world.countries,Nigeria,نىگېرىيە
 world.countries,Morocco,ماراكەش
-world.countries,Australia,ئاۋىستىرالىيە
+world.countries,Australia,ئاۋسترالىيە
 world.plants_trees,tree,دەرەخ
 world.plants_trees,flower,گۈل
 world.plants_trees,rose,ئەتىرگۈل
@@ -1319,8 +1319,8 @@ world.directions,right,ئوڭ
 world.directions,straight,تۈز
 world.directions,up,يۇقىرى
 world.directions,down,تۆۋەن
-world.directions,here,بۇ يەر
-world.directions,there,ئۇ يەر
+world.directions,here,بۇ يەردە
+world.directions,there,ئۇ يەردە
 world.directions,far,يىراق
 world.directions,near,يېقىن
 world.directions,corner,
@@ -1488,7 +1488,7 @@ life.body_health,ankle,
 life.body_health,toe,
 life.body_health,waist,
 life.body_health,throat,بوغۇز
-life.body_health,lung,ئوپكە
+life.body_health,lung,ئۆپكە
 life.body_health,kidney,بۆرەك
 life.body_health,spine,ئومۇرتقا
 life.body_health,vein,تومۇر
@@ -1530,7 +1530,7 @@ study.verbs_daily,show,كۆرسىتىش
 study.verbs_daily,call,چاقىرىش
 study.verbs_daily,try,سىناش
 study.verbs_daily,use,ئىشلىتىش
-study.verbs_daily,change,قايتۇرۇلغان پۇل
+study.verbs_daily,change,ئۆزگەرتىش
 study.verbs_daily,build,سېلىش
 study.verbs_daily,break,بۇزۇش
 study.verbs_daily,fix,ئوڭشاش
@@ -1580,7 +1580,7 @@ life.produce,guava,
 life.produce,papaya,
 life.produce,tomato,پومىدور
 life.produce,potato,كارتوشكا
-life.produce,eggplant,پاقلان
+life.produce,eggplant,پېدىگەن
 life.produce,cauliflower,
 life.produce,cabbage,
 life.produce,peas,

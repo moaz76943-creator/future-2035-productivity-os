@@ -4,6 +4,7 @@ import 'package:future_os/core/database/app_database.dart';
 import 'package:future_os/core/providers/core_providers.dart';
 import 'package:future_os/features/focus/application/focus_controller.dart';
 import 'package:future_os/features/focus/application/focus_providers.dart';
+import 'package:future_os/features/focus/data/focus_repository.dart';
 import 'package:future_os/features/focus/domain/focus_engine.dart';
 import 'package:future_os/features/focus/domain/focus_timer_state.dart';
 import 'package:future_os/features/notifications/application/notification_providers.dart';
@@ -305,6 +306,42 @@ void main() {
     expect(s.active!.phase, FocusPhase.work);
     expect(s.active!.taskId, taskId);
     expect(s.active!.completedWorkCycles, 2);
+    c.dispose();
+  });
+
+  test('reset returns the pending snapshot and undo restores it, guarded '
+      'when a new phase started', () async {
+    await FocusRepository(env.db).savePending(const PendingPhase(FocusPhase.shortBreak, 2));
+    final c = await launch();
+    final ctrl = c.read(focusControllerProvider.notifier);
+    expect(c.read(focusControllerProvider).pending!.cycles, 2);
+
+    final forgotten = await ctrl.resetCycle();
+    expect(forgotten!.phase, FocusPhase.shortBreak);
+    expect(forgotten.cycles, 2);
+    expect(c.read(focusControllerProvider).pending, isNull);
+    expect(await c.read(focusRepositoryProvider).loadPending(), isNull);
+    // Resetting again forgets nothing.
+    expect(await ctrl.resetCycle(), isNull);
+
+    await ctrl.restorePending(forgotten);
+    var s = c.read(focusControllerProvider);
+    expect(s.pending!.phase, FocusPhase.shortBreak);
+    expect(s.pending!.cycles, 2);
+    final stored = await c.read(focusRepositoryProvider).loadPending();
+    expect(stored!.phase, FocusPhase.shortBreak);
+    expect(stored.cycles, 2);
+
+    // A new phase started meanwhile: undo must not trample it.
+    await ctrl.start(mode: FocusMode.pomodoro);
+    s = c.read(focusControllerProvider);
+    expect(s.active!.phase, FocusPhase.shortBreak);
+    expect(s.active!.completedWorkCycles, 2);
+    await ctrl.restorePending(const PendingPhase(FocusPhase.work, 0));
+    s = c.read(focusControllerProvider);
+    expect(s.pending, isNull);
+    expect(s.active!.completedWorkCycles, 2);
+    expect(await c.read(focusRepositoryProvider).loadPending(), isNull);
     c.dispose();
   });
 

@@ -1,5 +1,5 @@
 branch,en,zh_Hant
-life.produce,kiwi,獼猴桃
+life.produce,kiwi,奇異果
 life.produce,leek,韭蔥
 life.produce,rind,果皮
 life.produce,ripe,成熟的
@@ -7,9 +7,9 @@ life.produce,olive,橄欖
 life.produce,citrus,柑橘類
 life.produce,fennel,茴香
 life.produce,lychee,荔枝
-life.produce,orange,橙子
+life.produce,orange,柳橙
 life.produce,turnip,蕪菁
-life.produce,avocado,牛油果
+life.produce,avocado,酪梨
 life.produce,cassava,木薯
 life.produce,coconut,椰子
 life.produce,rhubarb,大黃
@@ -20,7 +20,7 @@ life.produce,tamarind,羅望子
 life.produce,artichoke,洋薊
 life.produce,asparagus,蘆筍
 life.produce,blueberry,藍莓
-life.produce,jackfruit,菠蘿蜜
+life.produce,jackfruit,波羅蜜
 life.produce,persimmon,柿子
 life.produce,raspberry,覆盆子
 life.produce,blackberry,黑莓
@@ -28,7 +28,7 @@ life.produce,grapefruit,葡萄柚
 life.produce,watercress,西洋菜
 life.produce,star fruit,楊桃
 life.produce,dragon fruit,火龍果
-life.produce,sweet potato,紅薯
+life.produce,sweet potato,地瓜
 life.produce,spring onion,蔥
 life.produce,fruit basket,果籃
 life.produce,Brussels sprout,球芽甘藍
@@ -146,7 +146,7 @@ home.kitchen,toaster,烤麵包機
 home.kitchen,dishwasher,洗碗機
 home.kitchen,refrigerator,冰箱
 home.kitchen,dish rack,碗架
-home.kitchen,dish soap,洗潔精
+home.kitchen,dish soap,洗碗精
 home.kitchen,lunch box,飯盒
 home.cooking_tools,oven mitt,烤箱手套
 home.kitchen,oven mitt,烤箱手套
@@ -168,9 +168,9 @@ home.kitchen,measuring spoon,量匙
 home.kitchen,parchment paper,烘焙紙
 home.cooking_tools,pressure cooker,高壓鍋
 home.kitchen,pressure cooker,高壓鍋
-home.kitchen,espresso machine,意式咖啡機
+home.kitchen,espresso machine,義式咖啡機
 home.kitchen,storage container,儲物盒
-home.kitchen,ice cube tray,冰格
+home.kitchen,ice cube tray,製冰盒
 home.cooking_tools,mortar and pestle,研缽
 home.kitchen,mortar and pestle,研缽
 home.cooking_tools,steamer,蒸鍋
@@ -182,7 +182,7 @@ life.shopping,rebate,折扣
 life.shopping,vendor,賣家
 life.shopping,durable,耐用的
 life.shopping,invoice,發票
-life.shopping,cashback,現金返還
+life.shopping,cashback,現金回饋
 life.shopping,exchange,換貨
 life.shopping,haggling,討價還價
 life.shopping,defective,有缺陷的
@@ -227,12 +227,12 @@ life.restaurant,al dente,彈牙
 life.restaurant,no sugar,無糖
 life.restaurant,less salt,少鹽
 life.restaurant,side dish,配菜
-life.restaurant,drinks menu,飲品選單
+life.restaurant,drinks menu,飲品菜單
 life.restaurant,extra spicy,特辣
-life.restaurant,dessert menu,甜點選單
+life.restaurant,dessert menu,甜點菜單
 life.restaurant,special dish,特色菜
 life.restaurant,window table,靠窗的桌子
-life.restaurant,daily special,今日特色
+life.restaurant,daily special,今日特餐
 life.restaurant,vegetarian dish,素食
 life.restaurant,reserve a table,訂位
 study.questions_pron,all,所有

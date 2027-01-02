@@ -13,6 +13,11 @@ import re
 import urllib.error
 import urllib.request
 
+if __package__:
+    from .provider_http import open_provider
+else:
+    from provider_http import open_provider
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 
@@ -21,17 +26,21 @@ def call(url, headers, body=None):
     req = urllib.request.Request(url, data=json.dumps(body).encode() if body else None, headers=headers,
                                  method='POST' if body else 'GET')
     try:
-        with urllib.request.urlopen(req, timeout=40) as r:
+        with open_provider(req, timeout=40) as r:
             return r.status, r.read().decode(errors='ignore')
     except urllib.error.HTTPError as e:
-        return e.code, e.read().decode(errors='ignore')
+        detail = e.read(8192).decode(errors='ignore')
+        for name, value in headers.items():
+            if name.lower() in ('authorization', 'x-goog-api-key'):
+                detail = detail.replace(value.removeprefix('Bearer '), '')
+        return e.code, detail
     except Exception as e:  # noqa: BLE001
         return 0, type(e).__name__
 
 
 def word(text):
     m = re.search(r'"status"\s*:\s*"([A-Z_]+)"', text) or re.search(r'"code"\s*:\s*"?([A-Za-z_0-9]+)"?', text)
-    return m.group(1) if m else re.sub(r'[A-Za-z0-9_\-]{24,}', '…', re.sub(r'\s+', ' ', text))[:60]
+    return m.group(1) if m and len(m.group(1)) <= 32 else 'unavailable'
 
 
 def main():

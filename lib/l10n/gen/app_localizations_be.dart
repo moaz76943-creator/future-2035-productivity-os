@@ -1724,7 +1724,7 @@ class AppLocalizationsBe extends AppLocalizations {
   String get themeLight => 'Светлая';
 
   @override
-  String get themeDark => 'Цёмная';
+  String get themeDark => 'Мяккая';
 
   @override
   String get themeSystem => 'Сістэмная';
@@ -2872,7 +2872,7 @@ class AppLocalizationsBe extends AppLocalizations {
       'Выберыце мову ўсёй праграмы. Назвы паказваюцца на іх уласнай мове.';
 
   @override
-  String get settingsThemeHint => 'Светлая, цёмная або як у сістэме';
+  String get settingsThemeHint => 'Выберыце тэму';
 
   @override
   String settingsDecrease(String setting) {
@@ -4432,12 +4432,6 @@ class AppLocalizationsBe extends AppLocalizations {
       'Уключыце да шасці сапраўдных запісаў, наладзьце гучнасць кожнага і захавайце мікс з назвай. Яны гучаць у фоне, а таймер сну можа іх спыніць. Музыка не выкарыстоўваецца.';
 
   @override
-  String get faqReadingQ => 'Як чытаць свае тэксты?';
-
-  @override
-  String get faqReadingA => 'Адкрыйце студыю чытання, дадайце тэкст або файл і чытайце па-свойму. Націсніце сказ, каб паслухаць яго і захаваць як картку. Падчас чытання могуць гучаць ціхія гукі прыроды.';
-
-  @override
   String get faqCalendarQ => 'Ці можа каляндар паказваць даты па хіджры?';
 
   @override
@@ -5648,4 +5642,11 @@ class AppLocalizationsBe extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Стандартная выява';
+
+  @override
+  String get faqReadingQ => 'Як чытаць свае тэксты?';
+
+  @override
+  String get faqReadingA =>
+      'Адкрыйце студыю чытання, дадайце тэкст або файл і чытайце па-свойму. Націсніце сказ, каб паслухаць яго і захаваць як картку. Падчас чытання могуць гучаць ціхія гукі прыроды.';
 }

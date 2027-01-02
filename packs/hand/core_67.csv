@@ -10,8 +10,8 @@ study.adverbs,finally,akhirnya,cuối cùng,마침내,ついに,অবশেষ�
 study.adverbs,first of all,pertama sekali,trước hết,우선,まず,প্রথমে,أولاً,اول از همه,سب سے پہلے,首先,ก่อนอื่น,пре свега
 study.adverbs,for example,contohnya,ví dụ,예를 들어,例えば,উদাহরণস্বরূপ,على سبيل المثال,برای مثال,مثال کے طور پر,例如,ตัวอย่างเช่น,на пример
 study.adverbs,later,kemudian,sau đó,나중에,後で,পরে,لاحقاً,بعداً,بعد میں,稍后,ทีหลัง,касније
-study.adverbs,maybe,mungkin,có lẽ,아마도,たぶん,হয়তো,ربما,شاید,شاید,也许,บางที,можда
-study.adverbs,nearby,berdekatan,gần đây,근처에,近くに,কাছাকাছি,بالقرب,نزدیک,قریب,附近,ใกล้ๆ,у близини
+study.adverbs,maybe,mungkin,có lẽ,아마도,たぶん,হয়তো,ربما,شاید,شاید,也许,อาจจะ,можда
+study.adverbs,nearby,berdekatan,ở gần,근처에,近くに,কাছাকাছি,بالقرب,نزدیک,قریب,附近,ใกล้ๆ,у близини
 study.adverbs,nowadays,pada masa kini,ngày nay,요즘,最近では,আজকাল,في هذه الأيام,امروزه,آج کل,如今,ทุกวันนี้,данас
 study.adverbs,nowhere,tiada di mana-mana,không nơi nào,아무 데도,どこにも,কোথাও না,لا مكان,هیچ‌جا,کہیں نہیں,无处,ไม่มีที่ไหน,нигде
 study.adverbs,probably,barangkali,có thể là,아마,おそらく,সম্ভবত,على الأرجح,احتمالاً,غالباً,大概,น่าจะ,вероватно
@@ -51,13 +51,13 @@ study.verbs_daily,work,bekerja,làm việc,일하다,働く,কাজ করা,
 study.verbs_daily,write,menulis,viết,쓰다,書く,লেখা,يكتب,نوشتن,لکھنا,写,เขียน,писати
 life.appearance,bald,botak,hói,대머리의,はげた,টাকমাথা,أصلع,کچل,گنجا,秃头的,หัวล้าน,ћелав
 life.appearance,bangs,jambul,tóc mái,앞머리,前髪,সামনের চুল,غرة,چتری,ماتھے کے بال,刘海,หน้าม้า,шишке
-life.appearance,blond hair,rambut perang,tóc vàng hoe,금발,金髪,সোনালি চুল,شعر أشقر,موی بلوند,سنہرے بال,金发,ผมสีบลอนด์,плава коса
+life.appearance,blond hair,rambut keemasan,tóc vàng hoe,금발,金髪,সোনালি চুল,شعر أشقر,موی بلوند,سنہرے بال,金发,ผมสีบลอนด์,плава коса
 life.appearance,black eyes,mata hitam,mắt đen,검은 눈,黒い目,কালো চোখ,عيون سوداء,چشم سیاه,کالی آنکھیں,黑眼睛,ตาสีดำ,црне очи
-life.appearance,chubby,montel,mũm mĩm,통통한,ぽっちゃりした,গোলগাল,ممتلئ,تپل,موٹا مٹا,胖乎乎的,อวบ,буцмаст
+life.appearance,chubby,montel,mũm mĩm,통통한,ぽっちゃりした,গোলগাল,ممتلئ,تپل,گول مٹول,胖乎乎的,อวบ,буцмаст
 life.appearance,dimples,lesung pipit,má lúm đồng tiền,보조개,えくぼ,টোল,غمازات,چال گونه,گال کے گڑھے,酒窝,ลักยิ้ม,јамице
 life.appearance,freckles,bintik-bintik,tàn nhang,주근깨,そばかす,ফুটকি,نمش,کک‌ومک,چھائیاں,雀斑,ฝ้ากระ,пеге
 life.appearance,gray hair,rambut beruban,tóc bạc,흰머리,白髪,পাকা চুল,شعر رمادي,موی خاکستری,سفید بال,白发,ผมหงอก,седа коса
-life.appearance,mustache,misai,ria mép,콧수염,口ひげ,গোঁফ,شارب,سبیل,مونچھیں,胡子,หนวด,бркови
+life.appearance,mustache,misai,ria mép,콧수염,口ひげ,গোঁফ,شارب,سبیل,مونچھیں,小胡子,หนวด,бркови
 life.appearance,straight hair,rambut lurus,tóc thẳng,직모,直毛,সোজা চুল,شعر مستقيم,موی صاف,سیدھے بال,直发,ผมตรง,права коса
 life.appearance,dark skin,kulit gelap,da ngăm,짙은 피부,浅黒い肌,শ্যামলা ত্বক,بشرة داكنة,پوست تیره,گہری رنگت,深色皮肤,ผิวคล้ำ,тамна пути
 life.appearance,fair skin,kulit cerah,da trắng,하얀 피부,色白の肌,ফর্সা ত্বক,بشرة فاتحة,پوست روشن,گوری رنگت,白皙皮肤,ผิวขาว,светла пути
@@ -89,7 +89,7 @@ world.materials_shop,ring,cincin,nhẫn,반지,指輪,আংটি,خاتم,ان
 world.materials,pearl material,mutiara,ngọc trai,진주,真珠,মুক্তা,لؤلؤ,مروارید,موتی,珍珠,ไข่มุก,бисер
 world.materials,granite,granit,đá granit,화강암,御影石,গ্রানাইট,جرانيت,گرانیت,گرینائٹ,花岗岩,หินแกรนิต,гранит
 world.materials,gravel,kerikil,sỏi,자갈,砂利,নুড়ি,حصى,شن,بجری,碎石,กรวด,шљунак
-world.materials,jute,goni,đay,황마,ジュート,পাট,جوت,کنف,پٹ سن,黄麻,ปอกระเจา,јута
+world.materials,jute,goni,đay,황마,ジュート,পাট,جوت,چتایی,پٹ سن,黄麻,ปอกระเจา,јута
 world.materials,linen,linen,vải lanh,린넨,リネン,লিনেন,كتان,کتان,کتان,亚麻布,ผ้าลินิน,лан
 world.materials,nylon,nilon,ni lông,나일론,ナイロン,নাইলন,نايلون,نایلون,نائیلون,尼龙,ไนลอน,најлон
 world.materials,polyester,poliester,polyester,폴리에스터,ポリエステル,পলিয়েস্টার,بوليستر,پلی‌استر,پالئیےسٹر,涤纶,โพลีเอสเตอร์,полиестер
@@ -107,7 +107,7 @@ world.professions,barber,tukang gunting rambut,thợ cắt tóc,이발사,理容
 world.professions,clerk,kerani,nhân viên văn phòng,사무원,事務員,কেরানি,موظف,کارمند,کلرک,职员,เสมียน,службеник
 world.professions,dentist doctor,doktor gigi,nha sĩ,치과 의사,歯科医,দন্তচিকিৎসক,طبيب أسنان,دندانپزشک,دانتوں کا ڈاکٹر,牙医,ทันตแพทย์,зубар
 world.professions,designer,pereka,nhà thiết kế,디자이너,デザイナー,ডিজাইনার,مصمم,طراح,ڈیزائنر,设计师,นักออกแบบ,дизајнер
-world.professions,fisherman,nelayan,ngư dân,어부,漁師,জেলে,صياد,ماهیگیر,ماہی گیر,渔夫,ชาวประมง,рибар
+world.professions,fisherman,nelayan,ngư dân,어부,漁師,জেলে,صياد سمك,ماهیگیر,ماہی گیر,渔夫,ชาวประมง,рибар
 world.professions,labourer,buruh,người lao động,노동자,労働者,শ্রমিক,عامل,کارگر,مزدور,劳工,กรรมกร,радник
 world.professions,manager boss,pengurus,người quản lý,매니저,マネージャー,ব্যবস্থাপক,مدير,مدیر,منیجر,经理,ผู้จัดการ,менаџер
 world.professions,mason,tukang batu,thợ nề,석공,石工,রাজমিস্ত্রি,بنّاء,بنا,معمار مزدور,泥瓦匠,ช่างก่ออิฐ,зидар
@@ -122,4 +122,4 @@ world.workplace_tools,work gloves,sarung tangan kerja,găng tay lao động,작�
 world.workplace_tools,work boots,but kerja,ủng lao động,작업화,作業靴,কাজের বুট,حذاء عمل,پوتین کار,کام کے جوتے,工作靴,รองเท้าบูทนิรภัย,радне чизме
 world.workplace_tools,welding,kimpalan,hàn,용접,溶接,ঝালাই,لحام,جوشکاری,ویلڈنگ,焊接,การเชื่อมโลหะ,заваривање
 world.workplace_tools,ledger,lejar,sổ cái,장부,元帳,খতিয়ান,دفتر حسابات,دفتر کل,کھاتا,账簿,สมุดบัญชี,главна књига
-world.workplace_tools,scaffold,perancah,giàn giáo,비계,足場,ভারা,سقالة,داربست,سہارا ڈھانچہ,脚手架,นั่งร้าน,скела
+world.workplace_tools,scaffold,perancah,giàn giáo,비계,足場,ভারা,سقالة,داربست,مچان,脚手架,นั่งร้าน,скела

@@ -157,7 +157,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
                       key: const ValueKey('onboard-next'),
                       style: FilledButton.styleFrom(
                         minimumSize: const Size(160, 52),
-                        backgroundColor: hue.a,
+                        backgroundColor: fillForWhiteText(hue.a),
                       ),
                       onPressed: _finishing ? null : (last ? _finish : () => _go(_step + 1)),
                       icon: Icon(last ? Icons.check_rounded : Icons.arrow_forward_rounded),

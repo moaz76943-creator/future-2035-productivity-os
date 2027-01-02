@@ -21,7 +21,8 @@ import subprocess
 import sys
 import unicodedata
 
-from l10n_common import (PLURAL_CATS, RES, ROOT, RTL, RTL_SCRIPTS, base_code, languages,
+from l10n_common import (CUSTOM_DATE_LOCALES, PLURAL_CATS, RES, ROOT, RTL, RTL_SCRIPTS,
+                         base_code, languages,
                          load_arb, load_manifest, message_keys, support_data)
 
 DART = ROOT / 'lib' / 'app' / 'localization' / 'app_languages.g.dart'
@@ -77,14 +78,20 @@ def theme_key(lang):
     return f"{base_code(lang['code'])}-{s}" if s else base_code(lang['code'])
 
 
+# Direction uses the fonts' key, `languageCode[-scriptCode]`. A bare language
+# code cannot hold Punjabi, which is Gurmukhi as `pa` and Shahmukhi as
+# `pa_Arab`: the old set either rejected pa_Arab or turned Gurmukhi around.
+direction_key = theme_key
+
+
 def esc(s):
     return s.replace('\\', '\\\\').replace("'", "\\'")
 
 
 def render_dart(manifest):
-    rtl = sorted(RTL | {base_code(l['code']) for l in manifest if l['script'] in RTL_SCRIPTS})
+    rtl = sorted(RTL | {direction_key(l) for l in manifest if l['script'] in RTL_SCRIPTS})
     out = [HEADER, "part of 'app_locales.dart';\n",
-           'const _rtlLanguages = {' + ', '.join(f"'{c}'" for c in rtl) + '};\n',
+           'const _rtlDirectionKeys = {' + ', '.join(f"'{c}'" for c in rtl) + '};\n',
            '/// Display order of the language picker (most used first).',
            'const _languages = <SupportedLanguage>[']
     for l in manifest:
@@ -129,13 +136,26 @@ def problems(manifest):
                 errs.append(f'languages.json: {l.get("code", "?")} has no "{f}"')
         if base_code(l.get('code', '')) in ('he', 'iw'):
             errs.append('Hebrew is not part of this app')
-        if l.get('intl') and l['intl'] not in data['intl_dates']:
+        if l.get('intl') and l['intl'] not in data['intl_dates'] \
+                and l['intl'] not in CUSTOM_DATE_LOCALES:
             errs.append(f"{l['code']}: intl locale {l['intl']} has no date data; use a listed one "
-                        f"(tool/data/l10n_support.json intl_dates), e.g. en")
+                        f"(tool/data/l10n_support.json intl_dates), or give it a table in "
+                        f"lib/app/localization/custom_date_data.dart and list it in "
+                        f"CUSTOM_DATE_LOCALES (tool/l10n_common.py)")
         if l.get('code') and base_code(l['code']) not in PLURAL_CATS:
             errs.append(f"{l['code']}: add its CLDR plural categories to PLURAL_CATS (tool/l10n_common.py)")
-        if (l.get('script') in RTL_SCRIPTS) != (base_code(l.get('code', '')) in RTL):
-            errs.append(f"{l['code']}: script {l.get('script')} and the RTL list in l10n_common.py disagree")
+        # Direction follows the writing system. A language that names its
+        # script is judged by that script (pa_Arab right to left, pa not);
+        # only a bare language consults the RTL list.
+        script_rtl = l.get('script') in RTL_SCRIPTS
+        effective = script_rtl if l.get('localeScript') else base_code(l.get('code', '')) in RTL
+        if script_rtl != effective:
+            errs.append(f"{l['code']}: script {l.get('script')} runs "
+                        f"{'right to left' if script_rtl else 'left to right'} but nothing says so; "
+                        f"give it a \"localeScript\" or fix the RTL list in l10n_common.py")
+        if l.get('localeScript') and l['localeScript'] != l.get('script'):
+            errs.append(f"{l['code']}: localeScript {l['localeScript']} is not its script "
+                        f"{l.get('script')}; fonts and direction would disagree")
     for c in sorted(set(codes) - set(languages())):
         errs.append(f'languages.json lists {c} but lib/l10n/app_{c}.arb is missing')
     for c in sorted(set(languages()) - set(codes)):

@@ -79,6 +79,11 @@ class HabitsScreen extends ConsumerWidget {
       slivers: [
         SliverAsyncValueView<_Data>(
           value: combined,
+          onRetry: () {
+            ref.invalidate(habitsListProvider);
+            ref.invalidate(habitAllCountsProvider);
+            ref.invalidate(habitAllPausesProvider);
+          },
           data: (d) {
             final (list, allCounts, allPauses) = d;
             if (list.isEmpty) {

@@ -83,8 +83,20 @@ class FlashOverview {
 }
 
 class ImportResult {
-  const ImportResult({required this.added, required this.duplicates, required this.invalid});
+  const ImportResult({
+    required this.added,
+    required this.duplicates,
+    required this.invalid,
+    this.similar = 0,
+  });
   final int added;
+
+  /// Cards the deck already held as written, so nothing was added for them.
   final int duplicates;
   final int invalid;
+
+  /// Added cards whose search key matches a card the deck holds — `qol`
+  /// beside `qoʻl`, a second sense of one front, an accent apart. They are
+  /// in the deck; the count is what the screen can say about them.
+  final int similar;
 }

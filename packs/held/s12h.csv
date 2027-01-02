@@ -1,0 +1,669 @@
+kind,lang,branch,en,word,reason
+word,sl,phrases.opinion,i have mixed feelings about it,glede tega imam mešane občutke,blocked by content rules
+word,eu,phrases.opinion,it depends on the situation,egoeraren araberakoa da,same word as another concept in the topic
+word,sw,phrases.opinion,on the contrary,kinyume chake,word already in the language
+word,az,phrases.opinion,on the contrary,əksinə,word already in the language
+word,is,phrases.pain,i have had a fever since yesterday,ég er búinn að vera með hita síðan í gær,not a short term
+word,az,phrases.pain,my head hurts,başım ağrıyır,word already in the language
+word,is,phrases.pain,my throat is sore,mér er illt í hálsinum,same word as another concept in the topic
+word,az,phrases.pain,my throat is sore,boğazım ağrıyır,same word as another concept in the topic
+word,az,phrases.pain,my tooth hurts,dişim ağrıyır,same word as another concept in the topic
+word,az,phrases.pharmacy,should i take it with food,bunu yeməklə qəbul etməliyəm,same word as another concept in the topic
+word,az,phrases.reply,after all,hər halda,word already in the language
+word,sw,phrases.reply,anyway,hata hivyo,word already in the language
+word,az,phrases.reply,as a result,nəticədə,word already in the language
+word,sw,phrases.reply,in addition to that,zaidi ya hayo,word already in the language
+word,az,phrases.reply,in addition to that,bundan əlavə,word already in the language
+word,is,phrases.reply,in fact,reyndar,word already in the language
+word,eu,phrases.reply,in fact,izan ere,word already in the language
+word,az,phrases.reply,in fact,əslində,word already in the language
+word,sw,phrases.reply,not yet,bado,word already in the language
+word,sw,phrases.reply,sure thing,bila shaka,word already in the language
+word,az,phrases.reply,sure thing,əlbəttə,word already in the language
+word,az,phrases.request,could you open the window,pəncərəni aça bilərsən,word already in the language
+word,eu,phrases.request,could you speak louder,ozenago hitz egin dezakezu,word already in the language
+word,az,phrases.routine_talk,i have breakfast every morning,hər səhər səhər yeməyi yeyirəm,repeated word (degenerate text)
+word,is,phrases.routine_talk,i have lunch at noon,ég borða hádegismat á hádegi,same word as another concept in the topic
+word,eu,phrases.routine_talk,i have lunch at noon,eguerdian bazkaltzen dut,same word as another concept in the topic
+word,is,phrases.routine_talk,i usually get home around six,ég kem yfirleitt heim um sexleytið,blocked by content rules
+word,is,phrases.routine_talk,set the alarm for six o'clock,stilltu vekjaraklukkuna á sex,blocked by content rules
+word,sw,phrases.shop_price,how much does this cost,hii ni bei gani,word already in the language
+word,is,phrases.shop_price,how much does this cost,hvað kostar þetta,word already in the language
+word,is,phrases.shop_price,how much is this,hvað kostar þetta,word already in the language
+word,az,phrases.shop_price,how much is this,bu neçəyədir,word already in the language
+word,eu,phrases.shop_price,how much is this one,zenbat da hau,same word as another concept in the topic
+word,is,phrases.shop_price,is delivery included,er heimsending innifalin,same word as another concept in the topic
+word,eu,phrases.shop_price,is delivery included,bidalketa barne dago,same word as another concept in the topic
+word,sw,phrases.sights,can i take pictures here,naweza kupiga picha hapa,same word as another concept in the topic
+word,is,phrases.sights,can i take pictures here,má ég taka myndir hér,same word as another concept in the topic
+word,eu,phrases.sights,can i take pictures here,argazkiak atera ditzaket hemen,same word as another concept in the topic
+word,az,phrases.sights,can i take pictures here,burada şəkil çəkmək olar,same word as another concept in the topic
+word,af,phrases.smalltalk,and you,en jy,word already in the language
+word,is,phrases.smalltalk,by the way,annars,word already in the language
+word,az,phrases.smalltalk,by the way,yeri gəlmişkən,word already in the language
+word,sw,phrases.smalltalk,how is your family doing,familia yako inaendeleaje,same word as another concept in the topic
+word,is,phrases.smalltalk,how is your family doing,hvernig hefur fjölskyldan þín það,same word as another concept in the topic
+word,gl,phrases.sorry,i did not mean to,non foi a miña intención,word already in the language
+word,sw,phrases.sorry,it was my mistake,lilikuwa kosa langu,same word as another concept in the topic
+word,is,phrases.sorry,sorry i am late,afsakið seinkunina,word already in the language
+word,eu,phrases.tech,what is the wifi password,zein da wifiaren pasahitza,same word as another concept in the topic
+word,is,phrases.thanks,do not mention it,ekkert að þakka,word already in the language
+word,eu,phrases.thanks,do not mention it,ez horregatik,word already in the language
+word,az,phrases.thanks,do not mention it,dəyməz,word already in the language
+word,az,phrases.thanks,my pleasure,məmnuniyyətlə,word already in the language
+word,eu,phrases.time_plans,i have to leave now,orain joan behar dut,word already in the language
+word,az,phrases.time_plans,i have to leave now,indi getməliyəm,word already in the language
+word,is,phrases.time_plans,let us meet at six,hittumst klukkan sex,blocked by content rules
+word,sw,phrases.time_plans,what day is it today,leo ni siku gani,same word as another concept in the topic
+word,sw,phrases.transport,drive safely,endesha kwa uangalifu,word already in the language
+word,sw,phrases.transport,watch out,jihadhari,blocked by content rules
+word,eu,phrases.transport,watch out,kontuz,word already in the language
+word,sw,phrases.weather,it is warm today,kuna joto leo,same word as another concept in the topic
+word,sw,phrases.wishes,enjoy your vacation,furahia likizo yako,same word as another concept in the topic
+word,is,phrases.wishes,enjoy your vacation,njóttu frísins,same word as another concept in the topic
+word,eu,phrases.wishes,enjoy your vacation,ondo pasa oporretan,same word as another concept in the topic
+word,sw,phrases.wishes,happy birthday to you,heri ya siku ya kuzaliwa,word already in the language
+word,is,phrases.wishes,happy birthday to you,til hamingju með afmælið,word already in the language
+word,is,phrases.wishes,have a nice weekend,góða helgi,word already in the language
+word,az,phrases.wishes,have a nice weekend,həftəsonun xoş keçsin,word already in the language
+word,sw,phrases.wishes,wishing you all the best,nakutakia kila la heri,same word as another concept in the topic
+word,eu,phrases.wishes,wishing you all the best,onena opa dizut,same word as another concept in the topic
+word,az,phrases.wishes,wishing you all the best,sənə hər şeyin ən yaxşısını arzulayıram,same word as another concept in the topic
+word,lt,study.adverbs,anywhere,bet kur,blocked by content rules
+word,sq,study.adverbs,anywhere,kudo,word already in the language
+word,sw,study.adverbs,far away,mbali,word already in the language
+word,sw,study.adverbs,first of all,kwanza kabisa,word already in the language
+word,sw,study.adverbs,for example,kwa mfano,word already in the language
+word,is,study.adverbs,for example,til dæmis,word already in the language
+word,eu,study.adverbs,for example,adibidez,word already in the language
+word,az,study.adverbs,for example,məsələn,word already in the language
+word,sw,study.adverbs,later,baadaye,word already in the language
+word,sw,study.adverbs,really,kweli,word already in the language
+word,is,study.business,boss,yfirmaður,word already in the language
+word,sw,study.business,branch office,tawi,word already in the language
+word,az,study.business,loss,zərər,word already in the language
+word,az,study.business,negotiation,danışıq,word already in the language
+word,is,study.business,presentation,kynning,word already in the language
+word,az,study.business,presentation,təqdimat,word already in the language
+word,sw,study.business,sales,mauzo,word already in the language
+word,az,study.business,sales,satış,word already in the language
+word,eu,study.calendar,midday,eguerdi,word already in the language
+word,fil,study.calendar,transient,pansamantala,word already in the language
+word,eu,study.calendar,trimester,hiruhileko,same word as another concept in the topic
+word,eu,study.calendar,twilight,ilunabar,same word as another concept in the topic
+word,az,study.computing,chat,çat,word already in the language
+word,sw,study.computing,hyperlink,kiungo,word already in the language
+word,sw,study.computing,login,ingia,word already in the language
+word,az,study.computing,login,daxil olmaq,word already in the language
+word,sw,study.computing,logout,ondoka,word already in the language
+word,is,study.computing,logout,útskráning,word already in the language
+word,is,study.computing,mobile app,smáforrit,word already in the language
+word,gl,study.documents,agreement,acordo,word already in the language
+word,mk,study.documents,agreement,договор,word already in the language
+word,be,study.documents,driving licence,вадзіцельскае пасведчанне,word already in the language
+word,fil,study.grammar_links,albeit,bagaman,word already in the language
+word,eu,study.grammar_links,albeit,nahiz eta,word already in the language
+word,eu,study.grammar_links,alternatively,bestela,word already in the language
+word,eu,study.grammar_links,equally,berdin,word already in the language
+word,fil,study.grammar_links,explicitly,tahasan,word already in the language
+word,eu,study.grammar_links,furthermore,gainera,word already in the language
+word,eu,study.grammar_links,nevertheless,hala ere,word already in the language
+word,eu,study.grammar_links,precisely,zehazki,word already in the language
+word,eu,study.grammar_links,previously,aurretik,word already in the language
+word,eu,study.grammar_links,specifically,zehazki,word already in the language
+word,eu,study.grammar_links,subsequently,ondoren,word already in the language
+word,eu,study.grammar_links,while,bitartean,word already in the language
+word,sl,study.language_learning,preposition word,predlog,word already in the language
+word,mk,study.language_learning,preposition word,предлог,word already in the language
+word,sw,study.media_news,reporter,mwandishi wa habari,word already in the language
+word,sw,study.media_news,weather report,utabiri wa hali ya hewa,word already in the language
+word,az,study.media_news,weather report,hava proqnozu,word already in the language
+word,fil,study.numbers_time,lag,pagkaantala,word already in the language
+word,lt,study.office_tech,desk calculator,skaičiuotuvas,word already in the language
+word,lv,study.office_tech,desk calculator,kalkulators,word already in the language
+word,sl,study.office_tech,desk calculator,kalkulator,word already in the language
+word,et,study.office_tech,desk calculator,kalkulaator,word already in the language
+word,gl,study.office_tech,desk calculator,calculadora,word already in the language
+word,af,study.office_tech,desk calculator,sakrekenaar,word already in the language
+word,sq,study.office_tech,desk calculator,makinë llogaritëse,word already in the language
+word,mk,study.office_tech,desk calculator,калкулатор,word already in the language
+word,be,study.office_tech,desk calculator,калькулятар,word already in the language
+word,fil,study.office_tech,desk calculator,calculator,word already in the language
+word,sw,study.office_tech,desk calculator,kikokotoo,word already in the language
+word,is,study.office_tech,desk calculator,reiknivél,word already in the language
+word,az,study.office_tech,desk calculator,kalkulyator,word already in the language
+word,sw,study.office_tech,desk lamp,taa ya mezani,word already in the language
+word,eu,study.office_tech,hole punch,zulagailu,word already in the language
+word,et,study.office_tech,power strip,pikendusjuhe,word already in the language
+word,mk,study.office_tech,power strip,продолжен кабел,word already in the language
+word,is,study.office_tech,power strip,fjöltengi,word already in the language
+word,az,study.office_tech,power strip,uzadıcı,word already in the language
+word,lt,study.office_tech,projector device,projektorius,word already in the language
+word,lv,study.office_tech,projector device,projektors,word already in the language
+word,sl,study.office_tech,projector device,projektor,word already in the language
+word,et,study.office_tech,projector device,projektor,word already in the language
+word,gl,study.office_tech,projector device,proxector,word already in the language
+word,af,study.office_tech,projector device,projektor,word already in the language
+word,sq,study.office_tech,projector device,projektor,word already in the language
+word,mk,study.office_tech,projector device,проектор,word already in the language
+word,be,study.office_tech,projector device,праектар,word already in the language
+word,fil,study.office_tech,projector device,proyektor,word already in the language
+word,sw,study.office_tech,projector device,projekta,word already in the language
+word,is,study.office_tech,projector device,skjávarpi,word already in the language
+word,az,study.office_tech,projector device,proyektor,word already in the language
+word,gl,study.phone_comm,dial,marcar,word already in the language
+word,af,study.phone_comm,dial,skakel,word already in the language
+word,gl,study.phone_comm,recharge,recarga,word already in the language
+word,be,study.phone_comm,recharge,зарадка,word already in the language
+word,az,study.phone_comm,ringtone,zəng melodiyası,blocked by content rules
+word,lt,study.phone_comm,speaker phone,garsiakalbis,word already in the language
+word,lv,study.phone_comm,speaker phone,skaļrunis,word already in the language
+word,sl,study.phone_comm,speaker phone,zvočnik,word already in the language
+word,gl,study.phone_comm,speaker phone,altofalante,word already in the language
+word,af,study.phone_comm,speaker phone,luidspreker,word already in the language
+word,sq,study.phone_comm,speaker phone,altoparlant,word already in the language
+word,mk,study.phone_comm,speaker phone,звучник,word already in the language
+word,sw,study.phone_comm,speaker phone,kipaza sauti,word already in the language
+word,is,study.phone_comm,speaker phone,hátalari,word already in the language
+word,eu,study.phone_comm,speaker phone,bozgorailu,word already in the language
+word,af,study.phone_comm,voice message,stemboodskap,word already in the language
+word,sw,study.phone_comm,voice message,ujumbe wa sauti,word already in the language
+word,sq,study.polite_phrases,at your earliest convenience,sa më shpejt të jetë e mundur,word already in the language
+word,az,study.polite_phrases,could you please,zəhmət olmasa,word already in the language
+word,lv,study.polite_phrases,i am at your service,esmu jūsu rīcībā,word already in the language
+word,mk,study.polite_phrases,i would be most appreciative,би бил многу благодарен,word already in the language
+word,be,study.polite_phrases,please let me know,"калі ласка, паведаміце мне",word already in the language
+word,az,study.polite_phrases,respectfully,hörmətlə,word already in the language
+word,be,study.polite_phrases,respectfully yours,з павагай,word already in the language
+word,is,study.polite_phrases,respectfully yours,virðingarfyllst,word already in the language
+word,eu,study.polite_phrases,respectfully yours,adeitasunez,word already in the language
+word,be,study.polite_phrases,well done,малайчына,word already in the language
+word,fil,study.polite_phrases,well done,magaling,word already in the language
+word,az,study.polite_phrases,well done,afərin,word already in the language
+word,fil,study.polite_phrases,with kind regards,taos-pusong pagbati,same word as another concept in the topic
+word,az,study.polite_phrases,with kind regards,səmimi salamlarla,word already in the language
+word,sw,study.polite_phrases,yours sincerely,wako mwaminifu,word already in the language
+word,eu,study.polite_phrases,yours sincerely,adeitasunez,word already in the language
+word,az,study.polite_phrases,yours sincerely,hörmətlə,word already in the language
+word,az,study.prepositions,against,qarşı,word already in the language
+word,sw,study.prepositions,along,kando ya,word already in the language
+word,eu,study.prepositions,along,zehar,word already in the language
+word,lt,study.prepositions,as a,kaip,word already in the language
+word,lv,study.prepositions,as a,kā,word already in the language
+word,sl,study.prepositions,as a,kot,word already in the language
+word,et,study.prepositions,as a,kui,word already in the language
+word,gl,study.prepositions,as a,como,word already in the language
+word,sq,study.prepositions,as a,si,word already in the language
+word,mk,study.prepositions,as a,како,word already in the language
+word,be,study.prepositions,as a,як,word already in the language
+word,sw,study.prepositions,as a,kama,word already in the language
+word,lt,study.prepositions,by means of,per,word already in the language
+word,fil,study.prepositions,by means of,sa pamamagitan ng,word already in the language
+word,eu,study.prepositions,by means of,bidez,word already in the language
+word,eu,study.prepositions,despite,arren,word already in the language
+word,sw,study.prepositions,except,isipokuwa,word already in the language
+word,is,study.prepositions,except,nema,word already in the language
+word,az,study.prepositions,instead of,əvəzinə,word already in the language
+word,sw,study.prepositions,into,ndani ya,word already in the language
+word,sw,study.prepositions,over,juu ya,word already in the language
+word,is,study.prepositions,over,yfir,word already in the language
+word,eu,study.prepositions,over,gainean,word already in the language
+word,az,study.prepositions,over,üstündə,word already in the language
+word,et,study.prepositions,to,poole,word already in the language
+word,sw,study.quantities,couple,jozi,word already in the language
+word,is,study.quantities,couple,par,word already in the language
+word,az,study.quantities,couple,cüt,word already in the language
+word,sw,study.quantities,every,kila,word already in the language
+word,is,study.quantities,every,hver,word already in the language
+word,az,study.quantities,every,hər,word already in the language
+word,sw,study.quantities,extra,ziada,word already in the language
+word,is,study.quantities,extra,auka,word already in the language
+word,az,study.quantities,extra,əlavə,word already in the language
+word,sw,study.quantities,most,zaidi,word already in the language
+word,mk,study.quantities,part,дел,word already in the language
+word,sw,study.quantities,part,sehemu,word already in the language
+word,is,study.quantities,part,hluti,word already in the language
+word,eu,study.quantities,part,zati,word already in the language
+word,be,study.quantities,plenty,багацце,word already in the language
+word,sw,study.quantities,plenty,wingi,word already in the language
+word,is,study.quantities,plenty,nóg,word already in the language
+word,eu,study.quantities,plenty,ugari,word already in the language
+word,sw,study.quantities,whole,kamili,word already in the language
+word,eu,study.quantities,whole,oso,word already in the language
+word,lt,study.questions_pron,any,bet koks,blocked by content rules
+word,lv,study.questions_pron,any,jebkurš,word already in the language
+word,gl,study.questions_pron,any,calquera,word already in the language
+word,mk,study.questions_pron,any,било кој,word already in the language
+word,is,study.questions_pron,any,einhver,word already in the language
+word,is,study.questions_pron,anyone,einhver,word already in the language
+word,az,study.questions_pron,anyone,kimsə,word already in the language
+word,is,study.questions_pron,anything,eitthvað,word already in the language
+word,is,study.questions_pron,each,hver,word already in the language
+word,sw,study.questions_pron,everybody,kila mtu,word already in the language
+word,is,study.questions_pron,everybody,allir,word already in the language
+word,eu,study.questions_pron,everybody,denak,word already in the language
+word,az,study.questions_pron,everybody,hamı,word already in the language
+word,is,study.questions_pron,nobody,enginn,word already in the language
+word,is,study.questions_pron,other,annar,same word as another concept in the topic
+word,af,study.questions_pron,others,ander,word already in the language
+word,gl,study.questions_pron,ours,noso,word already in the language
+word,is,study.questions_pron,ours,okkar,word already in the language
+word,sw,study.questions_pron,somebody,mtu fulani,word already in the language
+word,is,study.questions_pron,somebody,einhver,word already in the language
+word,eu,study.questions_pron,somebody,norbait,word already in the language
+word,az,study.questions_pron,somebody,kimsə,word already in the language
+word,gl,study.questions_pron,theirs,seu,word already in the language
+word,is,study.questions_pron,theirs,þeirra,word already in the language
+word,sw,study.school,school bag,mkoba wa shule,same word as another concept in the topic
+word,is,study.science_lab,conclusion,niðurstaða,word already in the language
+word,eu,study.science_lab,conclusion,ondorio,word already in the language
+word,az,study.science_lab,conclusion,nəticə,word already in the language
+word,lt,study.science_lab,data points,duomenys,word already in the language
+word,lv,study.science_lab,data points,dati,word already in the language
+word,sl,study.science_lab,data points,podatki,word already in the language
+word,et,study.science_lab,data points,andmed,word already in the language
+word,gl,study.science_lab,data points,datos,word already in the language
+word,af,study.science_lab,data points,data,word already in the language
+word,sq,study.science_lab,data points,të dhëna,word already in the language
+word,mk,study.science_lab,data points,податоци,word already in the language
+word,be,study.science_lab,data points,даныя,word already in the language
+word,fil,study.science_lab,data points,datos,word already in the language
+word,sw,study.science_lab,data points,data,word already in the language
+word,is,study.science_lab,data points,gögn,word already in the language
+word,eu,study.science_lab,data points,datuak,word already in the language
+word,az,study.science_lab,dissolve,həll etmək,word already in the language
+word,af,study.science_lab,evidence,bewys,word already in the language
+word,sq,study.science_lab,evidence,provë,word already in the language
+word,sw,study.subjects,commerce,biashara,word already in the language
+word,eu,study.subjects,commerce,merkataritza,word already in the language
+word,az,study.subjects,commerce,ticarət,word already in the language
+word,az,study.verbs_daily,brag,öyünmək,word already in the language
+word,sq,study.verbs_daily,elect,zgjedh,word already in the language
+word,mk,study.verbs_daily,elect,избира,word already in the language
+word,be,study.verbs_daily,elect,абіраць,word already in the language
+word,sw,study.verbs_daily,elect,chagua,word already in the language
+word,fil,study.verbs_daily,engage,isali,word already in the language
+word,az,study.verbs_daily,engage,cəlb etmək,word already in the language
+word,sq,study.verbs_daily,hatch,çel,word already in the language
+word,be,study.verbs_daily,haunt,пераследаваць,word already in the language
+word,az,study.verbs_daily,haunt,təqib etmək,word already in the language
+word,sq,study.verbs_daily,hug,përqafoj,word already in the language
+word,az,study.verbs_daily,read a book,kitab oxumaq,word already in the language
+word,sw,study.verbs_daily,sort,panga,word already in the language
+word,az,study.verbs_daily,take a nap,mürgüləmək,word already in the language
+word,eu,study.verbs_daily,take a walk,paseatu,word already in the language
+word,sw,study.verbs_daily,tow,vuta,word already in the language
+word,is,study.verbs_daily,tow,draga,word already in the language
+word,sw,study.verbs_daily,trace,fuatilia,word already in the language
+word,et,study.verbs_mind,expect,ootama,word already in the language
+word,gl,study.verbs_mind,expect,esperar,word already in the language
+word,sq,study.verbs_mind,expect,pres,word already in the language
+word,be,study.verbs_mind,expect,чакаць,word already in the language
+word,eu,study.verbs_mind,expect,espero izan,word already in the language
+word,sw,study.verbs_mind,notice,tambua,word already in the language
+word,is,study.verbs_mind,predict,spá,word already in the language
+word,sq,study.verbs_mind,reason,arsyetoj,word already in the language
+word,be,study.verbs_mind,reason,разважаць,word already in the language
+word,af,study.verbs_mind,regret,berou,word already in the language
+word,sq,study.verbs_mind,remind,kujtoj,word already in the language
+word,gl,study.verbs_mind,solve,resolver,word already in the language
+word,af,study.verbs_mind,solve,oplos,word already in the language
+word,sq,study.verbs_mind,solve,zgjidh,word already in the language
+word,mk,study.verbs_mind,solve,решава,word already in the language
+word,be,study.verbs_mind,solve,вырашаць,word already in the language
+word,is,study.verbs_mind,solve,leysa,word already in the language
+word,eu,study.verbs_mind,solve,ebatzi,word already in the language
+word,az,study.verbs_mind,solve,həll etmək,word already in the language
+word,sq,study.verbs_mind,suppose,supozoj,word already in the language
+word,fil,study.verbs_mind,suppose,ipagpalagay,word already in the language
+word,is,study.verbs_mind,suppose,gera ráð fyrir,word already in the language
+word,eu,study.verbs_mind,suppose,suposatu,word already in the language
+word,az,study.verbs_mind,suppose,fərz etmək,word already in the language
+word,gl,study.verbs_mind,surprise,sorprender,word already in the language
+word,be,study.verbs_mind,surprise,здзіўляць,word already in the language
+word,sw,study.verbs_mind,surprise,shangaza,word already in the language
+word,eu,study.verbs_mind,surprise,harritu,word already in the language
+word,sq,study.verbs_mind,suspect,dyshoj,word already in the language
+word,mk,study.verbs_mind,suspect,се сомнева,word already in the language
+word,is,study.verbs_motion,shudder,skjálfa,word already in the language
+word,eu,study.verbs_motion,shudder,dardaratu,same word as another concept in the topic
+word,az,study.verbs_motion,shudder,titrəmək,word already in the language
+word,is,study.verbs_motion,skip,hoppa,word already in the language
+word,az,study.verbs_motion,squat,çömbəlmək,word already in the language
+word,eu,study.verbs_motion,stoop,makurtu,word already in the language
+word,sq,world.airport,seat belt sign,shenja e rripit të sigurimit,"money matter (tax, bank, interest, insurance, loan)"
+word,is,world.birds_insects,mite,mítill,word already in the language
+word,az,world.birds_insects,mite,gənə,word already in the language
+word,is,world.birds_insects,slug,snigill,word already in the language
+word,et,world.buildings_places,bus stand,bussipeatus,word already in the language
+word,gl,world.buildings_places,bus stand,parada de autobús,word already in the language
+word,af,world.buildings_places,bus stand,bushalte,word already in the language
+word,sq,world.buildings_places,bus stand,stacion autobusi,word already in the language
+word,mk,world.buildings_places,bus stand,автобуска постојка,word already in the language
+word,mk,world.buildings_places,cottage,колиба,word already in the language
+word,lt,world.buildings_places,gym hall,sporto salė,word already in the language
+word,lv,world.buildings_places,gym hall,sporta zāle,word already in the language
+word,sl,world.buildings_places,gym hall,telovadnica,word already in the language
+word,gl,world.buildings_places,gym hall,ximnasio,word already in the language
+word,af,world.buildings_places,gym hall,gimnasium,word already in the language
+word,sq,world.buildings_places,gym hall,palestër,word already in the language
+word,az,world.buildings_places,gym hall,idman zalı,word already in the language
+word,gl,world.buildings_places,petrol station,gasolineira,word already in the language
+word,mk,world.buildings_places,petrol station,бензинска пумпа,word already in the language
+word,sw,world.buildings_places,ramp,mteremko,word already in the language
+word,et,world.buildings_places,shopping centre,kaubanduskeskus,word already in the language
+word,gl,world.buildings_places,shopping centre,centro comercial,word already in the language
+word,af,world.buildings_places,shopping centre,winkelsentrum,word already in the language
+word,sq,world.buildings_places,shopping centre,qendër tregtare,word already in the language
+word,mk,world.buildings_places,shopping centre,трговски центар,word already in the language
+word,be,world.buildings_places,shopping centre,гандлёвы цэнтр,word already in the language
+word,is,world.buildings_places,shopping centre,verslunarmiðstöð,word already in the language
+word,az,world.buildings_places,shopping centre,ticarət mərkəzi,word already in the language
+word,sw,world.city_directions,main road,barabara kuu,same word as another concept in the topic
+word,eu,world.city_directions,town,herri,word already in the language
+word,az,world.common_01,main,əsas,word already in the language
+word,sw,world.common_01,note,dokezo,word already in the language
+word,is,world.common_01,note,athugasemd,word already in the language
+word,sw,world.common_01,perfect,kamili,word already in the language
+word,sw,world.common_01,personal,binafsi,word already in the language
+word,az,world.common_01,personal,şəxsi,word already in the language
+word,lv,world.common_01,response,atbilde,word already in the language
+word,et,world.common_01,response,vastus,word already in the language
+word,gl,world.common_01,response,resposta,word already in the language
+word,af,world.common_01,response,reaksie,word already in the language
+word,sq,world.common_01,response,përgjigje,word already in the language
+word,mk,world.common_01,response,одговор,word already in the language
+word,be,world.common_01,response,адказ,word already in the language
+word,sw,world.common_01,response,mwitikio,word already in the language
+word,is,world.common_01,response,svar,word already in the language
+word,eu,world.common_01,response,erantzun,word already in the language
+word,az,world.common_01,response,cavab,word already in the language
+word,be,world.common_01,sense,пачуццё,word already in the language
+word,fil,world.common_01,sense,pandama,word already in the language
+word,lt,world.common_01,site,vieta,word already in the language
+word,lv,world.common_01,site,vieta,word already in the language
+word,sl,world.common_01,site,lokacija,word already in the language
+word,sq,world.common_01,site,vendndodhje,word already in the language
+word,mk,world.common_01,site,локација,word already in the language
+word,be,world.common_01,site,месца,word already in the language
+word,sw,world.common_01,tar,lami,word already in the language
+word,sw,world.common_01,track,njia,word already in the language
+word,sw,world.environment,compost,mboji,word already in the language
+word,is,world.environment,compost,molta,word already in the language
+word,eu,world.environment,compost,konpost,word already in the language
+word,az,world.environment,dormitory,yataqxana,word already in the language
+word,lv,world.environment,infant,zīdainis,word already in the language
+word,sq,world.environment,infant,foshnjë,word already in the language
+word,fil,world.environment,infant,sanggol,word already in the language
+word,mk,world.environment,pupil,ученик,word already in the language
+word,sq,world.environment,shed,kasolle,word already in the language
+word,fil,world.environment,shed,kamalig,word already in the language
+word,sw,world.environment,shed,banda,word already in the language
+word,eu,world.environment,shed,txabola,word already in the language
+word,sw,world.environment,touchscreen,skrini ya kugusa,word already in the language
+word,is,world.environment,touchscreen,snertiskjár,word already in the language
+word,eu,world.environment,touchscreen,ukipen-pantaila,word already in the language
+word,sw,world.environment,whirlwind,kimbunga,word already in the language
+word,af,world.farm,cut crops,oes,word already in the language
+word,is,world.farm,cut crops,uppskera,word already in the language
+word,is,world.farm,plough,plógur,word already in the language
+word,gl,world.farm,village farmer,labrego,word already in the language
+word,eu,world.farm_animals,ewe,ardi,word already in the language
+word,is,world.farm_animals,hen,hæna,word already in the language
+word,az,world.farm_animals,hen,toyuq,word already in the language
+word,is,world.farm_pets,fish tank,fiskabúr,word already in the language
+word,az,world.farm_pets,fish tank,akvarium,word already in the language
+word,sw,world.geography,creek,kijito,word already in the language
+word,is,world.geography,creek,lækur,word already in the language
+word,eu,world.geography,creek,erreka,word already in the language
+word,is,world.geography,crest,tindur,word already in the language
+word,lt,world.hotel_tourism,check in,registracija,word already in the language
+word,sl,world.hotel_tourism,check in,prijava,word already in the language
+word,sq,world.hotel_tourism,check in,regjistrim,word already in the language
+word,mk,world.hotel_tourism,check in,пријавување,word already in the language
+word,is,world.hotel_tourism,check in,innritun,word already in the language
+word,et,world.hotel_tourism,ruins,varemed,word already in the language
+word,sq,world.hotel_tourism,ruins,rrënoja,word already in the language
+word,be,world.hotel_tourism,ruins,руіны,word already in the language
+word,et,world.hotel_tourism,tour guide,giid,word already in the language
+word,is,world.hotel_tourism,tour guide,leiðsögumaður,word already in the language
+word,et,world.hotel_tourism,traveler,reisija,word already in the language
+word,mk,world.hotel_tourism,traveler,патник,word already in the language
+word,eu,world.hotel_tourism,traveler,bidaiari,word already in the language
+word,lt,world.jobs_sports,architect designer,architektas,word already in the language
+word,lv,world.jobs_sports,architect designer,arhitekts,word already in the language
+word,sl,world.jobs_sports,architect designer,arhitekt,word already in the language
+word,et,world.jobs_sports,architect designer,arhitekt,word already in the language
+word,gl,world.jobs_sports,architect designer,arquitecto,word already in the language
+word,af,world.jobs_sports,architect designer,argitek,word already in the language
+word,sq,world.jobs_sports,architect designer,arkitekt,word already in the language
+word,mk,world.jobs_sports,architect designer,архитект,word already in the language
+word,be,world.jobs_sports,architect designer,архітэктар,word already in the language
+word,fil,world.jobs_sports,architect designer,arkitekto,word already in the language
+word,is,world.jobs_sports,architect designer,arkitekt,word already in the language
+word,eu,world.jobs_sports,architect designer,arkitekto,word already in the language
+word,az,world.jobs_sports,architect designer,memar,word already in the language
+word,az,world.jobs_sports,cleaner,təmizlikçi,word already in the language
+word,sw,world.jobs_sports,interpreter,mkalimani,word already in the language
+word,fil,world.jobs_sports,referee whistle,pito,word already in the language
+word,sw,world.jobs_sports,referee whistle,filimbi,word already in the language
+word,is,world.jobs_sports,referee whistle,flauta,word already in the language
+word,az,world.jobs_sports,referee whistle,fit,word already in the language
+word,sw,world.jobs_sports,security guard,mlinzi,word already in the language
+word,lt,world.jobs_sports,veterinary doctor,veterinaras,word already in the language
+word,lv,world.jobs_sports,veterinary doctor,veterinārārsts,word already in the language
+word,sl,world.jobs_sports,veterinary doctor,veterinar,word already in the language
+word,et,world.jobs_sports,veterinary doctor,loomaarst,word already in the language
+word,gl,world.jobs_sports,veterinary doctor,veterinario,word already in the language
+word,af,world.jobs_sports,veterinary doctor,veearts,word already in the language
+word,sq,world.jobs_sports,veterinary doctor,veteriner,word already in the language
+word,mk,world.jobs_sports,veterinary doctor,ветеринар,word already in the language
+word,be,world.jobs_sports,veterinary doctor,ветэрынар,word already in the language
+word,fil,world.jobs_sports,veterinary doctor,beterinaryo,word already in the language
+word,sw,world.jobs_sports,veterinary doctor,daktari wa mifugo,word already in the language
+word,is,world.jobs_sports,veterinary doctor,dýralæknir,word already in the language
+word,eu,world.jobs_sports,veterinary doctor,albaitari,word already in the language
+word,az,world.jobs_sports,veterinary doctor,baytar,word already in the language
+word,lt,world.jobs_sports,waiter job,padavėjas,word already in the language
+word,lv,world.jobs_sports,waiter job,viesmīlis,word already in the language
+word,sl,world.jobs_sports,waiter job,natakar,word already in the language
+word,gl,world.jobs_sports,waiter job,camareiro,word already in the language
+word,af,world.jobs_sports,waiter job,kelner,word already in the language
+word,sq,world.jobs_sports,waiter job,kamarier,word already in the language
+word,mk,world.jobs_sports,waiter job,келнер,word already in the language
+word,be,world.jobs_sports,waiter job,афіцыянт,word already in the language
+word,is,world.jobs_sports,waiter job,þjónn,word already in the language
+word,eu,world.jobs_sports,waiter job,zerbitzari,word already in the language
+word,az,world.jobs_sports,waiter job,ofisiant,word already in the language
+word,lt,world.materials,bamboo material,bambukas,word already in the language
+word,lv,world.materials,bamboo material,bambuss,word already in the language
+word,sl,world.materials,bamboo material,bambus,word already in the language
+word,et,world.materials,bamboo material,bambus,word already in the language
+word,gl,world.materials,bamboo material,bambú,word already in the language
+word,af,world.materials,bamboo material,bamboes,word already in the language
+word,sq,world.materials,bamboo material,bambu,word already in the language
+word,mk,world.materials,bamboo material,бамбус,word already in the language
+word,be,world.materials,bamboo material,бамбук,word already in the language
+word,is,world.materials,bamboo material,bambus,word already in the language
+word,az,world.materials,bamboo material,bambuk,word already in the language
+word,et,world.materials,fabric cloth,kangas,word already in the language
+word,af,world.materials,fabric cloth,stof,word already in the language
+word,sq,world.materials,fabric cloth,pëlhurë,word already in the language
+word,mk,world.materials,fabric cloth,ткаенина,word already in the language
+word,be,world.materials,fabric cloth,тканіна,word already in the language
+word,sw,world.materials,fabric cloth,kitambaa,word already in the language
+word,az,world.materials,fabric cloth,parça,word already in the language
+word,lt,world.materials,pearl material,perlas,word already in the language
+word,lv,world.materials,pearl material,pērle,word already in the language
+word,sl,world.materials,pearl material,biser,word already in the language
+word,gl,world.materials,pearl material,perla,word already in the language
+word,is,world.materials,pearl material,perla,word already in the language
+word,az,world.materials,pearl material,mirvari,word already in the language
+word,sw,world.materials_shop,bargaining,kupatana bei,word already in the language
+word,is,world.materials_shop,bargaining,prútt,word already in the language
+word,sw,world.materials_shop,cash counter,kaunta ya malipo,word already in the language
+word,az,world.materials_shop,cash counter,kassa,word already in the language
+word,fil,world.materials_shop,goldsmith ring,gintong singsing,blocked by content rules
+word,eu,world.materials_shop,necklace,lepoko,word already in the language
+word,mk,world.materials_shop,packing,пакување,word already in the language
+word,sw,world.materials_shop,shop owner,mwenye duka,word already in the language
+word,is,world.nature_weather,temperature degree,hitastig,word already in the language
+word,lt,world.professions,cashier job,kasininkas,word already in the language
+word,lv,world.professions,cashier job,kasieris,word already in the language
+word,sl,world.professions,cashier job,blagajnik,word already in the language
+word,et,world.professions,cashier job,kassapidaja,word already in the language
+word,gl,world.professions,cashier job,caixeiro,word already in the language
+word,af,world.professions,cashier job,kassier,word already in the language
+word,sq,world.professions,cashier job,arkëtar,word already in the language
+word,be,world.professions,cashier job,касір,word already in the language
+word,fil,world.professions,cashier job,kahera,word already in the language
+word,sw,world.professions,cashier job,keshia,word already in the language
+word,is,world.professions,cashier job,gjaldkeri,word already in the language
+word,eu,world.professions,cashier job,kutxazain,word already in the language
+word,az,world.professions,cashier job,kassir,word already in the language
+word,sq,world.professions,labourer,punëtor,word already in the language
+word,mk,world.professions,labourer,работник,word already in the language
+word,lv,world.professions,manager boss,vadītājs,word already in the language
+word,gl,world.professions,manager boss,xerente,word already in the language
+word,af,world.professions,manager boss,bestuurder,word already in the language
+word,sq,world.professions,manager boss,menaxher,word already in the language
+word,be,world.professions,manager boss,кіраўнік,word already in the language
+word,sl,world.professions,principal teacher,ravnatelj,word already in the language
+word,af,world.professions,principal teacher,skoolhoof,word already in the language
+word,fil,world.professions,principal teacher,punong-guro,word already in the language
+word,is,world.professions,principal teacher,skólastjóri,word already in the language
+word,sw,world.safety,be careful,jihadhari,blocked by content rules
+word,eu,world.safety,be careful,kontuz ibili,word already in the language
+word,eu,world.safety,keep out,sarrera debekatua,word already in the language
+word,az,world.safety,keep out,giriş qadağandır,word already in the language
+word,sw,world.safety,stay calm,tulia,word already in the language
+word,et,world.safety,zebra crossing,ülekäigurada,word already in the language
+word,is,world.safety,zebra crossing,gangbraut,word already in the language
+word,az,world.safety,zebra crossing,piyada keçidi,word already in the language
+word,sl,world.sea_life,fisherman net,ribiška mreža,word already in the language
+word,et,world.sea_life,fisherman net,kalavõrk,word already in the language
+word,gl,world.sea_life,fisherman net,rede de pesca,word already in the language
+word,af,world.sea_life,fisherman net,visnet,word already in the language
+word,sq,world.sea_life,fisherman net,rrjetë peshkimi,word already in the language
+word,mk,world.sea_life,fisherman net,рибарска мрежа,word already in the language
+word,be,world.sea_life,fisherman net,рыбалоўная сетка,word already in the language
+word,fil,world.sea_life,fisherman net,lambat,word already in the language
+word,is,world.sea_life,fisherman net,veiðinet,word already in the language
+word,sw,world.shapes_sizes,extra large,kubwa sana,word already in the language
+word,sw,world.shapes_sizes,medium,wastani,word already in the language
+word,eu,world.shapes_sizes,petite,txiki,word already in the language
+word,az,world.shapes_sizes,petite,kiçik,word already in the language
+word,lv,world.shapes_sizes,slim shape,slaids,word already in the language
+word,et,world.shapes_sizes,slim shape,sale,word already in the language
+word,gl,world.shapes_sizes,slim shape,delgado,word already in the language
+word,af,world.shapes_sizes,slim shape,slank,word already in the language
+word,sq,world.shapes_sizes,slim shape,i hollë,word already in the language
+word,be,world.shapes_sizes,slim shape,стройны,word already in the language
+word,fil,world.shapes_sizes,slim shape,balingkinitan,word already in the language
+word,sw,world.shapes_sizes,slim shape,mwembamba,word already in the language
+word,is,world.shapes_sizes,slim shape,grannur,word already in the language
+word,az,world.shapes_sizes,slim shape,incə,word already in the language
+word,sw,world.space,gravity pull,uvutano,word already in the language
+word,is,world.space,gravity pull,þyngdarafl,word already in the language
+word,az,world.space,gravity pull,cazibə qüvvəsi,word already in the language
+word,lt,world.space,sunrise sky,saulėtekis,word already in the language
+word,lv,world.space,sunrise sky,saullēkts,word already in the language
+word,sl,world.space,sunrise sky,sončni vzhod,word already in the language
+word,et,world.space,sunrise sky,päikesetõus,word already in the language
+word,sq,world.space,sunrise sky,lindja e diellit,word already in the language
+word,mk,world.space,sunrise sky,изгрејсонце,word already in the language
+word,be,world.space,sunrise sky,усход сонца,word already in the language
+word,fil,world.space,sunrise sky,pagsikat ng araw,word already in the language
+word,sw,world.space,sunrise sky,macheo,word already in the language
+word,is,world.space,sunrise sky,sólarupprás,word already in the language
+word,lt,world.sports_fitness,badminton game,badmintonas,word already in the language
+word,lv,world.sports_fitness,badminton game,badmintons,word already in the language
+word,sl,world.sports_fitness,badminton game,badminton,word already in the language
+word,et,world.sports_fitness,badminton game,sulgpall,word already in the language
+word,gl,world.sports_fitness,badminton game,bádminton,word already in the language
+word,af,world.sports_fitness,badminton game,pluimbal,word already in the language
+word,sq,world.sports_fitness,badminton game,badminton,word already in the language
+word,mk,world.sports_fitness,badminton game,бадминтон,word already in the language
+word,be,world.sports_fitness,badminton game,бадмінтон,word already in the language
+word,fil,world.sports_fitness,badminton game,badminton,word already in the language
+word,is,world.sports_fitness,badminton game,badminton,word already in the language
+word,az,world.sports_fitness,badminton game,badminton,word already in the language
+word,sl,world.sports_fitness,flipper,plavut,word already in the language
+word,et,world.sports_fitness,flipper,lest,word already in the language
+word,sw,world.sports_fitness,gymnastics,sarakasi,word already in the language
+word,lt,world.sports_fitness,lap,ratas,word already in the language
+word,lv,world.sports_fitness,lap,aplis,word already in the language
+word,sl,world.sports_fitness,lap,krog,word already in the language
+word,et,world.sports_fitness,lap,ring,word already in the language
+word,mk,world.sports_fitness,lap,круг,word already in the language
+word,be,world.sports_fitness,lap,круг,word already in the language
+word,sw,world.sports_fitness,lap,mzunguko,word already in the language
+word,is,world.sports_fitness,lap,hringur,word already in the language
+word,eu,world.sports_fitness,lap,itzuli,word already in the language
+word,sw,world.sports_fitness,skipping rope,kamba ya kuruka,word already in the language
+word,is,world.sports_fitness,skipping rope,sippuband,word already in the language
+word,sw,world.sports_fitness,trophy,kombe,word already in the language
+word,sw,world.transport_travel,destination point,marudio,word already in the language
+word,is,world.transport_travel,destination point,áfangastaður,word already in the language
+word,eu,world.transport_travel,destination point,helmuga,word already in the language
+word,is,world.transport_travel,driver's license,ökuskírteini,word already in the language
+word,sw,world.transport_travel,journey,safari,word already in the language
+word,is,world.transport_travel,journey,ferðalag,word already in the language
+word,eu,world.transport_travel,journey,bidaia,word already in the language
+word,az,world.transport_travel,traffic jam,tıxac,word already in the language
+word,ar,x,auto rickshaw,توك توك,repeated word (degenerate text)
+word,lv,world.vehicles,baggage,bagāža,word already in the language
+word,sq,world.vehicles,baggage,bagazh,word already in the language
+word,mk,world.vehicles,baggage,багаж,word already in the language
+word,sw,world.vehicles,baggage,mzigo,word already in the language
+word,sw,world.vehicles,deck,staha,word already in the language
+word,is,world.vehicles,excavator,grafa,word already in the language
+word,fil,world.vehicles,oar,sagwan,word already in the language
+word,sw,world.vehicles,oar,kasia,word already in the language
+word,is,world.vehicles,oar,ár,word already in the language
+word,az,world.vehicles,oar,avar,word already in the language
+word,is,world.vehicles,rudder,stýri,word already in the language
+word,az,world.vehicles,rudder,sükan,word already in the language
+word,lt,world.vehicles,sledge,rogės,word already in the language
+word,lv,world.vehicles,sledge,ragavas,word already in the language
+word,sl,world.vehicles,sledge,sani,word already in the language
+word,et,world.vehicles,sledge,kelk,word already in the language
+word,gl,world.vehicles,sledge,trineo,word already in the language
+word,af,world.vehicles,sledge,slee,word already in the language
+word,sq,world.vehicles,sledge,slitë,word already in the language
+word,be,world.vehicles,sledge,санкі,word already in the language
+word,et,world.vehicles,wagon,vanker,word already in the language
+word,gl,world.vehicles,wagon,carro,word already in the language
+word,be,world.vehicles,wagon,воз,word already in the language
+word,sw,world.vehicles,wagon,mkokoteni,word already in the language
+word,sl,world.water_sea,current,tok,word already in the language
+word,fil,world.water_sea,current,agos,word already in the language
+word,sw,world.wild_animals,buffalo wild,nyati,word already in the language
+word,af,world.wild_animals,mongoose,muishond,word already in the language
+word,is,world.workplace_tools,hard hat,öryggishjálmur,word already in the language
+word,sw,world.workplace_tools,ladder tool,ngazi,word already in the language
+word,is,world.workplace_tools,ladder tool,stigi,word already in the language
+word,eu,world.workplace_tools,ladder tool,eskailera,word already in the language
+word,az,world.workplace_tools,ladder tool,nərdivan,word already in the language
+word,eu,phrases.request,count me in,kontatu nirekin,review doubt (meaning or existence not certain)
+word,sw,phrases.request,count me in,nihesabu nami,review doubt (meaning or existence not certain)
+word,is,study.office_tech,hole punch,gatari,review doubt (meaning or existence not certain)
+word,az,study.phone_comm,recharge,yenidən yükləmə,review doubt (meaning or existence not certain)
+word,af,study.school,compass box,passerkis,review doubt (meaning or existence not certain)
+word,mk,study.verbs_daily,curl,витка,review doubt (meaning or existence not certain)
+word,mk,study.verbs_daily,haunt,прогонува,review doubt (meaning or existence not certain)
+word,eu,study.verbs_daily,rinse,urberritu,review doubt (meaning or existence not certain)
+word,mk,study.verbs_daily,tickle,скокотка,review doubt (meaning or existence not certain)
+word,az,world.birds_insects,heron,vağ,review doubt (meaning or existence not certain)
+word,sq,world.birds_insects,jay,grifshë,review doubt (meaning or existence not certain)
+word,az,world.birds_insects,jay,zığzığ,review doubt (meaning or existence not certain)
+word,az,world.birds_insects,thrush,qaratoyuq,review doubt (meaning or existence not certain)
+word,az,world.birds_insects,weevil,uzunburun,review doubt (meaning or existence not certain)
+word,az,world.birds_insects,wren,birəbittən,review doubt (meaning or existence not certain)
+word,lv,world.city_directions,lane,šauriela,review doubt (meaning or existence not certain)
+word,sq,world.common_01,personal,personal,review doubt (meaning or existence not certain)
+word,az,world.common_01,sense,duyğu,review doubt (meaning or existence not certain)
+word,fil,world.common_01,wax,pagkit,review doubt (meaning or existence not certain)
+word,lv,world.environment,alley,šauriela,review doubt (meaning or existence not certain)
+word,mk,world.shapes_sizes,slim shape,виток,review doubt (meaning or existence not certain)
+word,fil,world.vehicles,accelerator,gasolinador,review doubt (meaning or existence not certain)

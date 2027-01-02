@@ -18,7 +18,7 @@ phrases.intro,I would like you to meet my colleague,أود أن أعرّفك ع�
 phrases.intro,allow me to introduce my family,اسمح لي أن أقدّم لك عائلتي,Permiteți-mi să vă prezint familia mea,"Engedje meg, hogy bemutassam a családomat",Saanen esitellä perheeni,Επιτρέψτε μου να σας συστήσω την οικογένειά μου,Позволете ми да ви представя семейството си,Må jeg præsentere min familie
 phrases.smalltalk,and you,وأنت,Și tu,És te,Entä sinä,Κι εσύ,А ти,Og dig
 phrases.smalltalk,not bad,ليس سيئًا,Nu e rău,Nem rossz,Ei hassumpaa,Όχι άσχημα,Не е зле,Ikke dårligt
-phrases.smalltalk,long time no see,لم نلتقِ منذ زمن,Ce mai de mult,Rég nem láttalak,Pitkästä aikaa,Πολύς καιρός,Отдавна не сме се виждали,Længe siden
+phrases.smalltalk,long time no see,لم نلتقِ منذ زمن,De mult nu ne-am văzut,Rég nem láttalak,Pitkästä aikaa,Πολύς καιρός,Отдавна не сме се виждали,Længe siden
 phrases.smalltalk,how is your day going,كيف يسير يومك,Cum îți merge ziua,Hogy telik a napod,Miten päiväsi sujuu,Πώς πάει η μέρα σου,Как върви денят ти,Hvordan går din dag
 phrases.smalltalk,what have you been up to,ماذا كنت تفعل مؤخرًا,Ce mai faci,Mi újság veled,Mitä sinulle kuuluu,Τι κάνεις τελευταία,Какво правиш напоследък,Hvad har du lavet
 phrases.smalltalk,how is your family,كيف حال عائلتك,Ce mai face familia ta,Hogy van a családod,Mitä perheellesi kuuluu,Πώς είναι η οικογένειά σου,Как е семейството ти,Hvordan har din familie det
@@ -105,7 +105,7 @@ phrases.eat_table,I have a reservation,لدي حجز,Am o rezervare,Van foglalá
 phrases.eat_table,can I see the menu,هل يمكنني رؤية القائمة,Pot vedea meniul,Láthatnám az étlapot,Saisinko nähdä ruokalistan,Μπορώ να δω τον κατάλογο,Може ли да видя менюто,Må jeg se menuen
 phrases.eat_table,can we sit by the window,هل يمكننا الجلوس قرب النافذة,Putem sta lângă fereastră,Ülhetünk az ablaknál,Voimmeko istua ikkunan vieressä,Μπορούμε να καθίσουμε δίπλα στο παράθυρο,Можем ли да седнем до прозореца,Kan vi sidde ved vinduet
 phrases.eat_table,do you have a free table,هل لديكم طاولة شاغرة,Aveți o masă liberă,Van szabad asztaluk,Onko teillä vapaata pöytää,Έχετε ελεύθερο τραπέζι,Имате ли свободна маса,Har I et ledigt bord
-phrases.eat_table,how long is the wait,كم مدة الانتظار,Cât trebuie să așteptăm,Mennyit kell várni,Kuinka pitkä jono on,Πόση ώρα είναι η αναμονή,Колко се чака,Hvor lang er ventetiden
+phrases.eat_table,how long is the wait,كم مدة الانتظار,Cât trebuie să așteptăm,Mennyit kell várni,Kuinka kauan pitää odottaa,Πόση ώρα είναι η αναμονή,Колко се чака,Hvor lang er ventetiden
 phrases.eat_table,we would like a quiet table,نود طاولة هادئة,Am dori o masă liniștită,Csendes asztalt szeretnénk,Haluaisimme rauhallisen pöydän,Θα θέλαμε ένα ήσυχο τραπέζι,Бихме искали тиха маса,Vi vil gerne have et roligt bord
 phrases.eat_table,could we move to another table,هل يمكننا الانتقال إلى طاولة أخرى,Ne putem muta la altă masă,Átülhetnénk másik asztalhoz,Voimmeko siirtyä toiseen pöytään,Μπορούμε να μετακινηθούμε σε άλλο τραπέζι,Може ли да се преместим на друга маса,Kan vi flytte til et andet bord
 phrases.eat_table,I would like to book a table tonight,أود حجز طاولة الليلة,Aș dori o masă pentru diseară,Asztalt szeretnék foglalni ma estére,Haluaisin varata pöydän tälle illalle,Θα ήθελα να κλείσω τραπέζι για απόψε,Бих искал да резервирам маса за тази вечер,Jeg vil gerne bestille bord i aften
@@ -115,7 +115,7 @@ phrases.eat_order,is it spicy,هل هو حار,Este picant,Csípős,Onko se tuli
 phrases.eat_order,I will have the same,سآخذ نفس الشيء,Același lucru pentru mine,Ugyanazt kérem,Otan saman,Το ίδιο για μένα,Същото за мен,Jeg tager det samme
 phrases.eat_order,what is the dish of the day,ما طبق اليوم,Care este preparatul zilei,Mi a mai napi ajánlat,Mikä on päivän ruoka,Ποιο είναι το πιάτο της ημέρας,Кое е ястието на деня,Hvad er dagens ret
 phrases.eat_order,what is in this dish,ما مكونات هذا الطبق,Ce conține acest preparat,Mi van ebben az ételben,Mitä tässä annoksessa on,Τι περιέχει αυτό το πιάτο,Какво има в това ястие,Hvad er der i denne ret
-phrases.eat_order,can I have a few more minutes,هل يمكنني الحصول على بضع دقائق أخرى,Pot primi câteva minute,Kaphatnék még néhány percet,Saisinko vielä muutaman minuutin,Μπορώ να έχω λίγα λεπτά ακόμα,Може ли още няколко минути,Kan jeg få et par minutter mere
+phrases.eat_order,can I have a few more minutes,هل يمكنني الحصول على بضع دقائق أخرى,Pot primi încă câteva minute,Kaphatnék még néhány percet,Saisinko vielä muutaman minuutin,Μπορώ να έχω λίγα λεπτά ακόμα,Може ли още няколко минути,Kan jeg få et par minutter mere
 phrases.eat_order,could we have some more bread please,هل يمكننا الحصول على المزيد من الخبز من فضلك,"Putem primi încă puțină pâine, vă rog",Kaphatnánk még egy kis kenyeret,Voisimmeko saada lisää leipää,"Μπορούμε να έχουμε λίγο ψωμί ακόμα, παρακαλώ","Може ли още хляб, моля",Kunne vi få lidt mere brød
 phrases.eat_order,I would like to order for the table,أود أن أطلب للطاولة,Aș dori să comand pentru masă,Szeretnék rendelni az asztalnak,Haluaisin tilata pöytään,Θα ήθελα να παραγγείλω για το τραπέζι,Бих искал да поръчам за масата,Jeg vil gerne bestille til bordet
 phrases.eat_diet,I do not eat meat,لا آكل اللحوم,Nu mănânc carne,Nem eszem húst,En syö lihaa,Δεν τρώω κρέας,Не ям месо,Jeg spiser ikke kød

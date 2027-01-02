@@ -1651,7 +1651,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get themeLight => 'Açık';
 
   @override
-  String get themeDark => 'Koyu';
+  String get themeDark => 'Yumuşak';
 
   @override
   String get themeSystem => 'Sistem';
@@ -2767,7 +2767,7 @@ class AppLocalizationsTr extends AppLocalizations {
       'Tüm uygulamanın dilini seç. Adlar kendi dillerinde gösterilir.';
 
   @override
-  String get settingsThemeHint => 'Açık, koyu ya da sisteme göre';
+  String get settingsThemeHint => 'Tema seçin';
 
   @override
   String settingsDecrease(String setting) {
@@ -3891,7 +3891,8 @@ class AppLocalizationsTr extends AppLocalizations {
   String get soundsWithFocus => 'Odak oturumlarıyla çal';
 
   @override
-  String get soundsWithFocusHint => 'Karışımın bir odak oturumuyla başlar ve molalarda duraklar.';
+  String get soundsWithFocusHint =>
+      'Seçtiğin sesler odak oturumu başladığında çalar ve molalarda durur.';
 
   @override
   String get soundsSavedMixes => 'Kayıtlı karışımlar';
@@ -4295,12 +4296,6 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get faqSoundsA =>
       'Altı gerçek kayda kadar aç, her birinin sesini ayarla ve karışımı bir adla kaydet. Arka planda çalmaya devam ederler ve uyku zamanlayıcısı onları durdurabilir. Müzik kullanılmaz.';
-
-  @override
-  String get faqReadingQ => 'Kendi metinlerimi nasıl okurum?';
-
-  @override
-  String get faqReadingA => 'Okuma Stüdyosu\'nu açın, bir metin veya dosya ekleyin ve kendi tarzınızda okuyun. Bir cümleye dokunup dinleyin ve kart olarak kaydedin. Okurken sakin doğa sesleri çalabilir.';
 
   @override
   String get faqCalendarQ => 'Takvim Hicri tarihleri gösterebilir mi?';
@@ -5504,4 +5499,11 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Varsayılan resim';
+
+  @override
+  String get faqReadingQ => 'Kendi metinlerimi nasıl okurum?';
+
+  @override
+  String get faqReadingA =>
+      'Okuma Stüdyosu\'nu açın, bir metin veya dosya ekleyin ve kendi tarzınızda okuyun. Bir cümleye dokunup dinleyin ve kart olarak kaydedin. Okurken sakin doğa sesleri çalabilir.';
 }

@@ -1,0 +1,76 @@
+name: Android release publish (artifact to GitHub release)
+
+# Manual companion to android-release.yml: that workflow builds and signs
+# the APK + AAB and stores them as a run artifact (14 days). This one
+# copies a successful run's artifact onto an existing GitHub release so
+# the signed files have durable download links. It builds nothing, signs
+# nothing, and publishes nothing to Google Play.
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Successful Android release workflow run id"
+        type: string
+        required: true
+      tag:
+        description: "Existing release tag to upload assets to (release-*)"
+        type: string
+        required: true
+      asset_prefix:
+        description: "Asset name prefix, e.g. future2035-668.0.0-41480"
+        type: string
+        required: true
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: android-release-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      RUN_ID: ${{ inputs.run_id }}
+      TAG: ${{ inputs.tag }}
+      PREFIX: ${{ inputs.asset_prefix }}
+    steps:
+      - name: Validate inputs and source run
+        run: |
+          set -euo pipefail
+          case "$RUN_ID" in (*[!0-9]*|'') echo "::error::run_id must be numeric"; exit 1;; esac
+          case "$TAG" in (release-*) ;; (*) echo "::error::tag must start with release-"; exit 1;; esac
+          case "$PREFIX" in (*[!A-Za-z0-9._-]*|'') echo "::error::bad asset_prefix"; exit 1;; esac
+          gh release view "$TAG" --json tagName,isPrerelease
+          name=$(gh run view "$RUN_ID" --json workflowName --jq .workflowName)
+          conclusion=$(gh run view "$RUN_ID" --json conclusion --jq .conclusion)
+          echo "source run: $name / $conclusion"
+          [ "$name" = "Android release (signed APK + AAB)" ] || { echo "::error::not an Android release run"; exit 1; }
+          [ "$conclusion" = "success" ] || { echo "::error::source run did not succeed"; exit 1; }
+
+      - name: Download artifact and verify checksums
+        run: |
+          set -euo pipefail
+          gh run download "$RUN_ID" --dir artifact
+          find artifact -type f | sort
+          # gh run download nests each artifact under its own name.
+          sums=$(find artifact -name SHA256SUMS -print -quit)
+          [ -n "$sums" ] || { echo "::error::SHA256SUMS not in artifact"; exit 1; }
+          echo "ARTIFACT_DIR=$(dirname "$sums")" >> "$GITHUB_ENV"
+          cd "$(dirname "$sums")"
+          sha256sum -c SHA256SUMS
+
+      - name: Upload signed APK, AAB and checksums to the release
+        run: |
+          set -euo pipefail
+          cp "$ARTIFACT_DIR/build/app/outputs/flutter-apk/app-release.apk" "$PREFIX.apk"
+          cp "$ARTIFACT_DIR/build/app/outputs/bundle/release/app-release.aab" "$PREFIX.aab"
+          cp "$ARTIFACT_DIR/SHA256SUMS" SHA256SUMS
+          ls -la "$PREFIX.apk" "$PREFIX.aab" SHA256SUMS
+          gh release upload "$TAG" "$PREFIX.apk" "$PREFIX.aab" SHA256SUMS --clobber
+          gh release view "$TAG" --json assets --jq '.assets[] | "\(.name) \(.size) \(.url)"'

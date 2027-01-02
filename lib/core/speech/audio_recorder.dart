@@ -44,9 +44,16 @@ class PlatformAudioRecorder implements AudioRecorder {
       final path = await _channel.invokeMethod<String>('recordStop');
       if (path == null) return null;
       final file = File(path);
-      final bytes = await file.readAsBytes();
-      await file.delete();
-      return bytes.isEmpty ? null : bytes;
+      try {
+        final bytes = await file.readAsBytes();
+        return bytes.isEmpty ? null : bytes;
+      } finally {
+        try {
+          await file.delete();
+        } on FileSystemException {
+          // Cache eviction or cleanup failure must not discard a valid clip.
+        }
+      }
     } on MissingPluginException {
       return null;
     } on PlatformException {

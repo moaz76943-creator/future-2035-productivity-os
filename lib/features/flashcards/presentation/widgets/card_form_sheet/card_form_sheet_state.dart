@@ -15,7 +15,12 @@ class _CardFormSheetState extends ConsumerState<_CardFormSheet> {
   };
   late bool _showExtra = !_initialExtras.isEmpty;
 
-  CardExtras get _extras => CardExtras({for (final e in _extra.entries) e.key: e.value.text});
+  CardExtras get _extras => CardExtras(
+    {for (final e in _extra.entries) e.key: e.value.text},
+    _front.text.trim() == widget.initial?.front && _back.text.trim() == widget.initial?.back
+        ? _initialExtras.conceptKey
+        : null,
+  );
 
   /// Custom field controllers keyed by field id (created from the deck layout).
   final Map<String, TextEditingController> _custom = {};
@@ -44,6 +49,11 @@ class _CardFormSheetState extends ConsumerState<_CardFormSheet> {
       });
     }
   }
+
+  /// Inline undo for a staged media removal/replacement, shown inside the
+  /// sheet for the same reason: a snackbar sits under the sheet's barrier
+  /// and its action can never be tapped while the sheet is open.
+  ({String key, bool hadKey, PickedMedia? previous, String label})? _mediaUndo;
 
   /// Shown inside the sheet: a snackbar would sit under the sheet's barrier.
   String? _mediaError;
@@ -142,6 +152,9 @@ class _CardFormSheetState extends ConsumerState<_CardFormSheet> {
       return;
     }
     if (!mounted) return;
+    // Saved media can no longer be undone; a stale undo would also attach
+    // the previous card's media to the next new card.
+    _mediaUndo = null;
     if (another) {
       setState(() {
         _saving = false;

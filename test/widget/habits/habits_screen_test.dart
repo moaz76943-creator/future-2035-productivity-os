@@ -88,6 +88,11 @@ void main() {
       await tester.tap(find.byKey(const ValueKey('adjust-decrease')));
       await settle(tester);
       expect(await _todayCount(tester, env, id), 1);
+      // Decrease offers undo in place and restores the exact count.
+      expect(find.text(l10n.actionUndo), findsOneWidget);
+      await tester.tap(find.text(l10n.actionUndo));
+      await settle(tester);
+      expect(await _todayCount(tester, env, id), 2);
 
       // Long-press → reset.
       await tester.longPress(find.byKey(ValueKey('checkin-$id')));
@@ -95,6 +100,11 @@ void main() {
       await tester.tap(find.byKey(const ValueKey('adjust-reset')));
       await settle(tester);
       expect(await _todayCount(tester, env, id), 0);
+      // Reset offers undo too: one mistaken tap must not wipe the day.
+      expect(find.text(l10n.actionUndo), findsOneWidget);
+      await tester.tap(find.text(l10n.actionUndo));
+      await settle(tester);
+      expect(await _todayCount(tester, env, id), 2);
       // Close in the body: closing drift from a tear-down never completes under fake async.
       await env.dispose();
     });

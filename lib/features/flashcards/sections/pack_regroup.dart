@@ -4,18 +4,44 @@ import 'taxonomy.dart';
 /// A pack seen through the section system: every key 'oldBranch.concept' becomes
 /// 'group.section.concept' (same for all languages), so the pack's tree is the 2-level tree.
 extension WordPackRegroup on WordPack {
-  /// [localNames] are this language's section titles ('home', 'home.kitchen'); the English
+  /// [localNames] are this language's section titles ('home', 'home.kitchen'); [listSections] puts
+  /// the list words into sections (assets/taxonomy/vmap); the English
   /// pack gets the taxonomy's English titles, which every other language falls back to.
-  WordPack regrouped(Taxonomy t, {Map<String, String> localNames = const {}, bool english = false}) {
+  WordPack regrouped(
+    Taxonomy t, {
+    Map<String, String> localNames = const {},
+    bool english = false,
+    Map<String, String> listSections = const {},
+  }) {
+    // List words (keys without a branch) sit in the 'group.section' the language's list map gives.
+    String newKey(String key) {
+      final home = listSections[key];
+      return t.remapKey(home == null ? key : '$home.$key');
+    }
+
     Map<String, V> remap<V>(Map<String, V> m) {
       final out = <String, V>{};
       for (final e in m.entries) {
-        out.putIfAbsent(t.remapKey(e.key), () => e.value);
+        out.putIfAbsent(newKey(e.key), () => e.value);
       }
       return out;
     }
 
     final newItems = remap(items);
+    final sources = <String, String>{};
+    final ambiguous = <String>{};
+    for (final key in items.keys) {
+      final next = newKey(key);
+      final source = sourceConceptOf(key);
+      if (source == null || sources.containsKey(next)) {
+        ambiguous.add(next);
+      } else {
+        sources[next] = source;
+      }
+    }
+    for (final key in ambiguous) {
+      sources.remove(key);
+    }
     final seen = <String>{};
     for (final k in newItems.keys) {
       final p = k.split('.');
@@ -43,6 +69,7 @@ extension WordPackRegroup on WordPack {
       fallbackMeanings: remap(fallbackMeanings),
       glosses: remap(glosses),
       branchOrder: branches,
+      sourceConcepts: sources,
     );
   }
 }

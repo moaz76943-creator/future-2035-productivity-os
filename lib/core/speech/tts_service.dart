@@ -3,7 +3,13 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 /// Result of a speak request. Text-to-speech is optional: callers show a
 /// message for anything but [ok] and the feature keeps working without it.
-enum TtsResult { ok, unavailable, languageUnavailable, empty }
+///
+/// [stopped] is its own result, not a flavour of [ok]: an utterance cut
+/// short by stop() or a newer request was not heard to the end, and a
+/// graded listening exercise that counted it as heard would grade a
+/// sentence nobody finished speaking. Callers that only announce errors
+/// treat it as silence; callers that unlock a question must not.
+enum TtsResult { ok, stopped, unavailable, languageUnavailable, empty }
 
 /// A voice installed on the device.
 class TtsVoice {
@@ -70,17 +76,19 @@ class PlatformTtsService implements TtsService {
       final code = await _channel.invokeMethod<String>('speak', {
         'text': text,
         'languageTag': languageTag,
-        'rate': rate,
-        'pitch': pitch,
+        // A non-finite or wild rate/pitch from a corrupt preference must
+        // never reach the engine: it can throw natively or speak at a
+        // speed nobody can follow. Wider than any UI range, safety only.
+        'rate': rate.isFinite ? rate.clamp(0.1, 3.0) : 1.0,
+        'pitch': pitch.isFinite ? pitch.clamp(0.5, 2.0) : 1.0,
         'repeat': repeat.clamp(1, 9),
         'voice': voice,
         'pauseMs': pauseMs.clamp(0, 10000),
         'await': awaitDone,
       });
       return switch (code) {
-        // "stopped": interrupted by stop() or a newer request; callers that
-        // wait (listen mode) check their own state afterwards.
-        'ok' || 'stopped' => TtsResult.ok,
+        'ok' => TtsResult.ok,
+        'stopped' => TtsResult.stopped,
         'language_unavailable' => TtsResult.languageUnavailable,
         'empty' => TtsResult.empty,
         _ => TtsResult.unavailable,
@@ -98,13 +106,17 @@ class PlatformTtsService implements TtsService {
       final raw = await _channel.invokeListMethod<Map<Object?, Object?>>('voices') ?? const [];
       return [
         for (final m in raw)
-          if (m['name'] case final String name)
-            TtsVoice(
-              name: name,
-              localeTag: '${m['locale'] ?? ''}',
-              network: m['network'] == true,
-              notInstalled: m['notInstalled'] == true,
-            ),
+          // A voice with no name or no locale proves nothing about the
+          // language it speaks; listing it could let a fairness check
+          // pass on an empty tag. Honest absence beats a blank voice.
+          if (m['name'] case final String name when name.trim().isNotEmpty)
+            if (m['locale'] case final String locale when locale.trim().isNotEmpty)
+              TtsVoice(
+                name: name,
+                localeTag: locale,
+                network: m['network'] == true,
+                notInstalled: m['notInstalled'] == true,
+              ),
       ];
     } on MissingPluginException {
       return const [];

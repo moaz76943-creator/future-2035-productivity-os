@@ -27,7 +27,7 @@ home.house_rooms,living room,конок бөлмө
 home.house_rooms,bedroom,уктоочу бөлмө
 home.house_rooms,kitchen,ашкана
 home.house_rooms,bathroom,жуунуучу бөлмө
-home.house_rooms,toilet,даарат
+home.house_rooms,toilet,даараткана
 home.house_rooms,hall,зал
 home.house_rooms,balcony,балкон
 home.house_rooms,garage,гараж
@@ -104,7 +104,7 @@ home.bedding_laundry,pillowcase,жаздык кап
 home.bedding_laundry,duvet,мамык жууркан
 home.bedding_laundry,detergent,кир жуучу порошок
 home.bedding_laundry,washing machine,кир жуучу машина
-home.bedding_laundry,clothesline,кир жууган аркан
+home.bedding_laundry,clothesline,кир жайуучу аркан
 home.bedding_laundry,clothes peg,кысыч
 home.bedding_laundry,iron,үтүк
 home.bedding_laundry,ironing board,үтүктөө тактасы
@@ -116,7 +116,7 @@ home.bedding_laundry,folded clothes,бүктөлгөн кийим
 home.bedding_laundry,bed cover,керебет жабуусу
 home.bedding_laundry,prayer mat,жайнамаз
 home.cooking_tools,pot,казан
-home.cooking_tools,pan,кастрюль
+home.cooking_tools,pan,таба
 home.cooking_tools,frying pan,кууруучу таба
 home.cooking_tools,kettle,чайнек
 home.cooking_tools,ladle,чөмүч
@@ -130,10 +130,10 @@ home.cooking_tools,measuring cup,өлчөө чөйчөгү
 home.cooking_tools,pressure cooker,басымдуу казан
 home.cooking_tools,teapot,демдегич
 home.cooking_tools,tongs,кармагыч
-home.cooking_tools,peeler,тазалагыч
+home.cooking_tools,peeler,кабык тазалагыч
 home.cooking_tools,baking tray,нан бышыруучу табак
 home.cooking_tools,lid,капкак
-home.cooking_tools,mortar and pestle,келе
+home.cooking_tools,mortar and pestle,келе жана келсап
 home.cooking_tools,oven mitt,жылуу кармагыч
 home.cooking_tools,blender,блендер
 home.cooking_tools,strainer,елек
@@ -201,7 +201,7 @@ life.drinks,cold drink,муздак суусундук
 life.drinks,hot drink,ысык суусундук
 life.drinks,thirsty,суусаган
 life.dairy_bakery,bread,нан
-life.dairy_bakery,butter,май
+life.dairy_bakery,butter,сары май
 life.dairy_bakery,cheese,быштак
 life.dairy_bakery,yogurt,йогурт
 life.dairy_bakery,cream,каймак
@@ -243,7 +243,7 @@ life.meat_fish,turkey,индейка
 life.meat_fish,sardine,сардина
 life.meat_fish,crab,краб
 life.meat_fish,fish fillet,балык филеси
-life.meat_fish,bone broth,сорпо
+life.meat_fish,bone broth,сөөк сорпосу
 life.meat_fish,halal meat,халал эт
 life.meat_fish,fresh fish,жаңы балык
 life.meat_fish,frozen meat,тоңдурулган эт
@@ -280,10 +280,10 @@ life.cooking_methods,grill,гриль кылуу
 life.cooking_methods,steam,буулоо
 life.cooking_methods,roast,кууруп бышыруу
 life.cooking_methods,stir,аралаштыруу
-life.cooking_methods,chop,майдалоо
+life.cooking_methods,chop,тууроо
 life.cooking_methods,slice,тилкелөө
 life.cooking_methods,peel,кабыгын сыйрып алуу
-life.cooking_methods,mix,кошуу
+life.cooking_methods,mix,аралаштыруу
 life.cooking_methods,knead,камыр жууруу
 life.cooking_methods,pour,куюу
 life.cooking_methods,season,даамдоо
@@ -291,7 +291,7 @@ life.cooking_methods,wash vegetables,жашылчаны жуу
 life.cooking_methods,cook,тамак жасоо
 life.cooking_methods,heat,ысытуу
 life.cooking_methods,cool down,муздатуу
-life.cooking_methods,taste,даамын табуу
+life.cooking_methods,taste,татып көрүү
 life.cooking_methods,serve,тартуу
 life.cooking_methods,stew,жай бышыруу
 life.cooking_methods,sprinkle,сээп салуу
@@ -350,7 +350,7 @@ life.personal_care,mirror,күзгү
 life.medical,medicine,дары
 life.medical,tablet,таблетка
 life.medical,syrup,сироп
-life.medical,injection,ийне
+life.medical,injection,укол
 life.medical,bandage,бинт
 life.medical,thermometer,термометр
 life.medical,fever,ысытма
@@ -373,7 +373,7 @@ life.medical,recovery,айыгуу
 life.medical,healthy,дени сак
 life.personality,kind,боорукер
 life.personality,honest,чынчыл
-life.personality,brave,баатыр
+life.personality,brave,эр жүрөк
 life.personality,patient,чыдамкай
 life.personality,polite,сылык
 life.personality,generous,берешен
@@ -388,7 +388,7 @@ life.personality,careful,этият
 life.personality,creative,чыгармачыл
 life.personality,modest,жөнөкөй
 life.personality,trustworthy,ишеничтүү
-life.personality,friendly,достук
+life.personality,friendly,достуктуу
 life.personality,determined,чечкиндүү
 life.personality,grateful,ыраазы
 life.personality,stubborn,өжөр
@@ -471,7 +471,7 @@ life.hobbies,learning,үйрөнүү
 life.kids_play,toy,оюнчук
 life.kids_play,ball,топ
 life.kids_play,doll,куурчак
-life.kids_play,puzzle piece,табышмак бөлүгү
+life.kids_play,puzzle piece,пазл бөлүгү
 life.kids_play,building blocks,куруу кубиктери
 life.kids_play,slide,тайгалаткыч
 life.kids_play,swing,селкинчек
@@ -514,8 +514,8 @@ life.appearance,pale,кубарган
 life.appearance,tanned,күнгө күйгөн
 life.appearance,wrinkle,бырыш
 life.appearance,face,бет
-life.appearance,height,бою
-life.appearance,weight,салмагы
+life.appearance,height,бой
+life.appearance,weight,салмак
 life.senses,sight,көрүү сезими
 life.senses,hearing,угуу сезими
 life.senses,smell,жыт сезүү
@@ -541,7 +541,7 @@ life.senses,sound,үн
 life.senses,color,түс
 life.senses,blurry,бүдөмүк
 study.subjects,mathematics,математика
-study.subjects,science,табият таануу
+study.subjects,science,илим
 study.subjects,physics,физика
 study.subjects,chemistry,химия
 study.subjects,biology,биология
@@ -563,7 +563,7 @@ study.subjects,astronomy,астрономия
 study.subjects,handwriting,кол жазма
 study.subjects,reading,окуу
 study.subjects,spelling,орфография
-study.subjects,subject,сабак
+study.subjects,subject,предмет
 study.math,number,сан
 study.math,addition,кошуу
 study.math,subtraction,кемитүү
@@ -771,7 +771,7 @@ study.business,price list,баа тизмеси
 study.business,invoice,эсеп-фактура
 study.business,meeting room,жыйын залы
 study.business,project,долбоор
-study.business,deadline,мөөнөт
+study.business,deadline,акыркы мөөнөт
 study.business,budget,бюджет
 study.business,client,кардар
 study.business,partner,өнөктөш
@@ -798,7 +798,7 @@ study.documents,original,түп нуска
 study.documents,application form,өтүнмө анкетасы
 study.documents,address,дарек
 study.documents,year of birth,туулган жылы
-study.documents,name,аты
+study.documents,name,ат
 study.documents,page,бет
 study.documents,folder,папка
 study.documents,paper,кагаз
@@ -838,7 +838,7 @@ study.language_learning,sentence,сүйлөм
 study.language_learning,letter,тамга
 study.language_learning,alphabet,алфавит
 study.language_learning,pronunciation,айтылыш
-study.language_learning,meaning,мааниси
+study.language_learning,meaning,маани
 study.language_learning,translation,котормо
 study.language_learning,dictionary,сөздүк
 study.language_learning,vocabulary,лексика
@@ -883,7 +883,7 @@ study.exams_study,knowledge,билим
 study.exams_study,concentrate,көңүл топтоо
 study.quantities,a lot,көп
 study.quantities,a little,аз
-study.quantities,many,бир нече
+study.quantities,many,көп
 study.quantities,few,аз санда
 study.quantities,some,кээ бир
 study.quantities,all,баары
@@ -973,13 +973,13 @@ world.geography,globe,глобус
 world.water_sea,wave,толкун
 world.water_sea,tide,кабаруу
 world.water_sea,salt water,туздуу суу
-world.water_sea,fresh water,таза суу
+world.water_sea,fresh water,тузсуз суу
 world.water_sea,spring,булак
 world.water_sea,well,кудук
 world.water_sea,pond,көлмө
 world.water_sea,stream,жылга
 world.water_sea,rain,жамгыр
-world.water_sea,flood,сел
+world.water_sea,flood,суу ташкыны
 world.water_sea,dam,плотина
 world.water_sea,bay,булуң
 world.water_sea,harbor,порт
@@ -1034,7 +1034,7 @@ world.plants_trees,leaf,жалбырак
 world.plants_trees,branch,бутак
 world.plants_trees,root,тамыр
 world.plants_trees,seed,урук
-world.plants_trees,trunk,дарактын тулку
+world.plants_trees,trunk,дарак сөңгөгү
 world.plants_trees,bush,бадал
 world.plants_trees,palm tree,пальма
 world.plants_trees,olive tree,зайтун дарагы
@@ -1064,7 +1064,7 @@ world.farm,rice,күрүч
 world.farm,corn,жүгөрү
 world.farm,barley,арпа
 world.farm,orchard,мөмө бак
-world.farm,greenhouse,жылуучул
+world.farm,greenhouse,күнөскана
 world.farm,fertilizer,жер семирткич
 world.farm,soil,топурак
 world.farm,scarecrow,коркутгуч
@@ -1117,7 +1117,7 @@ world.environment,plastic,пластик
 world.environment,trash can,таштанды челеги
 world.environment,reuse,кайра колдонуу
 world.environment,green,жашыл
-world.environment,wildlife,жапайы жаратылыш
+world.environment,wildlife,жапайы жаныбарлар
 world.environment,natural resources,жаратылыш ресурстары
 world.environment,planet earth,Жер планетасы
 world.environment,temperature rise,температуранын көтөрүлүшү
@@ -1129,7 +1129,7 @@ world.buildings_places,school,мектеп
 world.buildings_places,hospital,оорукана
 world.buildings_places,mosque,мечит
 world.buildings_places,library,китепкана
-world.buildings_places,post office,почта
+world.buildings_places,post office,почта бөлүмү
 world.buildings_places,police station,полиция бөлүмү
 world.buildings_places,fire station,өрт өчүрүү бөлүмү
 world.buildings_places,market place,базар
@@ -1178,7 +1178,7 @@ world.airport,luggage,багаж
 world.airport,suitcase,чемодан
 world.airport,passport control,паспорт көзөмөлү
 world.airport,customs,бажы
-world.airport,gate,чыгуу
+world.airport,gate,чыгуу дарбазасы
 world.airport,runway,учуу тилкеси
 world.airport,pilot,учкуч
 world.airport,passenger,жүргүнчү
@@ -1192,7 +1192,7 @@ world.airport,visa,виза
 world.airport,baggage claim,багаж алуу
 world.airport,take off,көтөрүлүү
 world.airport,land,конуу
-world.airport,round trip,барып-келүү билети
+world.airport,round trip,барып-келүү
 world.airport,terminal,терминал
 world.hotel_tourism,hotel,мейманкана
 world.hotel_tourism,room,бөлмө
@@ -1203,12 +1203,12 @@ world.hotel_tourism,breakfast included,эртең мененки тамак ко
 world.hotel_tourism,tourist,турист
 world.hotel_tourism,guide,гид
 world.hotel_tourism,tour,тур
-world.hotel_tourism,souvenir,эстелик
+world.hotel_tourism,souvenir,эстелик белек
 world.hotel_tourism,postcard,ачык кат
 world.hotel_tourism,sightseeing,кооз жерлерди кыдыруу
 world.hotel_tourism,camera,фотоаппарат
 world.hotel_tourism,map,карта
-world.hotel_tourism,vacation,эс алуу
+world.hotel_tourism,vacation,өргүү
 world.hotel_tourism,check out,бөлмөдөн чыгуу
 world.hotel_tourism,room for one,бир кишилик бөлмө
 world.hotel_tourism,double room,эки кишилик бөлмө
@@ -1397,7 +1397,7 @@ world.wild_animals,monkey,маймыл
 world.wild_animals,giraffe,жирафа
 world.wild_animals,zebra,зебра
 world.wild_animals,camel,төө
-world.wild_animals,leopard,илбирс
+world.wild_animals,leopard,кабылан
 world.wild_animals,rhinoceros,носорог
 world.wild_animals,hippopotamus,бегемот
 world.wild_animals,crocodile,крокодил
@@ -1572,7 +1572,7 @@ life.produce,watermelon,дарбыз
 life.produce,melon,коон
 life.produce,pear,алмурут
 life.produce,peach,шабдаалы
-life.produce,plum,алча
+life.produce,plum,кара өрүк
 life.produce,fig,анжир
 life.produce,pomegranate,анар
 life.produce,strawberry,кулпунай
@@ -1586,7 +1586,7 @@ life.produce,cabbage,капуста
 life.produce,peas,буурчак
 life.produce,beans,фасоль
 life.produce,okra,бамия
-life.produce,radish,шалгам
+life.produce,radish,чамгыр
 life.produce,beetroot,кызылча
 life.produce,pumpkin,ашкабак
 life.produce,lettuce,салат
@@ -1638,7 +1638,7 @@ life.clothing,cap,калпак
 life.clothing,raincoat,жамгырдан коргоочу плащ
 life.clothing,gloves clothing,кол кап
 life.clothing,umbrella,кол чатыр
-life.clothing,uniform clothing,мектеп формасы
+life.clothing,uniform clothing,форма
 home.furniture,sofa bed,диван-керебет
 home.furniture,bunk bed,эки кабаттуу керебет
 home.furniture,dressing table,жасалгалоочу стол

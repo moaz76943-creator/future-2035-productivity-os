@@ -1662,7 +1662,7 @@ class AppLocalizationsGl extends AppLocalizations {
   String get themeLight => 'Claro';
 
   @override
-  String get themeDark => 'Escuro';
+  String get themeDark => 'Suave';
 
   @override
   String get themeSystem => 'Sistema';
@@ -2782,7 +2782,7 @@ class AppLocalizationsGl extends AppLocalizations {
       'Escolle o idioma de toda a aplicación. Os nomes móstranse no seu propio idioma.';
 
   @override
-  String get settingsThemeHint => 'Claro, escuro ou segundo o sistema';
+  String get settingsThemeHint => 'Escolle un tema';
 
   @override
   String settingsDecrease(String setting) {
@@ -3910,7 +3910,7 @@ class AppLocalizationsGl extends AppLocalizations {
 
   @override
   String get soundsWithFocusHint =>
-      'A túa mestura comeza cunha sesión de concentración e ponse en pausa nas pausas.';
+      'Os sons que escolliches comezan a soar coa sesión de concentración e detéñense durante os descansos.';
 
   @override
   String get soundsSavedMixes => 'Mesturas gardadas';
@@ -4315,12 +4315,6 @@ class AppLocalizationsGl extends AppLocalizations {
   @override
   String get faqSoundsA =>
       'Activa ata seis gravacións reais, axusta o volume de cada unha e garda a mestura cun nome. Seguen soando en segundo plano e un temporizador de sono pode detelas. Non se usa música.';
-
-  @override
-  String get faqReadingQ => 'Como leo os meus propios textos?';
-
-  @override
-  String get faqReadingA => 'Abre o Estudo de lectura, engade un texto ou un ficheiro e le á túa maneira. Toca unha frase para escoitala e gardala como tarxeta. Mentres le poden soar sons suaves da natureza.';
 
   @override
   String get faqCalendarQ => 'O calendario pode amosar datas da héxira?';
@@ -5526,4 +5520,11 @@ class AppLocalizationsGl extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Imaxe predeterminada';
+
+  @override
+  String get faqReadingQ => 'Como leo os meus propios textos?';
+
+  @override
+  String get faqReadingA =>
+      'Abre o Estudo de lectura, engade un texto ou un ficheiro e le á túa maneira. Toca unha frase para escoitala e gardala como tarxeta. Mentres le poden soar sons suaves da natureza.';
 }

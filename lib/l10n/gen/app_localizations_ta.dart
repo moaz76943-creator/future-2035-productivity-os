@@ -1675,7 +1675,7 @@ class AppLocalizationsTa extends AppLocalizations {
   String get themeLight => 'ஒளி';
 
   @override
-  String get themeDark => 'இருள்';
+  String get themeDark => 'மென்மை';
 
   @override
   String get themeSystem => 'சிஸ்டம்';
@@ -2795,7 +2795,7 @@ class AppLocalizationsTa extends AppLocalizations {
       'முழு ஆப்புக்கும் மொழியைத் தேர்வுசெய்யுங்கள். பெயர்கள் அவற்றின் சொந்த மொழியில் காட்டப்படும்.';
 
   @override
-  String get settingsThemeHint => 'ஒளி, இருள் அல்லது சிஸ்டத்தைப் பின்பற்று';
+  String get settingsThemeHint => 'தீமைத் தேர்ந்தெடுக்கவும்';
 
   @override
   String settingsDecrease(String setting) {
@@ -4333,12 +4333,6 @@ class AppLocalizationsTa extends AppLocalizations {
       'ஆறு வரை உண்மையான பதிவுகளை இயக்கி, ஒவ்வொன்றின் ஒலியளவையும் அமைத்து, கலவையைப் பெயருடன் சேமியுங்கள். அவை பின்னணியில் தொடர்ந்து இயங்கும், உறக்க டைமர் அவற்றை நிறுத்தலாம். இசை பயன்படுத்தப்படுவதில்லை.';
 
   @override
-  String get faqReadingQ => 'என் சொந்த உரைகளை எப்படிப் படிப்பது?';
-
-  @override
-  String get faqReadingA => 'வாசிப்பு ஸ்டுடியோவைத் திறந்து உரை அல்லது கோப்பைச் சேர்த்து உங்கள் வழியில் படியுங்கள். வாக்கியத்தைத் தட்டிக் கேட்டு ஃப்ளாஷ்கார்டாகச் சேமிக்கலாம். படிக்கும்போது அமைதியான இயற்கை ஒலிகளை இயக்கலாம்.';
-
-  @override
   String get faqCalendarQ => 'நாட்காட்டி ஹிஜ்ரி தேதிகளைக் காட்டுமா?';
 
   @override
@@ -5547,4 +5541,11 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'இயல்புநிலை படம்';
+
+  @override
+  String get faqReadingQ => 'என் சொந்த உரைகளை எப்படிப் படிப்பது?';
+
+  @override
+  String get faqReadingA =>
+      'வாசிப்பு ஸ்டுடியோவைத் திறந்து உரை அல்லது கோப்பைச் சேர்த்து உங்கள் வழியில் படியுங்கள். வாக்கியத்தைத் தட்டிக் கேட்டு ஃப்ளாஷ்கார்டாகச் சேமிக்கலாம். படிக்கும்போது அமைதியான இயற்கை ஒலிகளை இயக்கலாம்.';
 }

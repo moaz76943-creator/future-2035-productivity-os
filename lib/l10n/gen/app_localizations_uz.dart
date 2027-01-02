@@ -1659,7 +1659,7 @@ class AppLocalizationsUz extends AppLocalizations {
   String get themeLight => 'Yorugʻ';
 
   @override
-  String get themeDark => 'Qorongʻi';
+  String get themeDark => 'Mayin';
 
   @override
   String get themeSystem => 'Tizim';
@@ -2778,7 +2778,7 @@ class AppLocalizationsUz extends AppLocalizations {
       'Butun ilova uchun tilni tanlang. Nomlar oʻz tilida koʻrsatiladi.';
 
   @override
-  String get settingsThemeHint => 'Yorugʻ, qorongʻi yoki tizimga moslash';
+  String get settingsThemeHint => 'Mavzuni tanlang';
 
   @override
   String settingsDecrease(String setting) {
@@ -4311,12 +4311,6 @@ class AppLocalizationsUz extends AppLocalizations {
       'Oltitagacha haqiqiy yozuvni yoqing, har birining ovoz balandligini sozlang va aralashmani nom bilan saqlang. Ular fonda ijro etilaveradi, uyqu taymeri esa ularni toʻxtatishi mumkin. Musiqa ishlatilmaydi.';
 
   @override
-  String get faqReadingQ => 'O‘z matnlarimni qanday o‘qiyman?';
-
-  @override
-  String get faqReadingA => 'O‘qish studiyasini oching, matn yoki fayl qo‘shing va o‘zingizcha o‘qing. Gapga tegib eshiting va kartochka sifatida saqlang. O‘qiyotganda sokin tabiat tovushlari yangrashi mumkin.';
-
-  @override
   String get faqCalendarQ => 'Taqvim hijriy sanalarni koʻrsata oladimi?';
 
   @override
@@ -5519,4 +5513,11 @@ class AppLocalizationsUz extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Standart rasm';
+
+  @override
+  String get faqReadingQ => 'O‘z matnlarimni qanday o‘qiyman?';
+
+  @override
+  String get faqReadingA =>
+      'O‘qish studiyasini oching, matn yoki fayl qo‘shing va o‘zingizcha o‘qing. Gapga tegib eshiting va kartochka sifatida saqlang. O‘qiyotganda sokin tabiat tovushlari yangrashi mumkin.';
 }

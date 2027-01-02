@@ -5,9 +5,9 @@ life.feelings,gloomy,niūrus,drūms,süngel,dapur,i zymtë,мрачен
 life.feelings,serene,ramus,mierīgs,rahulik,rór,i qetë,спокоен
 life.feelings,uneasy,neramus,nemierīgs,rahutu,órólegur,i shqetësuar,вознемирен
 life.feelings,content,patenkintas,apmierināts,rahul,sáttur,i kënaqur,задоволен
-life.feelings,cynical,ciniškas,ciniķis,küüniline,kaldhæðinn,cinik,циничен
-life.feelings,envious,pavydus,skaudīgs,kade,öfundsjúkur,zili,завиден
-life.feelings,hopeful,viltingas,cerīgs,lootusrikas,vongóður,shpresëplotë,надежен
+life.feelings,cynical,ciniškas,cinisks,küüniline,kaldhæðinn,cinik,циничен
+life.feelings,envious,pavydus,skaudīgs,kade,öfundsjúkur,ziliqar,завиден
+life.feelings,hopeful,viltingas,cerīgs,lootusrikas,vongóður,shpresëplotë,полн со надеж
 life.feelings,worried,susirūpinęs,noraizējies,mures,áhyggjufullur,i shqetësuar,загрижен
 life.feelings,blissful,palaimingas,svētlaimīgs,õnnis,alsæll,i lumtur përtej mase,блажен
 life.feelings,ecstatic,ekstazės apimtas,sajūsmā,vaimustuses,í sjöunda himni,në ekstazë,воодушевен
@@ -21,9 +21,9 @@ life.feelings,nostalgic,nostalgiškas,nostalģisks,nostalgiline,nostalgískur,no
 life.feelings,overjoyed,nepaprastai laimingas,ļoti priecīgs,rõõmust tohutu,himinlifandi,shumë i gëzuar,воодушевен
 life.feelings,resentful,įsižeidęs,aizvainots,pahane,gramur,i hidhëruar,навредан
 life.feelings,bewildered,sutrikęs,apjucis,segaduses,ráðvilltur,i hutuar,збунет
-life.feelings,frustrated,nusivylęs,nomākts,frustreeritud,svekktur,i frustruar,фрустриран
+life.feelings,frustrated,nusivylęs,frustrēts,frustreeritud,svekktur,i frustruar,фрустриран
 life.feelings,optimistic,optimistiškas,optimistisks,optimistlik,bjartsýnn,optimist,оптимистичен
-life.feelings,remorseful,gailestingas,nožēlojošs,kahetsev,iðrandi,i penduar,покајнички
+life.feelings,remorseful,gailintis,nožēlojošs,kahetsev,iðrandi,i penduar,покајнички
 life.feelings,triumphant,triumfuojantis,uzvarošs,võidukas,sigursæll,triumfues,победоносен
 life.feelings,heartbroken,sudaužyta širdis,salauzta sirds,murtud südamega,harmi sleginn,zemërthyer,скршено срце
 life.feelings,indifferent,abejingas,vienaldzīgs,ükskõikne,áhugalaus,indiferent,рамнодушен
@@ -35,18 +35,18 @@ life.feelings,disappointed,nusivylęs,vīlies,pettunud,vonsvikinn,i zhgënjyer,�
 life.feelings,compassionate,atjaučiantis,līdzjūtīgs,kaastundlik,miskunnsamur,i dhembshur,сочувствителен
 life.feelings,lonely,vienišas,vientuļš,üksildane,einmana,i vetmuar,осамен
 life.feelings,jealous,pavydus,greizsirdīgs,armukade,afbrýðisamur,xheloz,љубоморен
-life.feelings,guilty,kaltas,vainīgs,süüdlane,sekur,fajtor,виновен
+life.feelings,guilty,kaltas,vainīgs,süüdi,sekur,fajtor,виновен
 life.feelings,grateful,dėkingas,pateicīgs,tänulik,þakklátur,mirënjohës,благодарен
 life.feelings,anxious,nerimastingas,nemierīgs,ärevil,kvíðinn,i ankthshëm,вознемирен
-life.feelings,elated,pakilus,pacilāts,ülendatud,upprifinn,i ngazëllyer,воодушевен
+life.feelings,elated,pakilus,pacilāts,üliõnnelik,upprifinn,i ngazëllyer,воодушевен
 life.feelings,gloomy,niūrus,drūms,süngel,dapur,i zymtë,мрачен
 life.feelings,hollow,tuščias,tukšs,tühi,holur,bosh,празен
-life.feelings,pensive,susimąstęs,domīgs,mõtlik,hugsi,i menduar,замислен
+life.feelings,pensive,susimąstęs,domīgs,mõtlik,hugsi,mendueshëm,замислен
 life.feelings,zealous,uolus,dedzīgs,innukas,kappsamur,i zellshëm,ревносен
 life.feelings,agitated,sunerimęs,satraukts,erutatud,æstur,i trazuar,вознемирен
 life.feelings,dejected,nusiminęs,nomākts,masendunud,niðurdreginn,i dëshpëruar,потиштен
 life.feelings,euphoric,euforiškas,eiforisks,eufooriline,alsæll,euforik,еуфоричен
-life.feelings,jubilant,džiūgaujantis,gavilējošs,juubeldav,sigri hrósandi,gëzim i madh,ликуван
+life.feelings,jubilant,džiūgaujantis,gavilējošs,juubeldav,sigri hrósandi,i ngazëllyer,ликуван
 life.feelings,peaceful,taikus,mierīgs,rahulik,friðsæll,paqësor,мирен
 life.feelings,resigned,susitaikęs,samierinājies,alistunud,sáttur við hlutskiptið,i pajtuar,помирен
 life.feelings,yearning,ilgesys,ilgas,igatsus,þrá,mall,копнеж
@@ -57,14 +57,14 @@ life.feelings,despondent,nusiminęs,izmisis,meeleheitel,vonlaus,i dëshpëruar,�
 life.feelings,distraught,sukrėstas,satriekts,endast väljas,utan við sig,i tronditur,скршен
 life.feelings,bittersweet,kartūs saldus,rūgti salds,kibe-magus,bitursætur,i hidhur e i ëmbël,горчливо сладок
 life.feelings,dumbfounded,apstulbęs,apstulbis,jahmunud,furðu lostinn,i habitur,вчудовиден
-life.feelings,exasperated,nuvargintas,sakaitināts,tüdinud,pirraður,i mërzitur,изнервиран
+life.feelings,exasperated,išvestas iš kantrybės,sakaitināts,tüdinud,pirraður,i mërzitur,изнервиран
 life.feelings,exhilarated,pakylėtas,pacilāts,ergutatud,upprifinn,i entuziazmuar,воодушевен
-life.feelings,incredulous,nepatikliai,neticīgs,umbusklik,vantrúaður,mosbesues,неверувачки
+life.feelings,incredulous,nepatiklus,neticīgs,umbusklik,vantrúaður,mosbesues,неверувачки
 life.feelings,heartbroken,sudaužyta širdis,salauzta sirds,murtud südamega,harmi sleginn,zemërthyer,скршено срце
 life.feelings,disheartened,nuleidęs rankas,zaudējis drosmi,heitunud,vonsvikinn,i dekurajuar,обесхрабрен
-life.feelings,disillusioned,nusivylęs,vīlies,pettunud,vonsvikinn,i çiluar,разочаран
+life.feelings,disillusioned,nusivylęs,vīlies,pettunud,vonsvikinn,i zhgënjyer,разочаран
 study.opposites,concise,glaustas,kodolīgs,lühike,hnitmiðaður,i përmbledhur,концизен
-study.opposites,verbose,daugiakalbis,daudzvārdīgs,jutukas,langorður,fjalëshumë,многузборен
+study.opposites,verbose,daugiažodis,daudzvārdīgs,paljusõnaline,langorður,fjalëshumë,многузборен
 study.opposites,abstract,abstraktus,abstrakts,abstraktne,óhlutbundinn,abstrakt,апстрактен
 study.opposites,adequate,pakankamas,pietiekams,piisav,fullnægjandi,i mjaftueshëm,доволен
 study.opposites,careless,neatsargus,neuzmanīgs,hooletu,kærulaus,i pakujdesshëm,невнимателен
@@ -73,13 +73,13 @@ study.opposites,diligent,stropus,čakls,usin,duglegur,i zellshëm,вреден
 study.opposites,explicit,aiškus,skaidrs,selge,skýr,eksplicit,изричен
 study.opposites,flexible,lankstus,elastīgs,paindlik,sveigjanlegur,fleksibël,флексибилен
 study.opposites,optional,pasirenkamas,neobligāts,valikuline,valkvæður,opsional,опционален
-study.opposites,thorough,kruopštus,rūpīgs,põhjalik,ítarlegur,i plotë,темелен
+study.opposites,thorough,kruopštus,rūpīgs,põhjalik,ítarlegur,i hollësishëm,темелен
 study.opposites,ambiguous,dviprasmiškas,neskaidrs,mitmetähenduslik,tvíræður,i paqartë,двосмислен
 study.opposites,authentic,autentiškas,autentisks,ehtne,ósvikinn,autentik,автентичен
 study.opposites,competent,kompetentingas,kompetents,pädev,hæfur,kompetent,компетентен
 study.opposites,dependent,priklausomas,atkarīgs,sõltuv,háður,i varur,зависен
 study.opposites,efficient,efektyvus,efektīvs,tõhus,skilvirkur,efikas,ефикасен
-study.opposites,mandatory,privalomas,obligāts,kohustuslik,skylda,i detyrueshëm,задолжителен
+study.opposites,mandatory,privalomas,obligāts,kohustuslik,skyldubundinn,i detyrueshëm,задолжителен
 study.opposites,negligent,aplaidus,nolaidīgs,hooletu,vanrækinn,i pakujdesshëm,немарен
 study.opposites,objective,objektyvus,objektīvs,objektiivne,hlutlægur,objektiv,објективен
 study.opposites,permanent,nuolatinis,pastāvīgs,püsiv,varanlegur,i përhershëm,постојан
@@ -122,13 +122,13 @@ study.adjectives,active,aktyvus,aktīvs,aktiivne,virkur,aktiv,активен
 study.adjectives,patient,kantrus,pacietīgs,kannatlik,þolinmóður,i durueshëm,трпелив
 study.adjectives,tedious,nuobodus,garlaicīgs,tüütu,leiðinlegur,i mërzitshëm,здодевен
 study.adjectives,confident,pasitikintis,pašpārliecināts,enesekindel,öruggur,i sigurt,самоуверен
-study.adjectives,confusing,painus,mulsinošs,segadusse ajav,ruglingslegur,konfuz,збунувачки
+study.adjectives,confusing,painus,mulsinošs,segadusse ajav,ruglingslegur,konfuzues,збунувачки
 study.adjectives,demanding,reiklus,prasīgs,nõudlik,krefjandi,kërkues,барателен
 study.adjectives,necessary,būtinas,nepieciešams,vajalik,nauðsynlegur,i nevojshëm,потребен
-study.adjectives,rewarding,atsiperkantis,gandarījumu sniedzošs,rahuldustpakkuv,gefandi,shpërblyes,наградувачки
+study.adjectives,rewarding,atsiperkantis,gandarījumu sniedzošs,rahuldustpakkuv,gefandi,shpërblyes,задоволувачки
 study.adjectives,stressful,stresinis,stresaini,stressirohke,streituvaldandi,stresues,стресен
-study.adjectives,versatile,universalus,daudzpusīgs,mitmekülgne,fjölhæfur,i gjithanshëm,разновиден
-study.adjectives,reflective,mąslus,pārdomāts,mõtlik,ígrundaður,reflektues,вдлабочен
+study.adjectives,versatile,universalus,daudzpusīgs,mitmekülgne,fjölhæfur,i gjithanshëm,сестран
+study.adjectives,reflective,mąslus,domīgs,mõtlik,ígrundaður,reflektues,вдлабочен
 study.adjectives,resourceful,išradingas,atjautīgs,leidlik,útsjónarsamur,i shkathët,снаодлив
 study.adjectives,impossible,neįmanomas,neiespējams,võimatu,ómögulegur,i pamundur,невозможен
 study.adjectives,rare,retas,rets,haruldane,sjaldgæfur,i rrallë,редок
@@ -141,11 +141,11 @@ study.adjectives,popular,populiarus,populārs,populaarne,vinsæll,popullor,по�
 study.adjectives,special,ypatingas,īpašs,eriline,sérstakur,i veçantë,посебен
 study.adjectives,strange,keistas,dīvains,kummaline,skrýtinn,i çuditshëm,чуден
 study.adjectives,possible,galimas,iespējams,võimalik,mögulegur,i mundur,можен
-study.adjectives,adaptable,prisitaikantis,pielāgojams,kohanduv,aðlögunarhæfur,i përshtatshëm,прилагодлив
+study.adjectives,adaptable,prisitaikantis,pielāgojams,kohanduv,aðlögunarhæfur,i adaptueshëm,прилагодлив
 study.adjectives,active,aktyvus,aktīvs,aktiivne,virkur,aktiv,активен
 study.adjectives,accountable,atsakingas,atbildīgs,vastutav,ábyrgur,përgjegjës,одговорен
-study.adjectives,insightful,įžvalgus,ieskatu pilns,teravmeelne,innsæ,depërtues,проникливи
-study.adjectives,perceptive,pastabus,vērīgs,tähelepanelik,glöggur,vëzhgues,забележлив
+study.adjectives,insightful,įžvalgus,ieskatu pilns,teravmeelne,skarpskyggn,depërtues,проникливи
+study.adjectives,perceptive,pastabus,vērīgs,tähelepanelik,glöggur,vëzhgues,прониклив
 study.adjectives,articulate,iškalbus,daiļrunīgs,kõnekas,vel máli farinn,i qartë në të folur,елоквентен
 study.adjectives,autonomous,savarankiškas,autonoms,autonoomne,sjálfstæður,autonom,автономен
 study.adjectives,innovative,novatoriškas,novatorisks,uuenduslik,nýstárlegur,inovativ,иновативен
@@ -160,7 +160,7 @@ life.family_traits,devoted,atsidavęs,uzticīgs,pühendunud,trúr,i përkushtuar
 life.family_traits,dutiful,pareigingas,,kohusetundlik,skyldurækinn,i ndërgjegjshëm,
 life.family_traits,earnest,nuoširdus,nopietns,tõsine,alvarlegur,i sinqertë,сериозен
 life.family_traits,sincere,nuoširdus,sirsnīgs,siiras,einlægur,i sinqertë,искрен
-life.family_traits,tactful,taktiškas,takts pilns,taktitundeline,háttvís,i matur,тактичен
+life.family_traits,tactful,taktiškas,takts pilns,taktitundeline,háttvís,me takt,тактичен
 life.family_traits,balanced,subalansuotas,līdzsvarots,tasakaalukas,jafnvægur,i balancuar,урамнотежен
 life.family_traits,faithful,ištikimas,uzticīgs,ustav,trúr,besnik,верен
 life.family_traits,gracious,malonus,laipns,lahke,náðugur,i sjellshëm,љубезен
@@ -183,7 +183,7 @@ life.family_traits,harmonious,harmoningas,harmonisks,harmooniline,samhljóma,har
 life.family_traits,hospitable,svetingas,viesmīlīgs,külalislahke,gestrisinn,mikpritës,гостољубив
 life.family_traits,idealistic,idealistiškas,ideālistisks,idealistlik,hugsjónaríkur,idealist,идеалистички
 life.family_traits,principled,principingas,principiāls,põhimõttekindel,grundvallarmaður,me parime,принципиелен
-life.family_traits,respectful,pagarbus,cieņpilns,lugupidav,kurteis,i respektueshëm,почитуван
+life.family_traits,respectful,pagarbus,cieņpilns,lugupidav,kurteis,i respektueshëm,полн со почит
 life.family_traits,supportive,palaikantis,atbalstošs,toetav,stuðningsríkur,mbështetës,поддржувачки
 life.family_traits,thoughtful,dėmesingas,vērīgs,mõtlik,tillitssamur,i kujdesshëm,внимателен
 life.family_traits,charismatic,charizmatiškas,harismātisks,karismaatiline,áhrifamikill,karizmatik,харизматичен
@@ -200,17 +200,17 @@ life.family_traits,affectionate,švelnus,mīlošs,hell,ástúðlegur,i dashur,н
 life.family_traits,compassionate,atjaučiantis,līdzjūtīgs,kaastundlik,miskunnsamur,i dhembshur,сочувствителен
 life.family_traits,wise,išmintingas,gudrs,tark,vitur,i mençur,мудар
 life.family_traits,magnanimous,kilnus,augstsirdīgs,suuremeelne,stórlyndur,zemërgjerë,великодушен
-life.family_traits,fair,sąžiningas,taisnīgs,õiglane,sanngjarn,i drejtë,праведен
+life.family_traits,fair,teisingas,taisnīgs,õiglane,sanngjarn,i drejtë,праведен
 life.family_traits,loyal,ištikimas,lojāls,lojaalne,trúr,besnik,лојален
 life.family_traits,gentle,švelnus,maigs,leebe,blíður,i butë,нежен
 life.family_traits,mature,subrendęs,nobriedis,küps,þroskaður,i pjekur,зрел
 life.family_traits,modest,kuklus,pieticīgs,tagasihoidlik,hógvær,modest,скромен
 life.family_traits,caring,rūpestingas,gādīgs,hooliv,umhyggjusamur,i kujdesshëm,грижлив
 life.family_traits,reliable,patikimas,uzticams,usaldusväärne,áreiðanlegur,i besueshëm,сигурен
-life.family_traits,adaptable,prisitaikantis,pielāgojams,kohanduv,aðlögunarhæfur,i përshtatshëm,прилагодлив
+life.family_traits,adaptable,prisitaikantis,pielāgojams,kohanduv,aðlögunarhæfur,i adaptueshëm,прилагодлив
 life.family_traits,ambitious,ambicingas,ambiciozs,ambitsioonikas,metnaðarfullur,ambicioz,амбициозен
 life.family_traits,resilient,atsparus,izturīgs,vastupidav,seigur,i qëndrueshëm,отпорен
 life.family_traits,committed,atsidavęs,apņēmīgs,pühendunud,staðráðinn,i përkushtuar,посветен
 life.family_traits,equitable,teisingas,taisnīgs,õiglane,sanngjarn,i drejtë,правичен
-life.family_traits,discerning,įžvalgus,izvēlīgs,aru saav,glöggur,i mprehtë,проникнувачки
+life.family_traits,discerning,įžvalgus,izvēlīgs,läbinägelik,glöggur,i mprehtë,проникнувачки
 life.family_traits,nurturing,rūpestingas,kopjošs,hooliv,nærandi,kujdestar,негувателски

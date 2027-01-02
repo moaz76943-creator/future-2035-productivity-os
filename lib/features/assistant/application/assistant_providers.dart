@@ -29,9 +29,10 @@ final remoteAssistantProvider = Provider<RemoteAssistant>(
 );
 
 /// Whether an API key is stored. Invalidate after saving or removing it.
-final assistantHasKeyProvider = FutureProvider.autoDispose<bool>(
-  (ref) => ref.watch(remoteAssistantProvider).hasKey(),
-);
+final assistantHasKeyProvider = FutureProvider.autoDispose<bool>((ref) {
+  final endpoint = ref.watch(settingsProvider.select((s) => s.assistantEndpoint));
+  return ref.watch(remoteAssistantProvider).hasKey(endpoint: endpoint);
+});
 
 /// True when an HTTPS endpoint and an API key are configured.
 final assistantConfiguredProvider = Provider.autoDispose<AsyncValue<bool>>((ref) {

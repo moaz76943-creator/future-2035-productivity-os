@@ -1661,7 +1661,7 @@ class AppLocalizationsTe extends AppLocalizations {
   String get themeLight => 'లైట్';
 
   @override
-  String get themeDark => 'డార్క్';
+  String get themeDark => 'మృదువు';
 
   @override
   String get themeSystem => 'సిస్టమ్';
@@ -2778,7 +2778,7 @@ class AppLocalizationsTe extends AppLocalizations {
       'మొత్తం యాప్ కోసం భాషను ఎంచుకోండి. పేర్లు వాటి సొంత భాషలో చూపబడతాయి.';
 
   @override
-  String get settingsThemeHint => 'లైట్, డార్క్ లేదా సిస్టమ్‌ను అనుసరించు';
+  String get settingsThemeHint => 'థీమ్‌ను ఎంచుకోండి';
 
   @override
   String settingsDecrease(String setting) {
@@ -4309,12 +4309,6 @@ class AppLocalizationsTe extends AppLocalizations {
       'ఆరు వరకు నిజమైన రికార్డింగ్‌లను ఆన్ చేసి, ఒక్కోదాని వాల్యూమ్‌ను సెట్ చేసి, మిక్స్‌ను పేరుతో సేవ్ చేయండి. అవి బ్యాక్‌గ్రౌండ్‌లో ప్లే అవుతూనే ఉంటాయి, స్లీప్ టైమర్ వాటిని ఆపగలదు. సంగీతం ఉపయోగించబడదు.';
 
   @override
-  String get faqReadingQ => 'నా సొంత పాఠ్యాలను ఎలా చదవాలి?';
-
-  @override
-  String get faqReadingA => 'రీడింగ్ స్టూడియో తెరిచి, పాఠ్యం లేదా ఫైల్ జోడించి మీ శైలిలో చదవండి. వాక్యాన్ని ట్యాప్ చేసి వినండి, ఫ్లాష్‌కార్డ్‌గా సేవ్ చేయండి. చదివేటప్పుడు ప్రశాంతమైన ప్రకృతి శబ్దాలు ప్లే చేయవచ్చు.';
-
-  @override
   String get faqCalendarQ => 'క్యాలెండర్ హిజ్రీ తేదీలను చూపగలదా?';
 
   @override
@@ -5516,4 +5510,11 @@ class AppLocalizationsTe extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'డిఫాల్ట్ చిత్రం';
+
+  @override
+  String get faqReadingQ => 'నా సొంత పాఠ్యాలను ఎలా చదవాలి?';
+
+  @override
+  String get faqReadingA =>
+      'రీడింగ్ స్టూడియో తెరిచి, పాఠ్యం లేదా ఫైల్ జోడించి మీ శైలిలో చదవండి. వాక్యాన్ని ట్యాప్ చేసి వినండి, ఫ్లాష్‌కార్డ్‌గా సేవ్ చేయండి. చదివేటప్పుడు ప్రశాంతమైన ప్రకృతి శబ్దాలు ప్లే చేయవచ్చు.';
 }

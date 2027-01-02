@@ -89,9 +89,51 @@ void main() {
   });
 
   test('canSpeak needs an installed voice for the language, regional tags included', () async {
-    expect(GameRules.canSpeak('pt-BR', ['pt-PT', 'en-US']), isTrue);
+    expect(GameRules.canSpeak('pt-BR', ['pt-PT', 'en-US']), isFalse);
+    expect(GameRules.canSpeak('pt-BR', ['pt-BR', 'en-US']), isTrue);
     expect(GameRules.canSpeak('ko', ['en-US']), isFalse);
     expect(GameRules.canSpeak('ar', const []), isFalse);
     expect(GameRules.canSpeak('', ['en']), isFalse);
+  });
+
+  test('T24: neither an accent nor a script may stand in', () {
+    // The listening game grades by ear, so a Brazilian deck read by a
+    // European voice is a wrong reading, and Shahmukhi with only a
+    // Gurmukhi voice is silence dressed as a question. Both hide and
+    // the game explains itself instead.
+    expect(GameRules.canSpeak('pa-Arab-PK', ['pa-IN', 'en-US']), isFalse);
+    expect(GameRules.canSpeak('pa-Arab-PK', ['pa-Arab-PK']), isTrue);
+    expect(GameRules.canSpeak('zh-Hant-TW', ['zh-CN']), isFalse);
+    expect(GameRules.canSpeak('pa', ['pa-IN']), isTrue);
+  });
+
+  test('T31: the limits are the real ones, at their edges', () async {
+    // Three, four and nine distinct cards, which is where every game in
+    // this app actually changes its answer: four answers to choose
+    // from, and a daily round that takes ten when ten exist.
+    final cards = [for (var i = 0; i < 9; i++) await card('$i', 'f$i', 'b$i')];
+    int eligible(int n) =>
+        GameRules.pick(cards.take(n), limit: 99, nowUtc: now, random: math.Random(3)).length;
+    expect(eligible(3), 3);
+    expect(GameRules.blockFor(GameKind.match, eligible: 3, playable: 3), GameBlock.needCards);
+    expect(GameRules.blockFor(GameKind.match, eligible: 4, playable: 4), GameBlock.none);
+    expect(GameRules.blockFor(GameKind.blitz, eligible: 9, playable: 9), GameBlock.none);
+    // Duplicates do not count towards the four, however many there are.
+    final dupes = [for (var i = 0; i < 9; i++) await card('d$i', 'same', 'b$i')];
+    expect(GameRules.pick(dupes, limit: 99, nowUtc: now, random: math.Random(3)), hasLength(1));
+  });
+
+  test('T31: a specific reason only once the general one is met', () {
+    // Two cards and no sentences is a deck that needs cards. Telling it
+    // to add sentences sends the learner after the wrong thing.
+    for (final kind in GameKind.values) {
+      expect(GameRules.blockFor(kind, eligible: 2, playable: 2), GameBlock.needCards);
+    }
+    expect(
+      GameRules.blockFor(GameKind.sentence, eligible: 2, playable: 9),
+      GameBlock.needSentences,
+    );
+    expect(GameRules.blockFor(GameKind.listen, eligible: 0, playable: 9), GameBlock.noVoice);
+    expect(GameRules.blockFor(GameKind.type, eligible: 3, playable: 9), GameBlock.notTypable);
   });
 }

@@ -7,7 +7,7 @@ BANNED = re.compile(
     r'\b(alcohol|wine|beer|vodka|whisk(e)?y|liquor|cocktail|champagne|bar|pub|nightclub|drunk|pork|pig|'
     r'ham|bacon|lard|gelatin|gambl\w*|casino|bet|betting|lottery|poker|cards? game|dice|horoscope|zodiac|'
     r'astrolog\w*|fortune|magic\w*|witch\w*|spell|idol|statue|cross|church|temple|shrine|santa|christmas|'
-    r'easter|halloween|valentine|music\w*|song|sing\w*|guitar|piano|drum\w*|violin|flute|dance|dancing|'
+    r'easter|halloween|valentine|music\w*|song|sing\w*|guitar|piano|drum\w*|violin|flute|cello|harp|trumpet|trombone|clarinet|saxophone|accordion|harmonica|tambourine|oboe|bassoon|banjo|ukulele|xylophone|bagpipes?|lute|lyre|dance|dancing|'
     r'disco|kiss\w*|date|dating|boyfriend|girlfriend|lover|romanc\w*|sexy|sex\w*|bikini|swimsuit|'
     r'underwear|lingerie|bra|tattoo|cigarette|cigar|tobacco|smok\w*|vape|drug\w*|weed|gun|rifle|pistol|'
     r'bomb|weapon|kill\w*|murder|blood|dead|death|grave|ghost|devil|demon|hell|curse|stupid|idiot|ugly|'
@@ -15,7 +15,7 @@ BANNED = re.compile(
     # money matters the owner does not want taught (tax, banks, interest, insurance, credit):
     r'\b(?:taxes|taxation|taxed|taxpayers?|tax(?= (?:form|payment|return|refund|rate|office|bill))|tax\b|'
     r'(?<!river )(?<!power )banks?|bankers?|banking|mortgages?|interests?|credit cards?|store credit|'
-    r'insurance|investments?|investors?|overdrafts?|dividends?|down payment|loans)\b', re.I)
+    r'insurance|investments?|investors?|overdrafts?|dividends?|down payment|loans|debts?|debtors?|creditors?|credit|stock markets?|stock exchange|shares? prices?|nicotine|e-cigarettes?|ashtrays?|snuff|romantic\w*|pawn\w*)\b', re.I)
 # The same policy for Arabic meanings (the app's bridge language) in the owner's word lists.
 _BANNED_AR_WORDS = set(
     'خمر نبيذ بيرة كحول مسكر خنزير قمار ميسر يانصيب موسيقى موسيقا أغنية أغاني غناء يغني رقص يرقص حبيب عشيق '
@@ -61,6 +61,7 @@ BAD_EMOJI = re.compile(
     r'CIGARETTE|PILL|SYRINGE|PISTOL|BOMB|DAGGER|SWORD|KNIFE|COFFIN|URN|BIKINI|BRIEFS|SHORTS|'
     r'LIPSTICK|KISS|RING|DANCER|DANCE|BALLET|SHAMROCK|FLAG|GENDER|MALE|FEMALE|EGGPLANT|PEACH|BANANA)')
 SCRIPTS = {
+    'Ethi': ('ETHIOPIC',), 'Mymr': ('MYANMAR',), 'Khmr': ('KHMER',),
     'Latn': ('LATIN',), 'Arab': ('ARABIC',), 'Cyrl': ('CYRILLIC',), 'Deva': ('DEVANAGARI',),
     'Hans': ('CJK',), 'Hant': ('CJK',), 'Jpan': ('CJK', 'HIRAGANA', 'KATAKANA'), 'Kore': ('HANGUL',),
     'Thai': ('THAI',), 'Grek': ('GREEK',), 'Armn': ('ARMENIAN',), 'Geor': ('GEORGIAN',),
@@ -88,11 +89,30 @@ def emoji_ok(e):
     return True
 
 
-def concept_problem(cid, c, screened=True):
+PHRASE_LIMIT = 120
+
+# Uzbek writes oʻ/gʻ with U+02BB and the tutuq with U+02BC.  Unicode calls both
+# modifier letters rather than Latin ones, so a short correct Uzbek phrase used
+# to fall under the script threshold ("Yomgʻir yogʻayapti" scored 15/17).
+_LATIN_MODIFIERS = '\u02bb\u02bc'
+
+
+def _script_problem(t, script):
+    want = SCRIPTS.get(script)
+    letters = [ch for ch in t if unicodedata.category(ch).startswith('L')]
+    if not want or not letters:
+        return False
+    ok = sum(1 for ch in letters
+             if any(w in unicodedata.name(ch, '') for w in want)
+             or (script == 'Latn' and ch in _LATIN_MODIFIERS))
+    return ok / len(letters) < 0.9
+
+
+def concept_problem(cid, c, screened=True, *, phrase=False):
     if not ID.match(cid):
         return 'bad id'
     en = str(c.get('en', '')).strip()
-    if not en or len(en) > 40 or '\n' in en:
+    if not en or len(en) > (PHRASE_LIMIT if phrase else 40) or '\n' in en:
         return 'bad English'
     if BANNED.search(en) or BANNED.search(str(c.get('note', ''))) or (screened and (screen(en) or screen(c.get('note', '')))):
         return 'not allowed'
@@ -101,20 +121,16 @@ def concept_problem(cid, c, screened=True):
     return None
 
 
-def term_problem(term, script, en=''):
+def term_problem(term, script, en='', *, phrase=False):
     t = str(term or '').strip()
-    if not t or len(t) > 48 or '\n' in t or '<' in t or '{' in t:
+    if not t or len(t) > (PHRASE_LIMIT if phrase else 48) or '\n' in t or '<' in t or '{' in t:
         return 'bad text'
     if script != 'Latn' and en and t.lower() == en.lower():
         return 'left in English'
     if re.search(r'\d', t) and not re.search(r'\d', en):
         return 'digits'
-    want = SCRIPTS.get(script)
-    letters = [ch for ch in t if unicodedata.category(ch).startswith('L')]
-    if want and letters:
-        ok = sum(1 for ch in letters if any(w in unicodedata.name(ch, '') for w in want))
-        if ok / len(letters) < 0.9:
-            return f'not in {script} script'
+    if _script_problem(t, script):
+        return f'not in {script} script'
     # No general banned-word scan on translated words: harmless words collide with English ones
     # (Swedish 'sex' = six, 'bra' = good). The concept was already checked in English and
     # the critic rejects any word with a bad meaning in its own language. Money matters have an
@@ -163,11 +179,19 @@ _FIN_RE = re.compile(r'(?<![\w])(?:' + '|'.join(_fin_alt(w) for w in sorted(set(
 _FIN_EXEMPT = re.compile(r'power bank|river bank|bank of|bench|stool|taxi|helmet|percent', re.I)
 
 
+# Borrowing an everyday object is not a money matter, and Italian and Persian
+# use the loan word for it ("prendere in prestito i tuoi appunti", "شارژری داری
+# که بتوانم قرض بگیرم").  Only the borrowing construction leaves; prestito and
+# قرض on their own still count as a loan.
+_FIN_CONTEXT_OK = re.compile(r'prendere in prestito|قرض\s+(?:بگیرم|بگیر|گرفتن|می‌گیرم)', re.I)
+
+
 def finance_term(term, en=''):
     """True when a translated word is about tax, banking, interest, insurance, loans or credit."""
     if en and _FIN_EXEMPT.search(en):
         return False
-    return bool(_FIN_RE.search(unicodedata.normalize('NFC', str(term or ''))))
+    t = _FIN_CONTEXT_OK.sub(' ', unicodedata.normalize('NFC', str(term or '')))
+    return bool(_FIN_RE.search(t))
 
 
 # ---- Unified owner screen: haram / religious / rude / brand-or-person, one rule set for words and phrases ----
@@ -205,6 +229,13 @@ SCREEN = {
         r'cripple\w*|midgets?|spastic|massacre|genocide|tortur\w*|rape|rapist|molest\w*|terroris\w*|suicid\w*|assassin\w*|'
         r'behead\w*|lynch\w*|hostage|incite\w*|incitement|extremis\w*|jihad\w*|crusade\w*|'
         r'shut up|piss\w*|crap|screw you|go to hell|bullshit|badass'),
+    'doubtful': _rx(
+        r'incense|dolls?|puppets?|marionettes?|mannequins?|statues?|idols?|effigy|effigies|lucky charms?|evil eye|nazar'),
+    'politics': _rx(
+        r'govern\w*|politic\w*|president\w*|prime minister|ministers?|ministry|parliament\w*|senat\w*|congress|elections?|'
+        r'vot(?:e|es|ed|ing|ers?)|campaign\w*|part(?:y|ies) (?:leader|member)|armies|army|soldiers?|troops?|war|wars|'
+        r'battles?|battlefield|weapons?|missiles?|air force|naval forces?|refugees?|sanctions?|border (?:guard|control)|'
+        r'democra\w*|dictator\w*|regime|protest\w*|riots?|rebels?|occupation|colony|colonies|colonial\w*|independence day|national anthem|flag'),
     'brand/person': _rx(
         r'coca[- ]?cola|pepsi|mcdonald\w*|nike|adidas|google|facebook|instagram|tiktok|whatsapp|youtube|netflix|amazon|'
         r'ikea|starbucks|samsung|iphone|ipad|lego|barbie|disney|pok[eé]mon|nutella|walmart|toyota|ferrari|tesla|'
@@ -218,11 +249,11 @@ _SCREEN_OK = re.compile(
     r'foreign affairs|boarding|boar\w*d|aboard|cockpit|cocktail sauce|escort\w* (?:service )?card|hogwash|'
     r'seduc\w* by|angel investor|lentil|lent (?:the|me)|wager (?:of)? time|jerk (?:chicken|spice)|holy basil|gods?-given|'
     r'good (?:morning|evening|night)|goodbye', re.I)
-_SCREEN_ORDER = ('haram', 'religious', 'rude', 'brand/person')
+_SCREEN_ORDER = ('haram', 'religious', 'rude', 'doubtful', 'politics', 'brand/person')
 
 
 def screen(text):
-    """-> category ('haram' | 'religious' | 'rude' | 'brand/person') for an English concept or phrase, else None."""
+    """-> category ('haram' | 'religious' | 'rude' | 'doubtful' | 'politics' | 'brand/person') for an English concept or phrase, else None."""
     t = unicodedata.normalize('NFC', str(text or ''))
     if not t.strip():
         return None
@@ -245,6 +276,9 @@ _CELL_TERMS = {
         'தேவாலயம்', 'ದೇವಸ್ಥಾನ', 'ക്ഷേത്രം', 'ეკლესია', 'եկեղեցի', 'εκκλησία', 'τζαμί', 'θεός', 'ναός', 'προσευχή',
     ],
     'haram': [
+        'سيجارة', 'سجائر', 'سيجار', 'تبغ', 'تدخين', 'сигарета', 'сигареты', 'табак', 'курение', 'tabac', 'tabaco', 'tabacco',
+        'cigarette', 'cigarro', 'zigarette', 'sigara', 'tütün', 'rokok', 'tembakau', 'thuốc lá', '香烟', '香菸', '烟草', '菸草', '吸烟',
+        'たばこ', 'タバコ', '담배', '흡연', 'บุหรี่', 'ยาสูบ', 'सिगरेट', 'तंबाकू', 'তামাক', 'سگریت', 'تمباکو', 'σιγάρο', 'τσιγάρο', 'καπνός',
         'خمر', 'نبيذ', 'كحول', 'خنزير', 'قمار', 'ميسر', 'مخدرات', 'إباحي', 'مشروب كحولي', 'алкоголь', 'вино', 'пиво', 'водка', 'казино', 'наркотики',
         'alkohol', 'alcool', 'alcohol', 'alkol', 'vodka', 'schwein', 'porc', 'cerdo', 'porco', 'maiale', 'varkensvlees', 'kasino', 'casino', 'şarap',
         'domuz', 'minuman keras', 'rượu', 'lợn', '啤酒', '猪肉', '赌博', '毒品', '맥주', '돼지고기', '도박', 'เหล้า', 'เบียร์', 'การพนัน', 'शराब',
@@ -286,7 +320,7 @@ def phrase_problem(text, script='Latn', en=''):
     """A phrase/sentence cell: -> reason or None. Stricter than term_problem (no brackets, digits, ellipsis,
     mixed scripts, explanatory tails); never raises, the caller quarantines."""
     t = str(text or '').strip()
-    if not t or len(t) > 120 or '\n' in t or '<' in t or '{' in t:
+    if not t or len(t) > PHRASE_LIMIT or '\n' in t or '<' in t or '{' in t:
         return 'bad text'
     if re.search(r'[()\[\]]|\.\.\.|…', t):
         return 'brackets or ellipsis'
@@ -294,12 +328,8 @@ def phrase_problem(text, script='Latn', en=''):
         return 'digits'
     if len(t.split()) > 14:
         return 'too long, explanatory'
-    want = SCRIPTS.get(script)
-    letters = [ch for ch in t if unicodedata.category(ch).startswith('L')]
-    if want and letters:
-        ok = sum(1 for ch in letters if any(w in unicodedata.name(ch, '') for w in want))
-        if ok / len(letters) < 0.9:
-            return f'not in {script} script'
+    if _script_problem(t, script):
+        return f'not in {script} script'
     if _EXPLAIN.search(t) and not _EXPLAIN.search(en):
         return 'explanatory construction'
     cat = cell_screen(t) or screen(t if script == 'Latn' else '')

@@ -1,0 +1,378 @@
+kind,lang,branch,en,word,reason
+word,hu,life.body_health,womb,méh,word already in the language
+word,fi,life.clothing,blouse,pusero,word already in the language
+word,id,life.clothing,gown,gaun,word already in the language
+word,ms,life.clothing,gown,gaun,word already in the language
+word,vi,life.clothing,mask,khẩu trang,word already in the language
+word,hi,life.clothing,mask,मास्क,word already in the language
+word,fa,life.clothing,mask,ماسک,word already in the language
+word,ur,life.clothing,mask,ماسک,word already in the language
+word,th,life.clothing,neckerchief,ผ้าพันคอ,word already in the language
+word,fi,life.clothing,nightgown,yöpaita,word already in the language
+word,vi,life.clothing,nightgown,váy ngủ,word already in the language
+word,th,life.clothing,nightgown,ชุดนอน,word already in the language
+word,fa,life.clothing,nightgown,لباس خواب,word already in the language
+word,hu,life.clothing,slipper,papucs,word already in the language
+word,id,life.clothing,slipper,sandal rumah,word already in the language
+word,vi,life.clothing,slipper,dép đi trong nhà,word already in the language
+word,hi,life.clothing,slipper,चप्पल,word already in the language
+word,fa,life.clothing,slipper,دمپایی,word already in the language
+word,ur,life.clothing,slipper,چپل,word already in the language
+word,ms,life.clothing,slipper,selipar,word already in the language
+word,fi,life.feelings,awe,kunnioitus,word already in the language
+word,bn,life.feelings,chuckle,মৃদু হাসা,word already in the language
+word,hu,life.feelings,delight,öröm,word already in the language
+word,vi,life.feelings,desire,ham muốn,blocked by content rules
+word,fi,life.feelings,giggle,hihittää,same word as another concept in the topic
+word,vi,life.feelings,giggle,cười khúc khích,same word as another concept in the topic
+word,he,life.feelings,giggle,לצחקק,same word as another concept in the topic
+word,hi,life.feelings,grin,मुस्कान,word already in the language
+word,ur,life.feelings,grin,مسکراہٹ,word already in the language
+word,hu,life.feelings,joy,öröm,word already in the language
+word,fi,life.feelings,joy,ilo,same word as another concept in the topic
+word,vi,life.feelings,joy,niềm vui,word already in the language
+word,hi,life.feelings,joy,आनंद,word already in the language
+word,ur,life.feelings,joy,خوشی,same word as another concept in the topic
+word,bn,life.feelings,joy,আনন্দ,same word as another concept in the topic
+word,ms,life.feelings,joy,kegembiraan,same word as another concept in the topic
+word,he,life.feelings,joy,שמחה,same word as another concept in the topic
+word,bn,life.feelings,laughter,হাসি,word already in the language
+word,ms,life.feelings,laughter,ketawa,word already in the language
+word,bn,life.feelings,panic,আতঙ্ক,same word as another concept in the topic
+word,fi,life.feelings,rage,raivo,same word as another concept in the topic
+word,fa,life.feelings,rage,خشم,same word as another concept in the topic
+word,ur,life.feelings,rage,غصہ,same word as another concept in the topic
+word,bn,life.feelings,rage,ক্রোধ,same word as another concept in the topic
+word,ms,life.feelings,rage,kemarahan,same word as another concept in the topic
+word,he,life.feelings,rage,זעם,same word as another concept in the topic
+word,fa,life.feelings,sob,هق هق کردن,repeated word (degenerate text)
+word,vi,life.food_drink,honeycomb,tổ ong,word already in the language
+word,bn,life.food_drink,honeycomb,মৌচাক,word already in the language
+word,hu,life.food_drink,noodles,tészta,word already in the language
+word,vi,life.food_drink,spaghetti,mì Ý,word already in the language
+word,ur,life.kids_play,carousel,جھولا,word already in the language
+word,vi,life.kids_play,cradle,cái nôi,word already in the language
+word,hi,life.kids_play,cradle,पालना,word already in the language
+word,fa,life.kids_play,cradle,گهواره,word already in the language
+word,ur,life.kids_play,cradle,جھولا,word already in the language
+word,bn,life.kids_play,cradle,দোলনা,word already in the language
+word,ms,life.kids_play,cradle,buaian,word already in the language
+word,hu,life.medical,crutch,mankó,word already in the language
+word,vi,life.medical,crutch,cái nạng,word already in the language
+word,th,life.medical,crutch,ไม้ค้ำยัน,word already in the language
+word,fa,life.medical,crutch,عصای زیر بغل,word already in the language
+word,bn,life.medical,crutch,ক্রাচ,word already in the language
+word,ms,life.medical,crutch,tongkat ketiak,word already in the language
+word,fi,life.personality,humility,nöyryys,word already in the language
+word,ur,life.spices_grains,chili,مرچ,word already in the language
+word,vi,life.spices_grains,dill,thì là,word already in the language
+word,hu,life.spices_grains,maize,kukorica,word already in the language
+word,fi,life.spices_grains,maize,maissi,word already in the language
+word,id,life.spices_grains,maize,jagung,word already in the language
+word,vi,life.spices_grains,maize,ngô,word already in the language
+word,hi,life.spices_grains,maize,मक्का,word already in the language
+word,th,life.spices_grains,maize,ข้าวโพด,word already in the language
+word,fa,life.spices_grains,maize,ذرت,word already in the language
+word,ur,life.spices_grains,maize,مکئی,word already in the language
+word,bn,life.spices_grains,maize,ভুট্টা,word already in the language
+word,ms,life.spices_grains,maize,jagung,word already in the language
+word,id,life.spices_grains,rye,gandum hitam,same word as another concept in the topic
+word,hu,life.sweets_snacks,icecream,fagylalt,word already in the language
+word,fi,life.sweets_snacks,icecream,jäätelö,word already in the language
+word,id,life.sweets_snacks,icecream,es krim,word already in the language
+word,vi,life.sweets_snacks,icecream,kem,word already in the language
+word,hi,life.sweets_snacks,icecream,आइसक्रीम,word already in the language
+word,th,life.sweets_snacks,icecream,ไอศกรีม,word already in the language
+word,fa,life.sweets_snacks,icecream,بستنی,word already in the language
+word,ur,life.sweets_snacks,icecream,آئس کریم,word already in the language
+word,bn,life.sweets_snacks,icecream,আইসক্রিম,word already in the language
+word,ms,life.sweets_snacks,icecream,aiskrim,word already in the language
+word,id,study.school,ballpoint,pulpen,word already in the language
+word,fa,study.school,ballpoint,خودکار,word already in the language
+word,hu,study.school,locker,szekrény,word already in the language
+word,fi,study.school,locker,kaappi,word already in the language
+word,fa,study.school,locker,کمد,word already in the language
+word,hu,life.clothing,beret,barett,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.clothing,denim,farmerszövet,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.clothing,earmuffs,fülvédő,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.clothing,leggings,leggings,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.clothing,loafers,mokaszin,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.clothing,nightgown,hálóing,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.clothing,shoelace,cipőfűző,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.clothing,suspenders,nadrágtartó,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.clothing,tights,harisnyanadrág,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.daily_routine,burnout,kiégés,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.daily_routine,dawdle,lazsál,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.dairy_bakery,bagel,bagel,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.dairy_bakery,scone,scone,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.feelings,awe,áhítat,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.feelings,chuckle,kuncog,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.feelings,disgust,undor,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.feelings,dislike,ellenszenv,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.feelings,frown,homlokráncolás,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.feelings,fury,dühöngés,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.feelings,giggle,kuncogás,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.feelings,gloom,komorság,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.feelings,grin,vigyor,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.feelings,groan,nyögés,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.feelings,longing,sóvárgás,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.feelings,moan,nyöszörgés,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.feelings,pity,szánalom,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.feelings,remorse,lelkiismeret-furdalás,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.feelings,sob,zokogás,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.feelings,sulk,duzzog,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.feelings,suspicion,gyanakvás,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.feelings,temper,indulat,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.feelings,wince,megrándul,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.feelings,zeal,buzgóság,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.food_drink,burrito,burrito,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.food_drink,cornflakes,kukoricapehely,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.food_drink,honeycomb,lépesméz,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.food_drink,hotdog,hotdog,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.food_drink,hummus,humusz,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.food_drink,lasagna,lasagne,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.food_drink,oatmeal,zabkása,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.food_drink,risotto,rizottó,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.food_drink,sushi,szusi,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.hobbies,easel,festőállvány,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.kids_play,sandcastle,homokvár,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.medical,clot,vérrög,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.personality,generosity,nagylelkűség,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.personality,humility,alázat,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.personality,laziness,lustaság,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.personality,selfishness,önzés,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.personality,stingy,smucig,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.personality,stubbornness,makacsság,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.produce,zest,citrushéj reszelék,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.spices_grains,buckwheat,hajdina,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.spices_grains,chili,csili,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.spices_grains,dill,kapor,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.spices_grains,pistachio,pisztácia,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,life.sweets_snacks,caramel,karamell,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,study.computing,joystick,joystick,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,study.office_tech,briefcase,aktatáska,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,study.office_tech,clipboard,felírótábla,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,study.school,abacus,abakusz,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,study.school,ballpoint,golyóstoll,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,study.school,protractor,szögmérő,spelling doubt: unknown to the dictionary and the frequency list
+word,hu,study.science_lab,magnifier,nagyító,spelling doubt: unknown to the dictionary and the frequency list
+word,fi,life.clothing,kilt,kilttihame,spelling doubt: unknown to the dictionary and the frequency list
+word,fi,life.clothing,suspenders,housunkannattimet,spelling doubt: unknown to the dictionary and the frequency list
+word,fi,life.dairy_bakery,scone,scone,spelling doubt: unknown to the dictionary and the frequency list
+word,fi,life.hobbies,easel,maalaustelineet,spelling doubt: unknown to the dictionary and the frequency list
+word,fi,life.kids_play,fishbowl,kultakalamalja,spelling doubt: unknown to the dictionary and the frequency list
+word,fi,life.medical,crutch,kyynärsauva,spelling doubt: unknown to the dictionary and the frequency list
+word,fi,life.produce,zest,sitrushedelmän kuori,spelling doubt: unknown to the dictionary and the frequency list
+word,fi,study.school,protractor,astemitta,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.clothing,beanie,kupluk,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.clothing,jersey,jersi,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.clothing,leggings,legging,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.clothing,loafers,sepatu loafer,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.clothing,suspenders,suspender,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.cooking_methods,brew,menyeduh,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.dairy_bakery,scone,scone,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.feelings,dislike,ketidaksukaan,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.feelings,gloom,kemuraman,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.food_drink,burrito,burrito,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.food_drink,hummus,hummus,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.food_drink,lasagna,lasagna,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.food_drink,oatmeal,bubur oat,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.food_drink,risotto,risotto,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.food_drink,spaghetti,spageti,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.hobbies,easel,easel,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.kids_play,carousel,komidi putar,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.kids_play,cradle,buaian,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.medical,crutch,kruk,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.spices_grains,dill,adas sowa,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.spices_grains,pistachio,pistachio,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.sweets_snacks,custard,kustar,spelling doubt: unknown to the dictionary and the frequency list
+word,id,life.sweets_snacks,popsicle,es lolly,spelling doubt: unknown to the dictionary and the frequency list
+word,id,study.computing,joystick,joystick,spelling doubt: unknown to the dictionary and the frequency list
+word,id,study.school,abacus,sempoa,spelling doubt: unknown to the dictionary and the frequency list
+word,id,study.science_lab,pendulum,bandul,spelling doubt: unknown to the dictionary and the frequency list
+word,vi,life.clothing,denim,vải denim,spelling doubt: unknown to the dictionary and the frequency list
+word,vi,life.clothing,leggings,quần legging,spelling doubt: unknown to the dictionary and the frequency list
+word,vi,life.dairy_bakery,bagel,bánh bagel,spelling doubt: unknown to the dictionary and the frequency list
+word,vi,life.dairy_bakery,scone,bánh scone,spelling doubt: unknown to the dictionary and the frequency list
+word,vi,life.food_drink,burrito,bánh burrito,spelling doubt: unknown to the dictionary and the frequency list
+word,vi,life.food_drink,hummus,húmus,spelling doubt: unknown to the dictionary and the frequency list
+word,vi,life.food_drink,lasagna,mì lasagna,spelling doubt: unknown to the dictionary and the frequency list
+word,vi,life.food_drink,risotto,cơm risotto,spelling doubt: unknown to the dictionary and the frequency list
+word,fa,life.clothing,leggings,لگ,spelling doubt: unknown to the dictionary and the frequency list
+word,fa,life.clothing,loafers,کفش لوفر,spelling doubt: unknown to the dictionary and the frequency list
+word,fa,life.dairy_bakery,bagel,بیگل,spelling doubt: unknown to the dictionary and the frequency list
+word,fa,life.feelings,dislike,بیزاری,spelling doubt: unknown to the dictionary and the frequency list
+word,fa,life.feelings,temper,تندخویی,spelling doubt: unknown to the dictionary and the frequency list
+word,fa,life.food_drink,burrito,بوریتو,spelling doubt: unknown to the dictionary and the frequency list
+word,fa,life.food_drink,cornflakes,کورن فلکس,spelling doubt: unknown to the dictionary and the frequency list
+word,fa,life.food_drink,risotto,ریزوتو,spelling doubt: unknown to the dictionary and the frequency list
+word,fa,life.food_drink,tofu,توفو,spelling doubt: unknown to the dictionary and the frequency list
+word,fa,life.hobbies,easel,سه‌پایه نقاشی,spelling doubt: unknown to the dictionary and the frequency list
+word,fa,life.personality,generosity,بخشندگی,spelling doubt: unknown to the dictionary and the frequency list
+word,fa,life.spices_grains,rye,چاودار,spelling doubt: unknown to the dictionary and the frequency list
+word,fa,life.sweets_snacks,custard,کاستارد,spelling doubt: unknown to the dictionary and the frequency list
+word,fa,study.computing,joystick,جوی‌استیک,spelling doubt: unknown to the dictionary and the frequency list
+word,fa,study.science_lab,magnifier,ذره‌بین,spelling doubt: unknown to the dictionary and the frequency list
+word,fa,study.science_lab,pendulum,آونگ,spelling doubt: unknown to the dictionary and the frequency list
+word,bn,life.clothing,nightgown,নাইটগাউন,spelling doubt: unknown to the dictionary and the frequency list
+word,bn,life.dairy_bakery,bagel,বেগেল,spelling doubt: unknown to the dictionary and the frequency list
+word,bn,life.dairy_bakery,scone,স্কোন,spelling doubt: unknown to the dictionary and the frequency list
+word,bn,life.feelings,groan,কাতরানো,spelling doubt: unknown to the dictionary and the frequency list
+word,bn,life.food_drink,burrito,বুরিটো,spelling doubt: unknown to the dictionary and the frequency list
+word,bn,life.food_drink,cornflakes,কর্নফ্লেক্স,spelling doubt: unknown to the dictionary and the frequency list
+word,bn,life.food_drink,hummus,হুমাস,spelling doubt: unknown to the dictionary and the frequency list
+word,bn,life.food_drink,lasagna,লাজানিয়া,spelling doubt: unknown to the dictionary and the frequency list
+word,bn,life.food_drink,risotto,রিসোতো,spelling doubt: unknown to the dictionary and the frequency list
+word,bn,life.spices_grains,buckwheat,বাকহুইট,spelling doubt: unknown to the dictionary and the frequency list
+word,bn,life.spices_grains,dill,সুলফা পাতা,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.clothing,blouse,blaus,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.clothing,leggings,legging,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.clothing,loafers,kasut loafer,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.clothing,suspenders,tali penyangga seluar,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.clothing,tights,tights,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.clothing,velvet,baldu,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.cooking_methods,brew,membancuh,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.daily_routine,dawdle,berlengah,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.dairy_bakery,bagel,bagel,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.dairy_bakery,scone,scone,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.feelings,despair,keputusasaan,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.feelings,giggle,ketawa mengekek,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.feelings,gloom,kemuraman,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.feelings,groan,mengerang,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.feelings,sob,teresak-esak,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.feelings,wince,mengerenyit,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.food_drink,burrito,burrito,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.food_drink,cornflakes,emping jagung,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.food_drink,lasagna,lasagna,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.food_drink,risotto,risotto,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.kids_play,carousel,karusel,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.meat_fish,meatloaf,meatloaf,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.personality,laziness,kemalasan,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.produce,zest,kulit sitrus parut,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.spices_grains,buckwheat,soba,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.spices_grains,hazelnut,hazelnut,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.spices_grains,pistachio,pistachio,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.sweets_snacks,custard,kastard,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,life.sweets_snacks,popsicle,ais loli,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,study.school,abacus,sempoa,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,study.school,protractor,protraktor,spelling doubt: unknown to the dictionary and the frequency list
+word,ms,study.science_lab,pendulum,bandul,spelling doubt: unknown to the dictionary and the frequency list
+word,he,life.body_health,womb,רחם,unverified: no independent check available for this language yet
+word,he,life.clothing,beanie,כובע גרב,unverified: no independent check available for this language yet
+word,he,life.clothing,beret,כומתה,unverified: no independent check available for this language yet
+word,he,life.clothing,blouse,חולצת נשים,unverified: no independent check available for this language yet
+word,he,life.clothing,denim,דנים,unverified: no independent check available for this language yet
+word,he,life.clothing,earmuffs,אוזניות חימום,unverified: no independent check available for this language yet
+word,he,life.clothing,gown,שמלת ערב,unverified: no independent check available for this language yet
+word,he,life.clothing,jersey,גופייה ספורטיבית,unverified: no independent check available for this language yet
+word,he,life.clothing,kilt,חצאית סקוטית,unverified: no independent check available for this language yet
+word,he,life.clothing,lace,תחרה,unverified: no independent check available for this language yet
+word,he,life.clothing,leggings,טייץ,unverified: no independent check available for this language yet
+word,he,life.clothing,loafers,נעלי מוקסין,unverified: no independent check available for this language yet
+word,he,life.clothing,mask,מסכה,unverified: no independent check available for this language yet
+word,he,life.clothing,neckerchief,מטפחת צוואר,unverified: no independent check available for this language yet
+word,he,life.clothing,nightgown,כותונת לילה,unverified: no independent check available for this language yet
+word,he,life.clothing,shoelace,שרוך נעל,unverified: no independent check available for this language yet
+word,he,life.clothing,slipper,נעל בית,unverified: no independent check available for this language yet
+word,he,life.clothing,suspenders,כתפיות,unverified: no independent check available for this language yet
+word,he,life.clothing,tights,גרביונים,unverified: no independent check available for this language yet
+word,he,life.clothing,velvet,קטיפה,unverified: no independent check available for this language yet
+word,he,life.cooking_methods,brew,לחלוט,unverified: no independent check available for this language yet
+word,he,life.daily_routine,burnout,שחיקה,unverified: no independent check available for this language yet
+word,he,life.daily_routine,dawdle,לגרור רגליים,unverified: no independent check available for this language yet
+word,he,life.dairy_bakery,bagel,בייגל,unverified: no independent check available for this language yet
+word,he,life.dairy_bakery,scone,סקון,unverified: no independent check available for this language yet
+word,he,life.drinks,cocoa,קקאו,unverified: no independent check available for this language yet
+word,he,life.feelings,awe,יראה,unverified: no independent check available for this language yet
+word,he,life.feelings,bliss,אושר,unverified: no independent check available for this language yet
+word,he,life.feelings,chuckle,לצחקק,unverified: no independent check available for this language yet
+word,he,life.feelings,confusion,בלבול,unverified: no independent check available for this language yet
+word,he,life.feelings,delight,שמחה,unverified: no independent check available for this language yet
+word,he,life.feelings,desire,רצון,unverified: no independent check available for this language yet
+word,he,life.feelings,despair,ייאוש,unverified: no independent check available for this language yet
+word,he,life.feelings,disgust,גועל,unverified: no independent check available for this language yet
+word,he,life.feelings,dislike,אי-חיבה,unverified: no independent check available for this language yet
+word,he,life.feelings,distress,מצוקה,unverified: no independent check available for this language yet
+word,he,life.feelings,dread,אימה,unverified: no independent check available for this language yet
+word,he,life.feelings,frown,לקמט מצח,unverified: no independent check available for this language yet
+word,he,life.feelings,fury,זעם,unverified: no independent check available for this language yet
+word,he,life.feelings,gloom,קדרות,unverified: no independent check available for this language yet
+word,he,life.feelings,grief,אבל,unverified: no independent check available for this language yet
+word,he,life.feelings,grin,חיוך רחב,unverified: no independent check available for this language yet
+word,he,life.feelings,groan,לגנוח,unverified: no independent check available for this language yet
+word,he,life.feelings,guilt,אשמה,unverified: no independent check available for this language yet
+word,he,life.feelings,laughter,צחוק,unverified: no independent check available for this language yet
+word,he,life.feelings,longing,כמיהה,unverified: no independent check available for this language yet
+word,he,life.feelings,moan,אנחה,unverified: no independent check available for this language yet
+word,he,life.feelings,mood,מצב רוח,unverified: no independent check available for this language yet
+word,he,life.feelings,panic,פאניקה,unverified: no independent check available for this language yet
+word,he,life.feelings,pity,רחמים,unverified: no independent check available for this language yet
+word,he,life.feelings,remorse,חרטה,unverified: no independent check available for this language yet
+word,he,life.feelings,scowl,מבט זועף,unverified: no independent check available for this language yet
+word,he,life.feelings,sob,לבכות בקול,unverified: no independent check available for this language yet
+word,he,life.feelings,sorrow,צער,unverified: no independent check available for this language yet
+word,he,life.feelings,sulk,לבשל,unverified: no independent check available for this language yet
+word,he,life.feelings,suspicion,חשד,unverified: no independent check available for this language yet
+word,he,life.feelings,temper,מזג חם,unverified: no independent check available for this language yet
+word,he,life.feelings,thrill,ריגוש,unverified: no independent check available for this language yet
+word,he,life.feelings,wince,להירתע,unverified: no independent check available for this language yet
+word,he,life.feelings,zeal,להט,unverified: no independent check available for this language yet
+word,he,life.food_drink,burger,המבורגר,unverified: no independent check available for this language yet
+word,he,life.food_drink,burrito,בוריטו,unverified: no independent check available for this language yet
+word,he,life.food_drink,cornflakes,קורנפלקס,unverified: no independent check available for this language yet
+word,he,life.food_drink,gravy,רוטב בשר,unverified: no independent check available for this language yet
+word,he,life.food_drink,honeycomb,חלת דבש,unverified: no independent check available for this language yet
+word,he,life.food_drink,hotdog,נקניקייה,unverified: no independent check available for this language yet
+word,he,life.food_drink,hummus,חומוס,unverified: no independent check available for this language yet
+word,he,life.food_drink,lasagna,לזניה,unverified: no independent check available for this language yet
+word,he,life.food_drink,noodles,אטריות,unverified: no independent check available for this language yet
+word,he,life.food_drink,oatmeal,דייסת שיבולת שועל,unverified: no independent check available for this language yet
+word,he,life.food_drink,risotto,ריזוטו,unverified: no independent check available for this language yet
+word,he,life.food_drink,spaghetti,ספגטי,unverified: no independent check available for this language yet
+word,he,life.food_drink,sushi,סושי,unverified: no independent check available for this language yet
+word,he,life.food_drink,tofu,טופו,unverified: no independent check available for this language yet
+word,he,life.hobbies,circus,קרקס,unverified: no independent check available for this language yet
+word,he,life.hobbies,clown,ליצן,unverified: no independent check available for this language yet
+word,he,life.hobbies,easel,כן ציור,unverified: no independent check available for this language yet
+word,he,life.kids_play,carousel,קרוסלה,unverified: no independent check available for this language yet
+word,he,life.kids_play,cradle,עריסה,unverified: no independent check available for this language yet
+word,he,life.kids_play,fishbowl,קערת דגים,unverified: no independent check available for this language yet
+word,he,life.kids_play,sandcastle,ארמון חול,unverified: no independent check available for this language yet
+word,he,life.kids_play,snowman,איש שלג,unverified: no independent check available for this language yet
+word,he,life.meat_fish,meatloaf,לביבת בשר,unverified: no independent check available for this language yet
+word,he,life.medical,clot,קריש דם,unverified: no independent check available for this language yet
+word,he,life.medical,crutch,קב,unverified: no independent check available for this language yet
+word,he,life.personality,cruelty,אכזריות,unverified: no independent check available for this language yet
+word,he,life.personality,generosity,נדיבות,unverified: no independent check available for this language yet
+word,he,life.personality,humility,ענווה,unverified: no independent check available for this language yet
+word,he,life.personality,laziness,עצלות,unverified: no independent check available for this language yet
+word,he,life.personality,selfishness,אנוכיות,unverified: no independent check available for this language yet
+word,he,life.personality,stingy,קמצן,unverified: no independent check available for this language yet
+word,he,life.personality,stubbornness,עקשנות,unverified: no independent check available for this language yet
+word,he,life.produce,pod,תרמיל,unverified: no independent check available for this language yet
+word,he,life.produce,zest,גרידה,unverified: no independent check available for this language yet
+word,he,life.spices_grains,buckwheat,כוסמת,unverified: no independent check available for this language yet
+word,he,life.spices_grains,chili,צ'ילי,unverified: no independent check available for this language yet
+word,he,life.spices_grains,dill,שמיר,unverified: no independent check available for this language yet
+word,he,life.spices_grains,grain,דגן,unverified: no independent check available for this language yet
+word,he,life.spices_grains,hazelnut,אגוז לוז,unverified: no independent check available for this language yet
+word,he,life.spices_grains,maize,תירס,unverified: no independent check available for this language yet
+word,he,life.spices_grains,pistachio,פיסטוק,unverified: no independent check available for this language yet
+word,he,life.spices_grains,rye,שיפון,unverified: no independent check available for this language yet
+word,he,life.spices_grains,vanilla,וניל,unverified: no independent check available for this language yet
+word,he,life.sweets_snacks,caramel,קרמל,unverified: no independent check available for this language yet
+word,he,life.sweets_snacks,custard,קרם ביצים,unverified: no independent check available for this language yet
+word,he,life.sweets_snacks,icecream,גלידה,unverified: no independent check available for this language yet
+word,he,life.sweets_snacks,jelly,ג'לי,unverified: no independent check available for this language yet
+word,he,life.sweets_snacks,popsicle,קרטיב,unverified: no independent check available for this language yet
+word,he,study.computing,joystick,ג'ויסטיק,unverified: no independent check available for this language yet
+word,he,study.computing,robot,רובוט,unverified: no independent check available for this language yet
+word,he,study.office_tech,briefcase,תיק מסמכים,unverified: no independent check available for this language yet
+word,he,study.office_tech,clipboard,לוח כתיבה,unverified: no independent check available for this language yet
+word,he,study.school,abacus,חשבוניה,unverified: no independent check available for this language yet
+word,he,study.school,atlas,אטלס,unverified: no independent check available for this language yet
+word,he,study.school,ballpoint,עט כדורי,unverified: no independent check available for this language yet
+word,he,study.school,locker,לוקר,unverified: no independent check available for this language yet
+word,he,study.school,protractor,מד זווית,unverified: no independent check available for this language yet
+word,he,study.science_lab,magnifier,זכוכית מגדלת,unverified: no independent check available for this language yet
+word,he,study.science_lab,pendulum,מטוטלת,unverified: no independent check available for this language yet

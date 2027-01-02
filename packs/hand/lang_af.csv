@@ -36,7 +36,7 @@ home.house_rooms,basement,kelder
 home.house_rooms,roof,dak
 home.house_rooms,corridor,gang
 home.house_rooms,staircase,trap
-home.house_rooms,yard,binneplaas
+home.house_rooms,yard,erf
 home.house_rooms,garden,tuin
 home.house_rooms,guest room,gaskamer
 home.house_rooms,study room,studeerkamer
@@ -64,7 +64,7 @@ home.tools_repair,glue,gom
 home.tools_repair,paintbrush,kwas
 home.tools_repair,sandpaper,skuurpapier
 home.tools_repair,spirit level,waterpas
-home.tools_repair,flashlight,flits
+home.tools_repair,flashlight,flitslig
 home.tools_repair,extension cord,verlengkoord
 home.tools_repair,spanner,steeksleutel
 home.tools_repair,chisel,beitel
@@ -79,7 +79,7 @@ home.electronics,tablet,tablet
 home.electronics,mobile phone,selfoon
 home.electronics,charger,laaier
 home.electronics,battery,battery
-home.electronics,headset,kopstuk
+home.electronics,headset,oorfone met mikrofoon
 home.electronics,keyboard,sleutelbord
 home.electronics,computer mouse,muis
 home.electronics,monitor,monitor
@@ -88,7 +88,7 @@ home.electronics,camera,kamera
 home.electronics,router,roeteerder
 home.electronics,cable,kabel
 home.electronics,plug,prop
-home.electronics,socket,stopcontact
+home.electronics,socket,muurprop
 home.electronics,switch,skakelaar
 home.electronics,power bank,kragbank
 home.electronics,speaker,luidspreker
@@ -101,7 +101,7 @@ home.bedding_laundry,bed sheet,laken
 home.bedding_laundry,mattress,matras
 home.bedding_laundry,quilt,dekbed
 home.bedding_laundry,pillowcase,kussingsloop
-home.bedding_laundry,duvet,donsrekkie
+home.bedding_laundry,duvet,donskombers
 home.bedding_laundry,detergent,wasmiddel
 home.bedding_laundry,washing machine,wasmasjien
 home.bedding_laundry,clothesline,wasgoeddraad
@@ -133,8 +133,8 @@ home.cooking_tools,tongs,tang vir kos
 home.cooking_tools,peeler,skiller
 home.cooking_tools,baking tray,bakplaat
 home.cooking_tools,lid,deksel
-home.cooking_tools,mortar and pestle,vysel
-home.cooking_tools,oven mitt,ovenhandskoen
+home.cooking_tools,mortar and pestle,vysel en stamper
+home.cooking_tools,oven mitt,oondhandskoen
 home.cooking_tools,blender,menger
 home.cooking_tools,strainer,sif
 home.cooking_tools,apron,voorskoot
@@ -206,7 +206,7 @@ life.dairy_bakery,cheese,kaas
 life.dairy_bakery,yogurt,jogurt
 life.dairy_bakery,cream,room
 life.dairy_bakery,cake,koek
-life.dairy_bakery,biscuit,beskuit
+life.dairy_bakery,biscuit,koekie
 life.dairy_bakery,toast,roosterbrood
 life.dairy_bakery,bun,broodjie
 life.dairy_bakery,croissant,croissant
@@ -217,7 +217,7 @@ life.dairy_bakery,pie,pastei
 life.dairy_bakery,muffin,muffin
 life.dairy_bakery,baguette,stokbrood
 life.dairy_bakery,flatbread,plat brood
-life.dairy_bakery,fresh cheese,varsk kaas
+life.dairy_bakery,fresh cheese,vars kaas
 life.dairy_bakery,ghee,ghee
 life.dairy_bakery,cream cheese,roomkaas
 life.dairy_bakery,sliced bread,gesnyde brood
@@ -236,7 +236,7 @@ life.meat_fish,minced meat,maalvleis
 life.meat_fish,meatball,frikkadel
 life.meat_fish,kebab,kebab
 life.meat_fish,grilled chicken,gebraaide hoender
-life.meat_fish,roast,braaivleis
+life.meat_fish,roast,gebraaide vleis
 life.meat_fish,steak,steak
 life.meat_fish,liver,lewer
 life.meat_fish,turkey,kalkoen
@@ -245,7 +245,7 @@ life.meat_fish,crab,krap
 life.meat_fish,fish fillet,visfilet
 life.meat_fish,bone broth,beenbouillon
 life.meat_fish,halal meat,halal-vleis
-life.meat_fish,fresh fish,varsk vis
+life.meat_fish,fresh fish,vars vis
 life.meat_fish,frozen meat,bevrore vleis
 life.meat_fish,butcher,slagter
 life.sweets_snacks,chocolate,sjokolade
@@ -265,7 +265,7 @@ life.sweets_snacks,jam,konfyt
 life.sweets_snacks,pudding,poeding
 life.sweets_snacks,sweet,soetigheid
 life.sweets_snacks,baklava,baklava
-life.sweets_snacks,donut,oliebol
+life.sweets_snacks,donut,ringbol
 life.sweets_snacks,dried fruit,gedroogde vrugte
 life.sweets_snacks,granola,granola
 life.sweets_snacks,pancake,pannekoek
@@ -321,7 +321,7 @@ life.restaurant,delicious,heerlik
 life.restaurant,hungry,honger
 life.restaurant,full,vol
 life.restaurant,takeaway,wegneemete
-life.restaurant,chef,kok
+life.restaurant,chef,sjef
 life.personal_care,soap,seep
 life.personal_care,shampoo,sjampoe
 life.personal_care,toothbrush,tandeborsel
@@ -330,9 +330,9 @@ life.personal_care,towel,handdoek
 life.personal_care,comb,kam
 life.personal_care,razor,skeermes
 life.personal_care,perfume,parfuum
-life.personal_care,lotion,bodymelk
+life.personal_care,lotion,lyfroom
 life.personal_care,sunscreen,sonskerm
-life.personal_care,nail clipper,naelskêr
+life.personal_care,nail clipper,naelknipper
 life.personal_care,tissue,papierneusdoek
 life.personal_care,deodorant,reukweerder
 life.personal_care,hair oil,haarolie
@@ -364,14 +364,14 @@ life.medical,wound,wond
 life.medical,first aid,noodhulp
 life.medical,ambulance,ambulans
 life.medical,pharmacy,apteek
-life.medical,nurse,verpleegster
+life.medical,nurse,verpleegkundige
 life.medical,dentist,tandarts
 life.medical,patient,pasiënt
 life.medical,prescription,voorskrif
 life.medical,surgery,operasie
 life.medical,recovery,herstel
 life.medical,healthy,gesond
-life.personality,kind,vriendelik
+life.personality,kind,goedhartig
 life.personality,honest,eerlik
 life.personality,brave,dapper
 life.personality,patient,geduldig
@@ -388,7 +388,7 @@ life.personality,careful,versigtig
 life.personality,creative,kreatief
 life.personality,modest,beskeie
 life.personality,trustworthy,betroubaar
-life.personality,friendly,gemaklik
+life.personality,friendly,vriendelik
 life.personality,determined,vasberade
 life.personality,grateful,dankbaar
 life.personality,stubborn,hardkoppig
@@ -408,7 +408,7 @@ life.relationships,uncle,oom
 life.relationships,aunt,tante
 life.relationships,grandfather,oupa
 life.relationships,grandmother,ouma
-life.relationships,nephew,neefie
+life.relationships,nephew,neef
 life.relationships,niece,niggie
 life.relationships,twin,tweeling
 life.relationships,husband,man
@@ -444,7 +444,7 @@ life.shopping,bag,sak
 life.shopping,shopping list,inkopielys
 life.shopping,open,oop
 life.shopping,closed,toe
-life.hobbies,reading,lesing
+life.hobbies,reading,lees
 life.hobbies,drawing,tekening
 life.hobbies,painting,skilderkuns
 life.hobbies,photography,fotografie
@@ -456,7 +456,7 @@ life.hobbies,cycling,fietsry
 life.hobbies,swimming,swemmery
 life.hobbies,chess,skaak
 life.hobbies,puzzle,legkaart
-life.hobbies,collecting,versameling
+life.hobbies,collecting,versamel
 life.hobbies,knitting,brei
 life.hobbies,sewing,naaldwerk
 life.hobbies,writing,skryf
@@ -478,7 +478,7 @@ life.kids_play,swing,swaai
 life.kids_play,playground,speelgrond
 life.kids_play,kite,vlieër
 life.kids_play,balloon,ballon
-life.kids_play,crayon,kleurpotlode
+life.kids_play,crayon,waskryt
 life.kids_play,coloring book,kleurboek
 life.kids_play,story,storie
 life.kids_play,hide and seek,wegkruipspeletjie
@@ -536,7 +536,7 @@ life.senses,smooth,glad
 life.senses,hot,warm
 life.senses,cold,koud
 life.senses,fragrant,geurig
-life.senses,bright light,skerp lig
+life.senses,bright light,helder lig
 life.senses,sound,klank
 life.senses,color,kleur
 life.senses,blurry,vaag
@@ -561,7 +561,7 @@ study.subjects,engineering,ingenieurswese
 study.subjects,law,regte
 study.subjects,astronomy,sterrekunde
 study.subjects,handwriting,handskrif
-study.subjects,reading,hardop lees
+study.subjects,reading,lees
 study.subjects,spelling,spelling
 study.subjects,subject,vak
 study.math,number,getal
@@ -591,7 +591,7 @@ study.math,calculate,bereken
 study.science_lab,experiment,eksperiment
 study.science_lab,microscope,mikroskoop
 study.science_lab,test tube,proefbuis
-study.science_lab,beaker,beker
+study.science_lab,beaker,bekerglas
 study.science_lab,magnet,magneet
 study.science_lab,atom,atoom
 study.science_lab,molecule,molekule
@@ -623,7 +623,7 @@ study.computing,website,webwerf
 study.computing,email,e-pos
 study.computing,download,aflaai
 study.computing,upload,oplaai
-study.computing,search,soektog
+study.computing,search,soek
 study.computing,click,klik
 study.computing,data,data
 study.computing,code,kode
@@ -647,12 +647,12 @@ study.phone_comm,video call,video-oproep
 study.phone_comm,ring,lui
 study.phone_comm,answer the phone,die foon antwoord
 study.phone_comm,hang up,ophang
-study.phone_comm,busy line,besig
+study.phone_comm,busy line,besette lyn
 study.phone_comm,wrong number,verkeerde nommer
 study.phone_comm,speak slowly,praat stadig
 study.phone_comm,repeat please,herhaal asseblief
 study.phone_comm,call back,terugbel
-study.phone_comm,leave a message,boodskap los
+study.phone_comm,leave a message,laat 'n boodskap
 study.phone_comm,send,stuur
 study.phone_comm,receive,ontvang
 study.phone_comm,attachment,aanhegsel
@@ -677,7 +677,7 @@ study.adverbs,slowly,stadig
 study.adverbs,carefully,versigtig
 study.adverbs,well,goed
 study.adverbs,very,baie
-study.adverbs,too,te veel
+study.adverbs,too,te
 study.adverbs,almost,amper
 study.adverbs,only,net
 study.adverbs,here,hier
@@ -743,7 +743,7 @@ study.verbs_mind,remember,onthou
 study.verbs_mind,forget,vergeet
 study.verbs_mind,believe,glo
 study.verbs_mind,decide,besluit
-study.verbs_mind,imagine,voorstel
+study.verbs_mind,imagine,jou verbeel
 study.verbs_mind,learn,leer
 study.verbs_mind,wonder,wonder
 study.verbs_mind,guess,raai
@@ -755,7 +755,7 @@ study.verbs_mind,like,hou van
 study.verbs_mind,prefer,verkies
 study.verbs_mind,choose,kies
 study.verbs_mind,agree,saamstem
-study.verbs_mind,disagree,verskil
+study.verbs_mind,disagree,nie saamstem nie
 study.verbs_mind,focus,konsentreer
 study.verbs_mind,notice,opmerk
 study.verbs_mind,realize,besef
@@ -886,7 +886,7 @@ study.quantities,a little,bietjie
 study.quantities,many,talle
 study.quantities,few,min
 study.quantities,some,sommige
-study.quantities,all,almal
+study.quantities,all,alles
 study.quantities,none,geen
 study.quantities,half,helfte
 study.quantities,quarter,kwart
@@ -942,7 +942,7 @@ study.calendar,second,sekonde
 study.calendar,noon,middag
 study.calendar,midnight,middernag
 study.calendar,calendar,kalender
-study.calendar,day of the month,datum
+study.calendar,day of the month,dag van die maand
 study.calendar,holiday,vakansiedag
 study.calendar,Ramadan,Ramadan
 study.calendar,Eid,Eid
@@ -1053,8 +1053,8 @@ world.plants_trees,plant,plant
 world.farm,farm,plaas
 world.farm,farmer,boer
 world.farm,field,veld
-world.farm,crop,oes
-world.farm,harvest,oestyd
+world.farm,crop,gewas
+world.farm,harvest,oes
 world.farm,plow,ploeg
 world.farm,tractor,trekker
 world.farm,barn,skuur
@@ -1095,7 +1095,7 @@ world.space,universe,heelal
 world.space,satellite,satelliet
 world.space,space,ruimte
 world.space,light year,ligjaar
-world.space,crescent moon,nuwemaan
+world.space,crescent moon,sekelmaan
 world.space,full moon,volmaan
 world.space,night sky,naghemel
 world.environment,nature,natuur
@@ -1159,7 +1159,7 @@ world.vehicles,metro,metro
 world.vehicles,helicopter,helikopter
 world.vehicles,ambulance car,ambulans
 world.vehicles,tractor,trekker
-world.vehicles,scooter,stootfiets
+world.vehicles,scooter,bromponie
 world.vehicles,rickshaw,riksja
 world.vehicles,wheel,wiel
 world.vehicles,engine,enjin
@@ -1185,7 +1185,7 @@ world.airport,passenger,passasier
 world.airport,departure,vertrek
 world.airport,arrival,aankoms
 world.airport,delay,vertraging
-world.airport,check-in,inklok
+world.airport,check-in,inboek
 world.airport,window seat,vensterplek
 world.airport,security check,sekuriteitskontrole
 world.airport,visa,visum
@@ -1205,11 +1205,11 @@ world.hotel_tourism,guide,gids
 world.hotel_tourism,tour,toer
 world.hotel_tourism,souvenir,aandenking
 world.hotel_tourism,postcard,poskaart
-world.hotel_tourism,sightseeing,besienswaardighede
+world.hotel_tourism,sightseeing,besigtiging
 world.hotel_tourism,camera,kamera
 world.hotel_tourism,map,kaart
 world.hotel_tourism,vacation,vakansie
-world.hotel_tourism,check out,uitklok
+world.hotel_tourism,check out,uitboek
 world.hotel_tourism,room for one,enkelkamer
 world.hotel_tourism,double room,dubbelkamer
 world.hotel_tourism,towel service,handdoekdiens
@@ -1248,11 +1248,11 @@ world.professions,engineer,ingenieur
 world.professions,farmer,boer
 world.professions,driver,bestuurder
 world.professions,pilot,vlieënier
-world.professions,nurse,verpleegster
+world.professions,nurse,verpleegkundige
 world.professions,lawyer,prokureur
 world.professions,judge,regter
-world.professions,police officer,polisieman
-world.professions,firefighter,brandweerman
+world.professions,police officer,polisiebeampte
+world.professions,firefighter,brandweerlid
 world.professions,baker,bakker
 world.professions,tailor,snyer
 world.professions,carpenter,skrynwerker
@@ -1301,8 +1301,8 @@ world.safety,police,polisie
 world.safety,warning,waarskuwing
 world.safety,alarm,alarm
 world.safety,first aid kit,noodhulpkissie
-world.safety,seat belt safety,maak jou veiligheidsgordel vas
-world.safety,helmet safety,dra 'n helm
+world.safety,seat belt safety,veiligheidsgordelveiligheid
+world.safety,helmet safety,helmveiligheid
 world.safety,crosswalk,voetgangeroorgang
 world.safety,traffic light,verkeerslig
 world.safety,red light,rooi lig
@@ -1313,7 +1313,7 @@ world.safety,lost,verdwaal
 world.safety,slippery,glad
 world.safety,do not touch,moenie raak nie
 world.safety,no entry,geen toegang
-world.safety,careful driving,ry versigtig
+world.safety,careful driving,versigtige bestuur
 world.directions,left,links
 world.directions,right,regs
 world.directions,straight,reguit
@@ -1391,7 +1391,7 @@ world.wild_animals,tiger,tier
 world.wild_animals,elephant,olifant
 world.wild_animals,bear,beer
 world.wild_animals,wolf,wolf
-world.wild_animals,fox,jakkals
+world.wild_animals,fox,vos
 world.wild_animals,deer,takbok
 world.wild_animals,monkey,aap
 world.wild_animals,giraffe,kameelperd
@@ -1413,7 +1413,7 @@ world.farm_pets,cat,kat
 world.farm_pets,dog,hond
 world.farm_pets,horse,perd
 world.farm_pets,donkey,donkie
-world.farm_pets,cow farm,beeste
+world.farm_pets,cow farm,koei
 world.farm_pets,buffalo,buffel
 world.farm_pets,goat farm,huisbok
 world.farm_pets,sheep farm,huisskaap
@@ -1456,7 +1456,7 @@ world.birds_insects,wing,vlerk
 world.birds_insects,nest,nes
 world.birds_insects,feather,veer
 world.birds_insects,beehive,byekorf
-world.sea_life,fish,visspesie
+world.sea_life,fish,vis
 world.sea_life,whale,walvis
 world.sea_life,dolphin,dolfyn
 world.sea_life,shark,haai
@@ -1513,7 +1513,7 @@ life.relationships,leader,leier
 life.relationships,member,lid
 life.relationships,group,groep
 life.relationships,crowd,skare
-life.relationships,pair of friends,vriende
+life.relationships,pair of friends,vriendepaar
 study.verbs_daily,give,gee
 study.verbs_daily,take,neem
 study.verbs_daily,make,maak
@@ -1636,12 +1636,12 @@ life.clothing,headscarf,kopdoek
 life.clothing,turban,tulband
 life.clothing,cap,pet
 life.clothing,raincoat,reënjas
-life.clothing,gloves clothing,winterhandskoene
+life.clothing,gloves clothing,handskoene
 life.clothing,umbrella,sambreel
-life.clothing,uniform clothing,werkklere
+life.clothing,uniform clothing,uniform
 home.furniture,sofa bed,slaapbank
 home.furniture,bunk bed,stapelbed
-home.furniture,dressing table,kapstok
+home.furniture,dressing table,spieëltafel
 home.furniture,wall shelf,muurrak
 home.furniture,office chair,kantoorstoel
 home.furniture,folding chair,opvoustoel
@@ -1692,7 +1692,7 @@ home.electronics,turn off,afskakel
 home.electronics,charge,laai
 home.electronics,plug in,insteek
 life.drinks,cup of tea,koppie tee
-life.drinks,cup of water,glas water
+life.drinks,cup of water,koppie water
 life.drinks,glass,drinkglas
 life.drinks,bottle,bottel
 life.drinks,jug,kan
@@ -1720,18 +1720,18 @@ life.dairy_bakery,loaf,brood
 life.dairy_bakery,crumb,krummel
 life.dairy_bakery,crust,kors
 life.meat_fish,rice and chicken,rys en hoender
-life.meat_fish,fish curry,visbredie
+life.meat_fish,fish curry,viskerrie
 life.meat_fish,chicken breast,hoenderborsie
 life.meat_fish,goat meat,bokvleis
 life.meat_fish,sausage,wors
 life.meat_fish,fresh meat,vars vleis
 life.meat_fish,fishing net,visnet
 life.meat_fish,fishbone,visgraat
-life.meat_fish,egg,hoendereier
+life.meat_fish,egg,eier
 life.restaurant,waitress,kelnerin
 life.restaurant,buffet,buffet
 life.restaurant,fast food,kitskos
-life.restaurant,café,koffiewinkel
+life.restaurant,café,kafee
 life.restaurant,canteen,kantien
 life.restaurant,sweet dish,soet gereg
 life.restaurant,spicy food,sterk kos
@@ -1759,7 +1759,7 @@ life.medical,sick,siek
 life.medical,sore throat,seer keel
 life.medical,runny nose,snotneus
 life.medical,sneeze,nies
-life.medical,dizzy,duiseligheid
+life.medical,dizzy,duiselig
 life.medical,vomit,opgooi
 life.medical,diarrhea,diarree
 life.medical,rash,uitslag
@@ -1781,7 +1781,7 @@ life.shopping,label,etiket
 life.shopping,fresh,vars
 life.shopping,packet,pakkie
 life.shopping,weigh,weeg
-life.shopping,scale shop,winkelmassa
+life.shopping,scale shop,weegskaal
 life.shopping,try on,aanpas
 life.shopping,fitting room,paskamer
 life.shopping,return,terugbesorg
@@ -1790,7 +1790,7 @@ life.shopping,online shopping,aanlyn inkopies
 life.shopping,delivery,aflewering
 life.shopping,order online,aanlyn bestel
 life.shopping,shopping mall,winkelsentrum
-life.shopping,grocery store,kruideniersware
+life.shopping,grocery store,kruidenierswinkel
 life.hobbies,reading books,boeke lees
 life.hobbies,painting pictures,skilder
 life.hobbies,taking photos,fotografeer

@@ -29,6 +29,7 @@ import 'end_tone_sheet.dart';
 import 'error_log_sheet.dart';
 import 'language_options.dart';
 import 'smart_review_time.dart';
+import '../../languages/presentation/return_settings.dart';
 import '../../../core/design_system/components/luminous_glass_card.dart';
 import '../../../core/design_system/components/app_sheet.dart';
 
@@ -156,7 +157,7 @@ class SettingsScreen extends ConsumerWidget {
                             ),
                             ButtonSegment(
                               value: ThemePreference.dark,
-                              icon: const Icon(Icons.dark_mode_rounded),
+                              icon: const Icon(Icons.spa_outlined),
                               label: Text(l10n.themeDark),
                             ),
                             ButtonSegment(

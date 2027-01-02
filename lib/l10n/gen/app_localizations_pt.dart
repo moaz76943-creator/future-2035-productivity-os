@@ -1615,7 +1615,7 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String get assistantEndpoint => 'Endpoint da API (HTTPS)';
+  String get assistantEndpoint => 'Endereço da API (HTTPS)';
 
   @override
   String get assistantModel => 'Modelo';
@@ -1627,7 +1627,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get assistantApiKeyStored => 'Armazenada com segurança neste aparelho';
 
   @override
-  String get assistantHttpsOnly => 'Só são permitidos endpoints HTTPS';
+  String get assistantHttpsOnly => 'Use um endereço HTTPS sem chaves nem senhas';
 
   @override
   String get assistantConsentTitle => 'Enviar este conteúdo ao seu provedor de IA?';
@@ -1681,7 +1681,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get themeLight => 'Claro';
 
   @override
-  String get themeDark => 'Escuro';
+  String get themeDark => 'Suave';
 
   @override
   String get themeSystem => 'Sistema';
@@ -2802,7 +2802,7 @@ class AppLocalizationsPt extends AppLocalizations {
       'Escolha o idioma de todo o app. Os nomes aparecem no próprio idioma.';
 
   @override
-  String get settingsThemeHint => 'Claro, escuro ou seguir o sistema';
+  String get settingsThemeHint => 'Escolha um tema';
 
   @override
   String settingsDecrease(String setting) {
@@ -3214,7 +3214,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get focusPlanAutoBreaks => 'Iniciar pausas automaticamente';
 
   @override
-  String get focusPlanAutoFocus => 'Iniciar o foco após a pausa';
+  String get focusPlanAutoFocus => 'Iniciar outra sessão automaticamente após a pausa';
 
   @override
   String get focusPlanSave => 'Salvar plano';
@@ -3935,7 +3935,8 @@ class AppLocalizationsPt extends AppLocalizations {
   String get soundsWithFocus => 'Tocar nas sessões de foco';
 
   @override
-  String get soundsWithFocusHint => 'Sua mistura começa com a sessão e pausa nos intervalos.';
+  String get soundsWithFocusHint =>
+      'Os sons escolhidos começam a tocar no início da sessão de foco e param durante os intervalos.';
 
   @override
   String get soundsSavedMixes => 'Misturas salvas';
@@ -4338,12 +4339,6 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get faqSoundsA =>
       'Ative até seis gravações reais, ajuste cada volume e salve a mistura com um nome. Elas continuam em segundo plano e um timer pode pará-las. Nenhuma música é usada.';
-
-  @override
-  String get faqReadingQ => 'Como leio os meus próprios textos?';
-
-  @override
-  String get faqReadingA => 'Abra o Estúdio de leitura, adicione um texto ou ficheiro e leia à sua maneira. Toque numa frase para a ouvir e guardá-la como cartão. Enquanto lê, podem tocar sons suaves da natureza.';
 
   @override
   String get faqCalendarQ => 'O calendário mostra datas hegirianas?';
@@ -5546,6 +5541,13 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Imagem padrão';
+
+  @override
+  String get faqReadingQ => 'Como leio os meus próprios textos?';
+
+  @override
+  String get faqReadingA =>
+      'Abra o Estúdio de leitura, adicione um texto ou ficheiro e leia à sua maneira. Toque numa frase para a ouvir e guardá-la como cartão. Enquanto lê, podem tocar sons suaves da natureza.';
 }
 
 /// The translations for Portuguese, as used in Portugal (`pt_PT`).
@@ -6148,7 +6150,8 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
   String get errorLogEmpty => 'Nenhum erro registado.';
 
   @override
-  String get soundsWithFocusHint => 'A sua mistura começa com a sessão e pausa nos intervalos.';
+  String get soundsWithFocusHint =>
+      'Os sons que escolheu começam a tocar no início da sessão de concentração e param durante os intervalos.';
 
   @override
   String get soundsSavedMixes => 'Misturas guardadas';

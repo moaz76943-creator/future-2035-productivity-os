@@ -1658,7 +1658,7 @@ class AppLocalizationsMr extends AppLocalizations {
   String get themeLight => 'हलकी';
 
   @override
-  String get themeDark => 'गडद';
+  String get themeDark => 'सौम्य';
 
   @override
   String get themeSystem => 'सिस्टम';
@@ -2771,7 +2771,7 @@ class AppLocalizationsMr extends AppLocalizations {
       'संपूर्ण ॲपसाठी भाषा निवडा. नावे त्यांच्या स्वतःच्या भाषेत दाखवली जातात.';
 
   @override
-  String get settingsThemeHint => 'हलकी, गडद किंवा सिस्टमनुसार';
+  String get settingsThemeHint => 'थीम निवडा';
 
   @override
   String settingsDecrease(String setting) {
@@ -4300,12 +4300,6 @@ class AppLocalizationsMr extends AppLocalizations {
       'सहापर्यंत खरी रेकॉर्डिंग सुरू करा, प्रत्येकाचा आवाज सेट करा आणि मिश्रण नावाने जतन करा. ती पार्श्वभूमीत वाजत राहतात आणि झोप टायमर ती थांबवू शकतो. संगीत वापरले जात नाही.';
 
   @override
-  String get faqReadingQ => 'मी माझे स्वतःचे मजकूर कसे वाचू?';
-
-  @override
-  String get faqReadingA => 'रीडिंग स्टुडिओ उघडा, मजकूर किंवा फाइल जोडा आणि तुमच्या पद्धतीने वाचा. वाक्यावर टॅप करून ते ऐका आणि फ्लॅशकार्ड म्हणून जतन करा. वाचताना शांत निसर्गध्वनी वाजवता येतात.';
-
-  @override
   String get faqCalendarQ => 'दिनदर्शिका हिजरी तारखा दाखवू शकते का?';
 
   @override
@@ -5504,4 +5498,11 @@ class AppLocalizationsMr extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'डीफॉल्ट चित्र';
+
+  @override
+  String get faqReadingQ => 'मी माझे स्वतःचे मजकूर कसे वाचू?';
+
+  @override
+  String get faqReadingA =>
+      'रीडिंग स्टुडिओ उघडा, मजकूर किंवा फाइल जोडा आणि तुमच्या पद्धतीने वाचा. वाक्यावर टॅप करून ते ऐका आणि फ्लॅशकार्ड म्हणून जतन करा. वाचताना शांत निसर्गध्वनी वाजवता येतात.';
 }

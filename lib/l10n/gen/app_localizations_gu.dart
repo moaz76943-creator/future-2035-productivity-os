@@ -1689,7 +1689,7 @@ class AppLocalizationsGu extends AppLocalizations {
   String get themeLight => 'આછી';
 
   @override
-  String get themeDark => 'ઘેરી';
+  String get themeDark => 'હળવી';
 
   @override
   String get themeSystem => 'સિસ્ટમ';
@@ -2814,7 +2814,7 @@ class AppLocalizationsGu extends AppLocalizations {
       'આખી ઍપ માટે ભાષા પસંદ કરો. નામો તેમની પોતાની ભાષામાં બતાવાય છે.';
 
   @override
-  String get settingsThemeHint => 'આછી, ઘેરી અથવા સિસ્ટમ મુજબ';
+  String get settingsThemeHint => 'થીમ પસંદ કરો';
 
   @override
   String settingsDecrease(String setting) {
@@ -4351,12 +4351,6 @@ class AppLocalizationsGu extends AppLocalizations {
       'છ સુધી સાચાં રેકૉર્ડિંગ ચાલુ કરો, દરેકનું વૉલ્યૂમ સેટ કરો અને મિશ્રણને નામ સાથે સાચવો. તે બૅકગ્રાઉન્ડમાં વાગતાં રહે છે, અને ઊંઘ ટાઇમર તેમને રોકી શકે છે. સંગીત વપરાતું નથી.';
 
   @override
-  String get faqReadingQ => 'હું મારા પોતાના લખાણ કેવી રીતે વાંચું?';
-
-  @override
-  String get faqReadingA => 'રીડિંગ સ્ટુડિયો ખોલો, લખાણ અથવા ફાઇલ ઉમેરો અને તમારી રીતે વાંચો. વાક્ય પર ટૅપ કરીને સાંભળો અને ફ્લેશકાર્ડ તરીકે સાચવો. વાંચતી વખતે શાંત કુદરતી અવાજો વાગી શકે છે.';
-
-  @override
   String get faqCalendarQ => 'શું કૅલેન્ડર હિજરી તારીખો બતાવી શકે?';
 
   @override
@@ -5558,4 +5552,11 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'ડિફોલ્ટ ચિત્ર';
+
+  @override
+  String get faqReadingQ => 'હું મારા પોતાના લખાણ કેવી રીતે વાંચું?';
+
+  @override
+  String get faqReadingA =>
+      'રીડિંગ સ્ટુડિયો ખોલો, લખાણ અથવા ફાઇલ ઉમેરો અને તમારી રીતે વાંચો. વાક્ય પર ટૅપ કરીને સાંભળો અને ફ્લેશકાર્ડ તરીકે સાચવો. વાંચતી વખતે શાંત કુદરતી અવાજો વાગી શકે છે.';
 }

@@ -1700,7 +1700,7 @@ class AppLocalizationsBs extends AppLocalizations {
   String get themeLight => 'Svijetla';
 
   @override
-  String get themeDark => 'Tamna';
+  String get themeDark => 'Blaga';
 
   @override
   String get themeSystem => 'Sistemska';
@@ -2833,7 +2833,7 @@ class AppLocalizationsBs extends AppLocalizations {
       'Odaberite jezik za cijelu aplikaciju. Nazivi su prikazani na svom jeziku.';
 
   @override
-  String get settingsThemeHint => 'Svijetla, tamna ili prema sistemu';
+  String get settingsThemeHint => 'Odaberite temu';
 
   @override
   String settingsDecrease(String setting) {
@@ -3971,7 +3971,7 @@ class AppLocalizationsBs extends AppLocalizations {
 
   @override
   String get soundsWithFocusHint =>
-      'Vaša mješavina počinje sa sesijom fokusa i pauzira se tokom pauza.';
+      'Odabrani zvukovi se uključuju na početku sesije i utišavaju tokom pauza.';
 
   @override
   String get soundsSavedMixes => 'Sačuvane mješavine';
@@ -4380,12 +4380,6 @@ class AppLocalizationsBs extends AppLocalizations {
   @override
   String get faqSoundsA =>
       'Uključite do šest pravih snimaka, podesite jačinu svakog i sačuvajte mješavinu pod nazivom. Sviraju u pozadini, a tajmer za spavanje ih može zaustaviti. Muzika se ne koristi.';
-
-  @override
-  String get faqReadingQ => 'Kako čitam svoje tekstove?';
-
-  @override
-  String get faqReadingA => 'Otvorite Studio za čitanje, dodajte tekst ili datoteku i čitajte na svoj način. Dodirnite rečenicu da je čujete i sačuvate kao karticu. Dok čitate mogu svirati tihi zvuci prirode.';
 
   @override
   String get faqCalendarQ => 'Može li kalendar prikazivati datume po Hidžri?';
@@ -5594,4 +5588,11 @@ class AppLocalizationsBs extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Zadana slika';
+
+  @override
+  String get faqReadingQ => 'Kako čitam svoje tekstove?';
+
+  @override
+  String get faqReadingA =>
+      'Otvorite Studio za čitanje, dodajte tekst ili datoteku i čitajte na svoj način. Dodirnite rečenicu da je čujete i sačuvate kao karticu. Dok čitate mogu svirati tihi zvuci prirode.';
 }

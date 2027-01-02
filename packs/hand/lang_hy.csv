@@ -66,7 +66,7 @@ home.tools_repair,sandpaper,հղկաթուղթ
 home.tools_repair,spirit level,հարթաչափ
 home.tools_repair,flashlight,գրպանի լապտեր
 home.tools_repair,extension cord,երկարացման լար
-home.tools_repair,spanner,մեխանիկական բանալի
+home.tools_repair,spanner,պտուտակաբանալի
 home.tools_repair,chisel,հատիչ
 home.tools_repair,shovel,թի
 home.tools_repair,rope,պարան
@@ -116,7 +116,7 @@ home.bedding_laundry,folded clothes,ծալած հագուստ
 home.bedding_laundry,bed cover,մահճակալի ծածկոց
 home.bedding_laundry,prayer mat,աղոթքի գորգ
 home.cooking_tools,pot,կաթսա
-home.cooking_tools,pan,փոքր կաթսա
+home.cooking_tools,pan,թավա
 home.cooking_tools,frying pan,տապակ
 home.cooking_tools,kettle,թեյնիկ
 home.cooking_tools,ladle,շերեփ
@@ -133,7 +133,7 @@ home.cooking_tools,tongs,խոհանոցային աքցան
 home.cooking_tools,peeler,մաքրիչ
 home.cooking_tools,baking tray,թխելու սկուտեղ
 home.cooking_tools,lid,կափարիչ
-home.cooking_tools,mortar and pestle,հավանգ
+home.cooking_tools,mortar and pestle,հավանգ և թակիչ
 home.cooking_tools,oven mitt,վառարանի ձեռնոց
 home.cooking_tools,blender,բլենդեր
 home.cooking_tools,strainer,մաղ
@@ -153,20 +153,20 @@ home.doors_windows,doorway,դռան բացվածք
 home.doors_windows,frame,շրջանակ
 home.doors_windows,screen door,ցանցավոր դուռ
 home.doors_windows,blinds,ժալյուզի
-home.doors_windows,peephole,դռան հայելի
+home.doors_windows,peephole,դռան դիտանցք
 home.doors_windows,latch,փական
 home.doors_windows,knock,թակոց
 home.decor_light,lamp,լամպ
 home.decor_light,light bulb,էլեկտրական լամպ
 home.decor_light,chandelier,ջահ
 home.decor_light,candle,մոմ
-home.decor_light,vase,ծաղկամանել
+home.decor_light,vase,ծաղկաման
 home.decor_light,picture frame,նկարի շրջանակ
 home.decor_light,painting,նկար
 home.decor_light,wallpaper,պաստառ
 home.decor_light,clock,պատի ժամացույց
 home.decor_light,rug,թեթև գորգ
-home.decor_light,flower pot,ծաղկամանի տարա
+home.decor_light,flower pot,ծաղկաթաղար
 home.decor_light,night light,գիշերային լույս
 home.decor_light,lantern,լապտեր
 home.decor_light,shade,աբաժուր
@@ -233,7 +233,7 @@ life.meat_fish,shrimp,մանր ծովախեցգետին
 life.meat_fish,tuna,թունա
 life.meat_fish,salmon,սաղմոն
 life.meat_fish,minced meat,աղացած միս
-life.meat_fish,meatball,կոտլետ
+life.meat_fish,meatball,մսագնդիկ
 life.meat_fish,kebab,քյաբաբ
 life.meat_fish,grilled chicken,խորոված հավ
 life.meat_fish,roast,տապակած միս
@@ -241,7 +241,7 @@ life.meat_fish,steak,սթեյք
 life.meat_fish,liver,լյարդ
 life.meat_fish,turkey,հնդկահավ
 life.meat_fish,sardine,սարդինա
-life.meat_fish,crab,խեցգետին
+life.meat_fish,crab,ծովախեցգետին
 life.meat_fish,fish fillet,ձկան ֆիլե
 life.meat_fish,bone broth,ոսկրի արգանակ
 life.meat_fish,halal meat,հալալ միս
@@ -446,7 +446,7 @@ life.shopping,open,բաց
 life.shopping,closed,փակ
 life.hobbies,reading,ընթերցանություն
 life.hobbies,drawing,նկարչություն
-life.hobbies,painting,կերպարվեստ
+life.hobbies,painting,գեղանկարչություն
 life.hobbies,photography,լուսանկարչություն
 life.hobbies,gardening,այգեգործություն
 life.hobbies,cooking,խոհարարություն
@@ -476,7 +476,7 @@ life.kids_play,building blocks,կառուցողական խորանարդներ
 life.kids_play,slide,սահարան
 life.kids_play,swing,ճոճանակ
 life.kids_play,playground,խաղահրապարակ
-life.kids_play,kite,օդապարիկ
+life.kids_play,kite,օդային օձ
 life.kids_play,balloon,փուչիկ
 life.kids_play,crayon,մոմի ներկ
 life.kids_play,coloring book,գունազարդման գիրք
@@ -759,7 +759,7 @@ study.verbs_mind,disagree,չհամաձայնել
 study.verbs_mind,focus,կենտրոնանալ
 study.verbs_mind,notice,նկատել
 study.verbs_mind,realize,գիտակցել
-study.verbs_mind,consider,քննարկել
+study.verbs_mind,consider,դիտարկել
 study.business,company,ընկերություն
 study.business,manager,մենեջեր
 study.business,employee,աշխատակից
@@ -800,7 +800,7 @@ study.documents,address,հասցե
 study.documents,year of birth,ծննդյան տարի
 study.documents,name,անուն
 study.documents,page,էջ
-study.documents,folder,փաթեթ
+study.documents,folder,թղթապանակ
 study.documents,paper,թուղթ
 study.documents,pen,գրիչ
 study.documents,print,տպել
@@ -817,9 +817,9 @@ study.media_news,headline,վերնագիր
 study.media_news,article,հոդված
 study.media_news,report,ռեպորտաժ
 study.media_news,journalist,լրագրող
-study.media_news,interview,հարցազրույց տալ
+study.media_news,interview,հարցազրույց
 study.media_news,documentary,վավերագրական ֆիլմ
-study.media_news,weather forecast,եղանակի տեսություն
+study.media_news,weather forecast,եղանակի կանխատեսում
 study.media_news,advertisement,գովազդ
 study.media_news,source,ակունք
 study.media_news,fact,փաստ
@@ -1114,7 +1114,7 @@ world.environment,storm,փոթորիկ
 world.environment,protect,պաշտպանել
 world.environment,save water,ջուր խնայել
 world.environment,plastic,պլաստիկ
-world.environment,trash can,աղբամանն
+world.environment,trash can,աղբաման
 world.environment,reuse,կրկին օգտագործել
 world.environment,green,կանաչ
 world.environment,wildlife,վայրի բնություն
@@ -1329,7 +1329,7 @@ world.directions,turn left,թեքվել ձախ
 world.directions,turn right,թեքվել աջ
 world.directions,go straight,գնալ ուղիղ
 world.directions,opposite,դիմացը
-world.directions,beside,կողքից
+world.directions,beside,կողքին
 world.directions,middle,մեջտեղ
 world.directions,where is,որտեղ է
 world.directions,distance,հեռավորություն
@@ -1371,7 +1371,7 @@ world.materials,silver,արծաթ
 world.materials,copper,պղինձ
 world.materials,aluminum,ալյումին
 world.materials,glass material,ապակե նյութ
-world.materials,plastic material,պլաստմասս
+world.materials,plastic material,պլաստմասսա
 world.materials,rubber,կաուչուկ
 world.materials,leather,կաշի
 world.materials,cotton fabric,բամբակյա կտոր
@@ -1408,7 +1408,7 @@ world.wild_animals,squirrel,սկյուռ
 world.wild_animals,jackal,շնագայլ
 world.wild_animals,kangaroo,կենգուրու
 world.wild_animals,panda,պանդա
-world.wild_animals,gazelle,եղնիկ
+world.wild_animals,gazelle,վիթ
 world.farm_pets,cat,կատու
 world.farm_pets,dog,շուն
 world.farm_pets,horse,ձի
@@ -1449,7 +1449,7 @@ world.birds_insects,fly,ճանճ
 world.birds_insects,mosquito,մոծակ
 world.birds_insects,spider,սարդ
 world.birds_insects,beetle,բզեզ
-world.birds_insects,grasshopper,ծղրիդ
+world.birds_insects,grasshopper,մորեխ
 world.birds_insects,dragonfly,ճպուռ
 world.birds_insects,ladybug,զատիկ
 world.birds_insects,wing,թև
@@ -1468,7 +1468,7 @@ world.sea_life,crab animal,խեցգետին
 world.sea_life,lobster,օմար
 world.sea_life,seal,ծովային փոկ
 world.sea_life,turtle sea,ծովային կրիա
-world.sea_life,clam,միդիա
+world.sea_life,clam,երկփեղկանի մոլյուսկ
 world.sea_life,seaweed,ջրիմուռ
 world.sea_life,fin,լողակ
 world.sea_life,scales,թեփուկ
@@ -1495,7 +1495,7 @@ life.body_health,vein,երակ
 life.body_health,tear,արցունք
 life.body_health,voice,ձայն
 life.relationships,man,տղամարդ
-life.relationships,woman,տիկին
+life.relationships,woman,կին
 life.relationships,boy,տղա
 life.relationships,girl,աղջիկ
 life.relationships,baby,նորածին
@@ -1544,7 +1544,7 @@ study.verbs_daily,wake up,արթնանալ
 study.verbs_daily,wear,հագնել
 study.verbs_daily,open,բացել
 study.verbs_daily,close,փակել
-study.verbs_daily,buy,ձեռք բերել
+study.verbs_daily,buy,գնել
 study.verbs_daily,pay for,վճարում կատարել
 study.verbs_daily,meet,հանդիպել
 study.verbs_daily,visit,այցելել
@@ -1558,7 +1558,7 @@ study.verbs_daily,whisper,շշնջալ
 study.verbs_daily,teach,սովորեցնել
 study.verbs_daily,count,հաշվել
 study.verbs_daily,draw,նկարել
-study.verbs_daily,sweep,աղբ սրբել
+study.verbs_daily,sweep,ավլել
 study.verbs_daily,pray,աղոթել
 study.verbs_daily,rest,հանգստանալ
 study.verbs_daily,born,ծնվել
@@ -1589,7 +1589,7 @@ life.produce,okra,բամիա
 life.produce,radish,բողկ
 life.produce,beetroot,ճակնդեղ
 life.produce,pumpkin,դդում
-life.produce,lettuce,աղցանի տերև
+life.produce,lettuce,հազար
 life.produce,coriander,գինձ
 life.produce,parsley,մաղադանոս
 life.produce,mint,անանուխ
@@ -1627,7 +1627,7 @@ life.clothing,sandals,սանդալներ
 life.clothing,boots,երկարաճիտ կոշիկ
 life.clothing,pocket,գրպան
 life.clothing,button,կոճակ
-life.clothing,zipper,շղթա
+life.clothing,zipper,կայծակաճարմանդ
 life.clothing,sleeve,թևք
 life.clothing,collar,օձիք
 life.clothing,pajamas,պիժամա
@@ -1638,7 +1638,7 @@ life.clothing,cap,կեպկա
 life.clothing,raincoat,անձրևանոց
 life.clothing,gloves clothing,ձեռնոց
 life.clothing,umbrella,հովանոց
-life.clothing,uniform clothing,դպրոցական համազգեստ
+life.clothing,uniform clothing,համազգեստ
 home.furniture,sofa bed,բացվող բազմոց
 home.furniture,bunk bed,երկհարկանի մահճակալ
 home.furniture,dressing table,զարդասեղան
@@ -1646,15 +1646,15 @@ home.furniture,wall shelf,պատի դարակ
 home.furniture,office chair,գրասենյակային աթոռ
 home.furniture,folding chair,ծալովի աթոռ
 home.furniture,chest,սնդուկ
-home.furniture,screen divider,միջնապատ
+home.furniture,screen divider,շիրմա
 home.house_rooms,dining room,ճաշասենյակ
 home.house_rooms,children's room,մանկական սենյակ
 home.house_rooms,prayer room,աղոթասենյակ
 home.house_rooms,terrace,տեռաս
-home.house_rooms,porch,գավիթ
+home.house_rooms,porch,շքամուտք
 home.house_rooms,courtyard,ներքին բակ
 home.house_rooms,pantry,մառան
-home.house_rooms,stairs,աստիճանավանդակ
+home.house_rooms,stairs,աստիճաններ
 home.house_rooms,chimney,ծխնելույզ
 home.house_rooms,fence,ցանկապատ
 home.tools_repair,paint,ներկ
@@ -1716,7 +1716,7 @@ life.dairy_bakery,omelette,օմլետ
 life.dairy_bakery,boiled egg,խաշած ձու
 life.dairy_bakery,fried egg,տապակած ձու
 life.dairy_bakery,whipped cream,հարած սերուցք
-life.dairy_bakery,loaf,հացի կտոր
+life.dairy_bakery,loaf,բոքոն
 life.dairy_bakery,crumb,փշրանք
 life.dairy_bakery,crust,հացի կեղև
 life.meat_fish,rice and chicken,բրինձ հավի մսով
@@ -1740,7 +1740,7 @@ life.restaurant,water please,"ջուր, խնդրում եմ"
 life.restaurant,the bill please,"հաշիվը, խնդրում եմ"
 life.restaurant,enjoy your meal,բարի ախորժակ
 life.restaurant,I am vegetarian,ես բուսակեր եմ
-life.restaurant,salt shaker,աղամանի
+life.restaurant,salt shaker,աղաման
 life.restaurant,tray,սկուտեղ
 life.personal_care,shaving,սափրվել
 life.personal_care,brushing teeth,ատամները լվանալ
@@ -1755,7 +1755,7 @@ life.personal_care,cream,կրեմ
 life.personal_care,henna,հինա
 life.personal_care,kohl,աչքի սև ներկ
 life.personal_care,oil massage,յուղով մերսում
-life.medical,sick,հիվանդագին
+life.medical,sick,հիվանդ
 life.medical,sore throat,կոկորդի ցավ
 life.medical,runny nose,հարբուխ
 life.medical,sneeze,փռշտալ
@@ -1783,7 +1783,7 @@ life.shopping,packet,փաթեթ
 life.shopping,weigh,կշռել
 life.shopping,scale shop,կշեռք
 life.shopping,try on,փորձել հագնելով
-life.shopping,fitting room,փորձարկման խցիկ
+life.shopping,fitting room,փորձախցիկ
 life.shopping,return,վերադարձնել
 life.shopping,refund,գումարի վերադարձ
 life.shopping,online shopping,առցանց գնումներ
@@ -1806,5 +1806,5 @@ life.hobbies,pottery,խեցեգործություն
 life.hobbies,woodwork,փայտամշակում
 life.hobbies,storytelling,հեքիաթներ պատմել
 life.hobbies,learning languages,լեզուներ սովորել
-life.hobbies,memorizing,հիշողության վարժանք
+life.hobbies,memorizing,անգիր սովորելը
 life.hobbies,exploring,ուսումնասիրել

@@ -1,0 +1,893 @@
+branch,en,ar,lt,lv,sl,et,gl,af,sq,mk,be,fil,sw,is,eu,az
+common.objects,wand,,,,,,,,,,,mahiwagang patpat,,,,
+home.bedding_laundry,clean sheets,,,,,,,,,,,malinis na sapin sa kama,,,,
+home.colors,slate,,,,,,,,,,,kulay-pisara,,,,
+home.doors_windows,bell button,,,,,,,,,,,pindutan ng timbre,,,,
+home.furniture,swing chair,,,,,,,,,,,upuang duyan,,,,
+home.furniture,wall unit,,,,,,,,,,,estante sa dingding,,,,
+home.house_rooms,vault,,,,,,,,,,,boveda,,,,
+home.kitchen,citrus juicer,,,,,,,,,,,pigaan ng sitrus,,,,
+home.kitchen,dishwasher,,,,,,,,,,,makinang panghugas ng pinggan,,,,
+home.kitchen,double boiler,,,,,,,,,,,banyo maria,,,,
+home.kitchen,garlic press,,,,,,,,,,,pigaan ng bawang,,,,
+home.kitchen,ice cube tray,,,,,,,,,,,hulmahan ng yelo,,,,
+home.kitchen,mandoline,,,mandolīna,mandolina,,,,,мандолина,,panggayat ng gulay,,,,
+home.kitchen,spice box,,,,,,,,,,,,,,,
+home.living,newspaper rack,,,,,,,,,,,lalagyan ng diyaryo,,,,
+home.living,slipcover,,,,,,,,,,,,,,,
+home.tools_repair,adhesive tape,,,,,,,,,,,pandikit na teyp,,,,
+home.tools_repair,electrical tape,,,,,,,,,,,elektrikal teyp,,,,
+home.tools_repair,spindle,,,,,,,,,,,kidkiran,,,,
+home.tools_repair,wall plug,,,,,,,,upë,,,toks,,,,
+home.tools_repair,winch,,,,,,,,,,,,,,tornu,
+life.clothing,abaya,,,,,,,,,,,abaya,,,,
+life.clothing,kaftan,,,,,,,,,,,kaftan,,,kaftan,
+life.clothing,saree,,,,,,,,,,,sari,,,,
+life.clothing,sarong,,,,,,,,,,,,,,sarong,
+life.clothing,smock,,,,,,,,,,,,,,,
+life.drinks,cardamom tea,,,,,,,,,,,tsaang may kardamomo,,,,
+life.kids_play,play clay,,,,,,,,,,,,udongo wa kuchezea,,,
+life.kids_play,rattle,,,,,,,,,,,,njuga,,,
+life.kids_play,rocking horse,,,,,,,,,,,,farasi wa kubembea,,,
+life.kids_play,tag game,,,,,,pilla-pilla,,,,,,,,,
+life.kids_play,toy box,,,,,,,,,,,,sanduku la vichezeo,,,
+life.medical,drip,,,,,,,,,,,,dripu,,,
+life.personal_care,moisturizer,,,,,,,,,,,,kilainishi cha ngozi,,,
+life.personal_care,shower gel,,,,,,,,,,,,sabuni ya maji ya kuogea,,,
+life.personal_care,talcum powder,,,,,,,,,,,,poda,,,
+life.personality,adventurous,,,,,,,,,,,,mpenda matukio,,,
+life.personality,sensitive,,,,,,,,,,,,nyeti,,,
+life.produce,bitter gourd,,,,,,,,,,,,karela,,,
+life.produce,bottle gourd,,,,,,,kalbas,kungull uji,кратуна,,,,,,
+life.produce,curry leaves,,,,,,follas de caril,,,,,,,,,
+life.produce,custard apple,,,,,,anona,vla-appel,,,,,,,,
+life.produce,dragon fruit,,,,,,,,,,,,tunda la joka,,,
+life.produce,star fruit,,,,,,,,,,,,tunda la nyota,,,
+life.produce,yam,,,,,,,,,,,,,,,yams
+life.restaurant,caterer,,,,,,provedor de cátering,,,,,,mtoa huduma za chakula,,,
+life.restaurant,gratuity,,,,,,,,,,,pabuya,,,,
+life.spices_grains,asafoetida,,,,,,,duiwelsdrek,,,,,,,,
+life.spices_grains,galangal,,,,,,,,,,,langkawas,,,,
+life.spices_grains,jaggery,,,,,,,,,,,panutsa,sukari guru,,,
+life.spices_grains,mace,,,,,,,,,,,,basbasi,,mazis,
+life.spices_grains,poppy seeds,,,,,,,,fara lulekuqeje,,,,,,,
+world.farm_animals,colt,,,,,,,,,,,,,,,
+world.plants_trees,neem tree,,nimbamedis,nīma koks,,neemipuu,,neemboom,,,нім,puno ng neem,,,,nim ağacı
+world.plants_trees,willow,,,,,,,,,,,,mwerebi,,,
+world.sea_life,pearl oyster,,,,,,,,guaskë perla,,,talabang perlas,,,,
+world.shapes_sizes,spiral,,,,,,,,,,,,spirali,,,
+world.space,milky way,,,,,,,,,,,,Njia ya Maziwa,,,
+world.sports_fitness,flipper,,,,,,,,,,,,pezi la kuogelea,,,
+world.vehicles,caravan,,,,,,,,,,,,,hjólhýsi,,
+world.vehicles,carriage,,,,,,,,,,,,gari la farasi,,,
+world.vehicles,clutch,,,,,,,,,,,klats,,,,
+world.vehicles,excavator,,,,,,,,,,,ekskabeytor,,,,
+world.vehicles,gondola,,,,,,,,,,,,gondola,,,
+world.vehicles,headlight,,,,,,,,,,,headlight,,,,
+world.vehicles,van,,,,,,,,,,,,veni,,,
+world.vehicles,wagon,,,,,,,,,запрежна кола,,,,,,
+world.vehicles,windshield,,,,,,,,,,,windshield,,,,
+world.vehicles,yacht,,,,,,,,,,,,yoti,,,
+world.wild_animals,anteater,,,,,,,,,,,anteater,,,,
+world.wild_animals,armadillo,,,,,,,,,,,armadilyo,,,,
+world.wild_animals,buffalo wild,,,,,,,,,,,mabangis na kalabaw,,villibuffall,bufalo basati,
+world.wild_animals,ferret,,,,,,,,,фретка,фрэтка,ferret,,,,
+world.wild_animals,mongoose,,,,,,,,,,,,,mongús,,
+world.wild_animals,moose,,,,,,,Amerikaanse eland,,,,,,,,
+world.wild_animals,rattlesnake,,,,,,,,,,,rattlesnake,,,,
+world.wild_animals,weasel,,,,,,,,,,,weasel,,,,
+world.workplace_tools,conveyor,,,,,,,,,,,conveyor,,,,
+world.workplace_tools,generator,,,,,,,,,,,dyenereytor,,,,
+world.workplace_tools,internship,,,,,,,,,,,,,,,təcrübə proqramı
+world.workplace_tools,scaffold,,,,,,,,,,,,kiunzi,,,
+world.workplace_tools,stamp pad,,,,,,almofada de tinta,,,,,stamp pad,,,,
+world.workplace_tools,time card,,,,,,,,kartë e orarit,,,time card,,,,
+phrases.office,can you handle this task,,,,,,,,,,,,unaweza kushughulikia kazi hii,geturðu séð um þetta verkefni,ardura zaitezke lan honetaz,bu tapşırığın öhdəsindən gələ bilərsən
+phrases.office,can you review my draft,,,,ali lahko pregledate moj osnutek,,,,,,,puwede mo bang suriin ang burador ko,unaweza kupitia rasimu yangu,geturðu farið yfir drögin mín,berrikus dezakezu nire zirriborroa,qaralamama baxa bilərsən
+phrases.office,could you give me an update,,,,,,,,,,,,unaweza kunipa taarifa mpya,geturðu sagt mér hvernig gengur,eman diezadakezu egoeraren berri,mənə son məlumatı verə bilərsən
+phrases.office,do you have any questions for us,,,,,,,,,,,,una maswali yoyote kwetu,ertu með einhverjar spurningar fyrir okkur,baduzu galderarik guretzat,bizə hər hansı sualınız var
+phrases.office,how do you handle pressure,,,,,,,,,,,,unakabiliana vipi na shinikizo,hvernig tekst þú á við álag,nola kudeatzen duzu presioa,təzyiqin öhdəsindən necə gəlirsiniz
+phrases.office,how soon will i hear back,,,,,,,,,,,,nitapata jibu baada ya muda gani,hvenær má ég eiga von á svari,noiz jasoko dut erantzuna,nə vaxt cavab alacağam
+phrases.office,i am available to start next month,,,,,,,,,,,,ninaweza kuanza mwezi ujao,ég get byrjað í næsta mánuði,datorren hilean has naiteke,gələn ay işə başlaya bilərəm
+phrases.office,i have five years of experience,,,,,,,,,,,,nina uzoefu wa miaka mitano,ég hef fimm ára reynslu,bost urteko esperientzia dut,beş illik təcrübəm var
+phrases.office,i will get back to you on that,,,,,,,,,,,,nitakurudia kuhusu hilo,ég heyri í þér varðandi þetta,erantzungo dizut horren inguruan,bu barədə sizə cavab verəcəyəm
+phrases.office,i will take care of it right away,,,,,,,,,,,,nitalishughulikia mara moja,ég sé um þetta strax,berehala arduratuko naiz horretaz,dərhal bununla məşğul olaram
+phrases.office,i will update the schedule,,,,posodobil bom urnik,,,,,,,aayusin ko ang iskedyul,nitasasisha ratiba,ég uppfæri dagskrána,egutegia eguneratuko dut,cədvəli yeniləyəcəyəm
+phrases.office,let me check my calendar,,,,naj preverim svoj koledar,,,,,,,tingnan ko muna ang kalendaryo ko,ngoja niangalie kalenda yangu,leyfðu mér að kíkja í dagatalið mitt,utzi nire egutegia begiratzen,təqvimimə baxım
+phrases.office,let us divide the tasks,,,,,,,,,,,,tugawane majukumu,skiptum verkefnunum á milli okkar,bana ditzagun zereginak,tapşırıqları bölüşdürək
+phrases.office,please share the document with the team,,,,prosim delite dokument z ekipo,,,,,,,pakibahagi ang dokumento sa grupo,tafadhali shiriki hati na timu,vinsamlegast deildu skjalinu með teyminu,mesedez partekatu dokumentua taldearekin,zəhmət olmasa sənədi komanda ilə paylaşın
+phrases.office,we are ahead of schedule,,,,,,,,,,,,tuko mbele ya ratiba,við erum á undan áætlun,aurreikusitakoa baino aurrerago goaz,qrafikdən irəlidəyik
+phrases.office,what are your career goals,,,,,,,,,,,,malengo yako ya kikazi ni yapi,hver eru starfsmarkmið þín,zein dira zure helburu profesionalak,karyera hədəfləriniz nələrdir
+phrases.office,what is our top priority today,,,,,,,,,,,,kipaumbele chetu kikuu leo ni kipi,hvað er í forgangi hjá okkur í dag,zein da gaur gure lehentasun nagusia,bu gün əsas prioritetimiz nədir
+phrases.office,what skills can you bring to this role,,,,,,,,,,,,una ujuzi gani kwa nafasi hii,hvaða hæfni færir þú í þetta starf,zer gaitasun ekar ditzakezu lanpostu honetara,bu vəzifəyə hansı bacarıqları gətirə bilərsiniz
+phrases.office,when can you start,,,,,,,,,,,,unaweza kuanza lini,hvenær getur þú byrjað,noiz has zaitezke,nə vaxt başlaya bilərsiniz
+phrases.office,who is in charge of this project,,,,,,,,,,,,nani anasimamia mradi huu,hver sér um þetta verkefni,nor da proiektu honen arduraduna,bu layihəyə kim rəhbərlik edir
+phrases.office,why did you leave your last job,,,,,,,,,,,,kwa nini uliacha kazi yako ya mwisho,af hverju hættir þú í síðasta starfi,zergatik utzi zenuen zure aurreko lana,əvvəlki işinizdən niyə ayrıldınız
+phrases.opinion,exactly,,,,,,,,,,,,,,,
+phrases.opinion,from my point of view,,,,,,,,,,,,kwa mtazamo wangu,frá mínu sjónarhorni,nire ikuspuntutik,mənim nöqteyi-nəzərimdən
+phrases.opinion,i am afraid i do not agree,,,,,,,,,,,,samahani sikubaliani na hilo,því miður er ég ekki sammála,,
+phrases.opinion,let us agree to disagree,,,,,,,,,,,,tukubaliane kutokubaliana,verum bara sammála um að vera ósammála,onartu dezagun ez gaudela ados,razılaşaq ki razı deyilik
+phrases.opinion,that is a very fair point,,,,,,,,,,,,hiyo ni hoja nzuri sana,þetta er mjög góður punktur,oso puntu egokia da hori,bu çox haqlı məqamdır
+phrases.opinion,that is worth considering,,,,,,,,,,,,hilo linafaa kuzingatiwa,það er þess virði að íhuga það,kontuan hartzeko modukoa da,bunu nəzərdən keçirməyə dəyər
+phrases.opinion,what do you think about this,,,,,,,,,,,,unaonaje kuhusu hili,hvað finnst þér um þetta,zer iruditzen zaizu hau,bu barədə nə düşünürsünüz
+phrases.pain,take it twice a day after meals,,,,,,,,,,,,tumia mara mbili kwa siku baada ya kula,taktu þetta tvisvar á dag eftir mat,hartu egunean bitan otorduen ondoren,gündə iki dəfə yeməkdən sonra qəbul edin
+phrases.pharmacy,do i need a prescription for this,,,,,,,,,,,,nahitaji cheti cha daktari kwa hii,þarf ég lyfseðil fyrir þetta,errezeta behar dut honetarako,bunun üçün resept lazımdır
+phrases.pharmacy,how long have you had these symptoms,,,,,,,,,,,,umekuwa na dalili hizi kwa muda gani,hversu lengi hefurðu haft þessi einkenni,zenbat denbora daramazu sintoma hauekin,bu simptomlar nə vaxtdan var
+phrases.pharmacy,i would like to book an appointment,,,,,,,,,,,,ningependa kupanga miadi,mig langar að panta tíma,hitzordua eskatu nahiko nuke,qəbula yazılmaq istərdim
+phrases.reply,above all,,,,,,,,,,,,zaidi ya yote,umfram allt,gauza guztien gainetik,
+phrases.reply,actually,,,,,,,,,,,,,,,
+phrases.reply,at the same time,,,,,,,,,,,,wakati huohuo,á sama tíma,aldi berean,eyni zamanda
+phrases.reply,in conclusion,,,,,,,,,,,,kwa kuhitimisha,,amaitzeko,yekun olaraq
+phrases.reply,in the long run,,,,,,,,,,,,kwa muda mrefu,til lengri tíma litið,epe luzera,uzun müddətdə
+phrases.reply,meanwhile,,,,,,,,,,,,,,,
+phrases.reply,to be clear,,,,,,,,,,,,ili kuweka wazi,svo það sé á hreinu,argi izateko,aydın olması üçün
+phrases.request,could i speak to the manager,,,,,,,,,,,,naweza kuongea na meneja,gæti ég talað við yfirmanninn,hitz egin dezaket arduradunarekin,menecerlə danışa bilərəm
+phrases.request,could you replace this for me,,,,,,,,,,,,unaweza kunibadilishia hii,gætirðu skipt þessu út fyrir mig,aldatuko didazu hau beste batekin,bunu mənim üçün dəyişdirə bilərsiniz
+phrases.request,how soon can this be resolved,,,,,,,,,,,,hili linaweza kutatuliwa lini,hversu fljótt er hægt að leysa þetta,noiz konpon daiteke hau,bu nə vaxt həll oluna bilər
+phrases.request,i will look into it right away,,,,,,,,,,,,nitalichunguza mara moja,ég skoða þetta strax,berehala aztertuko dut,dərhal bunu araşdıraram
+phrases.request,let us figure this out together,,,,,,,,,,,,tutafute suluhu pamoja,finnum út úr þessu saman,konpon dezagun hau elkarrekin,bunu birlikdə həll edək
+phrases.request,let us keep it simple,,,,,,,,,,,,tufanye iwe rahisi,höfum þetta einfalt,egin dezagun modu errazean,sadə saxlayaq
+phrases.request,please check my order status,,,,,,,,,,,,tafadhali angalia hali ya agizo langu,vinsamlegast athugaðu stöðu pöntunarinnar,mesedez egiaztatu nire eskaeraren egoera,zəhmət olmasa sifarişimin statusunu yoxlayın
+phrases.request,shall we get started,,,,,,,,,,,,tuanze sasa,eigum við að byrja,hasiko gara,başlayaq
+phrases.request,there seems to be a problem here,,,,,,,,,,,,inaonekana kuna tatizo hapa,það virðist vera vandamál hér,badirudi hemen arazo bat dagoela,deyəsən burada problem var
+phrases.request,this is not what i paid for,,,,to ni tisto kar sem plačal,,,,,,,,hiki si nilicholipia,þetta er ekki það sem ég borgaði fyrir,hau ez da nik ordaindu nuena,pulunu ödədiyim şey bu deyil
+phrases.request,this is not working properly,,,,,,,,,,,,hii haifanyi kazi ipasavyo,þetta virkar ekki sem skyldi,honek ez du behar bezala funtzionatzen,bu düzgün işləmir
+phrases.request,this item arrived damaged,,,,,,,,,,,,bidhaa hii imefika imeharibika,þessi vara kom skemmd,produktu hau hondatuta iritsi da,bu məhsul zədələnmiş gəlib
+phrases.request,what do you suggest we do,,,,,,,,,,,,unapendekeza tufanye nini,hvað leggur þú til að við gerum,zer egitea proposatzen duzu,nə etməyi təklif edirsiniz
+phrases.request,would you be able to help me,,,,,,,,,,,,,gætir þú hjálpað mér,,
+phrases.routine_talk,can you recommend a good book,,,,,,,,,,,,unaweza kunipendekezea kitabu kizuri,geturðu mælt með góðri bók,gomenda diezadakezu liburu on bat,yaxşı bir kitab tövsiyə edə bilərsiniz
+phrases.routine_talk,do you like outdoor activities,,,,,,,,,,,,unapenda shughuli za nje,finnst þér gaman að útivist,gustatzen zaizkizu aire zabaleko jarduerak,açıq hava fəaliyyətlərini xoşlayırsınız
+phrases.routine_talk,do you work out regularly,,,,,,,,,,,,unafanya mazoezi mara kwa mara,æfir þú reglulega,maiz egiten duzu kirola,müntəzəm idman edirsiniz
+phrases.routine_talk,i go jogging every morning,,,,,,,,,,,,ninakimbia kila asubuhi,ég fer út að skokka á hverjum morgni,goizero korrika egitera joaten naiz,hər səhər qaçışa çıxıram
+phrases.routine_talk,i need to make my bed,,,,,,,,,,,,nahitaji kutandika kitanda changu,ég þarf að búa um rúmið mitt,ohea egin behar dut,yatağımı yığışdırmalıyam
+phrases.routine_talk,my muscles are really sore,,,,,,,,,,,,misuli yangu inauma sana,,giharrak oso minduta ditut,əzələlərim çox ağrıyır
+phrases.routine_talk,stay hydrated during your workout,,,,,,,,,,,,kunywa maji ya kutosha unapofanya mazoezi,drekktu nóg vatn á meðan þú æfir,edan ur asko entrenamenduan zehar,məşq zamanı bol su için
+phrases.routine_talk,swimming is great for your back,,,,,,,,,,,,kuogelea ni kuzuri sana kwa mgongo wako,sund er frábært fyrir bakið,igeriketa oso ona da bizkarrerako,üzgüçülük bel üçün çox faydalıdır
+phrases.routine_talk,that documentary was very informative,,,,,,,,,,,,makala ile ilikuwa na mafunzo mengi,þessi heimildarmynd var mjög fræðandi,dokumental hori oso argigarria izan zen,o sənədli film çox maarifləndirici idi
+phrases.routine_talk,that movie was worth watching,,,,,,,,,,,,filamu ile ilistahili kutazamwa,það var þess virði að horfa á þessa mynd,pelikula horrek merezi zuen ikustea,o film baxmağa dəyərdi
+phrases.routine_talk,what are you watching these days,,,,,,,,,,,,unatazama nini siku hizi,á hvað ertu að horfa þessa dagana,zer ikusten ari zara egunotan,bu günlərdə nəyə baxırsınız
+phrases.routine_talk,what is your favorite hobby,,,,,,,,,,,,burudani yako uipendayo ni ipi,hvert er uppáhalds áhugamálið þitt,zein da zure zaletasun gustukoena,ən sevdiyiniz hobbi nədir
+phrases.routine_talk,what is your favorite sport,,,,,,,,,,,,mchezo wako uupendao ni upi,hver er uppáhalds íþróttin þín,zein da zure kirol gustukoena,ən sevdiyiniz idman növü nədir
+phrases.routine_talk,what kind of movies do you like,,,,,,,,,,,,unapenda filamu za aina gani,hvernig myndir finnst þér skemmtilegar,nolako pelikulak gustatzen zaizkizu,hansı növ filmləri xoşlayırsınız
+phrases.routine_talk,what was the final score,,,,,,,,,,,,matokeo ya mwisho yalikuwa yapi,hver urðu lokatölur,zein izan zen azken emaitza,yekun hesab neçə oldu
+phrases.shop_find,"i am just looking, thank you",,,,,,,,,,,,ninaangalia tu asante,ég er bara að skoða takk,begiratzen ari naiz bakarrik eskerrik asko,sadəcə baxıram təşəkkür edirəm
+phrases.shop_find,is this fruit fresh,,,,,,,,,,,,tunda hili ni bichi,er þessi ávöxtur ferskur,freskoa al da fruta hau,bu meyvə təzədir
+phrases.shop_find,it needs a little more salt,,,,,,,,,,,,inahitaji chumvi kidogo zaidi,það þarf aðeins meira salt,gatz pixka bat gehiago behar du,bir az da duz lazımdır
+phrases.shop_find,let us make a grocery list,,,,,,,,,,,,tuandike orodha ya mahitaji,gerum innkaupalista,egin dezagun erosketa-zerrenda,ərzaq siyahısı tutaq
+phrases.shop_find,this is out of stock,,,,,,,,,,,,hii imeisha dukani,þetta er uppselt,hau agortuta dago,anbarda qalmayıb
+phrases.shop_price,can i exchange this for another size,,,,,,,,,,,,naweza kubadilisha hii kwa saizi nyingine,get ég skipt þessu í aðra stærð,alda dezaket hau beste neurri batekin,bunu başqa ölçü ilə dəyişə bilərəm
+phrases.shop_price,can i renew the contract,,,,,,,,,,,,naweza kuhuisha mkataba,get ég endurnýjað samninginn,berritu dezaket kontratua,müqaviləni yeniləyə bilərəm
+phrases.shop_price,can we agree on a timeline,,,,,,,,,,,,tunaweza kukubaliana kuhusu ratiba,getum við komið okkur saman um tímalínu,adostu dezakegu egutegi bat,vaxt cədvəli üzrə razılaşa bilərik
+phrases.shop_price,can we find a middle ground,,,,,,,,,,,,tunaweza kupata muafaka,getum við fundið milliveg,aurki dezakegu erdibide bat,ortaq məxrəcə gələ bilərik
+phrases.shop_price,can we work out a deal,,,,,,,,,,,,tunaweza kufikia makubaliano,getum við gert samkomulag,lor dezakegu akordio bat,razılığa gələ bilərik
+phrases.shop_price,could you meet me halfway,,,,,,,,,,,,tunaweza kufikia muafaka,geturðu komið til móts við mig,egin dezakezu urrats bat nire alde,bir az güzəştə gedə bilərsiniz
+phrases.shop_price,does this come with a warranty,,,,,,,,,,,,hii ina dhamana,fylgir ábyrgð með þessu,bermea dauka honek,bunun zəmanəti var
+phrases.shop_price,is that your final offer,,,,,,,,,,,,,er þetta þitt síðasta tilboð,hori al da zure azken eskaintza,bu sizin son təklifinizdir
+phrases.shop_price,is there any discount,,,,,,,,,,,,kuna punguzo lolote,er einhver afsláttur,badago deskonturik,endirim var
+phrases.shop_price,let us finalize the agreement today,,,,,,,,,,,,tukamilishe makubaliano leo,klárum samninginn í dag,itxi dezagun akordioa gaur,razılaşmanı bu gün yekunlaşdıraq
+phrases.shop_price,that sounds fair to me,,,,,,,,,,,,hilo linaonekana sawa kwangu,það hljómar sanngjarnt,bidezkoa iruditzen zait,mənə ədalətli görünür
+phrases.shop_price,that works for me,,,,,,,,,,,,hiyo inanifaa,það hentar mér,,bu mənə uyğundur
+phrases.shop_price,what is your return policy,,,,,,,,,,,,sera yenu ya kurudisha bidhaa ni ipi,hvernig er skilarétturinn hjá ykkur,zein da zuen itzulketa-politika,qaytarma siyasətiniz necədir
+phrases.shop_try,do you have this in cotton,,,,,,,,,,,,mnayo hii ya pamba,eigið þið þetta úr bómull,badaukazue hau kotoizkoa,bunun pambıq olanı var
+phrases.shop_try,everything is neat and clean,,,,,,,,,,,,kila kitu ni nadhifu na safi,allt er snyrtilegt og hreint,dena txukun eta garbi dago,hər şey səliqəli və təmizdir
+phrases.shop_try,i need to change my clothes,,,,,,,,,,,,nahitaji kubadilisha nguo,ég þarf að skipta um föt,arropaz aldatu behar dut,paltarımı dəyişməliyəm
+phrases.shop_try,it is a bit too tight around the waist,,,,,,,,,,,,imebana kidogo kiunoni,þetta er aðeins of þröngt um mittið,pixka bat estuegia da gerritik,bel hissəsi bir az dardır
+phrases.shop_try,it matches your shirt nicely,,,,,,,,,,,,inaendana vizuri na shati lako,þetta passar vel við skyrtuna þína,oso ondo ematen du zure alkandorarekin,köynəyinizə çox yaraşır
+phrases.shop_try,roll up your sleeves,,,,,,,,,,,,kunja mikono ya shati lako,brettu upp ermarnar,mahukak bildu,qollarınızı çırmalayın
+phrases.shop_try,that color really suits you,,,,,,,,,,,,rangi hiyo inakupendeza sana,þessi litur fer þér mjög vel,kolore horrek oso ondo ematen dizu,bu rəng sizə çox yaraşır
+phrases.shop_try,that jacket looks great on you,,,,,,,,,,,,koti hilo linakupendeza sana,þessi jakki fer þér frábærlega,jaka horrek primeran ematen dizu,o pencək əyninizdə əla görünür
+phrases.shop_try,these shoes are very comfortable,,,,,,,,,,,,viatu hivi vinastarehesha sana,þessir skór eru mjög þægilegir,oinetako hauek oso erosoak dira,bu ayaqqabılar çox rahatdır
+phrases.shop_try,this fabric feels very soft,,,,,,,,,,,,kitambaa hiki ni laini sana,þetta efni er mjög mjúkt viðkomu,oihal hau oso leuna da,bu parça çox yumşaqdır
+phrases.shop_try,this shirt needs ironing,,,,,,,,,,,,shati hili linahitaji kupigwa pasi,það þarf að strauja þessa skyrtu,alkandora honek plantxa behar du,bu köynək ütülənməlidir
+phrases.shop_try,where did you get those shoes,,,,,,,,,,,,ulinunua wapi viatu hivyo,hvar fékkstu þessa skó,non erosi zenituen oinetako horiek,o ayaqqabıları haradan almısınız
+phrases.shop_try,you look really sharp today,,,,,,,,,,,,umependeza sana leo,þú lítur mjög vel út í dag,oso dotore zaude gaur,bu gün çox şıq görünürsünüz
+phrases.sights,are audio guides available,,,,,,,,,,,,je miongozo ya sauti inapatikana,eru hljóðleiðsagnir í boði,,audio bələdçilər mövcuddur
+phrases.sights,could you take a photo of us,,,,,,,,,,,,unaweza kutupiga picha,gætirðu tekið mynd af okkur,aterako diguzu argazki bat,bizim şəklimizi çəkə bilərsiniz
+phrases.sights,do you have a map of the city,,,,,,,,,,,,mna ramani ya jiji,ertu með kort af borginni,badaukazu hiriko maparik,şəhərin xəritəsi var
+phrases.sights,how much is the entrance fee,,,,,,,,,,,,kiingilio ni kiasi gani,hvað kostar inn,zenbat balio du sarrerak,giriş haqqı nə qədərdir
+phrases.sights,is there a discount for students,,,,,,,,,,,,kuna punguzo kwa wanafunzi,er námsmannaafsláttur,badago deskonturik ikasleentzat,tələbələr üçün endirim var
+phrases.sights,is this area safe to walk around,,,,,,,,,,,,eneo hili ni salama kutembea,er óhætt að ganga um á þessu svæði,segurua al da inguru honetan ibiltzea,bu ərazidə gəzmək təhlükəsizdir
+phrases.sights,this view is breathtaking,,,,,,,,,,,,mandhari haya yanapendeza mno,þetta útsýni er stórkostlegt,ikuspegi hau zoragarria da,bu mənzərə heyranedicidir
+phrases.sights,we are visiting for three days,,,,,,,,,,,,tunatembelea kwa siku tatu,við erum í heimsókn í þrjá daga,hiru egunetarako etorri gara bisitan,üç günlük səfərə gəlmişik
+phrases.sights,what are the must-see places here,,,,,,,,,,,,ni maeneo gani muhimu ya kutembelea hapa,hvaða staði verður maður að sjá hér,zein dira hemen ikusi beharreko lekuak,burada mütləq görülməli yerlər hansılardır
+phrases.sights,where is the nearest rest area,,,,,,,,,,,,eneo la karibu la kupumzika liko wapi,hvar er næsta hvíldarsvæði,non dago hurbilen dagoen atsedenlekua,ən yaxın istirahət yeri haradadır
+phrases.sights,where is the tourist information center,,,,,,,,,,,,kituo cha taarifa za watalii kiko wapi,hvar er upplýsingamiðstöð ferðamanna,non dago turismo-bulegoa,turist məlumat mərkəzi haradadır
+phrases.smalltalk,any plans for the weekend,,,,,,,,,,,,una mipango yoyote ya wikendi,einhver plön um helgina,baduzu planik astebururako,həftəsonu üçün planınız var
+phrases.smalltalk,by the way,,,,,,,,,,,,kabla sijasahau,,,
+phrases.smalltalk,do you live nearby,,,,,,,,,,,,unaishi karibu na hapa,býrðu hér í nágrenninu,hemendik gertu bizi zara,yaxınlıqda yaşayırsınız
+phrases.smalltalk,have you been here before,,,,ste že bili kdaj tukaj,,,,,,,,umewahi kufika hapa hapo awali,hefurðu komið hingað áður,egon zara hemen lehenago,əvvəllər burada olmusunuz
+phrases.smalltalk,how is the family,,,,,,,,,,,,familia inaendeleaje,hvernig hefur fjölskyldan það,zer moduz dago familia,
+phrases.smalltalk,"nothing much, just working",,,,,,,,,,,,hakuna mengi nafanya kazi tu,ekkert sérstakt bara að vinna,ezer berezirik ez lanean bakarrik,elə bir şey yoxdur sadəcə işləyirəm
+phrases.smalltalk,what a small world,,,,,,,,,,,,dunia ni ndogo kweli,,zein txikia den mundua,dünya necə də kiçikdir
+phrases.sorry,i did not mean to do that,,,,,,,,,,,,sikukusudia kufanya hivyo,ég ætlaði ekki að gera þetta,ez nuen hori egin nahi,bunu bilərəkdən etmədim
+phrases.tech,can you send me the link,,,,,,,,,,,,unaweza kunitumia kiungo,geturðu sent mér hlekkinn,bidal diezadakezu esteka,mənə linki göndərə bilərsiniz
+phrases.intro,allow me to introduce my family,,,,,,,,,,,,niruhusu nitambulishe familia yangu,leyfðu mér að kynna fjölskyldu mína,utzidazu nire familia aurkezten,icazə verin ailəmi təqdim edim
+phrases.intro,are you new here,,,,,,,,,,,,wewe ni mgeni hapa,ertu nýr hér,berria zara hemen,burada yenisiniz
+phrases.intro,how long have you been here,,,,,,,,,,,,umekuwa hapa kwa muda gani,hve lengi hefur þú verið hér,zenbat denbora daramazu hemen,nə vaxtdır buradasınız
+phrases.intro,i am a student,,,,,,,,,,,,mimi ni mwanafunzi,ég er nemandi,ikaslea naiz,mən tələbəyəm
+phrases.intro,i am a student here,,,,,,,,,,,,mimi ni mwanafunzi hapa,ég er nemandi hér,hemengo ikaslea naiz,mən burada tələbəyəm
+phrases.intro,i am from a small town,,,,,,,,,,,,ninatoka mji mdogo,ég er frá litlum bæ,herri txiki batekoa naiz,mən kiçik bir şəhərdənəm
+phrases.intro,i am happy to be here,,,,,,,,,,,,ninafurahi kuwa hapa,ég er ánægður að vera hér,pozten naiz hemen egoteaz,burada olmağıma şadam
+phrases.intro,i am here for work,,,,,,,,,,,,niko hapa kikazi,ég er hér vegna vinnu,lanagatik nago hemen,buraya iş üçün gəlmişəm
+phrases.intro,i am here on holiday,,,,,,,,,,,,niko hapa likizoni,ég er hér í fríi,oporretan nago hemen,buraya istirahətə gəlmişəm
+phrases.intro,i am learning english,,,,,,,,,,,,ninajifunza Kiingereza,ég er að læra ensku,ingelesa ikasten ari naiz,ingilis dilini öyrənirəm
+phrases.intro,i am new here,,,,,,,,,,,,mimi ni mgeni hapa,ég er nýr hér,berria naiz hemen,mən burada yeniyəm
+phrases.intro,i have been living here for a year,,,,,,,,,,,,nimeishi hapa kwa mwaka mmoja,ég hef búið hér í eitt ár,urtebete daramat hemen bizitzen,bir ildir ki burada yaşayıram
+phrases.intro,i have two brothers,,,,,,,,,,,,nina kaka wawili,ég á tvo bræður,bi anaia ditut,iki qardaşım var
+phrases.intro,i live near the city center,,,,,,,,,,,,ninaishi karibu na katikati ya mji,ég bý nálægt miðbænum,hirigunetik gertu bizi naiz,şəhər mərkəzinə yaxın yaşayıram
+phrases.intro,i speak a little english,,,,,,,,,,,,ninazungumza Kiingereza kidogo,ég tala smá ensku,ingeles pixka bat hitz egiten dut,bir az ingiliscə danışıram
+phrases.intro,i speak two languages,,,,,,,,,,,,ninazungumza lugha mbili,ég tala tvö tungumál,bi hizkuntza hitz egiten ditut,iki dil bilirəm
+phrases.intro,i work as,,,,,,,,,,,,ninafanya kazi kama,ég vinn sem,,
+phrases.intro,i work as a teacher,,,,,,,,,,,,ninafanya kazi kama mwalimu,ég vinn sem kennari,irakasle gisa egiten dut lan,müəllim işləyirəm
+phrases.intro,i would like you to meet my colleague,,,,,,,,,,,,ningependa kukutambulisha kwa mwenzangu,ég vil kynna þig fyrir vinnufélaga mínum,nire lankidea aurkeztu nahi dizut,sizi həmkarımla tanış etmək istərdim
+phrases.intro,i would like you to meet my friend,,,,,,,,,,,,ningependa kukutambulisha kwa rafiki yangu,ég vil kynna þig fyrir vini mínum,nire laguna aurkeztu nahi dizut,sizi dostumla tanış etmək istərdim
+phrases.intro,it was a pleasure meeting you,,,,,,,,,,,,ilikuwa furaha kukutana nawe,það var gaman að hitta þig,atsegina izan da zu ezagutzea,sizinlə tanış olmaq çox xoş oldu
+phrases.intro,let me introduce myself,,,,,,,,,,,,niruhusu nijitambulishe,leyfðu mér að kynna mig,utzidazu neure burua aurkezten,icazə verin özümü təqdim edim
+phrases.intro,nice to meet you too,,,,,,,,,,,,na mimi nimefurahi kukutana nawe,gaman að hitta þig sömuleiðis,ni ere pozten naiz zu ezagutzeaz,mən də çox şad oldum
+phrases.intro,pleased to meet you,,,,,,,,,,,,,gaman að hitta þig,,tanış olmağımıza şadam
+phrases.intro,"sorry, i did not catch your name",,,,,,,,,,,,samahani sikusikia jina lako vizuri,fyrirgefðu ég náði ekki nafninu þínu,barkatu ez dut zure izena ondo entzun,bağışlayın adınızı tam eşitmədim
+phrases.intro,this is my colleague,,,,,,,,,,,,huyu ni mwenzangu kazini,þetta er samstarfsmaður minn,hau nire lankidea da,bu mənim həmkarımdır
+phrases.intro,this is my first time here,,,,,,,,,,,,hii ni mara yangu ya kwanza hapa,þetta er í fyrsta skipti sem ég er hér,hemen nagoen lehen aldia da,burada ilk dəfədir oluram
+phrases.intro,we have met before,,,,,,,,,,,,tumewahi kukutana hapo awali,við höfum hist áður,lehenago ere elkartu gara,biz əvvəllər görüşmüşük
+phrases.intro,what do you do for a living,,,,,,,,,,,,unafanya kazi gani,við hvað vinnur þú,zertan egiten duzu lan,nə işlə məşğulsunuz
+phrases.intro,what languages do you speak,,,,,,,,,,,,unazungumza lugha gani,hvaða tungumál talar þú,zein hizkuntza hitz egiten dituzu,hansı dilləri bilirsiniz
+phrases.intro,where do you live,,,,,,,,,,,,unaishi wapi,hvar býrð þú,non bizi zara,harada yaşayırsınız
+phrases.invite,are you free on saturday,,,,,,,,,,,,una nafasi Jumamosi,ertu laus á laugardaginn,libre zaude larunbatean,şənbə günü boşsunuz
+phrases.invite,are you free this weekend,,,,,,,,,,,,una nafasi wikendi hii,ertu laus um helgina,libre zaude asteburu honetan,bu həftəsonu boşsunuz
+phrases.invite,are you free today,,,,,,,,,,,,una nafasi leo,ertu laus í dag,libre zaude gaur,bu gün boşsunuz
+phrases.invite,can i bring something,,,,,,,,,,,,ninaweza kuleta kitu,má ég koma með eitthvað,zerbait ekar dezaket,özümlə nəsə gətirim
+phrases.invite,come over for coffee,,,,,,,,,,,,njoo tunywe kahawa,kíktu við í kaffi,etorri kafe bat hartzera,qəhvə içməyə gəlin
+phrases.invite,do you want to come,,,,,,,,,,,,unataka kuja,viltu koma,etorri nahi duzu,gəlmək istəyirsiniz
+phrases.invite,i am afraid i already have plans,,,,,,,,,,,,samahani tayari nina mipango mingine,því miður er ég þegar með önnur plön,tamalez baditut beste plan batzuk,təəssüf ki artıq planlarım var
+phrases.invite,i will be happy to come,,,,,,,,,,,,nitafurahi kuja,ég kem með glöðu geði,pozik joango naiz,məmnuniyyətlə gələrəm
+phrases.invite,i would like to invite you,,,,,,,,,,,,ningependa kukualika,mig langar að bjóða þér,gonbidatu nahi zaitut,sizi dəvət etmək istərdim
+phrases.invite,i would love to come,,,,,,,,,,,,ningependa sana kuja,mig langar mikið að koma,asko gustatuko litzaidake joatea,çox məmnuniyyətlə gələrəm
+phrases.invite,"i would love to, but i am busy",,,,,,,,,,,,ningependa lakini nina shughuli nyingi,mig langar til þess en ég er upptekinn,nahiko nuke baina lanpetuta nago,çox istərdim amma məşğulam
+phrases.invite,let us do it another time,,,,,,,,,,,,tufanye wakati mwingine,gerum það einhvern tímann seinna,utz dezagun beste baterako,bunu başqa vaxta saxlayaq
+phrases.invite,let us go together,,,,,,,,,,,,twende pamoja,förum saman,goazen elkarrekin,birlikdə gedək
+phrases.invite,let us have coffee together,,,,,,,,,,,,tunywe kahawa pamoja,fáum okkur kaffi saman,har dezagun kafe bat elkarrekin,birlikdə qəhvə içək
+phrases.invite,let us have dinner together,,,,,,,,,,,,tule chakula cha jioni pamoja,borðum kvöldmat saman,afal dezagun elkarrekin,birlikdə şam edək
+phrases.invite,let us meet at,,,,,,,,,,,,tukutane,hittumst við,gera gaitezen,görüşək
+phrases.invite,please join us,,,,,,,,,,,,tafadhali jiunge nasi,komdu endilega með okkur,mesedez elkartu gurekin,zəhmət olmasa bizə qoşulun
+phrases.invite,shall we go for a walk,,,,,,,,,,,,twende matembezi,eigum við að fara í göngutúr,paseatzera joango gara,gəzintiyə çıxaq
+phrases.invite,thank you for inviting me,,,,,,,,,,,,asante kwa kunialika,takk fyrir að bjóða mér,eskerrik asko gonbidatzeagatik,dəvət etdiyiniz üçün təşəkkür edirəm
+phrases.invite,thank you for the invitation,,,,,,,,,,,,asante kwa mwaliko,takk fyrir boðið,eskerrik asko gonbidapenagatik,dəvətiniz üçün təşəkkür edirəm
+phrases.invite,"thank you, but i cannot make it",,,,,,,,,,,,asante lakini sitaweza kufika,takk en ég kemst því miður ekki,eskerrik asko baina ezin izango dut joan,təşəkkür edirəm amma gələ bilməyəcəyəm
+phrases.invite,what time shall we meet,,,,,,,,,,,,tukutane saa ngapi,klukkan hvað eigum við að hittast,zer ordutan geratuko gara,saat neçədə görüşək
+phrases.invite,what time should i come,,,,,,,,,,,,nije saa ngapi,klukkan hvað á ég að koma,zer ordutan etorri behar dut,saat neçədə gəlim
+phrases.invite,would you like to come,,,,,,,,,,,,ungependa kuja,langar þig að koma,etorri nahi al duzu,gəlmək istərdinizmi
+phrases.invite,would you like to have lunch with me,,,,,,,,,,,,ungependa tule chakula cha mchana pamoja,langar þig í hádegismat með mér,nirekin bazkaldu nahi al duzu,mənimlə nahar etmək istərdinizmi
+phrases.invite,would you like to join us,,,,,,,,,,,,ungependa kujiunga nasi,langar þig að koma með okkur,gurekin elkartu nahi al duzu,bizə qoşulmaq istərdinizmi
+phrases.invite,would you like to join us for dinner,,,,,,,,,,,,ungependa kula nasi chakula cha jioni,langar þig í kvöldmat með okkur,gurekin afaldu nahi al duzu,bizimlə şam etmək istərdinizmi
+phrases.invite,you are welcome to join,,,,,,,,,,,,unakaribishwa kujiunga nasi,þú ert velkominn með,ongietorria zara gurekin elkartzera,siz də məmnuniyyətlə qoşula bilərsiniz
+phrases.language_help,can you repeat that more slowly,,,,,,,,,,,,unaweza kurudia polepole zaidi,geturðu endurtekið þetta hægar,astiroago errepika dezakezu mesedez,bunu daha yavaş təkrarlaya bilərsiniz
+phrases.language_help,can you write it for me,,,,,,,,,,,,,geturðu skrifað það fyrir mig,idatz diezadakezu mesedez,bunu mənim üçün yaza bilərsiniz
+phrases.language_help,could you say that again,,,,,,,,,,,,unaweza kusema tena,gætirðu sagt þetta aftur,berriro esan dezakezu,bunu bir daha deyə bilərsiniz
+phrases.language_help,could you write it down,,,,,,,,,,,,unaweza kuiandika,gætirðu skrifað það niður,idatziko zenuke mesedez,bunu yaza bilərsiniz
+phrases.language_help,how do you say thank you here,,,,,,,,,,,,mnasemaje asante hapa,hvernig segir maður takk hér,nola esaten da eskerrik asko hemen,burada təşəkkür edirəm necə deyilir
+phrases.language_help,how do you say thanks in your language,,,,,,,,,,,,mnasemaje asante kwa lugha yako,hvernig segir maður takk á þínu máli,nola esaten da eskerrik asko zure hizkuntzan,sizin dildə təşəkkür edirəm necə deyilir
+phrases.language_help,i am learning,,,,,,,,,,,,ninajifunza,ég er að læra,ikasten ari naiz,öyrənirəm
+phrases.language_help,i am still learning,,,,,,,,,,,,bado ninajifunza,ég er enn að læra,oraindik ikasten ari naiz,hələ də öyrənirəm
+phrases.language_help,i do not know this word,,,,,,,,,,,,silijui neno hili,ég þekki ekki þetta orð,ez dut hitz hau ezagutzen,bu sözü bilmirəm
+phrases.language_help,i do not speak much,,,,,,,,,,,,sizungumzi sana,ég tala ekki mikið,ez dut asko hitz egiten,çox danışmıram
+phrases.language_help,i understand a little,,,,,,,,,,,,ninaelewa kidogo,ég skil smá,pixka bat ulertzen dut,bir az başa düşürəm
+phrases.language_help,is there someone who speaks my language,,,,,,,,,,,,kuna mtu anayezungumza lugha yangu,talar einhver hér mitt tungumál,ba al dago nire hizkuntza dakien norbait,burada mənim dilimi bilən kimsə var
+phrases.language_help,please correct me if i make a mistake,,,,,,,,,,,,tafadhali nisahihishe nikikosea,endilega leiðréttu mig ef ég geri villu,zuzendu nazazu akatsen bat eginez gero,səhv etsəm zəhmət olmasa düzəldin
+phrases.language_help,please speak slowly,,,,,,,,,,,,tafadhali zungumza polepole,vinsamlegast talaðu hægt,mesedez hitz egin astiro,zəhmət olmasa yavaş danışın
+phrases.language_help,sorry my pronunciation is not good yet,,,,,,,,,,,,samahani matamshi yangu bado si mazuri,fyrirgefðu framburðurinn minn er ekki góður enn,barkatu nire ahoskera ez da ona oraindik,bağışlayın tələffüzüm hələ yaxşı deyil
+phrases.language_help,what does that mean,,,,,,,,,,,,hiyo inamaanisha nini,hvað þýðir það,zer esan nahi du horrek,bu nə deməkdir
+phrases.meeting,as you can see on this chart,,,,,,,,,,,,kama unavyoona kwenye chati hii,eins og sést á þessu grafi,grafiko honetan ikus daitekeenez,bu qrafikdə gördüyünüz kimi
+phrases.meeting,can everyone hear me,,,,,,,,,,,,je kila mtu ananisikia,heyra allir í mér,denok entzuten didazue,hamı məni eşidir
+phrases.meeting,can everyone hear me clearly,,,,,,,,,,,,je kila mtu ananisikia vizuri,heyra allir vel í mér,denok argi entzuten didazue,hamı məni aydın eşidir
+phrases.meeting,can everyone see my screen,,,,,,,,,,,,je kila mtu anaona skrini yangu,sjá allir skjáinn minn,denok ikusten duzue nire pantaila,hamı ekranımı görür
+phrases.meeting,could you clarify that point,,,,,,,,,,,,unaweza kufafanua hoja hiyo,gætirðu skýrt þetta atriði betur,puntu hori argitu dezakezu mesedez,bu məqama aydınlıq gətirə bilərsiniz
+phrases.meeting,could you repeat the question,,,,,,,,,,,puwede mo bang ulitin ang tanong,unaweza kurudia swali,,galdera errepika dezakezu mesedez,sualı təkrarlaya bilərsiniz
+phrases.meeting,could you share your screen,,,,,,,,,,,,unaweza kushiriki skrini yako,gætirðu deilt skjánum þínum,zure pantaila parteka dezakezu,ekranınızı paylaşa bilərsiniz
+phrases.meeting,does anyone have any questions,,,,,,,,,,,,je kuna yeyote mwenye swali,er einhver með spurningar,norbaitek badu galderarik,kimin sualı var
+phrases.meeting,i agree with this plan,,,,,,,,,,,,ninakubaliana na mpango huu,ég er sammála þessari áætlun,ados nago plan honekin,bu planla razıyam
+phrases.meeting,i have a question,,,,,,,,,,,,nina swali,ég er með spurningu,galdera bat dut,bir sualım var
+phrases.meeting,i will send the meeting notes shortly,,,,,,,,,,,,nitatuma muhtasari wa kikao hivi punde,ég sendi fundargerðina innan skamms,bilerako oharrak laster bidaliko ditut,iclas qeydlərini tezliklə göndərəcəyəm
+phrases.meeting,i will take notes,,,,,,,,,,,,nitaandika muhtasari,ég tek niður punkta,nik hartuko ditut oharrak,qeydləri mən aparacağam
+phrases.meeting,i will take notes today,,,,,,,,,,,ako ang magtatala ngayon,nitaandika muhtasari leo,ég tek niður punkta í dag,gaur nik hartuko ditut oharrak,bu gün qeydləri mən aparacağam
+phrases.meeting,i would like to add something,,,,,,,,,,,,ningependa kuongeza jambo,mig langar að bæta einhverju við,zerbait gehitu nahiko nuke,bir şey əlavə etmək istərdim
+phrases.meeting,i would like to draw your attention to,,,,,,,,,,,,ningependa kuwavutia makini kuhusu,ég vil vekja athygli ykkar á,zuen arreta erakarri nahi dut,diqqətinizi buna yönəltmək istərdim
+phrases.meeting,i would welcome your feedback,,,,,,,,,,,,nitafurahia kupokea maoni yenu,ég tek fagnandi öllum ábendingum,zuen iritziak eskertuko nituzke,fikirlərinizi eşitmək xoş olardı
+phrases.meeting,let me summarize the main points,,,,,,,,,,,,niruhusu nifupishe hoja kuu,leyfðu mér að draga saman aðalatriðin,utzidazu puntu nagusiak laburbiltzen,icazə verin əsas məqamları yekunlaşdırım
+phrases.meeting,let us assign action items,,,,,,,,,,,,tugawanye majukumu ya utekelezaji,úthlutum verkefnum,bana ditzagun egitekoak,tapşırıqları bölüşdürək
+phrases.meeting,let us begin,,,,,,,,,,,,tuanze,byrjum,has gaitezen,başlayaq
+phrases.meeting,let us get started,,,,,,,,,,,,tuanze sasa,hefjumst handa,ekin diezaiogun,gəlin başlayaq
+phrases.meeting,let us hear everyone's ideas,,,,,,,,,,,pakinggan natin ang ideya ng lahat,tusikilize mawazo ya kila mtu,heyrum hugmyndir allra,entzun ditzagun guztion ideiak,gəlin hamının fikirlərini dinləyək
+phrases.meeting,let us look at the numbers,,,,,,,,,,,,tuangalie takwimu,skoðum tölurnar,ikus ditzagun zenbakiak,rəqəmlərə nəzər salaq
+phrases.meeting,let us move on to the next point,,,,,,,,,,,,tuhamie kwenye hoja inayofuata,förum í næsta lið,pasa gaitezen hurrengo puntura,növbəti məqama keçək
+phrases.meeting,let us review today's agenda,,,,,,,,,,,,tupitie ajenda ya leo,förum yfir dagskrá dagsins,berrikus dezagun gaurko gai-zerrenda,bugünkü gündəliyi nəzərdən keçirək
+phrases.meeting,let us schedule a follow-up meeting,,,,,,,,,,,,tupange kikao cha ufuatiliaji,bókum eftirfylgnifund,antola dezagun jarraipen-bilera bat,növbəti müzakirə görüşü təyin edək
+phrases.meeting,let us schedule the next meeting,,,,,,,,,,,itakda natin ang susunod na pulong,tupange kikao kijacho,bókum næsta fund,antola dezagun hurrengo bilera,növbəti iclası təyin edək
+phrases.meeting,let us set the next steps,,,,,,,,,,,,tupange hatua zinazofuata,ákveðum næstu skref,zehatz ditzagun hurrengo urratsak,növbəti addımları müəyyən edək
+phrases.meeting,let us start the meeting,,,,,,,,,,,,tuanze kikao,byrjum fundinn,has dezagun bilera,iclasa başlayaq
+phrases.meeting,let us start with the agenda,,,,,,,,,,,simulan natin sa adyenda,tuanze na ajenda,byrjum á dagskránni,has gaitezen gai-zerrendarekin,gündəlikdən başlayaq
+phrases.meeting,let us stay on topic,,,,,,,,,,,,tubaki kwenye mada,höldum okkur við efnið,ez gaitezen gaitik atera,mövzudan kənara çıxmayaq
+phrases.meeting,let us take a short break,,,,,,,,,,,,tupate mapumziko mafupi,tökum stutt hlé,har dezagun atsedenaldi labur bat,qısa fasilə verək
+phrases.meeting,let us wrap up the meeting,,,,,,,,,,,,tuhitimishe kikao,ljúkum fundinum,amaiera eman diezaiogun bilerari,iclası yekunlaşdıraq
+phrases.meeting,please find the report attached,,,,,,,,,,,,tafadhali pata ripoti iliyoambatanishwa,meðfylgjandi er skýrslan,atxikita doakizu txostena,hesabat əlavədə təqdim olunur
+phrases.meeting,thank you for joining us,,,,,,,,,,,,asante kwa kuungana nasi,takk fyrir að vera með okkur,eskerrik asko gurekin bat egiteagatik,bizə qoşulduğunuz üçün təşəkkür edirik
+phrases.meeting,thank you for your valuable input,,,,,,,,,,,,asante kwa mchango wako muhimu,takk fyrir dýrmætt framlag þitt,eskerrik asko zure ekarpen baliotsuagatik,dəyərli töhfəniz üçün təşəkkür edirik
+phrases.meeting,thanks everyone for joining,,,,,,,,,,,salamat sa pagdalo ng lahat,asante nyote kwa kuungana nasi,takk öll fyrir að taka þátt,eskerrik asko guztioi parte hartzeagatik,qoşulduğunuz üçün hər kəsə təşəkkürlər
+phrases.meeting,that is all from my side,,,,,,,,,,,,hayo ndiyo yote kutoka kwangu,þetta er allt frá mér,hori da dena nire aldetik,mənim tərəfimdən bu qədər
+phrases.meeting,what are our next steps,,,,,,,,,,,,hatua zetu zinazofuata ni zipi,hver eru næstu skref okkar,zeintzuk dira gure hurrengo urratsak,növbəti addımlarımız nədir
+phrases.message,feel free to reach out anytime,,,,,,,,,,,,jisikie huru kuwasiliana nami wakati wowote,ekki hika við að hafa samband hvenær sem er,jarri harremanetan edozein unetan lasai,istənilən vaxt əlaqə saxlaya bilərsiniz
+phrases.message,i have copied my colleague on this email,,,,,,,,,,,,nimemnakili mwenzangu kwenye barua pepe hii,ég setti samstarfsmann minn í afrit,nire lankidea kopian jarri dut mezu honetan,bu məktubda həmkarımı da nüsxəyə əlavə etdim
+phrases.message,i will get back to you by tomorrow,,,,,,,,,,,,nitawasiliana nawe kufikia kesho,ég heyri í þér í síðasta lagi á morgun,bihar baino lehen erantzungo dizut,sabaha qədər sizə geri dönüş edəcəyəm
+phrases.message,please confirm receipt of this email,,,,,,,,,,,,tafadhali thibitisha kupokea barua pepe hii,vinsamlegast staðfestu móttöku þessa pósts,mesedez berretsi mezu hau jaso duzula,zəhmət olmasa bu məktubu aldığınızı təsdiqləyin
+phrases.message,please review the document below,,,,,,,,,,,,tafadhali pitia hati iliyo hapa chini,vinsamlegast farðu yfir skjalið hér að neðan,mesedez berrikusi beheko dokumentua,zəhmət olmasa aşağıdakı sənədi nəzərdən keçirin
+phrases.friends,we have been friends for years,,,,,,,,,,,,tumekuwa marafiki kwa miaka mingi,við höfum verið vinir í mörg ár,duela urte askotatik gara lagunak,illərdir dostuq
+phrases.friends,we have known each other for years,,,,,,,,,,,,tumejuana kwa miaka mingi,,,
+phrases.friends,we keep in touch regularly,,,,,,,,,,,,tunawasiliana mara kwa mara,,,
+phrases.friends,we meet every week,,,,,,,,,,,,tunakutana kila wiki,,,
+phrases.friends,we should meet up soon,,,,,,,,,,,,tunapaswa kukutana hivi karibuni,,,
+phrases.friends,what are your friends like,,,,,,,,,,,,marafiki zako wakoje,hvernig eru vinir þínir,nolakoak dira zure lagunak,dostların necə insanlardır
+phrases.friends,you are a great friend,,,,,,,,,,,,wewe ni rafiki mzuri sana,,,
+phrases.friends,you can always count on me,,,,,,,,,,,,unaweza kunitegemea wakati wowote,þú getur alltaf treyst á mig,beti konta dezakezu nirekin,həmişə mənə arxalana bilərsən
+phrases.hello_bye,enjoy the rest of your day,,,,,,,,,,,,furahia muda uliobaki wa siku yako,,,
+phrases.hello_bye,get home safely,,,,,,,,,,,,fika nyumbani salama,,,
+phrases.hello_bye,good to see you,,,,,,,,,,,,ni vizuri kukuona,,,
+phrases.hello_bye,have a good evening,,,,,,,,,,,,uwe na jioni njema,,,
+phrases.hello_bye,have a great weekend,,,,,,,,,,,,uwe na wikendi njema,,,
+phrases.hello_bye,have a lovely day,,,,,,,,,,,,,,,
+phrases.hello_bye,have a safe trip home,,,,,,,,,,,,safari njema ya kurudi nyumbani,,,
+phrases.hello_bye,how are you doing,,,,,,,,,,,,unaendeleaje,,,
+phrases.hello_bye,how have you been,,,,,,,,,,,,umekuwaje,,,
+phrases.hello_bye,how is it going,,,,,,,,,,,,mambo yanaendaje,hvernig gengur,zer moduz doa dena,işlər necə gedir
+phrases.hello_bye,i have to go now,,,,,,,,,,,,,,,
+phrases.hello_bye,i will see you around,,,,,,,,,,,,,,,
+phrases.hello_bye,it was a pleasure seeing you again,,,,,,,,,,,,ilikuwa furaha kukuona tena,,,
+phrases.hello_bye,it was great seeing you,,,,,,,,,,,,ilikuwa vizuri sana kukuona,,,
+phrases.hello_bye,it was lovely to meet you,,,,,,,,,,,,nilifurahi sana kukutana nawe,,,
+phrases.hello_bye,it was nice talking to you,,,,,,,,,,,,ilikuwa vizuri kuzungumza nawe,,,
+phrases.hello_bye,it was nice to see you,,,,,,,,,,,,ilikuwa vizuri kukuona,,,
+phrases.hello_bye,keep in touch,,,,,,,,,,,,tuwasiliane,,,
+phrases.hello_bye,nice talking with you,,,,,,,,,,,,ni vizuri kuzungumza nawe,,,
+phrases.hello_bye,please say hello to your family,,,,,,,,,,,,tafadhali nisalimie familia yako,,,
+phrases.hello_bye,safe travels,,,,,,,,,,,,,,,yaxşı yol
+phrases.hello_bye,say hi to your family for me,,,,,,,,,,,,nisalimie familia yako,,,
+phrases.hello_bye,see you next week,,,,,,,,,,,,tutaonana wiki ijayo,,,
+phrases.hello_bye,see you on monday,,,,,,,,,,,,tutaonana Jumatatu,,,
+phrases.hello_bye,talk to you later,,,,,,,,,,,,tutazungumza baadaye,,,
+phrases.hello_bye,until tomorrow,,,,,,,,,,,,,,,
+phrases.hello_bye,welcome back,,,,,,,,,,,,,,ongi etorri berriro,
+phrases.home_talk,can you give me the recipe,,,,,,,,,,,,unaweza kunipa mapishi,geturðu gefið mér uppskriftina,emango didazu errezeta,resepti mənə verə bilərsən
+phrases.home_talk,can you help me with the cooking,,,,,,,,,,,,unaweza kunisaidia kupika,,,
+phrases.home_talk,can you open the window,,,,,,,,,,,,,,,
+phrases.home_talk,chop the onions finely,,,,,,,,,,,,katakata vitunguu vipande vidogo,,,
+phrases.home_talk,could you close the door,,,,,,,,,,,,unaweza kufunga mlango,,,
+phrases.home_talk,could you keep the noise down,,,,,,,,,,,,unaweza kupunguza kelele,,,
+phrases.home_talk,could you take out the trash,,,,,,,,,,,,unaweza kutoa takataka nje,gætirðu farið út með ruslið,aterako duzu zaborra,zibili ata bilərsən
+phrases.home_talk,could you turn on the heating,,,,,,,,,,,,unaweza kuwasha kipasha joto,,,
+phrases.home_talk,could you turn on the light,,,,,,,,,,,,unaweza kuwasha taa,,,
+phrases.home_talk,could you water the plants,,,,,,,,,,,,unaweza kumwagilia mimea,gætirðu vökvað plönturnar,ureztatuko dituzu landareak,bitkiləri sulaya bilərsən
+phrases.home_talk,did you lock the front door,,,,,,,,,,,,umefunga mlango wa mbele,,,
+phrases.home_talk,i am going to sweep the floor,,,,,,,,,,,,nitafagia sakafu,,,
+phrases.home_talk,i am home,,,,,,,,,,,,niko nyumbani,,,
+phrases.home_talk,i forgot my keys inside,,,,,,,,,,,,nimesahau funguo zangu ndani,ég gleymdi lyklunum mínum inni,giltzak barruan ahaztu ditut,açarlarımı içəridə unutmuşam
+phrases.home_talk,i need to cook dinner,,,,,,,,,,,,ninahitaji kupika chakula cha jioni,,,
+phrases.home_talk,i need to do the laundry,,,,,,,,,,,,ninahitaji kufua nguo,ég þarf að þvo þvottinn,arropa garbitu behar dut,paltarları yumalıyam
+phrases.home_talk,i need to iron my clothes,,,,,,,,,,,,ninahitaji kupiga pasi nguo zangu,ég þarf að strauja fötin mín,nire arropa lisatu behar dut,paltarlarımı ütüləməliyəm
+phrases.home_talk,i need to wash the dishes,,,,,,,,,,,,ninahitaji kuosha vyombo,,,
+phrases.home_talk,i will cook tonight,,,,,,,,,,,,nitapika leo usiku,,,
+phrases.home_talk,i will wash the dishes,,,,,,,,,,,,nitaosha vyombo,,,
+phrases.home_talk,i will water the plants,,,,,,,,,,,,nitamwagilia mimea,,,
+phrases.home_talk,let it simmer for ten minutes,,,,,,,,,,,,ichemke polepole kwa dakika kumi,,,
+phrases.home_talk,let us do the dishes,,,,,,,,,,,,tuoshe vyombo,,,
+phrases.home_talk,let us organize the closet,,,,,,,,,,,,tupange kabati la nguo,,,
+phrases.home_talk,let us tidy up the living room,,,,,,,,,,,,tusafishe sebule,tökum til í stofunni,txukundu dezagun egongela,gəl qonaq otağını yığışdıraq
+phrases.home_talk,let us tidy up together,,,,,,,,,,,,tusafishe pamoja,,,
+phrases.home_talk,please clean the table,,,,,,,,,,,,tafadhali safisha meza,,,
+phrases.home_talk,please close the door,,,,,,,,,,,,tafadhali funga mlango,,,
+phrases.home_talk,please take off your shoes,,,,,,,,,,,,tafadhali vua viatu vyako,,,
+phrases.home_talk,please turn off the light,,,,,,,,,,,,tafadhali zima taa,,,
+phrases.home_talk,please wash your hands,,,,,,,,,,,,tafadhali nawa mikono,,,
+phrases.home_talk,please wipe the table,,,,,,,,,,,,tafadhali futa meza,,,
+phrases.home_talk,put the groceries in the fridge,,,,,,,,,,,,weka vyakula kwenye friji,,,
+phrases.home_talk,the house needs cleaning,,,,,,,,,,,,nyumba inahitaji kusafishwa,,,
+phrases.home_talk,turn off the stove,,,,,,,,,,,,zima jiko,,,
+phrases.home_talk,we need to fix this,,,,,,,,,,,,tunahitaji kutengeneza hiki,,,
+phrases.home_talk,what is for dinner tonight,,,,,,,,,,,,kuna chakula gani leo usiku,hvað er í matinn í kvöld,zer dago afaltzeko gaur gauean,bu axşam yeməyə nə var
+phrases.home_talk,where are my keys,,,,,,,,,,,,funguo zangu ziko wapi,,,
+phrases.home_talk,where is the towel,,,,,,,,,,,,taulo iko wapi,,,
+phrases.home_talk,who is cooking tonight,,,,,,,,,,,,nani anapika leo usiku,,,
+phrases.hotel,can i extend my stay by one night,,,,,,,,,,,,naweza kuongeza usiku mmoja zaidi,get ég framlengt dvölina um eina nótt,egonaldia gau bat luzatu dezaket,qalma müddətimi bir gecə uzada bilərəm
+phrases.hotel,can i get an extra key card,,,,,,,,,,,,naweza kupata kadi ya ziada ya ufunguo,get ég fengið annað lykilkort,beste giltza-txartel bat eman diezadakezu,əlavə açar kartı ala bilərəm
+phrases.hotel,can i leave my bag here,,,,,,,,,,,,naweza kuacha begi langu hapa,,,
+phrases.hotel,can i leave my luggage here,,,,,,,,,,,,naweza kuacha mizigo yangu hapa,,,
+phrases.hotel,can i request a late check-out,,,,,,,,,,,,naweza kuomba kuondoka kwa kuchelewa,get ég fengið síðbúna útskráningu,beranduago irtetea eska dezaket,otaqdan gec çıxış istəyə bilərəm
+phrases.hotel,can i schedule a viewing,,,,,,,,,,,,naweza kupanga muda wa kuona nyumba,get ég bókað skoðun,bisita bat hitzartu dezaket,baxış vaxtı təyin edə bilərəm
+phrases.hotel,can you store my luggage for a few hours,,,,,,,,,,,,unaweza kutunza mizigo yangu kwa saa chache,geturðu geymt farangurinn minn í nokkra tíma,gorde ditzakezu nire maletak ordu batzuez,baqajımı bir neçə saatlıq saxlaya bilərsiniz
+phrases.hotel,could i have a late check out,,,,,,,,,,,,naweza kuondoka kwa kuchelewa,,,
+phrases.hotel,could i have a quieter room,,,,,,,,,,,,naweza kupata chumba tulivu zaidi,,,
+phrases.hotel,could i have a wake-up call,,,,,,,,,,,,naweza kupigiwa simu ya kuniamsha,,,
+phrases.hotel,could i have an extra towel,,,,,,,,,,,,naweza kupata taulo ya ziada,,,
+phrases.hotel,could i have another towel,,,,,,,,,,,,naweza kupata taulo nyingine,,,
+phrases.hotel,could i have extra pillows,,,,,,,,,,,,naweza kupata mito ya ziada,,,
+phrases.hotel,could we get fresh towels,,,,,,,,,,,,tunaweza kupata taulo safi,gætum við fengið hrein handklæði,eskuoihal garbiak ekar diezazkigukezu,təmiz dəsmallar ala bilərik
+phrases.hotel,could you call a taxi for me,,,,,,,,,,,,unaweza kuniitia teksi,,,
+phrases.hotel,"could you clean the room, please",,,,,,,,,,,,tafadhali unaweza kusafisha chumba,gætirðu vinsamlegast þrifið herbergið,garbituko duzu gela mesedez,zəhmət olmasa otağı təmizləyə bilərsiniz
+phrases.hotel,could you wake me up at seven,,,,,,,,,,,,unaweza kuniamsha saa moja asubuhi,,,
+phrases.hotel,do you have any vacant rooms,,,,,,,,,,,,mna vyumba vilivyo wazi,eigið þið laus herbergi,ba al duzue gela librerik,boş otaqlarınız var
+phrases.hotel,does the building have an elevator,,,,,,,,,,,,jengo hili lina lifti,er lyfta í húsinu,eraikinak igogailua al du,binada lift var
+phrases.hotel,everything is within walking distance,,,,,,,,,,,,kila kitu kiko karibu kwa miguu,allt er í göngufæri,dena oinez joateko moduan dago,hər yer piyada məsafəsindədir
+phrases.hotel,how long is the lease,,,,,,,,,,,,mkataba wa pango ni wa muda gani,,,
+phrases.hotel,how much is a room per night,,,,,,,,,,,,bei ya chumba kwa usiku ni kiasi gani,,,
+phrases.hotel,how much is the monthly rent,,,,,,,,,,,,kodi ya nyumba kwa mwezi ni kiasi gani,hvað er mánaðarleigan,zenbatekoa da hileko alokairua,aylıq kirayə haqqı nə qədərdir
+phrases.hotel,i booked a room online,,,,,,,,,,,,nilihifadhi chumba mtandaoni,,,
+phrases.hotel,i have a booking for tonight,,,,,,,,,,,,nina nafasi niliyohifadhi kwa usiku wa leo,,,
+phrases.hotel,i need a quiet room,,,,,,,,,,,,ninahitaji chumba tulivu,,,
+phrases.hotel,i would like to check in,,,,,,,,,,,,ningependa kujiandikisha kuingia,,,
+phrases.hotel,"i would like to check in, please",,,,,,,,,,,,tafadhali ningependa kujiandikisha kuingia,,,
+phrases.hotel,is it in a quiet neighborhood,,,,,,,,,,,,iko katika mtaa tulivu,er þetta í rólegu hverfi,auzo lasai batean al dago,sakit məhəllədə yerləşir
+phrases.hotel,is the apartment furnished,,,,,,,,,,,,nyumba ina samani,er íbúðin með húsgögnum,apartamentua altzariz hornituta al dago,mənzil əşyalıdır
+phrases.hotel,my key card is not working,,,,,,,,,,,,kadi yangu ya ufunguo haifanyi kazi,,,
+phrases.hotel,the air conditioning is not working,,,,,,,,,,,,kiyoyozi hakifanyi kazi,,,
+phrases.hotel,the heater needs repairing,,,,,,,,,,,,kipasha joto kinahitaji kutengenezwa,það þarf að gera við ofninn,berogailua konpondu behar da,qızdırıcı təmir olunmalıdır
+phrases.hotel,the neighborhood is very family-friendly,,,,,,,,,,,,mtaa huu unafaa sana kwa familia,,,
+phrases.hotel,the room is too noisy,,,,,,,,,,,,chumba kina kelele sana,,,
+phrases.hotel,the sink is leaking,,,,,,,,,,,,sinki inavuja,vaskurinn lekur,konketak ura galtzen du,əl-üz yuyan su buraxır
+phrases.hotel,there is no hot water in the shower,,,,,,,,,,,,hakuna maji ya moto bafuni,það er ekkert heitt vatn í sturtunni,ez dago ur berorik dutxan,duşda isti su yoxdur
+phrases.hotel,what floor is the apartment on,,,,,,,,,,,,nyumba iko ghorofa ya ngapi,,,
+phrases.hotel,what time is breakfast,,,,,,,,,,,,kifungua kinywa ni saa ngapi,,,
+phrases.hotel,what time is breakfast served,,,,,,,,,,,,kifungua kinywa kinatolewa saa ngapi,hvenær er morgunmatur borinn fram,zer ordutan zerbitzatzen da gosaria,səhər yeməyi saat neçədə verilir
+phrases.hotel,when can i move in,,,,,,,,,,,,naweza kuhamia lini,hvenær get ég flutt inn,noiz sar naiteke bizitzera,nə vaxt köçə bilərəm
+phrases.hotel,where is the breakfast room,,,,,,,,,,,,chumba cha kifungua kinywa kiko wapi,hvar er morgunverðarsalurinn,non dago gosaltzeko gela,səhər yeməyi zalı haradadır
+phrases.hotel,where is the elevator,,,,,,,,,,,,lifti iko wapi,hvar er lyftan,non dago igogailua,lift haradadır
+phrases.hotel,where is the lift,,,,,,,,,,,,,,,
+phrases.hotel,who do i contact for maintenance,,,,,,,,,,,,niwasiliane na nani kuhusu matengenezo,hvert sný ég mér vegna viðhalds,nori deitu behar diot mantentze-lanetarako,texniki xidmət üçün kimə müraciət edim
+phrases.eat_table,we have been waiting for over an hour,,,,,,,,,,,,tumesubiri kwa zaidi ya saa moja,við höfum beðið í meira en klukkutíma,ordubete baino gehiago daramagu zain,bir saatdan çoxdur gözləyirik
+phrases.eat_table,we would like a quiet table,,,,,,,,,,,,tungependa meza ya utulivu,við vildum gjarnan rólegt borð,mahai lasai bat nahiko genuke,sakit bir masa istərdik
+phrases.eat_table,we would like a table near the window,,,,,,,,,,,,tungependa meza karibu na dirisha,við vildum gjarnan borð við gluggann,leiho ondoko mahai bat nahiko genuke,pəncərə kənarında masa istərdik
+phrases.eat_table,we would like a table outside,,,,,,,,,,,,tungependa meza nje,við vildum gjarnan borð úti,kanpoan mahai bat nahiko genuke,çöldə masa istərdik
+phrases.emergency,call a doctor,,,,,,,,,,,,mwite daktari,kallaðu á lækni,deitu mediku bati,həkim çağırın
+phrases.emergency,call for help,,,,,,,,,,,,ita msaada,kallaðu á hjálp,eskatu laguntza,kömək çağırın
+phrases.emergency,do you have a first-aid kit,,,,,,,,,,,,,ertu með sjúkrakassa,baduzu botikinik,ilk tibbi yardım çantanız var
+phrases.emergency,i have been in an accident,,,,,,,,,,,,nimepata ajali,ég lenti í slysi,istripu bat izan dut,qəzaya düşmüşəm
+phrases.emergency,i have lost my passport,,,,,,,,,,,,nimepoteza pasipoti yangu,ég hef týnt vegabréfinu mínu,pasaportea galdu dut,pasportumu itirmişəm
+phrases.emergency,i have lost my wallet,,,,,,,,,,,,nimepoteza pochi yangu,ég hef týnt veskinu mínu,diru-zorroa galdu dut,pulqabımı itirmişəm
+phrases.emergency,i lost my passport,,,,,,,,,,,,nilipoteza pasipoti yangu,ég týndi vegabréfinu mínu,pasaportea galdu nuen,pasportumu itirdim
+phrases.emergency,i need a doctor immediately,,,,,,,,,,,,nahitaji daktari mara moja,ég þarf lækni strax,mediku bat behar dut berehala,mənə dərhal həkim lazımdır
+phrases.emergency,i need help,,,,,,,,,,,,nahitaji msaada,ég þarf hjálp,laguntza behar dut,mənə kömək lazımdır
+phrases.emergency,i need help now,,,,,,,,,,,,nahitaji msaada sasa,ég þarf hjálp núna,laguntza behar dut orain,mənə indi kömək lazımdır
+phrases.emergency,i need to report an accident,,,,,,,,,,,,nahitaji kuripoti ajali,ég þarf að tilkynna slys,istripu baten berri eman behar dut,qəza barədə məlumat verməliyəm
+phrases.emergency,i need urgent assistance,,,,,,,,,,,,nahitaji msaada wa haraka,ég þarf bráða aðstoð,premiazko laguntza behar dut,mənə təcili yardım lazımdır
+phrases.emergency,is everyone okay,,,,,,,,,,,,kila mtu yuko sawa,er allt í lagi með alla,denak ondo daude,hamı yaxşıdır
+phrases.emergency,it is urgent,,,,,,,,,,,,ni jambo la dharura,þetta er brýnt,premiazkoa da,bu təcilidir
+phrases.emergency,my bag was stolen,,,,,,,,,,,,begi langu limeibiwa,töskunni minni var stolið,poltsa lapurtu didate,çantam oğurlanıb
+phrases.emergency,my phone was stolen,,,,,,,,,,,,simu yangu imeibiwa,símanum mínum var stolið,telefonoa lapurtu didate,telefonum oğurlanıb
+phrases.emergency,my wallet was stolen,,,,,,,,,,,,pochi yangu imeibiwa,veskinu mínu var stolið,diru-zorroa lapurtu didate,pulqabım oğurlanıb
+phrases.emergency,please call an ambulance,,,,,,,,,,,,tafadhali ita gari la wagonjwa,vinsamlegast hringdu á sjúkrabíl,mesedez deitu anbulantzia bati,zəhmət olmasa təcili yardım çağırın
+phrases.emergency,please call the fire department,,,,,,,,,,,,tafadhali ita kikosi cha zimamoto,vinsamlegast hringdu í slökkviliðið,mesedez deitu suhiltzaileei,zəhmət olmasa yanğınsöndürənləri çağırın
+phrases.emergency,please call the police,,,,,,,,,,,,tafadhali ita polisi,vinsamlegast hringdu í lögregluna,mesedez deitu poliziari,zəhmət olmasa polisi çağırın
+phrases.emergency,please come quickly,,,,,,,,,,,,tafadhali njoo haraka,vinsamlegast komdu fljótt,mesedez etorri azkar,zəhmət olmasa tez gəlin
+phrases.emergency,please evacuate the building,,,,,,,,,,,,tafadhali ondokeni jengoni,vinsamlegast rýmið bygginguna,mesedez hustu eraikina,zəhmət olmasa binanı tərk edin
+phrases.emergency,please keep a safe distance,,,,,,,,,,,,tafadhali kaa umbali salama,vinsamlegast haltu öruggri fjarlægð,mesedez mantendu segurtasun-tartea,zəhmət olmasa təhlükəsiz məsafə saxlayın
+phrases.emergency,someone fainted here,,,,,,,,,,,,mtu amezirai hapa,einhver féll í yfirlið hér,norbaitek konortea galdu du hemen,burada kimsə huşunu itirib
+phrases.emergency,someone is hurt,,,,,,,,,,,,mtu ameumia,einhver er meiddur,norbait min hartuta dago,kimsə xəsarət alıb
+phrases.emergency,someone is injured,,,,,,,,,,,,mtu amejeruhiwa,einhver er slasaður,norbait zaurituta dago,kimsə yaralanıb
+phrases.emergency,someone needs medical help,,,,,,,,,,,,mtu anahitaji msaada wa matibabu,einhver þarf læknisaðstoð,norbaitek mediku-laguntza behar du,kiməsə tibbi yardım lazımdır
+phrases.emergency,there has been an accident,,,,,,,,,,,,kumetokea ajali,það hefur orðið slys,istripu bat gertatu da,qəza baş verib
+phrases.emergency,watch your step,,,,,,,,,,,,angalia unapokanyaga,passaðu hvar þú stígur,kontuz non zapaltzen duzun,ayağınızın altına baxın
+phrases.emergency,where is the emergency exit,,,,,,,,,,,,mlango wa dharura uko wapi,hvar er neyðarútgangurinn,non dago larrialdietako irteera,təcili çıxış haradadır
+phrases.emergency,where is the nearest police station,,,,,,,,,,,,kituo cha polisi kilicho karibu kiko wapi,hvar er næsta lögreglustöð,non dago polizia-etxerik hurbilena,ən yaxın polis bölməsi haradadır
+phrases.feel,i am a bit nervous,,,,,,,,,,,,nina wasiwasi kidogo,ég er svolítið kvíðinn,pixka bat urduri nago,bir az həyəcanlıyam
+phrases.feel,i am a bit stressed out,,,,,,,,,,,,nina msongo wa mawazo kidogo,ég er svolítið stressaður,pixka bat estresatuta nago,bir az stresliyəm
+phrases.feel,i am a little nervous,,,,,,,,,,,,nina wasiwasi kiasi,ég er dálítið kvíðinn,apur bat urduri nago,azacıq həyəcanlıyam
+phrases.feel,i am a little worried about it,,,,,,,,,,,,nina wasiwasi kidogo kuhusu hilo,ég hef dálitlar áhyggjur af því,apur bat kezkatuta nago horrekin,bu barədə bir az narahatam
+phrases.feel,i am angry,,,,,,,,,,,,nimekasirika,ég er reiður,haserre nago,əsəbiyəm
+phrases.feel,i am bored,,,,,,,,,,,,nimechoshwa,mér leiðist,aspertuta nago,darıxıram
+phrases.feel,i am excited about,,,,,,,,,,,,nina hamasa kuhusu,ég er spenntur fyrir,ilusioz nago,həyəcanlıyam
+phrases.feel,i am exhausted today,,,,,,,,,,,,nimechoka sana leo,ég er örmagna í dag,leher eginda nago gaur,bu gün əldən düşmüşəm
+phrases.feel,i am feeling a bit down,,,,,,,,,,,,najisikia mnyonge kidogo,ég er svolítið niðurdreginn,pixka bat triste nago,bir az kefsizəm
+phrases.feel,i am glad to hear that,,,,,,,,,,,,nafurahi kusikia hivyo,gaman að heyra það,pozten naiz hori entzuteaz,bunu eşitdiyimə şadam
+phrases.feel,i am happy,,,,,,,,,,,,nina furaha,ég er glaður,pozik nago,xoşbəxtəm
+phrases.feel,i am hungry,,,,,,,,,,,,nina njaa,ég er svangur,gose naiz,acmışam
+phrases.feel,i am looking forward to it,,,,,,,,,,,,nasubiri kwa hamu,ég hlakka til,irrikitan nago,səbirsizliklə gözləyirəm
+phrases.feel,i am proud of you,,,,,,,,,,,,,,,səninlə fəxr edirəm
+phrases.feel,i am really excited,,,,,,,,,,,,nina hamasa kubwa sana,ég er mjög spenntur,oso gogotsu nago,çox həyəcanlıyam
+phrases.feel,i am really excited about this,,,,,,,,,,,,nina hamasa kubwa kuhusu hili,ég er mjög spenntur fyrir þessu,honek ilusio handia egiten dit,buna görə çox həyəcanlıyam
+phrases.feel,i am really grateful for this,,,,,,,,,,,,nashukuru sana kwa hili,ég er mjög þakklátur fyrir þetta,benetan eskertzen dut hau,buna görə çox minnətdaram
+phrases.feel,i am really looking forward to it,,,,,,,,,,,,nasubiri kwa hamu kubwa,ég hlakka mikið til,benetan irrikitan nago,bunu səbirsizliklə gözləyirəm
+phrases.feel,i am so tired,,,,,,,,,,,,nimechoka sana,ég er svo þreyttur,,çox yorğunam
+phrases.feel,i am thirsty,,,,,,,,,,,,nina kiu,ég er þyrstur,egarri naiz,susamışam
+phrases.feel,i am tired,,,,,,,,,,,,nimechoka,ég er þreyttur,nekatuta nago,yorğunam
+phrases.feel,i am very surprised,,,,,,,,,,,,nimeshangaa sana,ég er mjög hissa,oso harrituta nago,çox təəccübləndim
+phrases.feel,i am worried,,,,,,,,,,,,nina wasiwasi,ég hef áhyggjur,kezkatuta nago,narahatam
+phrases.feel,i feel a bit lonely,,,,,,,,,,,,najisikia mpweke kidogo,mér finnst ég svolítið einmana,apur bat bakarrik sentitzen naiz,özümü bir az tənha hiss edirəm
+phrases.feel,i feel better today,,,,,,,,,,,,nahisi nafuu leo,mér líður betur í dag,hobeto sentitzen naiz gaur,bu gün özümü daha yaxşı hiss edirəm
+phrases.feel,i feel calm,,,,,,,,,,,,najisikia mtulivu,ég er rólegur,lasai sentitzen naiz,özümü sakit hiss edirəm
+phrases.feel,i feel calm and relaxed,,,,,,,,,,,,najisikia nimetulia kabisa,ég er rólegur og afslappaður,lasai eta erlaxatuta sentitzen naiz,özümü sakit və rahat hiss edirəm
+phrases.feel,i feel great today,,,,,,,,,,,,najisikia vizuri sana leo,mér líður frábærlega í dag,primeran sentitzen naiz gaur,bu gün özümü əla hiss edirəm
+phrases.feel,i feel much better now,,,,,,,,,,,,nahisi nafuu zaidi sasa,mér líður miklu betur núna,askoz hobeto sentitzen naiz orain,indi özümü xeyli yaxşı hiss edirəm
+phrases.feel,i feel much more confident now,,,,,,,,,,,,najiamini zaidi sasa,ég er mun öruggari með mig núna,askoz seguruago sentitzen naiz orain,indi özümə daha çox inanıram
+phrases.feel,i feel relaxed,,,,,,,,,,,,najisikia nimetulia,ég er afslappaður,erlaxatuta sentitzen naiz,özümü rahat hiss edirəm
+phrases.feel,i need some sleep,,,,,,,,,,,,nahitaji kulala kidogo,ég þarf smá svefn,lo pixka bat egin behar dut,bir az yatmağa ehtiyacım var
+phrases.feel,i was really surprised,,,,,,,,,,,,nilishangaa sana,ég var mjög hissa,benetan harrituta geratu nintzen,doğrudan da çox təəccübləndim
+phrases.feel,it does not matter to me,,,,,,,,,,,,haijalishi kwangu,það skiptir mig engu máli,niri berdin zait,
+phrases.feel,it makes me very happy,,,,,,,,,,,,inanifurahisha sana,það gleður mig mjög mikið,horrek asko pozten nau,bu məni çox sevindirir
+phrases.feel,that is a huge relief,,,,,,,,,,,,hiyo ni faraja kubwa,það er mikill léttir,hori lasaitasun handia da,bu böyük rahatlıqdır
+phrases.feel,that makes me happy,,,,,,,,,,,,hiyo inanifurahisha,það gleður mig,horrek pozten nau,bu məni sevindirir
+phrases.formal,"good morning, everyone",,,,,,,,,,,,habari za asubuhi nyote,góðan daginn öll sömul,egun on guztioi,hamıya sabahınız xeyir
+phrases.formal,i am available at your convenience,,,,,,,,,,,,nitapatikana wakati wowote unaofaa,ég er laus þegar þér hentar,ondo datorkizunean nago libre,sizə uyğun istənilən vaxtda hazıram
+phrases.formal,i am writing to inquire about this,,,,,,,,,,,,naandika kuuliza kuhusu hili,ég skrifa til að spyrjast fyrir um þetta,honi buruz galdetzeko idazten dut,bununla bağlı məlumat almaq üçün yazıram
+phrases.formal,i appreciate your understanding,,,,,,,,,,,,nashukuru kwa uelewa wako,ég kann að meta skilning þinn,eskertzen dut zure ulermena,anlayışınıza görə təşəkkür edirəm
+phrases.formal,i hope this finds you well,,,,,,,,,,,,natumai u mzima wa afya,,ondo egongo zarelakoan nago,ümid edirəm ki yaxşısınız
+phrases.formal,it is a pleasure to meet you,,,,,,,,,,,,ni furaha kukutana nawe,það er ánægja að kynnast þér,atsegina da zu ezagutzea,sizinlə tanış olmağıma şadam
+phrases.formal,kindly confirm your attendance,,,,prosimo potrdite svojo udeležbo,,,,,,,,,,,
+phrases.formal,please accept our sincere apologies,,,,prosimo sprejmite naše iskreno opravičilo,,,,,,,,,,,
+phrases.formal,please excuse the late reply,,,,,,,,,,,,tafadhali nisamehe kwa kuchelewa kujibu,,,gec cavab verdiyim üçün üzr istəyirəm
+phrases.formal,please find the attached document,,,,,,,,,,,,tafadhali pata hati iliyoambatanishwa,meðfylgjandi er skjalið,atxikita bidaltzen dizut dokumentua,əlavə olunmuş sənədi nəzərinizə çatdırıram
+phrases.formal,thank you for coming,,,,,,,,,,,,asante kwa kuja,takk fyrir að koma,eskerrik asko etortzeagatik,gəldiyiniz üçün təşəkkür edirəm
+phrases.formal,thank you for your prompt reply,,,,,,,,,,,,asante kwa jibu lako la haraka,takk fyrir skjótt svar,,tez cavab verdiyiniz üçün təşəkkür edirəm
+phrases.formal,we regret any inconvenience caused,,,,opravičujemo se za morebitne nevšečnosti,,,,,,,,,,,
+phrases.formal,we would be grateful for your assistance,,,,hvaležni bi bili za vašo pomoč,,,,,,,,,,,
+phrases.friends,are we still on for tonight,,,,,,,,,,,,je bado tunakutana leo usiku,stendur þetta enn í kvöld,gaur gaueko plana mantentzen dugu,bu axşamkı planımız qüvvədədir
+phrases.friends,do you have any siblings,,,,,,,,,,,,una kaka au dada,áttu einhver systkini,baduzu anai-arrebarik,bacı-qardaşın var
+phrases.friends,family always comes first,,,,,,,,,,,,familia huja kwanza siku zote,fjölskyldan gengur alltaf fyrir,familia beti da lehena,ailə həmişə birinci gəlir
+phrases.friends,he is my best friend,,,,,,,,,,,,yeye ni rafiki yangu wa karibu zaidi,hann er besti vinur minn,nire lagunik onena da,o mənim ən yaxın dostumdur
+phrases.friends,how was your weekend,,,,,,,,,,,,wikendi yako ilikuwaje,hvernig var helgin þín,nolakoa izan da asteburua,həftəsonun necə keçdi
+phrases.friends,i am an only child,,,,,,,,,,,,mimi ni mtoto wa pekee,ég er einbirni,seme-alaba bakarra naiz,mən tək uşağam
+phrases.friends,i am glad we stayed in touch,,,,,,,,,,,,nafurahi tuliendelea kuwasiliana,ég er glaður að við héldum sambandi,pozten naiz harremanetan jarraitu izanaz,əlaqə saxladığımıza görə şadam
+phrases.friends,i enjoy your company,,,,,,,,,,,,nafurahia kuwa nawe,mér finnst gaman í félagsskap þínum,asko gozatzen dut zure konpainiarekin,səninlə vaxt keçirməkdən zövq alıram
+phrases.friends,i had a lot of fun,,,,,,,,,,,,nilifurahi sana,ég skemmti mér mjög vel,oso ondo pasatu nuen,çox əyləndim
+phrases.friends,i have a close friend,,,,,,,,,,,,nina rafiki wa karibu,ég á náinn vin,lagun min bat dut,yaxın bir dostum var
+phrases.friends,i have two brothers and one sister,,,,,,,,,,,,nina kaka wawili na dada mmoja,ég á tvo bræður og eina systur,bi anaia eta arreba bat ditut,iki qardaşım və bir bacım var
+phrases.friends,i have two children,,,,,,,,,,,,nina watoto wawili,ég á tvö börn,bi seme-alaba ditut,iki uşağım var
+phrases.friends,i miss my family,,,,,,,,,,,,naikumbuka familia yangu,ég sakna fjölskyldunnar minnar,familia faltan botatzen dut,ailəm üçün darıxıram
+phrases.friends,i miss you,,,,,,,,,,,,ninakukumbuka,ég sakna þín,faltan botatzen zaitut,sənin üçün darıxıram
+phrases.friends,i really miss you,,,,,,,,,,,,ninakukumbuka sana,ég sakna þín mikið,benetan faltan botatzen zaitut,sənin üçün çox darıxıram
+phrases.friends,i trust you,,,,,,,,,,,,,ég treysti þér,zutaz fidatzen naiz,sənə güvənirəm
+phrases.friends,i will introduce you to my friends,,,,,,,,,,,,nitakutambulisha kwa marafiki zangu,ég skal kynna þig fyrir vinum mínum,nire lagunak aurkeztuko dizkizut,səni dostlarımla tanış edəcəyəm
+phrases.friends,it is good to see you again,,,,,,,,,,,,ni vizuri kukuona tena,,pozten naiz zu berriro ikusteaz,səni yenidən görmək xoşdur
+phrases.friends,let us catch up soon,,,,,,,,,,,,tuonane hivi karibuni tuzungumze,hittumst fljótlega og spjöllum,elkartu gaitezen laster hitz egiteko,tezliklə görüşüb söhbətləşək
+phrases.friends,let us do something fun together,,,,,,,,,,,,tufanye kitu cha kufurahisha pamoja,gerum eitthvað skemmtilegt saman,egin dezagun zerbait dibertigarria elkarrekin,gəlin birlikdə əyləncəli bir şey edək
+phrases.friends,let us invite them over for dinner,,,,,,,,,,,,tuwaalike kwa chakula cha jioni,bjóðum þeim í mat,gonbida ditzagun afaltzera,gəlin onları şam yeməyinə dəvət edək
+phrases.friends,let us stay in touch,,,,,,,,,,,,,,jarrai dezagun harremanetan,
+phrases.friends,let us visit them this weekend,,,,,,,,,,,,tuwatembelee wikendi hii,heimsækjum þau um helgina,bisita ditzagun asteburu honetan,bu həftəsonu onlara baş çəkək
+phrases.friends,my parents live in,,,,,,,,,,,,wazazi wangu wanaishi,foreldrar mínir búa í,,
+phrases.friends,my parents live nearby,,,,,,,,,,,,wazazi wangu wanaishi karibu,foreldrar mínir búa hér rétt hjá,nire gurasoak hurbil bizi dira,valideynlərim yaxınlıqda yaşayır
+phrases.friends,say hello to everyone for me,,,,,,,,,,,,nisalimie kila mtu,skilaðu kveðju til allra frá mér,eman goraintziak guztiei nire partez,məndən hamıya salam de
+phrases.friends,thanks for always being there for me,,,,,,,,,,,,asante kwa kuwa nami siku zote,takk fyrir að vera alltaf til staðar fyrir mig,eskerrik asko beti hor egoteagatik,həmişə yanımda olduğun üçün təşəkkür edirəm
+phrases.friends,thanks for being my friend,,,,,,,,,,,,asante kwa kuwa rafiki yangu,takk fyrir að vera vinur minn,eskerrik asko nire laguna izateagatik,dostum olduğun üçün təşəkkür edirəm
+phrases.friends,this is my brother,,,,,,,,,,,,huyu ni kaka yangu,þetta er bróðir minn,hau nire anaia da,bu mənim qardaşımdır
+phrases.friends,this is my sister,,,,,,,,,,,,huyu ni dada yangu,þetta er systir mín,hau nire arreba da,bu mənim bacımdır
+phrases.friends,we are having a family gathering,,,,,,,,,,,,tuna mkusanyiko wa familia,við erum með fjölskylduboð,familia-bilera bat egiten ari gara,ailəvi yığıncağımız var
+phrases.friends,we are neighbors,,,,,,,,,,,,sisi ni majirani,,,
+phrases.friends,we get along very well,,,,,,,,,,,,tunaelewana vizuri sana,,,
+phrases.friends,we grew up together,,,,,,,,,,,,tulikua pamoja,,,
+life.sweets_snacks,cheesecake,,,,,,,,,,,,,,gazta-tarta,
+life.sweets_snacks,chewing gum,,,,,,,,,,,,,,txikle,
+life.sweets_snacks,halwa,,chalva,halva,halva,halvaa,,,,,,,,,,
+life.sweets_snacks,samosa,,samosa,samosa,samosa,samosa,samosa,samoosa,samosa,самоса,самоса,samosa,,,samosa,
+phrases.airport,could i have a blanket and a pillow,,,,,,,,,,,,naomba blanketi na mto,,eman diezadakezu manta eta burko bat,
+phrases.airport,here is my passport and boarding pass,,,,,,,,,,,,hii hapa pasipoti yangu na kadi ya kupandia,,hona nire pasaportea eta ontziratze-txartela,
+phrases.airport,how many bags are you checking,,,,,,,,,,,,una mabegi mangapi ya kuweka kwenye mzigo,,,
+phrases.airport,is the flight on time,,,,,,,,,,,,safari ya ndege iko kwa wakati,,hegaldia garaiz dabil,
+phrases.airport,what time do we land,,,,,,,,,,,,tunatua saa ngapi,,zer ordutan lurreratuko gara,
+phrases.airport,where do i check in,,,,,,,,,,,,,,,qeydiyyatdan harada keçim
+phrases.airport,where is passport control,,,,,,,,,,,,,,,pasport nəzarəti haradadır
+phrases.airport,where is the arrivals hall,,,,,,,,,,,,,,,gəliş zalı haradadır
+phrases.airport,where is the baggage claim,,,,,,,,,,,,,,,baqajın verilməsi yeri haradadır
+phrases.airport,where is the check-in counter,,,,,,,,,,,,,,,qeydiyyat masası haradadır
+phrases.airport,where is the check-in desk,,,,,,,,,,,,,,,
+phrases.airport,where is the departure gate,,,,,,,,,,,,,,,uçuş qapısı haradadır
+phrases.airport,where is the gate,,,,,,,,,,,,,,,minik qapısı haradadır
+phrases.airport,where is the security check,,,,,,,,,,,,ukaguzi wa usalama uko wapi,,non dago segurtasun-kontrola,təhlükəsizlik yoxlaması haradadır
+phrases.airport,which gate does my flight leave from,,,,,,,,,,,,,,,reysim hansı qapıdan uçur
+phrases.call,can i confirm your phone number,,,,,,,,,,,,naomba nithibitishe namba yako ya simu,,zure telefono-zenbakia baiezta dezaket,telefon nömrənizi dəqiqləşdirə bilərəm
+phrases.call,can i leave a message,,,,,,,,,,,,naweza kuacha ujumbe,,mezuren bat utz dezaket,mesaj qoya bilərəm
+phrases.call,can i speak to,,,,,,,,,,,,,,,ilə danışa bilərəm
+phrases.call,can i speak to the manager,,,,,,,,,,,,,,,menecerlə danışa bilərəm
+phrases.call,can you call me later,,,,,,,,,,,,,,,mənə sonra zəng edə bilərsiniz
+phrases.call,can you hear me,,,,,,,,,,,,,,,məni eşidirsiniz
+phrases.call,can you speak louder,,,,,,,,,,,,,,,bir az ucadan danışa bilərsiniz
+phrases.call,could i speak to the person in charge,,,,,,,,,,,,,,,məsul şəxslə danışa bilərəm
+phrases.call,could you call me back,,,,,,,,,,,,,,,mənə geri zəng edə bilərsiniz
+phrases.call,could you call me back later,,,,,,,,,,,,,,,mənə sonra geri zəng edə bilərsiniz
+phrases.call,could you tell him i called,,,,,,,,,,,,,,,ona zəng etdiyimi deyə bilərsiniz
+phrases.call,hello who is this,,,,,,,,,,,,,,,alo kimdir danışan
+phrases.call,"hold on a moment, please",,,,,,,,,,,,,,,bir dəqiqə gözləyin zəhmət olmasa
+phrases.call,i am calling about,,,,,,,,,,,,,,,ilə bağlı zəng edirəm
+phrases.call,i am calling about my booking,,,,,,,,,,,,,,,rezervasiyamla bağlı zəng edirəm
+phrases.call,i can barely hear you,,,,,,,,,,,,nakusikia kwa shida sana,,ia ez dizut entzuten,sizi güclə eşidirəm
+phrases.call,i cannot hear you well,,,,,,,,,,,,,,,sizi yaxşı eşitmirəm
+phrases.call,i cannot talk right now,,,,,,,,,,,,,,,indi danışa bilmirəm
+phrases.call,i missed your call earlier,,,,,,,,,,,,,,,bayaq zənginizi görməmişəm
+phrases.call,i think you have the wrong number,,,,,,,,,,,,,,,deyəsən səhv nömrəyə yığmısınız
+phrases.call,i will call you back,,,,,,,,,,,,,,,sizə geri zəng edəcəyəm
+phrases.call,i will call you back in ten minutes,,,,,,,,,,,,,,,on dəqiqəyə sizə geri zəng edəcəyəm
+phrases.call,i will call you in the evening,,,,,,,,,,,,,,,axşam sizə zəng edəcəyəm
+phrases.call,i will call you tomorrow,,,,,,,,,,,,,,,sabah sizə zəng edəcəyəm
+phrases.call,let me call you from a better spot,,,,,,,,,,,,,,,qoyun sizə daha yaxşı yerdən zəng edim
+phrases.call,please call me back,,,,,,,,,,,,,,,zəhmət olmasa mənə geri zəng edin
+phrases.call,please hold on,,,,,,,,,,,,,,,zəhmət olmasa gözləyin
+phrases.call,please hold on a moment,,,,,,,,,,,,,,,zəhmət olmasa bir az gözləyin
+phrases.call,please hold the line,,,,,,,,,,,,,,,zəhmət olmasa xətdə qalın
+phrases.call,please transfer me to customer service,,,,,,,,,,,,tafadhali niunganishe na huduma kwa wateja,,pasa nazazu bezeroaren arretara mesedez,zəhmət olmasa məni müştəri xidmətinə bağlayın
+phrases.call,"sorry, we got disconnected",,,,,,,,,,,,,,,bağışlayın əlaqə kəsildi
+phrases.call,"sorry, you are breaking up",,,,,,,,,,,,samahani sauti yako inakatika,,barkatu ahotsa mozten ari da,bağışlayın səsiniz qırılır
+phrases.call,"speaking, how can i help you",,,,,,,,,,,,,,,buyurun necə kömək edə bilərəm
+phrases.call,thank you for calling,,,,,,,,,,,,,,,zəng etdiyiniz üçün təşəkkür edirik
+phrases.call,who is calling,,,,,,,,,,,,,,,kimdir zəng edən
+phrases.call,who is calling please,,,,,,,,,,,,,,,kimdir zəng edən zəhmət olmasa
+phrases.class,can i ask a question,,,,,,,,,,,,,,,bir sual verə bilərəm
+phrases.class,can i ask a question after class,,,,,,,,,,,,naweza kuuliza swali baada ya kipindi,,galdera bat egin dezaket eskola ondoren,dərsdən sonra sual verə bilərəm
+phrases.class,can i borrow your notes,,,,,,,,,,,,naweza kuazima notisi zako,,zure apunteak utz diezazkidakezu,konspektini götürə bilərəm
+phrases.class,can you check my answer,,,,,,,,,,,,,,,cavabımı yoxlaya bilərsiniz
+phrases.class,can you explain it again,,,,,,,,,,,,,,,bunu yenidən izah edə bilərsiniz
+phrases.class,can you give me an example,,,,,,,,,,,,,,,bir nümunə göstərə bilərsiniz
+phrases.class,could you explain it again,,,,,,,,,,,,,,,bunu bir də izah edə bilərsiniz
+phrases.class,could you give me an example,,,,,,,,,,,,,,,mənə bir nümunə göstərə bilərsiniz
+phrases.class,could you repeat the question please,,,,,,,,,,,,,,,zəhmət olmasa sualı təkrar edə bilərsiniz
+phrases.class,could you speak a bit louder,,,,,,,,,,,,,,,bir az ucadan danışa bilərsiniz
+phrases.class,how do you pronounce this,,,,,,,,,,,,hii inatamkwaje,,nola ahoskatzen da hau,bu necə tələffüz olunur
+phrases.class,how do you say this in english,,,,,,,,,,,,,,,bu ingiliscə necə deyilir
+phrases.class,how do you say this word,,,,,,,,,,,,,,,bu söz necə deyilir
+phrases.class,how do you write it,,,,,,,,,,,,,,,bu necə yazılır
+phrases.class,i am graduating this year,,,,,,,,,,,,,,,bu il məzun oluram
+phrases.class,i am preparing for my exams,,,,,,,,,,,,,,,imtahanlarıma hazırlaşıram
+phrases.class,i did not finish my work,,,,,,,,,,,,,,,işimi bitirməmişəm
+phrases.class,i did not understand this part,,,,,,,,,,,,,,,bu hissəni başa düşmədim
+phrases.class,i finished the exercise,,,,,,,,,,,,,,,çalışmanı bitirdim
+phrases.class,i forgot my notebook,,,,,,,,,,,,,,,dəftərimi unutmuşam
+phrases.class,i got a high grade on the test,,,,,,,,,,,,,,,testdən yüksək qiymət aldım
+phrases.class,i have a question about the homework,,,,,,,,,,,,,,,ev tapşırığı ilə bağlı sualım var
+phrases.class,i need some help with this,,,,,,,,,,,,,,,bununla bağlı köməyə ehtiyacım var
+phrases.class,i need to finish my research paper,,,,,,,,,,,,,,,tədqiqat işimi bitirməliyəm
+phrases.class,i passed the exam,,,,,,,,,,,,,,,imtahandan keçdim
+phrases.class,is attendance mandatory,,,,,,,,,,,,,,,davamiyyət məcburidir
+phrases.class,let us review the last chapter,,,,,,,,,,,,tupitie tena sura ya mwisho,,errepasa dezagun azken kapitulua,sonuncu fəsli təkrarlayaq
+phrases.class,let us study together at the library,,,,,,,,,,,,,,,gəlin kitabxanada birlikdə dərs oxuyaq
+phrases.class,may i go to the restroom,,,,,,,,,,,,,,,ayaqyoluna gedə bilərəm
+phrases.class,may i leave the room,,,,,,,,,,,,,,,otaqdan çıxa bilərəm
+phrases.class,please listen carefully,,,,,,,,,,,,,,,zəhmət olmasa diqqətlə qulaq asın
+phrases.class,please open your books,,,,,,,,,,,,,,,zəhmət olmasa kitablarınızı açın
+phrases.class,what is the homework,,,,,,,,,,,,,,,ev tapşırığı nədir
+phrases.class,what is your major,,,,,,,,,,,,unasomea fani gani,hvað ertu að læra,zer karrera ikasten ari zara,ixtisasınız nədir
+phrases.class,what page are we on,,,,,,,,,,,,,á hvaða blaðsíðu erum við,,neçənci səhifədəyik
+phrases.class,when is the assignment due,,,,,,,,,,,,mwisho wa kukabidhi kazi ni lini,hvenær á að skila verkefninu,noiz entregatu behar da lana,tapşırıq nə vaxt təhvil verilməlidir
+phrases.class,when is the next lesson,,,,,,,,,,,,,hvenær er næsti tími,,növbəti dərs nə vaxtdır
+phrases.class,where is the lecture hall,,,,,,,,,,,,ukumbi wa mihadhara uko wapi,hvar er fyrirlestrasalurinn,non dago hitzaldi-aretoa,mühazirə zalı haradadır
+phrases.class,which courses are you taking,,,,,,,,,,,,unasoma kozi zipi,í hvaða áföngum ertu,zein irakasgai hartu dituzu,hansı fənləri götürmüsünüz
+phrases.dir_ask,can i walk there from here,,,,,,,,,,,,naweza kufika huko kwa miguu kutoka hapa,get ég gengið þangað héðan,oinez joan naiteke hemendik hara,buradan ora piyada getmək olar
+phrases.dir_ask,can you drop me off here,,,,,,,,,,,,naomba unishushe hapa,geturðu hleypt mér út hér,hemen utz nazakezu,məni burada düşürə bilərsiniz
+phrases.dir_ask,can you show me on the map,,,,,,,,,,,,,geturðu sýnt mér á kortinu,,xəritədə göstərə bilərsiniz
+phrases.dir_ask,could you tell me the way to,,,,,,,,,,,,,geturðu vísað mér veginn að,,gedən yolu deyə bilərsiniz
+phrases.dir_ask,"excuse me, how do i get to",,,,,,,,,,,,samahani nitafikaje,afsakið hvernig kemst ég að,barkatu nola joan naiteke,bağışlayın necə gedə bilərəm
+phrases.dir_ask,go back,,,,,,,,,,,,,farðu til baka,,geri qayıdın
+phrases.dir_ask,go straight ahead,,,,,,,,,,,,,farðu beint áfram,,düz irəli gedin
+phrases.dir_ask,how far is it,,,,,,,,,,,,,hvað er það langt,,
+phrases.dir_ask,how long does it take on foot,,,,,,,,,,,,,hvað tekur það langan tíma fótgangandi,,piyada nə qədər vaxt aparır
+phrases.dir_ask,i am lost,,,,,,,,,,,,,ég er villtur,,yolumu azmışam
+phrases.dir_ask,is it a long walk,,,,,,,,,,,,ni mwendo mrefu kwa miguu,er langt að ganga,bide luzea da oinez,piyada çox uzaqdır
+phrases.dir_ask,is it far from here,,,,,,,,,,,,ni mbali kutoka hapa,er það langt héðan,urruti dago hemendik,buradan uzaqdır
+phrases.dir_ask,is it near the square,,,,,,,,,,,,ni karibu na uwanja,er það nálægt torginu,plazatik gertu dago,meydanın yaxınlığındadır
+phrases.dir_ask,is it within walking distance,,,,,,,,,,,,ni umbali wa kutembea kwa miguu,er það í göngufæri,oinez iristeko moduan dago,piyada getmək məsafəsindədir
+phrases.tech,click on the download button,,,,,,,,,,,,bonyeza kitufe cha kupakua,smelltu á niðurhalshnappinn,egin klik deskargatzeko botoian,yükləmə düyməsini basın
+phrases.tech,have you tried restarting it,,,,,,,,,,,,umejaribu kuiwasha upya,hefurðu prófað að endurræsa það,saiatu zara berrabiarazten,yenidən başlatmağı yoxlamısınız
+phrases.tech,i received a notification,,,,,,,,,,,,nimepokea arifa,ég fékk tilkynningu,jakinarazpen bat jaso dut,mənə bildiriş gəldi
+phrases.tech,log in to your account,,,,,,,,,,,,ingia kwenye akaunti yako,skráðu þig inn á reikninginn þinn,hasi saioa zure kontuan,hesabınıza daxil olun
+phrases.tech,my storage is almost full,,,,,,,,,,,,hifadhi yangu karibu imejaa,geymsluplássið mitt er næstum fullt,nire biltegiratzea ia beteta dago,yaddaşım demək olar ki dolub
+phrases.tech,please share the file with me,,,,,,,,,,,,tafadhali shiriki faili nami,vinsamlegast deildu skránni með mér,mesedez partekatu fitxategia nirekin,zəhmət olmasa faylı mənimlə paylaşın
+phrases.tech,remember to log out,,,,,,,,,,,,kumbuka kutoka kwenye akaunti,mundu að skrá þig út,gogoratu saioa ixteaz,hesabdan çıxmağı unutmayın
+phrases.tech,the screen is too bright,,,,,,,,,,,,skrini ina mwanga mwingi sana,skjárinn er of bjartur,pantaila distiratsuegia da,ekran çox parlaqdır
+phrases.tech,use a strong password,,,,,,,,,,,,tumia nenosiri imara,notaðu sterkt lykilorð,erabili pasahitz sendo bat,güclü şifrə istifadə edin
+phrases.thanks,"could you repeat that, please",,,,,,,,,,,,unaweza kurudia tafadhali,gætirðu endurtekið þetta vinsamlegast,errepika dezakezu mesedez,zəhmət olmasa bunu təkrar edə bilərsiniz
+phrases.thanks,no problem at all,,,,,,,,,,,,hakuna shida kabisa,,ez dago inolako arazorik,heç bir problem yoxdur
+phrases.thanks,thank you for resolving this so quickly,,,,,,,,,,,,asante kwa kutatua hili haraka sana,takk fyrir að leysa þetta svona fljótt,eskerrik asko hau hain azkar konpontzeagatik,bunu belə tez həll etdiyiniz üçün təşəkkürlər
+phrases.thanks,thanks for the suggestion,,,,,,,,,,,,asante kwa pendekezo,takk fyrir ábendinguna,eskerrik asko iradokizunagatik,təklif üçün təşəkkürlər
+phrases.time_plans,a few days ago,,,,,,,,,,,,siku chache zilizopita,fyrir nokkrum dögum,duela egun batzuk,bir neçə gün əvvəl
+phrases.time_plans,are you free tomorrow,,,,,,,,,,,,una nafasi kesho,ertu laus á morgun,libre zaude bihar,sabah vaxtınız var
+phrases.time_plans,i will be there on time,,,,,,,,,,,,nitakuwa huko kwa wakati,ég verð þar á réttum tíma,garaiz egongo naiz han,vaxtında orada olacağam
+phrases.time_plans,it is half past three,,,,,,,,,,,,ni saa tisa na nusu,klukkan er hálf fjögur,hiru eta erdiak dira,
+phrases.time_plans,it takes about twenty minutes,,,,,,,,,,,,inachukua kama dakika ishirini,þetta tekur um tuttugu mínútur,hogei minutu inguru behar dira,təxminən iyirmi dəqiqə çəkir
+phrases.time_plans,let us reschedule for next week,,,,,,,,,,,,tupange upya kwa wiki ijayo,frestum þessu til næstu viku,utz dezagun datorren asterako,gələn həftəyə keçirək
+phrases.time_plans,the day after tomorrow,,,,,,,,,,,,keshokutwa,hinn daginn,etzi,birigün
+phrases.time_plans,what time does it open,,,,,,,,,,,,inafunguliwa saa ngapi,klukkan hvað opnar þetta,zer ordutan irekitzen da,saat neçədə açılır
+phrases.transport,does this bus go to the airport,,,,,,,,,,,,basi hili linaenda uwanja wa ndege,fer þessi strætó á flugvöllinn,autobus hau aireportura doa,bu avtobus hava limanına gedir
+phrases.transport,is it an automatic or manual car,,,,,,,,,,,,ni gari la otomatiki au la gia,er þetta sjálfskiptur eða beinskiptur bíll,autoa automatikoa ala eskuzkoa da,maşın avtomatdır yoxsa mexanika
+phrases.transport,is parking free here,,,,,,,,,,,,maegesho ni bure hapa,er ókeypis að leggja hér,hemen aparkatzea doakoa da,burada parkinq pulsuzdur
+phrases.transport,is there a parking space included,,,,,,,,,,,,nafasi ya maegesho imejumuishwa,fylgir bílastæði með,aparkalekua barne dago,parkinq yeri daxildir
+phrases.transport,"one ticket to the city center, please",,,,,,,,,,,,tiketi moja kwenda katikati ya mji tafadhali,einn miða í miðbæinn takk,txartel bat hirigunera mesedez,şəhər mərkəzinə bir bilet zəhmət olmasa
+phrases.transport,there is road construction ahead,,,,,,,,,,,,kuna ujenzi wa barabara mbele,það eru vegaframkvæmdir framundan,aurrerago errepide lanak daude,irəlidə yol təmiri gedir
+phrases.transport,we are stuck in traffic,,,,,,,,,,,,tumekwama kwenye foleni,við erum föst í umferðinni,auto-ilaran harrapatuta gaude,tıxacda qalmışıq
+phrases.transport,what time does the next train arrive,,,,,,,,,,,,treni inayofuata inafika saa ngapi,klukkan hvað kemur næsta lest,zer ordutan iristen da hurrengo trena,növbəti qatar saat neçədə gəlir
+phrases.transport,where can i buy a metro card,,,,,,,,,,,,naweza kununua wapi kadi ya metro,hvar get ég keypt neðanjarðarlestarkort,non eros dezaket metroko txartela,metro kartını haradan ala bilərəm
+phrases.transport,where is the nearest gas station,,,,,,,,,,,,kituo cha mafuta kilicho karibu kiko wapi,hvar er næsta bensínstöð,non dago gertueneko gasolindegia,ən yaxın yanacaqdoldurma məntəqəsi haradadır
+phrases.weather,do not forget your umbrella,,,,,,,,,,,,usisahau mwavuli wako,ekki gleyma regnhlífinni þinni,ez ahaztu aterkia,çətirinizi unutmayın
+phrases.weather,it is boiling hot today,,,,,,,,,,,,kuna joto kali sana leo,það er steikjandi hiti í dag,bero sapa egiten du gaur,bu gün dəhşət istidir
+phrases.weather,it is pouring outside,,,,,,,,,,,,mvua kubwa inanyesha nje,það hellirignir úti,euria goian behean ari du kanpoan,çöldə leysan yağır
+phrases.weather,it is snowing heavily,,,,,,,,,,,,theluji inanyesha kwa wingi,það snjóar mikið,elur asko ari du,güclü qar yağır
+phrases.weather,it looks like it is going to rain,,,,,,,,,,,,inaonekana mvua itanyesha,það lítur út fyrir að það fari að rigna,badirudi euria egingo duela,deyəsən yağış yağacaq
+phrases.weather,let us stay indoors today,,,,,,,,,,,,tubaki ndani leo,verum bara inni í dag,gera gaitezen barruan gaur,bu gün evdə qalaq
+phrases.weather,what is the temperature right now,,,,,,,,,,,,halijoto ni ngapi sasa hivi,hvað er hitastigið núna,zein da tenperatura oraintxe,hazırda temperatur neçə dərəcədir
+phrases.weather,what is the weather like today,,,,,,,,,,,,hali ya hewa ikoje leo,hvernig er veðrið í dag,nolako eguraldia dago gaur,bu gün hava necədir
+phrases.wishes,do not give up,,,,,,,,,,,,usikate tamaa,ekki gefast upp,ez etsi,təslim olmayın
+phrases.wishes,everything will be alright,,,,,,,,,,,,kila kitu kitakuwa sawa,þetta verður allt í lagi,dena ondo aterako da,hər şey yaxşı olacaq
+phrases.wishes,hard work always pays off,,,,,,,,,,,,bidii huleta mafanikio daima,erfiðisvinna borgar sig alltaf,lan gogorrak beti du saria,zəhmət həmişə bəhrəsini verir
+phrases.wishes,i am so happy for you,,,,,,,,,,,,nimefurahi sana kwa ajili yako,ég samgleðst þér innilega,asko pozten naiz zugatik,sənin adına çox sevindim
+phrases.wishes,"keep going, you are almost there",,,,,,,,,,,,endelea hivyo umekaribia kufika,haltu áfram þú ert alveg að ná þessu,jarraitu horrela ia lortu duzu,davam edin az qalıb
+phrases.wishes,keep up the good work,,,,,,,,,,,,endelea na kazi nzuri,haltu áfram á sömu braut,jarraitu horrela lanean,belə də davam edin
+phrases.wishes,stay focused on your goal,,,,,,,,,,,,zingatia lengo lako,haltu einbeitingu að markmiði þínu,egon zure helburuan zentratuta,hədəfinizə fokuslanın
+phrases.wishes,stay positive and patient,,,,,,,,,,,,kuwa na matumaini na subira,vertu jákvæður og þolinmóður,izan baikorra eta pazientziaduna,pozitiv və səbirli olun
+phrases.wishes,well done on your achievement,,,,,,,,,,,,hongera kwa mafanikio yako,til hamingju með árangurinn,zorionak zure lorpenagatik,uğurunuz münasibətilə təbrik edirəm
+study.calendar,hijri calendar,,,,,,,,,,,,,Hijri-dagatal,Hijri egutegia,
+study.computing,search engine,,,,,,,,,,,,injini tafuti,,,
+study.computing,spam,,,,,,,,,,,,barua taka,,,
+study.computing,widget,,,,,,,,,,,,wijeti,,,
+study.documents,notary,,,,,,,,,,,,notari,,,
+study.exams_study,full marks,,,,,,,,,,,,,fullt hús stiga,,
+study.exams_study,mock test,,,,,,,,,,,,,,azterketa simulakroa,
+study.grammar_links,assuming,,,,,,,,,,,ipagpalagay na,,,,
+study.grammar_links,granted,,,,,,,,,,,,,,demagun,
+study.grammar_links,provided,,,,,,,,,,,sa kondisyong,,,,
+study.numbers_time,biannual,,,,,,,,,,,dalawang beses sa isang taon,,,,
+study.numbers_time,turnaround,,,,,,,,,,,oras ng pagproseso,,,prozesatze-denbora,
+study.office_tech,scanner,,,,,,,,,,,scanner,,,,
+study.phone_comm,area code,,,,,,,,,,,area code,,,,
+study.phone_comm,dial,,,,,,,,,,,mag-dial,,,,
+study.phone_comm,group chat,,,,,,,,,,,group chat,,,,
+study.phone_comm,lock screen,,,,,,,,,,,lock screen,,,,
+study.phone_comm,mobile data,,,,,,,,,,,mobile data,,,,
+study.phone_comm,mute,,,,,,,,,,,mag-mute,,,,
+study.phone_comm,recharge,,,,,,,,,,,magpa-load,,,,
+study.phone_comm,ringtone,,,,,,,,,,,ringtone,,,,
+study.phone_comm,speaker phone,,,,,,,,,,,speakerphone,,,,
+study.school,ballpoint,,,,,,,,,,,,kalamu ya wino,,,
+study.school,compass box,,,,geometrijski komplet,joonestuskomplekt,,,kuti gjeometrie,геометриски прибор,,,seti ya jiometria,,,pərgar dəsti
+study.school,protractor,,,,,,,,,,,,kipima pembe,,,
+study.science_lab,alkali,,,,,,,,,,,,,alkalí,,
+study.subjects,environmental science,,,,,,,,,,,,,,,ətraf mühit elmi
+study.verbs_daily,behave,,,,,,,,,,,,kuwa na adabu,,,
+study.verbs_daily,curl,,,,,,,,,,,,kujikunja,,,
+study.verbs_daily,glare,,,,,,,,,,,,,,,
+study.verbs_daily,haunt,,vaidentis,spokot,strašiti,kummitama,,spook,,,,multuhin,,,,
+study.verbs_daily,neglect,,,,,,,,,,,,,,alde batera utzi,
+study.verbs_daily,omit,,,,,,,,,,,,,,kanpoan utzi,
+study.verbs_daily,trace,,,,,,,,,,,,,,arrastoari jarraitu,
+study.verbs_motion,fidget,,,,,,,,,,,,kutukuta,,urduri mugitu,
+study.verbs_motion,trudge,,,,,,,,,,,,,,,ayaqlarını sürüyərək yerimək
+world.airport,air hostess,,,,,,,,,,,flight attendant,,,,
+world.airport,airline,,,,,,,,,,,kompanya ng eroplano,,,,
+world.airport,boarding gate,,,,,,,,,,,boarding gate,,,,
+world.airport,business class,,,,,,,,,,,business class,,,,
+world.airport,cabin crew,,,,,,,,,,,cabin crew,,,,
+world.airport,cancelled flight,,,,,,,,,,,kanseladong flight,,,,
+world.airport,connecting flight,,,,,,,,,,,connecting flight,,,,
+world.airport,control tower,,,,,,,,,,,control tower,,,,
+world.airport,direct flight,,,,,,,,,,,direktang flight,,,,
+world.airport,duty free,,,,,,,,,,,duty free,,,,
+world.airport,economy class,,,,,,,,,,,economy class,,,,
+world.airport,flight number,,,,,,,,,,,flight number,,,,
+world.airport,turbulence,,,,,,,,,,,turbulence,,,,
+world.birds_insects,slug,,,,,,,,,,,,koa,,,
+world.buildings_places,barber shop,,,,,,,,,,,,duka la kinyozi,,,
+world.common_01,quartz,,,,,,,,,,,,kwazi,,,
+world.common_01,soot,,,,,,,,,,,uling-aso,,,,
+world.common_01,tin,,,,,,,,,,,lata,bati,,,
+world.environment,chip,,,,,,,,,,,chip,chipu,,,
+world.environment,dormitory,,,,,,,,,,,,,,ikasle-egoitza,
+phrases.dir_ask,is there a shortcut,,,,,,,,,,,,kuna njia ya mkato,er til styttri leið,ba al dago lasterbiderik,qısa yol var
+phrases.dir_ask,is there a toilet nearby,,,,,,,,,,,,kuna choo karibu,er salerni hér nálægt,ba al dago komunik hemen inguruan,yaxınlıqda tualet var
+phrases.dir_ask,it is on the left,,,,,,,,,,,,iko upande wa kushoto,það er til vinstri,ezkerretara dago,soldadır
+phrases.dir_ask,it is on the right,,,,,,,,,,,,iko upande wa kulia,það er til hægri,eskuinetara dago,sağdadır
+phrases.dir_ask,it is on your left,,,,,,,,,,,,iko upande wako wa kushoto,það er vinstra megin við þig,zure ezkerretara dago,solunuzdadır
+phrases.dir_ask,it is on your right,,,,,,,,,,,,iko upande wako wa kulia,það er hægra megin við þig,zure eskuinetara dago,sağınızdadır
+phrases.dir_ask,it is right across from the park,,,,,,,,,,,,iko mkabala kabisa na bustani,það er beint á móti garðinum,parkearen pare-parean dago,düz parkın qarşısındadır
+phrases.dir_ask,it is straight ahead,,,,,,,,,,,,iko moja kwa moja mbele,það er beint áfram,zuzen-zuzen aurrera dago,düz irəlidədir
+phrases.dir_ask,keep going until you see the bridge,,,,,,,,,,,,endelea mbele hadi uone daraja,haltu áfram þar til þú sérð brúna,jarraitu aurrera zubia ikusi arte,körpünü görənə qədər düz gedin
+phrases.dir_ask,take the first street,,,,,,,,,,,,ingia barabara ya kwanza,taktu fyrstu götu,hartu lehenengo kalea,birinci küçəyə dönün
+phrases.dir_ask,take the second exit,,,,,,,,,,,,chukua njia ya pili ya kutokea,taktu aðra útkeyrslu,hartu bigarren irteera,ikinci çıxışdan çıxın
+phrases.dir_ask,turn left at the traffic light,,,,,,,,,,,,kata kushoto kwenye taa za barabarani,beygðu til vinstri við umferðarljósin,jo ezkerrera semaforoan,işıqforda sola dönün
+phrases.dir_ask,turn right at the next corner,,,,,,,,,,,,kata kulia kwenye kona inayofuata,beygðu til hægri á næsta horni,jo eskuinera hurrengo kantoian,növbəti döngədə sağa dönün
+phrases.dir_ask,where is the nearest bus stop,,,,,,,,,,,,kituo cha basi kilicho karibu kiko wapi,hvar er næsta strætóstoppistöð,non dago autobus geltokirik hurbilena,ən yaxın avtobus dayanacağı haradadır
+phrases.dir_ask,where is the nearest exit,,,,,,,,,,,,njia ya kutokea iliyo karibu iko wapi,hvar er næsti útgangur,non dago irteerarik hurbilena,ən yaxın çıxış haradadır
+phrases.dir_ask,which way is the city center,,,,,,,,,,,,katikati ya mji ni upande gani,í hvaða átt er miðbærinn,zein aldetara dago erdigunea,şəhər mərkəzi hansı tərəfdədir
+phrases.dir_ask,which way is the station,,,,,,,,,,,,stesheni iko upande gani,í hvaða átt er stöðin,zein aldetara dago geltokia,stansiya hansı tərəfdədir
+phrases.eat_bill,can we have separate bills,,,,,,,,,,,,tunaweza kupata bili tofauti,getum við fengið aðskilda reikninga,kontuak bereizita eska ditzakegu,hesabları ayrı-ayrı ala bilərik
+phrases.eat_bill,can we pay separately,,,,,,,,,,,,tunaweza kulipa kila mtu peke yake,getum við borgað sitt í hvoru lagi,bakoitzak berea ordain dezake,ayrı-ayrı ödəyə bilərik
+phrases.eat_bill,can we split the bill,,,,,,,,,,,,tunaweza kugawana bili,getum við skipt reikningnum,kontua bana dezakegu,hesabı bölə bilərik
+phrases.eat_bill,could i get a receipt,,,,,,,,,,,,,gæti ég fengið kvittun,ordainagiria emango didazu,
+phrases.eat_bill,"could i have a receipt, please",,,,,,,,,,,,naomba risiti tafadhali,gæti ég fengið kvittun takk,ordainagiria emango didazu mesedez,zəhmət olmasa qəbz verərsiniz
+phrases.eat_bill,could we have a receipt,,,,,,,,,,,,tunaweza kupata risiti,gætum við fengið kvittun,ordainagiria emango diguzu,qəbz ala bilərik
+phrases.eat_bill,could we have the bill,,,,,,,,,,,,tunaomba bili,gætum við fengið reikninginn,kontua ekarriko diguzu,hesabı gətirə bilərsiniz
+phrases.eat_bill,could we pay separately,,,,,,,,,,,,,gætum við borgað sitt í hvoru lagi,bereizita ordain dezakegu,
+phrases.eat_bill,everything was lovely,,,,,,,,,,,,kila kitu kilikuwa kizuri sana,allt var yndislegt,dena zoragarria izan da,hər şey əla idi
+phrases.eat_bill,i will pay for this one,,,,,,,,,,,,hii nitalipa mimi,ég skal borga þetta,hau nik ordainduko dut,bunu mən ödəyəcəyəm
+phrases.eat_bill,is service included,,,,,,,,,,,,huduma imejumuishwa,er þjónustugjald innifalið,zerbitzua barne dago,xidmət haqqı daxildir
+phrases.eat_bill,is the service included,,,,,,,,,,,,je huduma imejumuishwa,er þjónustugjaldið innifalið,zerbitzua barne al dago,
+phrases.eat_bill,let us split the bill,,,,,,,,,,,,tugawane bili,skiptum reikningnum,bana dezagun kontua,gəlin hesabı bölək
+phrases.eat_bill,please bring the check,,,,,,,,,,,,tafadhali leta bili,komdu með reikninginn takk,ekarri kontua mesedez,zəhmət olmasa hesabı gətirin
+phrases.eat_bill,please pass my compliments to the chef,,,,,,,,,,,,tafadhali mpe mpishi pongezi zangu,skilaðu hrósi til kokksins,eman nire zorionak sukaldariari mesedez,zəhmət olmasa təşəkkürümü aşpaza çatdırın
+phrases.eat_bill,"thank you, it was lovely",,,,,,,,,,,,asante ilikuwa nzuri sana,takk þetta var yndislegt,eskerrik asko zoragarria izan da,çox sağ olun əla idi
+phrases.eat_bill,the food was very tasty,,,,,,,,,,,,chakula kilikuwa kitamu sana,maturinn var mjög góður,janaria oso goxoa zegoen,yemək çox dadlı idi
+phrases.eat_bill,the meal was cold,,,,,,,,,,,,chakula kilikuwa baridi,maturinn var kaldur,janaria hotza zegoen,yemək soyuq idi
+phrases.eat_bill,the meal was excellent,,,,,,,,,,,,chakula kilikuwa bora kabisa,máltíðin var frábær,otordua bikaina izan da,yemək mükəmməl idi
+phrases.eat_bill,the soup was good,,,,,,,,,,,,supu ilikuwa nzuri,súpan var góð,zopa ona zegoen,şorba dadlı idi
+phrases.eat_bill,this is not what i ordered,,,,,,,,,,,,hiki sicho nilichoagiza,þetta er ekki það sem ég pantaði,hau ez da nik eskatutakoa,bu mənim sifariş etdiyim deyil
+phrases.eat_bill,we would like to pay now,,,,,,,,,,,,tungependa kulipa sasa,við viljum borga núna,orain ordaindu nahi dugu,indi ödəmək istəyirik
+phrases.eat_diet,are you allergic to any medication,,,,,,,,,,,,una mzio na dawa yoyote,ertu með ofnæmi fyrir einhverjum lyfjum,botikaren bati alergia al diozu,hər hansı dərmana allergiyanız var
+phrases.eat_diet,could you prepare it without oil,,,,,,,,,,,,unaweza kupika bila mafuta,gætirðu eldað þetta án olíu,oliorik gabe presta dezakezu,bunu yağsız hazırlaya bilərsiniz
+phrases.eat_diet,do you have gluten-free options,,,,,,,,,,,,mna vyakula visivyo na gluteni,eruð þið með glútenlausa rétti,ba al duzue glutenik gabeko aukerarik,qlütensiz seçimləriniz var
+phrases.eat_diet,do you have vegetarian options,,,,,,,,,,,,mna vyakula vya wala mboga,eruð þið með grænmetisrétti,ba al duzue aukera begetarianorik,vegetarian seçimləriniz var
+phrases.eat_diet,does it contain eggs,,,,,,,,,,,,kina mayai,eru egg í þessu,arrautzarik ba al du,tərkibində yumurta var
+phrases.eat_diet,does it contain milk,,,,,,,,,,,,kina maziwa,er mjólk í þessu,esnerik ba al du,tərkibində süd var
+phrases.eat_diet,does this contain nuts,,,,,,,,,,,,hiki kina njugu,eru hnetur í þessu,honek fruitu lehorrik ba al du,bunun tərkibində qoz-fındıq var
+phrases.eat_diet,i am allergic to nuts,,,,,,,,,,,,nina mzio wa njugu,ég er með hnetuofnæmi,fruitu lehorrei alergia diet,qoz-fındığa allergiyam var
+phrases.eat_diet,i am allergic to shellfish,,,,,,,,,,,,nina mzio wa samakigamba,ég er með skelfiskofnæmi,itsaskiei alergia diet,qabıqlı dəniz məhsullarına allergiyam var
+phrases.eat_diet,i cannot eat anything with eggs,,,,,,,,,,,,siwezi kula chochote chenye mayai,ég má ekki borða neitt með eggjum,ezin dut arrautzadun ezer jan,tərkibində yumurta olan heç nə yeyə bilmərəm
+phrases.eat_diet,i cannot eat dairy,,,,,,,,,,,,siwezi kula bidhaa za maziwa,ég má ekki borða mjólkurvörur,ezin dut esnekirik jan,süd məhsulları yeyə bilmərəm
+phrases.eat_diet,i do not eat fish,,,,,,,,,,,,sili samaki,ég borða ekki fisk,ez dut arrainik jaten,mən balıq yemirəm
+phrases.eat_diet,i do not eat meat,,,,,,,,,,,,sili nyama,ég borða ekki kjöt,ez dut haragirik jaten,mən ət yemirəm
+phrases.eat_diet,i do not eat sweets,,,,,,,,,,,,sili vitu vitamu,ég borða ekki sætindi,ez dut gozorik jaten,mən şirniyyat yemirəm
+phrases.eat_diet,i prefer less salt,,,,,,,,,,,,napendelea chumvi kidogo,ég vil helst minna salt,gatz gutxiagorekin nahiago dut,az duzlu olmağına üstünlük verirəm
+phrases.eat_diet,i prefer light food,,,,,,,,,,,,napendelea chakula chepesi,ég vil helst léttan mat,janari arina nahiago dut,yüngül yeməklərə üstünlük verirəm
+phrases.eat_diet,is it gluten free,,,,,,,,,,,,hakina gluteni,er þetta glútenlaust,glutenik gabekoa da,qlütensizdir
+phrases.eat_diet,is there anything without garlic,,,,,,,,,,,,kuna chochote kisicho na kitunguu saumu,er eitthvað án hvítlauks,ba al dago baratxuririk gabeko ezer,sarımsaqsız bir şey var
+phrases.eat_diet,is this suitable for children,,,,,,,,,,,,hiki kinafaa kwa watoto,hentar þetta börnum,hau umeentzat egokia da,bu uşaqlar üçün uyğundur
+phrases.eat_diet,no onions please,,,,,,,,,,,,bila vitunguu tafadhali,engan lauk takk,tipularik gabe mesedez,zəhmət olmasa soğansız olsun
+phrases.eat_diet,please no sugar,,,,,,,,,,,,tafadhali bila sukari,engan sykur takk,azukrerik gabe mesedez,zəhmət olmasa şəkərsiz olsun
+phrases.eat_order,are you ready to order,,,,,,,,,,,,mko tayari kuagiza,eruð þið tilbúin að panta,prest zaudete eskatzeko,sifariş verməyə hazırsınız
+phrases.eat_order,can i get a takeaway box,,,,,,,,,,,,naweza kupata boksi la kubebea chakula,gæti ég fengið box til að taka með,eramateko kaxa bat eman diezadakezu,özümlə aparmaq üçün qutu ala bilərəm
+phrases.eat_order,can i have a few more minutes,,,,,,,,,,,,naweza kupata dakika chache zaidi,get ég fengið nokkrar mínútur í viðbót,minutu batzuk gehiago eman diezazkidakezu,bir neçə dəqiqə də vaxt ala bilərəm
+phrases.eat_order,can i have the same,,,,,,,,,,,,,get ég fengið það sama,berdina har dezaket,mən də eynisindən ala bilərəm
+phrases.eat_order,could i have it without onions,,,,,,,,,,,,naweza kukipata bila vitunguu,gæti ég fengið þetta án lauks,tipularik gabe har dezaket,bunu soğansız ala bilərəm
+phrases.eat_order,could i have some water,,,,,,,,,,,,,gæti ég fengið smá vatn,ur pixka bat ekarriko didazu,bir az su ala bilərəm
+phrases.eat_order,could i see the menu again,,,,,,,,,,,,naweza kuona menyu tena,gæti ég séð matseðilinn aftur,menua berriro ikus dezaket,menyuya yenidən baxa bilərəm
+phrases.eat_order,"could i see the menu, please",,,,,,,,,,,,naomba kuona menyu tafadhali,gæti ég séð matseðilinn takk,menua ikus dezaket mesedez,zəhmət olmasa menyuya baxa bilərəm
+phrases.eat_order,could we get some more bread,,,,,,,,,,,,tunaweza kupata mkate zaidi,gætum við fengið meira brauð,ogi gehiago ekarriko diguzu,bir az da çörək ala bilərik
+phrases.eat_order,could we get some water,,,,,,,,,,,,tunaweza kupata maji,gætum við fengið smá vatn,ur pixka bat ekarriko diguzu,bir az su ala bilərik
+phrases.eat_order,could we have some more bread please,,,,,,,,,,,,tunaomba mkate zaidi tafadhali,gætum við fengið meira brauð takk,ogi gehiago ekarriko diguzu mesedez,zəhmət olmasa bir az da çörək gətirərsiniz
+phrases.eat_order,could we order now,,,,,,,,,,,,tunaweza kuagiza sasa,gætum við pantað núna,orain eska dezakegu,indi sifariş verə bilərik
+phrases.eat_order,do you have a children menu,,,,,,,,,,,,mna menyu ya watoto,eruð þið með barnamatseðil,ba al duzue haurrentzako menurik,uşaq menyunuz var
+phrases.eat_order,everything was delicious,,,,,,,,,,,,kila kitu kilikuwa kitamu sana,allt var ljúffengt,dena oso goxoa zegoen,hər şey çox dadlı idi
+phrases.eat_order,i will have the grilled chicken,,,,,,,,,,,,nitachukua kuku wa kuchoma,ég ætla að fá grillaða kjúklinginn,oilasko errea hartuko dut,mən qızardılmış toyuq götürəcəyəm
+phrases.eat_order,i will have the same,,,,,,,,,,,,,ég ætla að fá það sama,berdina hartuko dut,mən də eynisindən götürəcəyəm
+phrases.eat_order,i will have the soup,,,,,,,,,,,,nitachukua supu,ég ætla að fá súpuna,zopa hartuko dut,mən şorba götürəcəyəm
+phrases.eat_order,i would like a coffee to go,,,,,,,,,,,,ningependa kahawa ya kubeba,ég ætla að fá kaffi til að taka með,eramateko kafe bat nahi dut,özümlə aparmaq üçün qəhvə istəyirəm
+phrases.eat_order,i would like a glass of water,,,,,,,,,,,,ningependa glasi ya maji,ég ætla að fá vatnsglas,baso bat ur nahi dut,bir stəkan su istəyirəm
+phrases.eat_order,i would like a small portion,,,,,,,,,,,,ningependa kipimo kidogo,ég ætla að fá lítinn skammt,anoa txiki bat nahi dut,kiçik porsiya istəyirəm
+phrases.eat_order,i would like coffee,,,,,,,,,,,,ningependa kahawa,ég ætla að fá kaffi,kafea nahi dut,qəhvə istəyirəm
+phrases.eat_order,i would like fruit juice,,,,,,,,,,,,ningependa juisi ya matunda,ég ætla að fá ávaxtasafa,fruta-zukua nahi dut,meyvə şirəsi istəyirəm
+phrases.eat_order,i would like it without onions,,,,,,,,,,,,ningependa bila vitunguu,ég vil fá þetta án lauks,tipularik gabe nahi dut,bunu soğansız istəyirəm
+phrases.eat_order,i would like some bread,,,,,,,,,,,,ningependa mkate,ég ætla að fá smá brauð,ogi pixka bat nahi dut,bir az çörək istəyirəm
+phrases.eat_order,i would like tea,,,,,,,,,,,,ningependa chai,ég ætla að fá te,tea nahi dut,çay istəyirəm
+phrases.eat_order,"i would like the fish, please",,,,,,,,,,,,ningependa samaki tafadhali,ég ætla að fá fiskinn takk,arraina nahi dut mesedez,zəhmət olmasa balıq istəyirəm
+phrases.eat_order,i would like the soup,,,,,,,,,,,,ningependa supu,,zopa nahi dut,şorba istəyirəm
+phrases.eat_order,i would like to order for the table,,,,,,,,,,,,ningependa kuagiza kwa ajili ya meza,ég ætla að panta fyrir borðið,mahai osorako eskatu nahi dut,masa üçün sifariş vermək istəyirəm
+phrases.eat_order,is it served with rice,,,,,,,,,,,,kinatolewa pamoja na wali,er þetta borið fram með hrísgrjónum,arrozarekin zerbitzatzen da,düyü ilə verilir
+phrases.eat_order,is this dish spicy,,,,,,,,,,,,chakula hiki kina pilipili,er þessi réttur sterkur,plater hau mina da,bu yemək acıdır
+phrases.eat_order,"that is all, thank you",,,,,,,,,,,,ni hayo tu asante,það er ekki fleira takk,hori da dena eskerrik asko,bu qədər təşəkkür edirəm
+phrases.eat_order,we are ready to order,,,,,,,,,,,,tuko tayari kuagiza,við erum tilbúin að panta,prest gaude eskatzeko,sifariş verməyə hazırıq
+phrases.eat_order,we need a few more minutes,,,,,,,,,,,,tunahitaji dakika chache zaidi,við þurfum nokkrar mínútur í viðbót,minutu batzuk gehiago behar ditugu,bizə bir neçə dəqiqə də lazımdır
+phrases.eat_order,what do you recommend,,,,,,,,,,,,unapendekeza nini,hverju mælirðu með,zer gomendatzen duzu,nə tövsiyə edirsiniz
+phrases.eat_order,what is in this dish,,,,,,,,,,,,kuna nini katika chakula hiki,hvað er í þessum rétti,zer du plater honek,bu yeməyin tərkibində nə var
+phrases.eat_order,what is the dish of the day,,,,,,,,,,,,chakula maalum cha leo ni kipi,hvað er réttur dagsins,zein da eguneko platera,günün yeməyi nədir
+phrases.eat_order,what is today's special,,,,,,,,,,,,pishi maalum la leo ni lipi,hvað er tilboð dagsins,zein da eguneko plater berezia,bu günün xüsusi yeməyi nədir
+phrases.eat_table,a table for four please,,,,,,,,,,,,meza ya watu wanne tafadhali,borð fyrir fjóra takk,laurentzako mahaia mesedez,zəhmət olmasa dörd nəfərlik masa
+phrases.eat_table,"a table for two, please",,,,,,,,,,,,meza ya watu wawili tafadhali,borð fyrir tvo takk,birentzat mahaia mesedez,zəhmət olmasa iki nəfərlik masa
+phrases.eat_table,a table please,,,,,,,,,,,,meza tafadhali,borð takk,mahai bat mesedez,zəhmət olmasa bir masa
+phrases.eat_table,are these vegetables organic,,,,,,,,,,,,mboga hizi ni za asili,er þetta grænmeti lífrænt,barazki hauek ekologikoak dira,bu tərəvəzlər orqanikdir
+phrases.eat_table,can i see the menu,,,,,,,,,,,,naweza kuona menyu,get ég séð matseðilinn,menua ikus dezaket,menyuya baxa bilərəm
+phrases.eat_table,can we move to another table,,,,,,,,,,,,tunaweza kuhamia meza nyingine,getum við fært okkur á annað borð,beste mahai batera alda gaitezke,başqa masaya keçə bilərik
+phrases.eat_table,can we sit by the window,,,,,,,,,,,,tunaweza kukaa karibu na dirisha,getum við setið við gluggann,leiho ondoan eser gaitezke,pəncərə kənarında otura bilərik
+phrases.eat_table,can we sit outside,,,,,,,,,,,,tunaweza kukaa nje,getum við setið úti,kanpoan eser gaitezke,çöldə otura bilərik
+phrases.eat_table,could we have a quieter table,,,,,,,,,,,,tunaweza kupata meza yenye utulivu zaidi,gætum við fengið rólegra borð,mahai lasaiago bat har dezakegu,daha sakit bir masa ala bilərik
+phrases.eat_table,could we move to another table,,,,,,,,,,,,,gætum við fært okkur á annað borð,,
+phrases.eat_table,could we sit by the window,,,,,,,,,,,,,gætum við setið við gluggann,,
+phrases.eat_table,do you have a free table,,,,,,,,,,,,mna meza iliyo wazi,eruð þið með laust borð,ba al duzue mahai librerik,boş masanız var
+phrases.eat_table,how long is the wait,,,,,,,,,,,,muda wa kusubiri ni kiasi gani,hvað er löng bið,zenbateko itxaronaldia dago,gözləmə müddəti nə qədərdir
+phrases.eat_table,i have a reservation,,,,,,,,,,,,nimeweka nafasi,ég á pantað borð,erreserba bat dut,rezervasiyam var
+phrases.eat_table,i have a reservation under the name,,,,,,,,,,,,nimeweka nafasi kwa jina la,ég á pantað borð á nafninu,erreserba bat dut izen honekin,bu adla rezervasiyam var
+phrases.eat_table,i would like to book a table tonight,,,,,,,,,,,,ningependa kuweka nafasi ya meza leo usiku,ég vil panta borð í kvöld,gaur gauerako mahai bat erreserbatu nahi dut,bu axşam üçün masa rezerv etmək istəyirəm
+phrases.eat_table,is there a table for four,,,,,,,,,,,,kuna meza ya watu wanne,er laust borð fyrir fjóra,ba al dago laurentzako mahairik,dörd nəfərlik masa var
+phrases.eat_table,is this seat taken,,,,,,,,,,,,kiti hiki kina mtu,er þetta sæti upptekið,eserleku hau hartuta dago,bu yer tutulub
+phrases.eat_table,is this table free,,,,,,,,,,,,meza hii iko wazi,er þetta borð laust,mahai hau libre dago,bu masa boşdur
+phrases.eat_table,please close the window,,,,,,,,,,,,tafadhali funga dirisha,lokaðu glugganum takk,itxi leihoa mesedez,zəhmət olmasa pəncərəni bağlayın
+phrases.eat_table,please set the table,,,,,,,,,,,,tafadhali andaa meza,leggðu á borðið takk,jarri mahaia mesedez,zəhmət olmasa masanı hazırlayın
+phrases.eat_table,we are a group of five,,,,,,,,,,,,sisi ni kundi la watu watano,við erum fimm saman,bosteko taldea gara,biz beş nəfərik
+phrases.eat_table,we have a reservation,,,,,,,,,,,,tumeweka nafasi,við eigum pantað borð,erreserba bat dugu,rezervasiyamız var

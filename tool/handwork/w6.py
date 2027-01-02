@@ -1,11 +1,16 @@
-"""Wave-5 helper: seeds of w6_seeds.json sorted by level (A1..B2, file order inside). A batch is a slice [a:b]; LANG blocks hold
+"""Wave-6 helper: seeds of w6_seeds.json sorted by level (A1..B2, file order inside). A batch is a slice [a:b]; LANG blocks hold
 one line per seed of the slice, 'NNN translation' (NNN = 1-based index inside the slice, checked); index-only line = blank cell."""
-import json, os
-_L = {'A1': 0, 'A2': 1, 'B1': 2, 'B2': 3}
-_d = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'w6_seeds.json'), encoding='utf-8'))
-_t = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'taxonomy', 'phrase_sections.json'), encoding='utf-8'))
-_ok = {p['en'] for g in _t['groups'] for s in g['sections'] for p in s['phrases'] if not [k for k in p.get('keys', []) if not k.startswith('phrases.')]}
-ALL = sorted([(s, x.split('|', 1)[1], x.split('|', 1)[0]) for s, v in _d.items() for x in v if x.split('|', 1)[1] in _ok], key=lambda t: _L[t[2]])
+import json
+from pathlib import Path
+if __package__:
+    from .phrase_seed_io import ordered_seeds
+else:
+    from phrase_seed_io import ordered_seeds
+
+_d = json.loads(Path(__file__).with_name('w6_seeds.json').read_text(encoding='utf-8'))
+ALL = ordered_seeds('w6', _d)
+
+
 def listing(a, b):
     return '\n'.join('%03d %s' % (i + 1, e) for i, (_, e, _l) in enumerate(ALL[a:b]))
 def build(LANG, a, b):

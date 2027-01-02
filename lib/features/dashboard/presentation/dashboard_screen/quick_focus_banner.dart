@@ -55,25 +55,40 @@ class _QuickFocusBanner extends StatelessWidget {
                         children: [
                           Expanded(
                             flex: 56,
-                            child: Column(
-                              mainAxisAlignment: MainAxisAlignment.center,
-                              crossAxisAlignment: CrossAxisAlignment.start,
-                              children: [
-                                Text(
-                                  l10n.quickStartFocus,
-                                  maxLines: 1,
-                                  overflow: TextOverflow.ellipsis,
-                                  style: context.text.titleLarge?.copyWith(color: Colors.white),
-                                ),
-                                Text(
-                                  subtitle,
-                                  maxLines: 1,
-                                  overflow: TextOverflow.ellipsis,
-                                  style: context.text.labelLarge?.copyWith(
-                                    color: Colors.white.withValues(alpha: 0.92),
+                            // Shrinks (never clips) when a large font would not
+                            // fit the fixed-ratio art, as the banners below do:
+                            // at 320px with doubled Arabic text this column
+                            // overflowed the 92px card by 4px.
+                            child: LayoutBuilder(
+                              builder: (context, box) => FittedBox(
+                                fit: BoxFit.scaleDown,
+                                alignment: AlignmentDirectional.centerStart,
+                                child: SizedBox(
+                                  width: box.maxWidth,
+                                  child: Column(
+                                    mainAxisAlignment: MainAxisAlignment.center,
+                                    crossAxisAlignment: CrossAxisAlignment.start,
+                                    children: [
+                                      Text(
+                                        l10n.quickStartFocus,
+                                        maxLines: 1,
+                                        overflow: TextOverflow.ellipsis,
+                                        style: context.text.titleLarge?.copyWith(
+                                          color: Colors.white,
+                                        ),
+                                      ),
+                                      Text(
+                                        subtitle,
+                                        maxLines: 1,
+                                        overflow: TextOverflow.ellipsis,
+                                        style: context.text.labelLarge?.copyWith(
+                                          color: Colors.white.withValues(alpha: 0.92),
+                                        ),
+                                      ),
+                                    ],
                                   ),
                                 ),
-                              ],
+                              ),
                             ),
                           ),
                           const Spacer(flex: 44),

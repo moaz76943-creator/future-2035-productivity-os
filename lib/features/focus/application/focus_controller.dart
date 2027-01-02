@@ -223,10 +223,22 @@ class FocusController extends Notifier<FocusControllerState> {
   });
 
   /// Forgets the saved cycle position (next is a fresh first focus); idle only.
-  Future<void> resetCycle() => _serial(() async {
-    if (state.active != null || state.pending == null) return;
+  /// Returns the forgotten position so the UI can offer undo, or null when
+  /// nothing was forgotten.
+  Future<PendingPhase?> resetCycle() => _serial(() async {
+    final pending = state.pending;
+    if (state.active != null || pending == null) return null;
     await _repo.clearPending();
     _set(FocusControllerState(ready: true, linkedTaskId: state.linkedTaskId));
+    return pending;
+  });
+
+  /// Undo of [resetCycle]: puts the forgotten cycle position back, unless a
+  /// new phase has already started meanwhile (then it must not be trampled).
+  Future<void> restorePending(PendingPhase p) => _serial(() async {
+    if (state.active != null || state.pending != null) return;
+    await _repo.savePending(p);
+    _set(state.copyWith(pending: p));
   });
 
   /// Skips the current or upcoming break and starts the next focus phase.

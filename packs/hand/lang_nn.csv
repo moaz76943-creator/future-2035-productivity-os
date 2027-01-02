@@ -18,7 +18,7 @@ home.furniture,carpet,teppe
 home.furniture,curtain,gardin
 home.furniture,cushion,pute
 home.furniture,bench,benk
-home.furniture,cupboard,kjøkkenskap
+home.furniture,cupboard,skap
 home.furniture,crib,sprinkelseng
 home.furniture,hanger,kleshengar
 home.furniture,shoe rack,skohylle
@@ -108,11 +108,11 @@ home.bedding_laundry,clothesline,tørkesnor
 home.bedding_laundry,clothes peg,klesklype
 home.bedding_laundry,iron,strykjern
 home.bedding_laundry,ironing board,strykebrett
-home.bedding_laundry,laundry basket,skittentøyskorg
+home.bedding_laundry,laundry basket,kleskorg
 home.bedding_laundry,fabric softener,tøymjukar
 home.bedding_laundry,stain,flekk
 home.bedding_laundry,dryer,tørketrommel
-home.bedding_laundry,folded clothes,brett tøy
+home.bedding_laundry,folded clothes,bretta klede
 home.bedding_laundry,bed cover,sengeteppe
 home.bedding_laundry,prayer mat,bønnematte
 home.cooking_tools,pot,gryte
@@ -129,11 +129,11 @@ home.cooking_tools,rolling pin,kjevle
 home.cooking_tools,measuring cup,målebeger
 home.cooking_tools,pressure cooker,trykkoker
 home.cooking_tools,teapot,tekanne
-home.cooking_tools,tongs,grilltang
+home.cooking_tools,tongs,kjøkkentang
 home.cooking_tools,peeler,skreller
 home.cooking_tools,baking tray,stekebrett
 home.cooking_tools,lid,lok
-home.cooking_tools,mortar and pestle,morter
+home.cooking_tools,mortar and pestle,morter og støytar
 home.cooking_tools,oven mitt,grytelapp
 home.cooking_tools,blender,blender
 home.cooking_tools,strainer,sil
@@ -165,7 +165,7 @@ home.decor_light,picture frame,bilderamme
 home.decor_light,painting,måleri
 home.decor_light,wallpaper,tapet
 home.decor_light,clock,klokke
-home.decor_light,rug,løpar
+home.decor_light,rug,teppe
 home.decor_light,flower pot,blomsterpotte
 home.decor_light,night light,nattlampe
 home.decor_light,lantern,lykt
@@ -214,14 +214,14 @@ life.dairy_bakery,flour,mjøl
 life.dairy_bakery,dough,deig
 life.dairy_bakery,bakery,bakeri
 life.dairy_bakery,pie,pai
-life.dairy_bakery,muffin,muffins
+life.dairy_bakery,muffin,muffin
 life.dairy_bakery,baguette,baguette
 life.dairy_bakery,flatbread,flatbrød
 life.dairy_bakery,fresh cheese,fersk ost
 life.dairy_bakery,ghee,ghee
 life.dairy_bakery,cream cheese,kremost
 life.dairy_bakery,sliced bread,brød i skiver
-life.dairy_bakery,whole wheat bread,grovbrød
+life.dairy_bakery,whole wheat bread,fullkornsbrød
 life.dairy_bakery,egg,egg
 life.dairy_bakery,baked,bakt
 life.meat_fish,chicken,kylling
@@ -229,7 +229,7 @@ life.meat_fish,beef,storfekjøt
 life.meat_fish,lamb,lammekjøt
 life.meat_fish,mutton,sauekjøt
 life.meat_fish,fish,fisk
-life.meat_fish,shrimp,reker
+life.meat_fish,shrimp,reke
 life.meat_fish,tuna,tunfisk
 life.meat_fish,salmon,laks
 life.meat_fish,minced meat,kjøtdeig
@@ -267,9 +267,9 @@ life.sweets_snacks,sweet,søtsak
 life.sweets_snacks,baklava,baklava
 life.sweets_snacks,donut,smultring
 life.sweets_snacks,dried fruit,tørka frukt
-life.sweets_snacks,granola,müsli
+life.sweets_snacks,granola,granola
 life.sweets_snacks,pancake,pannekake
-life.sweets_snacks,snack,snacks
+life.sweets_snacks,snack,snack
 life.sweets_snacks,sugar,sukker
 life.sweets_snacks,sweetness,søtleik
 life.sweets_snacks,dessert,dessert
@@ -332,7 +332,7 @@ life.personal_care,razor,barberhøvel
 life.personal_care,perfume,parfyme
 life.personal_care,lotion,body lotion
 life.personal_care,sunscreen,solkrem
-life.personal_care,nail clipper,neglesaks
+life.personal_care,nail clipper,negleklippar
 life.personal_care,tissue,papirlommetørkle
 life.personal_care,deodorant,deodorant
 life.personal_care,hair oil,hårolje
@@ -357,7 +357,7 @@ life.medical,fever,feber
 life.medical,cough,hoste
 life.medical,cold,forkjøling
 life.medical,headache,hovudverk
-life.medical,stomachache,magesmerter
+life.medical,stomachache,mageverk
 life.medical,toothache,tannpine
 life.medical,pain,smerte
 life.medical,wound,sår
@@ -403,7 +403,7 @@ life.relationships,teacher,lærar
 life.relationships,guest,gjest
 life.relationships,host,vert
 life.relationships,relative,slektning
-life.relationships,cousin,fetter
+life.relationships,cousin,syskenbarn
 life.relationships,uncle,onkel
 life.relationships,aunt,tante
 life.relationships,grandfather,bestefar
@@ -451,7 +451,7 @@ life.hobbies,photography,fotografering
 life.hobbies,gardening,hagearbeid
 life.hobbies,cooking,matlaging
 life.hobbies,fishing,fiske
-life.hobbies,hiking,fjellvandring
+life.hobbies,hiking,fottur
 life.hobbies,cycling,sykling
 life.hobbies,swimming,symjing
 life.hobbies,chess,sjakk
@@ -478,7 +478,7 @@ life.kids_play,swing,huske
 life.kids_play,playground,leikeplass
 life.kids_play,kite,drake
 life.kids_play,balloon,ballong
-life.kids_play,crayon,fargeblyant
+life.kids_play,crayon,fargestift
 life.kids_play,coloring book,målebok
 life.kids_play,story,historie
 life.kids_play,hide and seek,gøymeleik
@@ -524,7 +524,7 @@ life.senses,touch,kjensle
 life.senses,see,se
 life.senses,hear,høyre
 life.senses,feel,føle
-life.senses,loud noise,sterk lyd
+life.senses,loud noise,høg støy
 life.senses,silence,stille
 life.senses,sweet taste,søt smak
 life.senses,bitter,bitter
@@ -647,7 +647,7 @@ study.phone_comm,video call,videosamtale
 study.phone_comm,ring,ringje
 study.phone_comm,answer the phone,svare på telefonen
 study.phone_comm,hang up,leggje på
-study.phone_comm,busy line,oppteken
+study.phone_comm,busy line,oppteken linje
 study.phone_comm,wrong number,feil nummer
 study.phone_comm,speak slowly,snakk sakte
 study.phone_comm,repeat please,gjenta ver så snill
@@ -656,7 +656,7 @@ study.phone_comm,leave a message,leggje att ei melding
 study.phone_comm,send,sende
 study.phone_comm,receive,ta imot
 study.phone_comm,attachment,vedlegg
-study.phone_comm,reply,svar
+study.phone_comm,reply,svare
 study.phone_comm,forward,vidaresende
 study.phone_comm,notification,varsel
 study.phone_comm,online,på nett
@@ -665,7 +665,7 @@ study.adverbs,never,aldri
 study.adverbs,sometimes,nokre gonger
 study.adverbs,often,ofte
 study.adverbs,usually,vanlegvis
-study.adverbs,rarely,sjelden
+study.adverbs,rarely,sjeldan
 study.adverbs,now,no
 study.adverbs,soon,snart
 study.adverbs,already,allereie
@@ -679,7 +679,7 @@ study.adverbs,well,bra
 study.adverbs,very,veldig
 study.adverbs,too,for mykje
 study.adverbs,almost,nesten
-study.adverbs,only,bare
+study.adverbs,only,berre
 study.adverbs,here,her
 study.adverbs,there,der
 study.adverbs,everywhere,overalt
@@ -706,15 +706,15 @@ study.prepositions,about,om
 study.prepositions,before,før
 study.prepositions,after,etter
 study.prepositions,during,i løpet av
-study.prepositions,until,til og med
-study.prepositions,across,på tvers
+study.prepositions,until,inntil
+study.prepositions,across,på tvers av
 study.prepositions,through,gjennom
 study.prepositions,towards,mot
 study.prepositions,around,rundt
 study.verbs_motion,go,gå
 study.verbs_motion,come,kome
 study.verbs_motion,walk,spasere
-study.verbs_motion,run,løpe
+study.verbs_motion,run,laupe
 study.verbs_motion,jump,hoppe
 study.verbs_motion,climb,klatre
 study.verbs_motion,enter,gå inn
@@ -781,8 +781,8 @@ study.business,service,teneste
 study.business,report,rapport
 study.business,goal,mål
 study.business,team leader,teamleiar
-study.business,interview,jobbintervju
-study.business,resume,cv
+study.business,interview,intervju
+study.business,resume,CV
 study.business,trade,handel
 study.documents,document,dokument
 study.documents,form,skjema
@@ -831,7 +831,7 @@ study.media_news,photo,bilete
 study.media_news,subscribe,abonnere
 study.media_news,publish,publisere
 study.media_news,read the news,lese nyheiter
-study.media_news,watch,se
+study.media_news,watch,sjå
 study.media_news,broadcast,kringkaste
 study.language_learning,word,ord
 study.language_learning,sentence,setning
@@ -854,7 +854,7 @@ study.language_learning,accent,aksent
 study.language_learning,native speaker,morsmålstalar
 study.language_learning,fluent,flytande
 study.language_learning,beginner,nybyrjar
-study.language_learning,advanced,viderekommen
+study.language_learning,advanced,vidarekommen
 study.language_learning,memorize,pugge
 study.language_learning,review,repetere
 study.exams_study,exam,eksamen
@@ -868,7 +868,7 @@ study.exams_study,textbook,lærebok
 study.exams_study,timetable,timeplan
 study.exams_study,schedule,tidsplan
 study.exams_study,revision,repetisjon
-study.exams_study,score,poengsum
+study.exams_study,score,poeng
 study.exams_study,diploma,vitnemål
 study.exams_study,degree,grad
 study.exams_study,scholarship,stipend
@@ -901,7 +901,7 @@ study.quantities,gram,gram
 study.quantities,liter,liter
 study.quantities,meter,meter
 study.quantities,kilometer,kilometer
-study.quantities,centimeter,centimeter
+study.quantities,centimeter,sentimeter
 study.quantities,piece,stykke
 study.quantities,bunch,bunt
 study.quantities,enough,nok
@@ -943,7 +943,7 @@ study.calendar,noon,middag
 study.calendar,midnight,midnatt
 study.calendar,calendar,kalender
 study.calendar,day of the month,dato
-study.calendar,holiday,helligdag
+study.calendar,holiday,heilagdag
 study.calendar,Ramadan,ramadan
 study.calendar,Eid,id
 world.geography,mountain,fjell
@@ -991,7 +991,7 @@ world.water_sea,lighthouse,fyrtårn
 world.water_sea,shell,skjel
 world.water_sea,coral,korall
 world.water_sea,sand,sand
-world.water_sea,deep,dyp
+world.water_sea,deep,djup
 world.water_sea,shallow,grunn
 world.water_sea,drop,dråpe
 world.countries,country,land
@@ -1021,7 +1021,7 @@ world.countries,Spain,Spania
 world.countries,Italy,Italia
 world.countries,United Kingdom,Storbritannia
 world.countries,United States,USA
-world.countries,Canada,Canada
+world.countries,Canada,Kanada
 world.countries,Brazil,Brasil
 world.countries,Nigeria,Nigeria
 world.countries,Morocco,Marokko
@@ -1048,7 +1048,7 @@ world.plants_trees,fruit tree,frukttre
 world.plants_trees,mango tree,mangotre
 world.plants_trees,banana tree,banantre
 world.plants_trees,bloom,blomstre
-world.plants_trees,grow,vokse
+world.plants_trees,grow,vekse
 world.plants_trees,plant,plante
 world.farm,farm,gard
 world.farm,farmer,bonde
@@ -1107,16 +1107,16 @@ world.environment,climate,klima
 world.environment,energy saving,energisparing
 world.environment,solar energy,solenergi
 world.environment,wind energy,vindkraft
-world.environment,clean air,ren luft
+world.environment,clean air,rein luft
 world.environment,drought,tørke
 world.environment,earthquake,jordskjelv
 world.environment,storm,storm
 world.environment,protect,beskytte
-world.environment,save water,spare vann
+world.environment,save water,spare vatn
 world.environment,plastic,plast
 world.environment,trash can,søppelkasse
 world.environment,reuse,gjenbruke
-world.environment,green,grønn
+world.environment,green,grøn
 world.environment,wildlife,dyreliv
 world.environment,natural resources,naturressursar
 world.environment,planet earth,planeten jorda
@@ -1140,7 +1140,7 @@ world.buildings_places,factory,fabrikk
 world.buildings_places,bakery,bakeri
 world.buildings_places,pharmacy,apotek
 world.buildings_places,university,universitet
-world.buildings_places,bridge,bro
+world.buildings_places,bridge,bru
 world.buildings_places,tower,tårn
 world.buildings_places,castle,slott
 world.buildings_places,village,bygd
@@ -1192,7 +1192,7 @@ world.airport,visa,visum
 world.airport,baggage claim,bagasjeutlevering
 world.airport,take off,ta av
 world.airport,land,lande
-world.airport,round trip,returreise
+world.airport,round trip,tur-retur-reise
 world.airport,terminal,terminal
 world.hotel_tourism,hotel,hotell
 world.hotel_tourism,room,rom
@@ -1218,11 +1218,11 @@ world.hotel_tourism,view,utsyn
 world.hotel_tourism,ancient site,historisk stad
 world.hotel_tourism,travel bag,reisebag
 world.sports_fitness,exercise,trening
-world.sports_fitness,run,løping
+world.sports_fitness,run,laup
 world.sports_fitness,walk,gåtur
 world.sports_fitness,stretch,tøying
-world.sports_fitness,push-up,armhevingar
-world.sports_fitness,sit-up,situps
+world.sports_fitness,push-up,armheving
+world.sports_fitness,sit-up,situp
 world.sports_fitness,yoga,yoga
 world.sports_fitness,gym,treningssenter
 world.sports_fitness,coach,trenar
@@ -1260,7 +1260,7 @@ world.professions,plumber,røyrleggjar
 world.professions,electrician,elektrikar
 world.professions,mechanic,mekanikar
 world.professions,cook,kokk
-world.professions,shopkeeper,butikkeier
+world.professions,shopkeeper,butikkeigar
 world.professions,accountant,rekneskapsførar
 world.professions,programmer,programmerar
 world.professions,writer,forfattar
@@ -1276,7 +1276,7 @@ world.workplace_tools,eraser,viskelêr
 world.workplace_tools,marker,tusjpenn
 world.workplace_tools,notepad,notatblokk
 world.workplace_tools,calculator,kalkulator
-world.workplace_tools,whiteboard,tavle
+world.workplace_tools,whiteboard,kvittavle
 world.workplace_tools,projector,projektor
 world.workplace_tools,photocopier,kopimaskin
 world.workplace_tools,paper clip,binders
@@ -1309,10 +1309,10 @@ world.safety,red light,raudt lys
 world.safety,green light,grønt lys
 world.safety,speed limit,fartsgrense
 world.safety,accident,ulykke
-world.safety,lost,vilfaren
+world.safety,lost,villfaren
 world.safety,slippery,glatt
 world.safety,do not touch,ikkje rør
-world.safety,no entry,ingen adgang
+world.safety,no entry,ingen tilgang
 world.safety,careful driving,køyr forsiktig
 world.directions,left,venstre
 world.directions,right,høgre
@@ -1361,10 +1361,10 @@ world.shapes_sizes,striped,stripete
 world.shapes_sizes,dotted,prikkete
 world.shapes_sizes,size,storleik
 world.shapes_sizes,shape,form
-world.shapes_sizes,corner point,spiss
+world.shapes_sizes,corner point,hjørnepunkt
 world.materials,wood,tre
 world.materials,metal,metall
-world.materials,iron metal,jern
+world.materials,iron metal,jarn
 world.materials,steel,stål
 world.materials,gold,gull
 world.materials,silver,sølv
@@ -1413,7 +1413,7 @@ world.farm_pets,cat,katt
 world.farm_pets,dog,hund
 world.farm_pets,horse,hest
 world.farm_pets,donkey,esel
-world.farm_pets,cow farm,storfe
+world.farm_pets,cow farm,ku
 world.farm_pets,buffalo,bøffel
 world.farm_pets,goat farm,tamgeit
 world.farm_pets,sheep farm,tamsau
@@ -1456,7 +1456,7 @@ world.birds_insects,wing,vengje
 world.birds_insects,nest,reir
 world.birds_insects,feather,fjør
 world.birds_insects,beehive,bikube
-world.sea_life,fish,fiskeart
+world.sea_life,fish,fisk
 world.sea_life,whale,kval
 world.sea_life,dolphin,delfin
 world.sea_life,shark,hai
@@ -1479,7 +1479,7 @@ life.body_health,lip,lepp
 life.body_health,forehead,panne
 life.body_health,eyebrow,augnebryn
 life.body_health,eyelash,augevipp
-life.body_health,palm,håndflate
+life.body_health,palm,handflate
 life.body_health,fist,knyttneve
 life.body_health,thumb,tommel
 life.body_health,nail,negl
@@ -1508,12 +1508,12 @@ life.relationships,family,familie
 life.relationships,parents,foreldre
 life.relationships,brother-in-law,svoger
 life.relationships,orphan,foreldrelaus
-life.relationships,widow,enke
+life.relationships,widow,enkje
 life.relationships,leader,leiar
 life.relationships,member,medlem
 life.relationships,group,gruppe
 life.relationships,crowd,folkemengd
-life.relationships,pair of friends,vener
+life.relationships,pair of friends,vennepar
 study.verbs_daily,give,gi
 study.verbs_daily,take,ta
 study.verbs_daily,make,lage
@@ -1532,7 +1532,7 @@ study.verbs_daily,try,prøve
 study.verbs_daily,use,bruke
 study.verbs_daily,change,endre
 study.verbs_daily,build,byggje
-study.verbs_daily,break,øydeleggje
+study.verbs_daily,break,bryte
 study.verbs_daily,fix,reparere
 study.verbs_daily,cut,skjere
 study.verbs_daily,wash,vaske
@@ -1562,7 +1562,7 @@ study.verbs_daily,sweep,feie
 study.verbs_daily,pray,be
 study.verbs_daily,rest,kvile
 study.verbs_daily,born,bli fødd
-study.verbs_daily,grow up,veksje opp
+study.verbs_daily,grow up,vekse opp
 study.verbs_daily,die,døy
 life.produce,grape,drue
 life.produce,apple,eple
@@ -1593,7 +1593,7 @@ life.produce,lettuce,salat
 life.produce,coriander,koriander
 life.produce,parsley,persille
 life.produce,mint,mynte
-life.produce,green chili,grønn chili
+life.produce,green chili,grøn chili
 life.spices_grains,oil,olje
 life.spices_grains,salt,salt
 life.spices_grains,black pepper,svart pepar
@@ -1605,7 +1605,7 @@ life.spices_grains,clove,nellik
 life.spices_grains,vinegar,eddik
 life.spices_grains,lentils,linser
 life.spices_grains,chickpeas,kikerter
-life.spices_grains,oats,havregryn
+life.spices_grains,oats,havre
 life.spices_grains,semolina,semulegryn
 life.spices_grains,yeast,gjær
 life.spices_grains,baking powder,bakepulver
@@ -1634,11 +1634,11 @@ life.clothing,pajamas,pysjamas
 life.clothing,traditional dress,tradisjonell drakt
 life.clothing,headscarf,skaut
 life.clothing,turban,turban
-life.clothing,cap,lue
+life.clothing,cap,caps
 life.clothing,raincoat,regnjakke
-life.clothing,gloves clothing,vinterhanskar
+life.clothing,gloves clothing,hanskar
 life.clothing,umbrella,paraply
-life.clothing,uniform clothing,arbeidsklede
+life.clothing,uniform clothing,uniform
 home.furniture,sofa bed,sovesofa
 home.furniture,bunk bed,køyeseng
 home.furniture,dressing table,sminkebord
@@ -1652,7 +1652,7 @@ home.house_rooms,children's room,barnerom
 home.house_rooms,prayer room,bønerom
 home.house_rooms,terrace,terrasse
 home.house_rooms,porch,veranda
-home.house_rooms,courtyard,indre gard
+home.house_rooms,courtyard,innergard
 home.house_rooms,pantry,spiskammer
 home.house_rooms,stairs,trapper
 home.house_rooms,chimney,skorstein
@@ -1668,9 +1668,9 @@ home.tools_repair,hole,hol
 home.tools_repair,tool,verktøy
 home.tools_repair,measure,måle
 home.tools_repair,tighten,stramme
-home.tools_repair,loosen,løsne
+home.tools_repair,loosen,slakke
 home.tools_repair,paint wall,male vegg
-home.electronics,earphones,øyrepropper
+home.electronics,earphones,øyreproppar
 home.electronics,microphone,mikrofon
 home.electronics,webcam,webkamera
 home.electronics,hard drive,harddisk
@@ -1691,18 +1691,18 @@ home.electronics,turn on,slå på
 home.electronics,turn off,slå av
 home.electronics,charge,lade
 home.electronics,plug in,kople til
-life.drinks,cup of tea,en kopp te
-life.drinks,cup of water,eit glas vatn
+life.drinks,cup of tea,ein kopp te
+life.drinks,cup of water,ein kopp vatn
 life.drinks,glass,glas
 life.drinks,bottle,flaske
 life.drinks,jug,mugge
 life.drinks,straw,sugerøyr
 life.drinks,sugar in tea,sukker i te
 life.drinks,black tea,svart te
-life.drinks,spiced tea,krydret te
+life.drinks,spiced tea,krydra te
 life.drinks,sweet drink,søt drikke
 life.drinks,sip,nippe
-life.drinks,quench thirst,slokke tørsten
+life.drinks,quench thirst,sløkkje tørsten
 life.drinks,pour water,helle vatn
 life.drinks,boiled water,kokt vatn
 life.dairy_bakery,paneer,paneer
@@ -1745,7 +1745,7 @@ life.restaurant,tray,brett
 life.personal_care,shaving,barbering
 life.personal_care,brushing teeth,tannpuss
 life.personal_care,washing hair,hårvask
-life.personal_care,trimming nails,neglestell
+life.personal_care,trimming nails,negleklipping
 life.personal_care,combing hair,gre håret
 life.personal_care,ablution,rituell vask
 life.personal_care,bathroom mirror,baderomsspegel
@@ -1759,7 +1759,7 @@ life.medical,sick,sjuk
 life.medical,sore throat,vondt i halsen
 life.medical,runny nose,rennande nase
 life.medical,sneeze,nyse
-life.medical,dizzy,svimmelheit
+life.medical,dizzy,svimmel
 life.medical,vomit,oppkast
 life.medical,diarrhea,diaré
 life.medical,rash,utslett
@@ -1773,7 +1773,7 @@ life.medical,ointment,salve
 life.medical,wheelchair,rullestol
 life.medical,crutches,krykkjer
 life.medical,health,helse
-life.medical,rest,hvile
+life.medical,rest,kvile
 life.shopping,bargain,prute
 life.shopping,sale,sal
 life.shopping,brand,merke
@@ -1794,13 +1794,13 @@ life.shopping,grocery store,daglegvarebutikk
 life.hobbies,reading books,boklesing
 life.hobbies,painting pictures,biletmåling
 life.hobbies,taking photos,ta bilete
-life.hobbies,growing plants,planting
+life.hobbies,growing plants,plantedyrking
 life.hobbies,bird watching,fuglekikking
 life.hobbies,walking in the park,tur i parken
 life.hobbies,board game,brettspel
 life.hobbies,carrom,carrom
 life.hobbies,ludo,ludo
-life.hobbies,jigsaw,legepuslespel
+life.hobbies,jigsaw,puslespel
 life.hobbies,embroidery,broderi
 life.hobbies,pottery,keramikk
 life.hobbies,woodwork,trearbeid

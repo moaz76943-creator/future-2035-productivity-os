@@ -106,7 +106,7 @@ home.bedding_laundry,detergent,
 home.bedding_laundry,washing machine,
 home.bedding_laundry,clothesline,
 home.bedding_laundry,clothes peg,
-home.bedding_laundry,iron,fè
+home.bedding_laundry,iron,fè a repase
 home.bedding_laundry,ironing board,
 home.bedding_laundry,laundry basket,
 home.bedding_laundry,fabric softener,
@@ -286,7 +286,7 @@ life.cooking_methods,peel,
 life.cooking_methods,mix,melanje
 life.cooking_methods,knead,
 life.cooking_methods,pour,vide
-life.cooking_methods,season,sezon
+life.cooking_methods,season,sezone
 life.cooking_methods,wash vegetables,
 life.cooking_methods,cook,kwit manje
 life.cooking_methods,heat,chofe
@@ -375,7 +375,7 @@ life.personality,kind,jantan
 life.personality,honest,onèt
 life.personality,brave,brav
 life.personality,patient,
-life.personality,polite,pwòp
+life.personality,polite,poli
 life.personality,generous,jenere
 life.personality,funny,komik
 life.personality,smart,entelijan
@@ -449,7 +449,7 @@ life.hobbies,drawing,desen
 life.hobbies,painting,
 life.hobbies,photography,fotografi
 life.hobbies,gardening,jardinaj
-life.hobbies,cooking,kwizin
+life.hobbies,cooking,kwit manje
 life.hobbies,fishing,lapèch
 life.hobbies,hiking,
 life.hobbies,cycling,
@@ -469,7 +469,7 @@ life.hobbies,badminton,
 life.hobbies,volunteering,
 life.hobbies,learning,aprann
 life.kids_play,toy,jwouèt
-life.kids_play,ball,balon
+life.kids_play,ball,boul
 life.kids_play,doll,poupe
 life.kids_play,puzzle piece,
 life.kids_play,building blocks,
@@ -477,7 +477,7 @@ life.kids_play,slide,
 life.kids_play,swing,
 life.kids_play,playground,
 life.kids_play,kite,kap
-life.kids_play,balloon,boul
+life.kids_play,balloon,balon
 life.kids_play,crayon,
 life.kids_play,coloring book,
 life.kids_play,story,istwa
@@ -693,7 +693,7 @@ study.prepositions,above,
 study.prepositions,between,ant
 study.prepositions,behind,dèyè
 study.prepositions,in front of,devan
-study.prepositions,next to,bò
+study.prepositions,next to,bò kote
 study.prepositions,near,toupre
 study.prepositions,inside,andedan
 study.prepositions,outside,deyò
@@ -747,7 +747,7 @@ study.verbs_mind,imagine,imajine
 study.verbs_mind,learn,aprann
 study.verbs_mind,wonder,
 study.verbs_mind,guess,devine
-study.verbs_mind,doubt,dout
+study.verbs_mind,doubt,doute
 study.verbs_mind,hope,espere
 study.verbs_mind,want,vle
 study.verbs_mind,need,bezwen
@@ -792,7 +792,7 @@ study.documents,identity card,
 study.documents,certificate,
 study.documents,letter,lèt
 study.documents,envelope,
-study.documents,stamp,koshon
+study.documents,stamp,tenb
 study.documents,copy,
 study.documents,original,
 study.documents,application form,
@@ -883,7 +883,7 @@ study.exams_study,knowledge,konesans
 study.exams_study,concentrate,
 study.quantities,a lot,anpil
 study.quantities,a little,yon ti kras
-study.quantities,many,anpil moun
+study.quantities,many,anpil
 study.quantities,few,kèk
 study.quantities,some,
 study.quantities,all,tout
@@ -1005,7 +1005,7 @@ world.countries,Egypt,Ejip
 world.countries,Jordan,
 world.countries,Syria,Siri
 world.countries,Iraq,Irak
-world.countries,Turkey,Tik
+world.countries,Turkey,Tiki
 world.countries,Iran,
 world.countries,India,End
 world.countries,Pakistan,
@@ -1373,7 +1373,7 @@ world.materials,aluminum,
 world.materials,glass material,
 world.materials,plastic material,
 world.materials,rubber,kawotchou
-world.materials,leather,po
+world.materials,leather,kwi
 world.materials,cotton fabric,koton
 world.materials,wool,lenn
 world.materials,silk,swa
@@ -1479,7 +1479,7 @@ life.body_health,lip,lèv
 life.body_health,forehead,fwon
 life.body_health,eyebrow,
 life.body_health,eyelash,
-life.body_health,palm,pla men
+life.body_health,palm,plat men
 life.body_health,fist,pwen
 life.body_health,thumb,pous
 life.body_health,nail,zong
@@ -1616,7 +1616,7 @@ life.spices_grains,garlic clove,lay
 life.spices_grains,cooking oil,
 life.clothing,shirt,chemiz
 life.clothing,trousers,pantalon
-life.clothing,dress,rad
+life.clothing,dress,wòb
 life.clothing,skirt,jip
 life.clothing,coat,manto
 life.clothing,sweater,chanday

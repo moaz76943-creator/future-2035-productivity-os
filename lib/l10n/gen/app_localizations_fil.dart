@@ -891,7 +891,7 @@ class AppLocalizationsFil extends AppLocalizations {
   String get eventKindEvent => 'Event';
 
   @override
-  String get eventKindTimeBlock => 'Time block';
+  String get eventKindTimeBlock => 'Nakalaang oras';
 
   @override
   String get eventKindFocus => 'Session ng focus';
@@ -1664,7 +1664,7 @@ class AppLocalizationsFil extends AppLocalizations {
   String get themeLight => 'Maliwanag';
 
   @override
-  String get themeDark => 'Madilim';
+  String get themeDark => 'Banayad';
 
   @override
   String get themeSystem => 'Sistema';
@@ -1676,7 +1676,7 @@ class AppLocalizationsFil extends AppLocalizations {
   String get settingsReduceMotionDesc => 'Bawasan ang mga animation at gumagalaw na background';
 
   @override
-  String get settingsFocus => 'Focus timer';
+  String get settingsFocus => 'Timer sa pagtuon';
 
   @override
   String get settingsWorkLength => 'Tagal ng focus';
@@ -1898,7 +1898,7 @@ class AppLocalizationsFil extends AppLocalizations {
   String get notifChannelRemindersDesc => 'Mga paalala sa gawain, event, gawi at layunin';
 
   @override
-  String get notifChannelFocus => 'Focus timer';
+  String get notifChannelFocus => 'Timer sa pagtuon';
 
   @override
   String get notifChannelFocusDesc => 'Mga alerto kapag natapos ang session ng focus o pahinga';
@@ -2784,7 +2784,7 @@ class AppLocalizationsFil extends AppLocalizations {
       'Piliin ang wika para sa buong app. Ipinapakita ang mga pangalan sa sarili nilang wika.';
 
   @override
-  String get settingsThemeHint => 'Maliwanag, madilim o sundin ang system';
+  String get settingsThemeHint => 'Pumili ng tema';
 
   @override
   String settingsDecrease(String setting) {
@@ -3912,7 +3912,7 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get soundsWithFocusHint =>
-      'Nagsisimula ang iyong halo sa isang session ng focus at humihinto sa mga pahinga.';
+      'Tutunog ang mga pinili mong tunog kapag nagsimula ang session at hihinto muna habang nagpapahinga ka.';
 
   @override
   String get soundsSavedMixes => 'Mga naka-save na halo';
@@ -4317,12 +4317,6 @@ class AppLocalizationsFil extends AppLocalizations {
   @override
   String get faqSoundsA =>
       'Mag-on ng hanggang anim na totoong recording, itakda ang lakas ng bawat isa at i-save ang halo ayon sa pangalan. Patuloy silang tumutugtog sa background, at mapapahinto sila ng sleep timer. Walang musikang ginagamit.';
-
-  @override
-  String get faqReadingQ => 'Paano ko babasahin ang sarili kong mga teksto?';
-
-  @override
-  String get faqReadingA => 'Buksan ang Reading Studio, magdagdag ng teksto o file at basahin ito sa iyong paraan. I-tap ang pangungusap para marinig ito at i-save bilang flashcard. Puwedeng tumugtog ang mahinahong tunog ng kalikasan habang nagbabasa.';
 
   @override
   String get faqCalendarQ => 'Kaya bang ipakita ng kalendaryo ang mga petsang Hijri?';
@@ -4914,7 +4908,7 @@ class AppLocalizationsFil extends AppLocalizations {
   String get focusCalmPacingHint => 'Buong minuto at ang ring lang, walang tumitiktak na segundo';
 
   @override
-  String get focusImmersive => 'Immersive mode';
+  String get focusImmersive => 'Mode na walang abala';
 
   @override
   String notesMovedToNotebook(String name) {
@@ -5531,4 +5525,11 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Default na larawan';
+
+  @override
+  String get faqReadingQ => 'Paano ko babasahin ang sarili kong mga teksto?';
+
+  @override
+  String get faqReadingA =>
+      'Buksan ang Reading Studio, magdagdag ng teksto o file at basahin ito sa iyong paraan. I-tap ang pangungusap para marinig ito at i-save bilang flashcard. Puwedeng tumugtog ang mahinahong tunog ng kalikasan habang nagbabasa.';
 }

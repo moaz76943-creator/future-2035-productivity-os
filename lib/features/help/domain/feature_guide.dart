@@ -107,6 +107,14 @@ final featureGuide = <GuideEntry>[
     answer: (l) => l.faqGamesA,
   ),
   GuideEntry(
+    id: 'learn',
+    route: Routes.learn,
+    icon: Icons.translate_rounded,
+    hue: ModuleHue.flashcards,
+    question: (l) => l.faqLearnQ,
+    answer: (l) => l.faqLearnA,
+  ),
+  GuideEntry(
     id: 'import',
     route: Routes.flashcards,
     icon: Icons.upload_file_rounded,

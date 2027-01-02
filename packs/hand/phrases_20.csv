@@ -20,7 +20,7 @@ phrases.dir_ask,it is on the left,إنه على اليسار,Este pe stânga,Bal
 phrases.dir_ask,it is on the right,إنه على اليمين,Este pe dreapta,Jobbra van,Se on oikealla,Είναι δεξιά,Отдясно е,Det er til højre
 phrases.dir_ask,it is straight ahead,إنه أمامك مباشرة,Este drept înainte,Egyenesen előre van,Se on suoraan edessä,Είναι ευθεία μπροστά,Направо е,Det er lige frem
 phrases.shop_find,I need a charger,أحتاج إلى شاحن,Am nevoie de un încărcător,Töltőre van szükségem,Tarvitsen laturin,Χρειάζομαι έναν φορτιστή,Трябва ми зарядно,Jeg har brug for en oplader
-phrases.shop_find,where is the checkout,أين الدفع,Unde este casa,Hol van a pénztár,Missä kassa on,Πού είναι το ταμείο,Къде е касата,Hvor er kassen
+phrases.shop_find,where is the checkout,أين صندوق الدفع,Unde este casa,Hol van a pénztár,Missä kassa on,Πού είναι το ταμείο,Къде е касата,Hvor er kassen
 phrases.shop_find,do you sell water,هل تبيعون الماء,Vindeți apă,Árulnak vizet,Myyttekö vettä,Πουλάτε νερό,Продавате ли вода,Sælger I vand
 phrases.shop_price,is this price final,هل هذا السعر نهائي,Acesta este prețul final,Ez a végső ár,Onko tämä lopullinen hinta,Είναι αυτή η τελική τιμή,Това ли е крайната цена,Er det her den endelige pris
 phrases.shop_price,can I pay by card,هل يمكنني الدفع بالبطاقة,Pot plăti cu cardul,Fizethetek kártyával,Voinko maksaa kortilla,Μπορώ να πληρώσω με κάρτα,Мога ли да платя с карта,Kan jeg betale med kort
@@ -33,7 +33,7 @@ phrases.eat_order,I would like a small portion,أريد حصة صغيرة,Aș do
 phrases.eat_order,do you have a children menu,هل لديكم قائمة للأطفال,Aveți meniu pentru copii,Van gyerekmenüjük,Onko teillä lastenlistaa,Έχετε παιδικό μενού,Имате ли детско меню,Har I en børnemenu
 phrases.eat_diet,I do not eat fish,لا آكل السمك,Nu mănânc pește,Nem eszem halat,En syö kalaa,Δεν τρώω ψάρι,Не ям риба,Jeg spiser ikke fisk
 phrases.eat_diet,is it gluten free,هل هو خالٍ من الغلوتين,Este fără gluten,Gluténmentes,Onko tämä gluteeniton,Είναι χωρίς γλουτένη,Без глутен ли е,Er det glutenfrit
-phrases.eat_bill,could we have the bill,هل يمكننا الحصول على الفاتورة,Putem avea nota de plată,Kérhetnénk a számlát,Voimmeko saada laskun,Μπορούμε να έχουμε τον λογαριασμό,Може ли сметката,Må vi få regningen
+phrases.eat_bill,could we have the bill,هل يمكننا الحصول على الفاتورة,Putem avea nota de plată,Kérhetnénk a számlát,Voimmeko saada laskun,Μπορείτε να μας φέρετε τον λογαριασμό,Може ли сметката,Må vi få regningen
 phrases.pain,my back hurts,ظهري يؤلمني,Mă doare spatele,Fáj a hátam,Selkääni sattuu,Πονάει η πλάτη μου,Боли ме гърбът,Jeg har ondt i ryggen
 phrases.pain,my throat is sore,حلقي يؤلمني,Mă doare gâtul,Fáj a torkom,Kurkkuani särkee,Πονάει ο λαιμός μου,Боли ме гърлото,Jeg har ondt i halsen
 phrases.pain,my leg hurts,ساقي تؤلمني,Mă doare piciorul,Fáj a lábam,Jalkaani sattuu,Πονάει το πόδι μου,Боли ме кракът,Jeg har ondt i benet
@@ -41,7 +41,7 @@ phrases.pharmacy,do you have something for a cold,هل لديكم شيء للز�
 phrases.pharmacy,how many times a day,كم مرة في اليوم,De câte ori pe zi,Naponta hányszor,Kuinka monta kertaa päivässä,Πόσες φορές την ημέρα,Колко пъти на ден,Hvor mange gange om dagen
 phrases.emergency,I need help,أحتاج إلى مساعدة,Am nevoie de ajutor,Segítségre van szükségem,Tarvitsen apua,Χρειάζομαι βοήθεια,Нужна ми е помощ,Jeg har brug for hjælp
 phrases.emergency,I have been in an accident,تعرضت لحادث,Am avut un accident,Balesetem volt,Olen joutunut onnettomuuteen,Είχα ένα ατύχημα,Претърпях злополука,Jeg har været ude for en ulykke
-phrases.office,could we move the meeting,هل يمكننا تأجيل الاجتماع,Putem muta ședința,Át tudnánk tenni a megbeszélést,Voimmeko siirtää kokouksen,Μπορούμε να μετακινήσουμε τη συνάντηση,Може ли да преместим срещата,Kan vi flytte mødet
+phrases.office,could we move the meeting,هل يمكننا تغيير موعد الاجتماع,Putem muta ședința,Át tudnánk tenni a megbeszélést,Voimmeko siirtää kokouksen,Μπορούμε να μετακινήσουμε τη συνάντηση,Може ли да преместим срещата,Kan vi flytte mødet
 phrases.office,I will be on leave tomorrow,سأكون في إجازة غدًا,Mâine sunt în concediu,Holnap szabadnapos vagyok,Huomenna olen vapaalla,Αύριο έχω άδεια,Утре съм в отпуск,Jeg har fri i morgen
 phrases.office,please check the document,يرجى مراجعة المستند,"Vă rog, verificați documentul","Kérem, ellenőrizze a dokumentumot","Tarkistakaa asiakirja, kiitos",Παρακαλώ ελέγξτε το έγγραφο,"Моля, проверете документа",Tjek venligst dokumentet
 phrases.meeting,could you share your screen,هل يمكنك مشاركة شاشتك,Puteți partaja ecranul,Meg tudná osztani a képernyőjét,Voisitteko jakaa näyttönne,Μπορείτε να μοιραστείτε την οθόνη σας,Можете ли да споделите екрана си,Kan I dele jeres skærm
@@ -59,7 +59,7 @@ phrases.feel,I am proud of you,أفتخر بك,Mă mândresc cu tine,Büszke vag
 phrases.feel,I feel better today,أشعر بتحسن اليوم,Azi mă simt mai bine,Ma jobban érzem magam,Tänään voin paremmin,Σήμερα νιώθω καλύτερα,Днес се чувствам по-добре,I dag har jeg det bedre
 phrases.opinion,that is a great idea,هذه فكرة رائعة,E o idee excelentă,Ez remek ötlet,Se on loistava idea,Είναι μια εξαιρετική ιδέα,Това е чудесна идея,Det er en god idé
 phrases.friends,I enjoy your company,أستمتع بصحبتك,Îmi place compania ta,Jó veled lenni,Viihdyn seurassasi,Μου αρέσει η παρέα σου,Приятно ми е с теб,Jeg nyder dit selskab
-phrases.invite,shall we go for a walk,هل نذهب في نزهة,Mergem la o plimbare,Menjünk sétálni,Mennäänkö kävelylle,Πάμε μια βόλτα,Да отидем ли на разходка,Skal vi gå en tur
+phrases.invite,shall we go for a walk,هل نذهب في نزهة سيرًا على الأقدام,Mergem la o plimbare,Menjünk sétálni,Mennäänkö kävelylle,Πάμε μια βόλτα,Да отидем ли на разходка,Skal vi gå en tur
 phrases.invite,let us have coffee together,لنشرب القهوة معًا,Hai să bem o cafea împreună,Igyunk együtt egy kávét,Juodaan kahvit yhdessä,Ας πιούμε έναν καφέ μαζί,Да изпием кафе заедно,Lad os drikke kaffe sammen
 phrases.time_plans,see you at noon,أراك عند الظهر,Ne vedem la prânz,Délben találkozunk,Nähdään keskipäivällä,Τα λέμε το μεσημέρι,До обяд,Vi ses klokken tolv
 phrases.time_plans,I am busy this afternoon,لدي ارتباط بعد الظهر,Am treabă în această după-amiază,Ma délután elfoglalt vagyok,Olen varattu tänä iltapäivänä,Έχω δουλειές σήμερα το απόγευμα,Имам ангажименти днес следобед,Jeg har travlt i eftermiddag
@@ -72,4 +72,4 @@ phrases.routine_talk,I go for a walk every day,أتمشى كل يوم,În fiecar
 phrases.routine_talk,I read before bed,أقرأ قبل النوم,Citesc înainte de culcare,Lefekvés előtt olvasok,Luen ennen nukkumaanmenoa,Διαβάζω πριν κοιμηθώ,Чета преди лягане,Jeg læser før sengetid
 phrases.smalltalk,how was your day,كيف كان يومك,Cum a fost ziua ta,Milyen volt a napod,Millainen päiväsi oli,Πώς ήταν η μέρα σου,Как мина денят ти,Hvordan har din dag været
 phrases.smalltalk,what do you think of this city,ما رأيك في هذه المدينة,Ce părere ai despre acest oraș,Mit gondolsz erről a városról,Mitä pidät tästä kaupungista,Τι σκέφτεσαι για αυτή την πόλη,Какво мислиш за този град,Hvad synes du om denne by
-phrases.smalltalk,do you like it here,هل يعجبك المكان هنا,Îți place aici,Tetszik itt,Pidätkö täällä olosta,Σου αρέσει εδώ,Харесва ли ти тук,Kan du lide dig her
+phrases.smalltalk,do you like it here,هل يعجبك المكان هنا,Îți place aici,Tetszik itt,Pidätkö täällä olosta,Σου αρέσει εδώ,Харесва ли ти тук,Kan du lide at være her

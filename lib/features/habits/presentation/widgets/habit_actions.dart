@@ -9,6 +9,7 @@ import '../../../../core/providers/core_providers.dart';
 import '../../../../core/time/clock.dart';
 import '../../application/habits_providers.dart';
 import '../../../../core/design_system/components/app_sheet.dart';
+import '../../../../shared/widgets/dialogs.dart';
 
 /// Tap on a check-in: adds one up to the daily target. Once the target is
 /// reached, a tap opens the adjust sheet instead of over-counting.
@@ -75,6 +76,13 @@ Future<void> showCheckInAdjustSheet(
             onTap: () {
               Navigator.pop(ctx);
               repo.setCount(habit.id, day, count - 1);
+              // One mistaken tap must not cost the day's count: offer undo
+              // in place, restoring the exact snapshot from before.
+              showUndoSnack(
+                context,
+                '${habit.name} · ${l10n.habitsDecrease}',
+                onUndo: () => repo.setCount(habit.id, day, count),
+              );
             },
           ),
           ListTile(
@@ -85,6 +93,11 @@ Future<void> showCheckInAdjustSheet(
             onTap: () {
               Navigator.pop(ctx);
               repo.setCount(habit.id, day, 0);
+              showUndoSnack(
+                context,
+                '${habit.name} · ${l10n.habitsResetToday}',
+                onUndo: () => repo.setCount(habit.id, day, count),
+              );
             },
           ),
           const SizedBox(height: Space.sm),

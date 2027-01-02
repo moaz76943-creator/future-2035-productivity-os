@@ -2,11 +2,12 @@ import csv, glob, json, os, re, shutil, subprocess, sys, time, urllib.request
 from collections import defaultdict
 from datetime import datetime, timezone
 
-os.chdir(os.path.expanduser("~/future-2035-productivity-os"))
+PACK_TOOLS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ai", "packs")
+sys.path.insert(0, PACK_TOOLS)
+from seed_input import stage_list, wrong_script
+from ai.provider_http import APPROVED_MODELS, open_provider
+
 LOG_DIR = "packs/auto_batches"
-os.makedirs(LOG_DIR, exist_ok=True)
-os.makedirs("packs/backup", exist_ok=True)
-os.makedirs("packs/built", exist_ok=True)
 
 LOG_FILE = os.path.join(LOG_DIR, "full_suite.log")
 DONE_FILE = os.path.join(LOG_DIR, "full_suite_done.txt")
@@ -23,11 +24,11 @@ def log(msg: str):
 
 def load_language_rules_hint() -> str:
     hints = []
-    for p in ("packs/language_rules.json", "packs/LANGUAGE_RULES.md"):
+    for p in ("packs/language_rules.json",):
         if os.path.isfile(p):
             try:
-                txt = open(p, encoding="utf-8", errors="replace").read()
-                hints.append(txt[:1800])
+                with open(p, encoding="utf-8") as stream:
+                    hints.append(stream.read(1800))
             except Exception:
                 pass
     return "\n---\n".join(hints)
@@ -40,55 +41,51 @@ def get_supported_languages() -> list:
             langs.append(code)
     if langs:
         return langs
-    return [
-        "en", "de", "es", "fr", "it", "pt-BR", "nl", "ru", "tr", "fa",
-        "ur", "ckb", "ku", "ja", "ko", "zh-CN", "hi", "bn", "id", "ms",
-        "sv", "no", "nb", "nn", "da", "fi", "pl", "cs", "ro", "el", "uk"
-    ]
+    with open("lib/l10n/languages.json", encoding="utf-8") as stream:
+        return [row["code"] for row in json.load(stream)
+                if not row.get("base") and row["code"].lower() not in EXCLUDED]
 
 def detect_model(api_key: str) -> str:
     try:
-        raw = urllib.request.urlopen(
-            f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}", timeout=25
-        ).read().decode("utf-8")
+        req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models")
+        req.add_unredirected_header("x-goog-api-key", api_key)
+        with open_provider(req, timeout=25) as response:
+            raw = response.read().decode("utf-8")
         data = json.loads(raw)
-        cands = [
-            m["name"].replace("models/", "")
-            for m in data.get("models", [])
-            if "generateContent" in m.get("supportedGenerationMethods", [])
-            and "gemini" in m["name"]
-            and not any(x in m["name"] for x in ("tts", "image", "embedding", "aqa", "vision"))
-        ]
-        cands.sort(key=lambda s: ("flash" not in s, "lite" in s, s))
+        available = {m["name"].removeprefix("models/") for m in data.get("models", [])
+                     if "generateContent" in m.get("supportedGenerationMethods", [])}
+        cands = [name for name in APPROVED_MODELS if name in available]
         payload = json.dumps({"contents": [{"parts": [{"text": "Reply OK"}]}]}).encode("utf-8")
         for m in cands[:10]:
             req = urllib.request.Request(
-                f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent?key={api_key}",
+                f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
                 data=payload,
                 headers={"Content-Type": "application/json"},
             )
+            req.add_unredirected_header("x-goog-api-key", api_key)
             try:
-                with urllib.request.urlopen(req, timeout=20) as r:
+                with open_provider(req, timeout=20) as r:
                     if r.status == 200:
                         return m
             except Exception:
                 continue
     except Exception:
         pass
-    return "gemini-3-flash-preview"
+    return APPROVED_MODELS[0]
 
 import urllib.error as _ue
 
 def call_gemini(api_key: str, model: str, prompt: str) -> str:
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     payload = json.dumps({
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"temperature": 0.45, "maxOutputTokens": 8192},
     }).encode("utf-8")
     for attempt in range(5):
         req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"})
+        req.add_unredirected_header("x-goog-api-key", api_key)
         try:
-            with urllib.request.urlopen(req, timeout=90) as resp:
+            with open_provider(req, timeout=90) as resp:
                 body = json.loads(resp.read().decode("utf-8"))
             parts = body.get("candidates", [{}])[0].get("content", {}).get("parts", [])
             return "\n".join(p.get("text", "") for p in parts if "text" in p)
@@ -106,7 +103,7 @@ def load_existing_keys() -> set:
     for p in glob.glob("packs/seed/master_*.csv") + glob.glob("packs/auto_batches/*.csv"):
         if not os.path.isfile(p):
             continue
-        with open(p, encoding="utf-8", errors="replace") as f:
+        with open(p, encoding="utf-8-sig", newline="") as f:
             for r in csv.DictReader(f):
                 lg = (r.get("lang") or "").strip().lower()
                 tg = (r.get("target") or "").strip().lower()
@@ -140,7 +137,7 @@ def parse_csv_rows(text: str, existing_keys: set, batch_tag: str, allowed_set: s
         sub = (r[5] or "general").strip()
         ar = (r[6] or "").strip()
         tg = (r[7] or "").strip()
-        if not ar or not tg:
+        if not ar or not tg or wrong_script(lg, tg):
             continue
         if lg_low == "de" and pos == "noun":
             if not re.match(r"^(der|die|das)\s+[A-ZÄÖÜ]", tg):
@@ -160,7 +157,7 @@ def sync_masters_and_built() -> int:
     master_all = "packs/seed/master_all.csv"
     if not os.path.isfile(master_all):
         return 0
-    with open(master_all, encoding="utf-8", errors="replace") as f:
+    with open(master_all, encoding="utf-8-sig", newline="") as f:
         rd = csv.DictReader(f)
         fields = rd.fieldnames or FIELDS
         all_rows = list(rd)
@@ -184,7 +181,7 @@ def sync_masters_and_built() -> int:
         clean_all.append(out)
 
     for p in sorted(glob.glob("packs/auto_batches/mega_batch_*.csv")):
-        with open(p, encoding="utf-8", errors="replace") as bf:
+        with open(p, encoding="utf-8-sig", newline="") as bf:
             for r in csv.DictReader(bf):
                 lg = (r.get("lang") or "").strip()
                 lg_low = lg.lower()
@@ -215,6 +212,8 @@ def sync_masters_and_built() -> int:
         tg = (r.get("target") or "").strip()
         if lg_low == "de" and pos == "noun" and not re.match(r"^(der|die|das)\s+[A-ZÄÖÜ]", tg):
             continue
+        if wrong_script(lg, tg):
+            continue
         by_lang[lg].append({
             "id": (r.get("id") or "").strip(),
             "lvl": (r.get("lvl") or "A1").strip(),
@@ -244,7 +243,7 @@ def publish_git():
     for p in glob.glob("packs/built/*.json"):
         b = os.path.basename(p)
         if not any(b.startswith(f"{x}.") for x in EXCLUDED):
-            shutil.copy2(p, os.path.join(stage, "packs", b))
+            stage_list(p, os.path.join(stage, "packs", b))
 
     subprocess.run(["git", "add", "-A"], check=False)
     subprocess.run(["git", "commit", "-m", "chore(packs): multi-language expansion batch on claude-dev"], capture_output=True)
@@ -286,6 +285,9 @@ def build_tasks(all_langs: list) -> list:
     return tasks
 
 def main():
+    os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    for folder in (LOG_DIR, "packs/backup", "packs/built"):
+        os.makedirs(folder, exist_ok=True)
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
         log("❌ GEMINI_API_KEY غير مضبوط")
@@ -300,7 +302,8 @@ def main():
 
     done = set()
     if os.path.isfile(DONE_FILE):
-        done = {x.strip() for x in open(DONE_FILE, encoding="utf-8") if x.strip()}
+        with open(DONE_FILE, encoding="utf-8") as stream:
+            done = {x.strip() for x in stream if x.strip()}
 
     existing_keys = load_existing_keys()
     allowed_set = set(all_langs)
