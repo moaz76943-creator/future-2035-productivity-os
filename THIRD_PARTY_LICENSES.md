@@ -96,7 +96,7 @@ documents each recording's source and licence. Each source page is listed so it 
 | flutter | 0.0.0 | BSD-3-Clause (Flutter SDK) | app |
 | flutter_driver | 0.0.0 | BSD-3-Clause (Flutter SDK) | transitive |
 | flutter_lints | 6.0.0 | BSD-3-Clause | build/test only |
-| flutter_local_notifications | 23.0.2 | BSD-3-Clause | app |
+| flutter_local_notifications | 23.0.4 | BSD-3-Clause | app |
 | flutter_local_notifications_linux | 9.0.0 | BSD-3-Clause | transitive |
 | flutter_local_notifications_platform_interface | 13.0.0 | BSD-3-Clause | transitive |
 | flutter_local_notifications_web | 2.0.0 | BSD-3-Clause | transitive |
