@@ -17,7 +17,7 @@ import '../../helpers.dart';
 import '../widget_helpers.dart';
 
 const _directory = 'content-packs/vocabulary';
-const _phrase = 'phrases.airport.could_i_have_a_blanket_and_a_p';
+const _phrase = 'phrases.airport.could_i_have_a_blanket_and_a_pillow';
 const _word = 'home.appliances.air_conditioner';
 const _verb = 'study.verbs_daily.absorb';
 const _held = 'home.tools_repair.paintbrush';
