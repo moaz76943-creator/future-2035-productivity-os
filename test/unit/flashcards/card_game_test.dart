@@ -89,16 +89,18 @@ void main() {
   });
 
   test('canSpeak needs an installed voice for the language, regional tags included', () async {
-    expect(GameRules.canSpeak('pt-BR', ['pt-PT', 'en-US']), isTrue);
+    expect(GameRules.canSpeak('pt-BR', ['pt-PT', 'en-US']), isFalse);
+    expect(GameRules.canSpeak('pt-BR', ['pt-BR', 'en-US']), isTrue);
     expect(GameRules.canSpeak('ko', ['en-US']), isFalse);
     expect(GameRules.canSpeak('ar', const []), isFalse);
     expect(GameRules.canSpeak('', ['en']), isFalse);
   });
 
-  test('T24: an accent may stand in for own cards, a script never may', () {
-    // The learner's Brazilian deck with only a European voice is help.
-    // Shahmukhi with only a Gurmukhi voice is silence dressed as a
-    // question, and the listening game must explain itself instead.
+  test('T24: neither an accent nor a script may stand in', () {
+    // The listening game grades by ear, so a Brazilian deck read by a
+    // European voice is a wrong reading, and Shahmukhi with only a
+    // Gurmukhi voice is silence dressed as a question. Both hide and
+    // the game explains itself instead.
     expect(GameRules.canSpeak('pa-Arab-PK', ['pa-IN', 'en-US']), isFalse);
     expect(GameRules.canSpeak('pa-Arab-PK', ['pa-Arab-PK']), isTrue);
     expect(GameRules.canSpeak('zh-Hant-TW', ['zh-CN']), isFalse);

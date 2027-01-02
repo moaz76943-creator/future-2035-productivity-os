@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "ಮೊದಲು ಇನ್ನೊಂದು ಡೆಕ್ ರಚಿಸಿ.",
   "flashcardsMoved": "{count, plural, =0{{count} ಕಾರ್ಡ್‌ಗಳನ್ನು ಸರಿಸಲಾಗಿದೆ} =1{ಕಾರ್ಡ್ ಸರಿಸಲಾಗಿದೆ} other{{count} ಕಾರ್ಡ್‌ಗಳನ್ನು ಸರಿಸಲಾಗಿದೆ}}",
   "flashcardsAddTag": "ಟ್ಯಾಗ್ ಸೇರಿಸಿ",
+  "flashcardsTagAdded": "{count, plural, =0{{count} ಕಾರ್ಡ್‌ಗಳಿಗೆ ಟ್ಯಾಗ್ {tag} ಸೇರಿಸಲಾಗಿದೆ} =1{1 ಕಾರ್ಡ್‌ಗೆ ಟ್ಯಾಗ್ {tag} ಸೇರಿಸಲಾಗಿದೆ} other{{count} ಕಾರ್ಡ್‌ಗಳಿಗೆ ಟ್ಯಾಗ್ {tag} ಸೇರಿಸಲಾಗಿದೆ}}",
   "flashcardsTagHint": "ಉದಾ. ಕ್ರಿಯಾಪದಗಳು",
   "flashcardsSelected": "{count} ಆಯ್ಕೆಯಾಗಿದೆ",
   "flashcardsSelectAll": "ತೋರಿಸಿದ ಎಲ್ಲವನ್ನೂ ಆಯ್ಕೆಮಾಡಿ",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "ಇಂದಿನ ಯೋಜನೆ",
   "learnPathMinutesPerDay": "{count, plural, =0{ದಿನಕ್ಕೆ {count} ನಿಮಿಷಗಳು} =1{ದಿನಕ್ಕೆ 1 ನಿಮಿಷ} other{ದಿನಕ್ಕೆ {count} ನಿಮಿಷಗಳು}}",
   "learnStoryEpisode": "ಭಾಗ {n}",
+  "learnStorySeason": "ಸೀಸನ್ {n}",
+  "learnFamilySafeStories": "ಕುಟುಂಬಕ್ಕೆ ಸುರಕ್ಷಿತ ಕಥೆಗಳು",
+  "learnFamilySafeStoriesHint": "ಆರಂಭಿಕರ ಕಥೆಗಳು ಮಾತ್ರ (A1–A2). ಮೊದಲು ಪಾತ್ರಗಳು ಮತ್ತು ಸ್ಥಳವನ್ನು ತೋರಿಸಲಾಗುತ್ತದೆ.",
   "learnGoalDailyLife": "ದಿನನಿತ್ಯದ ಜೀವನ",
   "learnPathReadyForLevel": "ಈ ಮಟ್ಟದ ಹೆಚ್ಚಿನ ಭಾಗವನ್ನು ನೀವು ಚೆನ್ನಾಗಿ ಕಲಿತಿದ್ದೀರಿ. ಸಿದ್ಧರೆಂದು ಅನಿಸಿದಾಗ {level} ಮಟ್ಟವನ್ನು ಪ್ರಯತ್ನಿಸಿ.",
   "learnPathConsiderLevel": "ಈ ಮಟ್ಟ ಈಗ ತುಂಬಾ ಕಷ್ಟವಾಗಿರಬಹುದು. {level} ಮಟ್ಟ ಸುಲಭವೆನಿಸಬಹುದು.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "ನಿಧಾನವಾಗಿ",
   "readingSpeedFaster": "ವೇಗವಾಗಿ",
   "readingFewerWords": "ಭಾಗಕ್ಕೆ ಕಡಿಮೆ ಪದಗಳು",
-  "readingMoreWords": "ಭಾಗಕ್ಕೆ ಹೆಚ್ಚು ಪದಗಳು"
+  "readingMoreWords": "ಭಾಗಕ್ಕೆ ಹೆಚ್ಚು ಪದಗಳು",
+  "exportLearnedCards": "ಕಲಿತ ಕಾರ್ಡ್‌ಗಳು",
+  "exportLearnedSummary": "{total} ಕಾರ್ಡ್‌ಗಳಲ್ಲಿ {learned} ಕಲಿಯಲಾಗಿದೆ",
+  "exportWorkbookAnswers": "ಉತ್ತರಗಳು"
 }

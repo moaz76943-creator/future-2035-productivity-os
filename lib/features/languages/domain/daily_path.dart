@@ -166,6 +166,7 @@ abstract final class DailyPath {
       mode,
       suggestion: levelSuggestion(p, stageIntroducedRatio, accuracy7d: accuracy7d),
     );
+    var remedialSeconds = 0;
     if (aside) {
       lesson.setAsideLeeches = [
         for (final s in dueLeeches(states, now, policy: leechPolicy)) s.ref,
@@ -174,6 +175,26 @@ abstract final class DailyPath {
         // Surfaced, never silent: these need a different treatment than
         // another grind, and every one of them stays open by hand.
         lesson.notes.add('${lesson.setAsideLeeches.length} leeches set aside from the daily path');
+      }
+      // The automatic dose: the neediest due leech words head today's
+      // lesson itself, so treatment no longer waits for a manual
+      // session the struggling learner is least likely to start. A
+      // reviews-only or backlog day is already full — its new-material
+      // floor is measured and protected — so it keeps the card and the
+      // manual session instead of a dose on top of a full clock.
+      if (mode != 'reviews_only' && mode != 'backlog') {
+        final dose = remedialDose(
+          states,
+          now,
+          budgetSeconds: budget,
+          newCostOf: (s) => costOf(s).$1,
+          policy: leechPolicy,
+        );
+        lesson.remedial = [for (final s in dose.items) s.ref];
+        remedialSeconds = dose.plannedSeconds;
+        if (lesson.remedial.isNotEmpty) {
+          lesson.notes.add('${lesson.remedial.length} remedial words in today\'s lesson');
+        }
       }
     }
     // Counted from the states rather than from the queue, because a comeback
@@ -219,8 +240,12 @@ abstract final class DailyPath {
     }
     if (daysAway > 2 && cap > 5) cap = 5; // same rule as flashcards' comeback
     cap = cap - introducedToday;
+    // The remedial dose comes out of new material, slots and seconds
+    // both: the learner chose these minutes, and treatment that quietly
+    // lengthened the day would be the first thing skipped tomorrow.
+    cap = cap - lesson.remedial.length;
     if (cap < 0) cap = 0;
-    final remaining = budget - spent;
+    final remaining = budget - spent - remedialSeconds;
     if (cap == 0 || remaining <= 0) {
       lesson.notes.add(mode != 'normal' ? 'no new material today' : 'daily new cap reached');
       return lesson;

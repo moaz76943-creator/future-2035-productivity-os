@@ -170,6 +170,9 @@ Future<String> _seed(TestEnv env, String tag) async {
   final goals = GoalsRepository(db, clock);
   final g = await goals.create(title: c['g']!, period: GoalPeriod.longTerm, target: 12);
   await goals.addEntry(g, 7);
+  // Store shots show the screens themselves, not the "What's new" sheet
+  // that a fresh install would open over Home/Tasks.
+  await db.writeValue('whatsNew.seen', '999');
   return pid;
 }
 

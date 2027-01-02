@@ -78,6 +78,9 @@ class TransferEncoder {
     TransferFormat.pdf => _pdf.render(d.plain),
     TransferFormat.md => _utf8Bom(MarkdownDoc.fromBlocks(d.blocks)),
     TransferFormat.txt => _utf8Bom(MarkdownDoc.plainText(d)),
+    // Anki packages are built from cards and their schedule, never from
+    // a document; the deck export builds them directly.
+    TransferFormat.anki => throw UnsupportedError('anki'),
     TransferFormat.xlsx || TransferFormat.csv => table(
       TransferTable(
         title: d.blocks.firstOrNull?.text ?? '',

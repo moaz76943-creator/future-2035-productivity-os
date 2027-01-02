@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Najprej ustvarite drug komplet.",
   "flashcardsMoved": "{count, plural, one{Premaknjena je {count} kartica} two{Premaknjeni sta {count} kartici} few{Premaknjene so {count} kartice} other{Premaknjenih je {count} kartic}}",
   "flashcardsAddTag": "Dodaj oznako",
+  "flashcardsTagAdded": "{count, plural, one{Oznaka {tag} je dodana na {count} kartico} two{Oznaka {tag} je dodana na {count} kartici} few{Oznaka {tag} je dodana na {count} kartice} other{Oznaka {tag} je dodana na {count} kartic}}",
   "flashcardsTagHint": "npr. glagoli",
   "flashcardsSelected": "Izbrano: {count}",
   "flashcardsSelectAll": "Izberi vse prikazane",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "Načrt za danes",
   "learnPathMinutesPerDay": "{count, plural, one{{count} minuta na dan} two{{count} minuti na dan} few{{count} minute na dan} other{{count} minut na dan}}",
   "learnStoryEpisode": "Epizoda {n}",
+  "learnStorySeason": "Sezona {n}",
+  "learnFamilySafeStories": "Zgodbe, varne za družino",
+  "learnFamilySafeStoriesHint": "Samo zgodbe za začetnike (A1–A2). Najprej se prikažejo liki in kraj.",
   "learnGoalDailyLife": "Vsakdanje življenje",
   "learnPathReadyForLevel": "Večino te ravni že dobro obvladate. Poskusite raven {level}, kadar želite.",
   "learnPathConsiderLevel": "Ta raven je za zdaj morda pretežka. Raven {level} se vam lahko zdi lažja.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "Počasneje",
   "readingSpeedFaster": "Hitreje",
   "readingFewerWords": "Manj besed na del",
-  "readingMoreWords": "Več besed na del"
+  "readingMoreWords": "Več besed na del",
+  "exportLearnedCards": "Naučene kartice",
+  "exportLearnedSummary": "Naučenih {learned} od {total} kartic",
+  "exportWorkbookAnswers": "Odgovori"
 }

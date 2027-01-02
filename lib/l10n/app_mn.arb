@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Эхлээд өөр багц үүсгэнэ үү.",
   "flashcardsMoved": "{count, plural, =1{Карт зөөгдлөө} other{{count} карт зөөгдлөө}}",
   "flashcardsAddTag": "Шошго нэмэх",
+  "flashcardsTagAdded": "{count, plural, =1{{tag} шошго 1 картад нэмэгдлээ} other{{tag} шошго {count} картад нэмэгдлээ}}",
   "flashcardsTagHint": "ж.нь үйл үг",
   "flashcardsSelected": "{count} сонгосон",
   "flashcardsSelectAll": "Харагдаж буй бүгдийг сонгох",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "Өнөөдрийн төлөвлөгөө",
   "learnPathMinutesPerDay": "{count, plural, =1{Өдөрт 1 минут} other{Өдөрт {count} минут}}",
   "learnStoryEpisode": "{n}-р хэсэг",
+  "learnStorySeason": "Улирал {n}",
+  "learnFamilySafeStories": "Гэр бүлд аюулгүй өгүүллэг",
+  "learnFamilySafeStoriesHint": "Зөвхөн анхан шатны өгүүллэг (A1–A2). Эхлээд дүрүүд болон газрыг харуулна.",
   "learnGoalDailyLife": "Өдөр тутмын амьдрал",
   "learnPathReadyForLevel": "Энэ түвшний ихэнхийг та сайн эзэмшжээ. Бэлэн болсон гэж мэдрэх үедээ {level} түвшнийг туршаарай.",
   "learnPathConsiderLevel": "Энэ түвшин одоохондоо хэтэрхий хэцүү байж магадгүй. {level} түвшин арай хялбар санагдаж магадгүй.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "Удаан",
   "readingSpeedFaster": "Хурдан",
   "readingFewerWords": "Хэсэгт цөөн үг",
-  "readingMoreWords": "Хэсэгт олон үг"
+  "readingMoreWords": "Хэсэгт олон үг",
+  "exportLearnedCards": "Сурсан картууд",
+  "exportLearnedSummary": "{total} картаас {learned} сурсан",
+  "exportWorkbookAnswers": "Хариултууд"
 }

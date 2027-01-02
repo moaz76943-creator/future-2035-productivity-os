@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "پہلے ایک اور ڈیک بنائیں۔",
   "flashcardsMoved": "{count, plural, =1{کارڈ منتقل ہو گیا} other{{count} کارڈ منتقل ہو گئے}}",
   "flashcardsAddTag": "ٹیگ شامل کریں",
+  "flashcardsTagAdded": "{count, plural, =1{ٹیگ {tag} 1 کارڈ میں شامل کر دیا گیا} other{ٹیگ {tag} {count} کارڈز میں شامل کر دیا گیا}}",
   "flashcardsTagHint": "مثلاً افعال",
   "flashcardsSelected": "{count} منتخب",
   "flashcardsSelectAll": "دکھائے گئے سب منتخب کریں",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "آج کا منصوبہ",
   "learnPathMinutesPerDay": "{count, plural, =1{روزانہ 1 منٹ} other{{count} منٹ روزانہ}}",
   "learnStoryEpisode": "قسط {n}",
+  "learnStorySeason": "سیزن {n}",
+  "learnFamilySafeStories": "خاندان کے لیے محفوظ کہانیاں",
+  "learnFamilySafeStoriesHint": "صرف ابتدائی کہانیاں (A1–A2)۔ پہلے کردار اور جگہ دکھائی جاتی ہے۔",
   "learnGoalDailyLife": "روزمرہ زندگی",
   "learnPathReadyForLevel": "آپ نے اس سطح کا زیادہ تر حصہ اچھی طرح سیکھ لیا ہے۔ جب تیار محسوس کریں تو {level} سطح آزمائیں۔",
   "learnPathConsiderLevel": "یہ سطح ابھی بہت مشکل ہو سکتی ہے۔ {level} سطح آسان لگ سکتی ہے۔",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "آہستہ",
   "readingSpeedFaster": "تیز",
   "readingFewerWords": "فی حصہ کم الفاظ",
-  "readingMoreWords": "فی حصہ زیادہ الفاظ"
+  "readingMoreWords": "فی حصہ زیادہ الفاظ",
+  "exportLearnedCards": "سیکھے گئے کارڈ",
+  "exportLearnedSummary": "{total} کارڈوں میں سے {learned} سیکھ لیے گئے",
+  "exportWorkbookAnswers": "جوابات"
 }

@@ -2,11 +2,14 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../../app/localization/app_format.dart';
+import '../../../app/localization/app_locales.dart';
 import '../../../core/design_system/app_theme.dart';
 import '../../../core/design_system/tokens.dart';
 import '../domain/code_labels.dart';
 import '../domain/content_manifest.dart';
+import '../domain/handwriting_trace.dart';
 import '../domain/record_access.dart';
+import 'handwriting_board.dart';
 import 'learn_widgets.dart';
 import 'section_common.dart';
 
@@ -92,7 +95,7 @@ class LettersScreen extends ConsumerWidget {
           c,
           DetailPage(
             title: r.s('grapheme') ?? r.explained('title', args.backCode)?.text ?? '',
-            children: letterBody(c, args, r),
+            children: letterBody(c, args, r, trace: true),
           ),
         ),
       ),
@@ -102,7 +105,19 @@ class LettersScreen extends ConsumerWidget {
 }
 
 /// One letter with its shapes and examples, shared by page and player.
-List<Widget> letterBody(BuildContext context, SectionArgs args, Rec r) => [
+///
+/// [trace] adds the handwriting board, and only the letter page asks for
+/// it: the lesson player shows the same body inside a timed step, where
+/// a drawing surface would fight the step's own gestures and grading.
+/// The board appears only for a real grapheme in a non-Latin script —
+/// the script the record names, or the language table's when the record
+/// is silent — so rule cards and Latin letters never get one.
+List<Widget> letterBody(
+  BuildContext context,
+  SectionArgs args,
+  Rec r, {
+  bool trace = false,
+}) => [
       if (r.s('grapheme') case final g?)
         Center(child: Directed(g, tag: args.tag, style: context.text.displayLarge)),
       if (r.s('name_native') case final n?)
@@ -154,6 +169,14 @@ List<Widget> letterBody(BuildContext context, SectionArgs args, Rec r) => [
           alignment: AlignmentDirectional.centerStart,
           child: SpeakButton(text: say, tag: args.tag),
         ),
+      if (trace &&
+          r.s('grapheme') != null &&
+          isTraceableScript(
+            r.s('script_name') ?? AppLocales.byTag(args.tag)?.script,
+          )) ...[
+        const SizedBox(height: Space.md),
+        HandwritingBoard(grapheme: r.s('grapheme')!, tag: args.tag),
+      ],
       const SizedBox(height: Space.md),
       // Positional forms where the script has them, named by the data.
       if (r.nested('forms') case final forms?)

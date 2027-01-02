@@ -13,7 +13,7 @@ void main() {
 
     test('another region is another accent', () {
       expect(voiceFor('en-GB', ['en-US']), isFalse);
-      expect(voiceFor('en-GB', ['en']), isTrue);
+      expect(voiceFor('en-GB', ['en']), isFalse); // a bare listing proves no accent
       expect(voiceFor('de', ['de-DE']), isTrue);
     });
 

@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "أنشئ مجموعة أخرى أولاً.",
   "flashcardsMoved": "{count, plural, =1{نُقلت البطاقة} =2{نُقلت بطاقتان} few{نُقلت {count} بطاقات} other{نُقلت {count} بطاقة}}",
   "flashcardsAddTag": "إضافة وسم",
+  "flashcardsTagAdded": "{count, plural, =1{أُضيف الوسم {tag} إلى بطاقة واحدة} =2{أُضيف الوسم {tag} إلى بطاقتين} few{أُضيف الوسم {tag} إلى {count} بطاقات} other{أُضيف الوسم {tag} إلى {count} بطاقة}}",
   "flashcardsTagHint": "مثال: أفعال",
   "flashcardsSelected": "المحدد: {count}",
   "flashcardsSelectAll": "تحديد كل المعروض",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "خطة اليوم",
   "learnPathMinutesPerDay": "{count, plural, =1{دقيقة واحدة في اليوم} =2{دقيقتان في اليوم} few{{count} دقائق في اليوم} many{{count} دقيقةً في اليوم} other{{count} دقيقة في اليوم}}",
   "learnStoryEpisode": "الحلقة {n}",
+  "learnStorySeason": "الموسم {n}",
+  "learnFamilySafeStories": "قصص آمنة للعائلة",
+  "learnFamilySafeStoriesHint": "قصص المبتدئين فقط (A1–A2)، مع عرض الشخصيات والمكان أولاً.",
   "learnGoalDailyLife": "الحياة اليومية",
   "learnPathReadyForLevel": "أنهيت معظم هذا المستوى بشكل جيد. جرّب المستوى {level} حين تشعر أنك مستعد.",
   "learnPathConsiderLevel": "قد يكون هذا المستوى صعباً الآن. قد يكون المستوى {level} أسهل عليك.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "أبطأ",
   "readingSpeedFaster": "أسرع",
   "readingFewerWords": "كلمات أقل في الجزء",
-  "readingMoreWords": "كلمات أكثر في الجزء"
+  "readingMoreWords": "كلمات أكثر في الجزء",
+  "exportLearnedCards": "البطاقات المتعلمة",
+  "exportLearnedSummary": "تم تعلّم {learned} من {total} بطاقة",
+  "exportWorkbookAnswers": "الإجابات"
 }

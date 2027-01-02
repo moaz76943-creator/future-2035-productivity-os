@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Lag en annen kortstokk først.",
   "flashcardsMoved": "{count, plural, =1{Kortet er flyttet} other{{count} kort er flyttet}}",
   "flashcardsAddTag": "Legg til emneknagg",
+  "flashcardsTagAdded": "{count, plural, =1{Emneknaggen {tag} er lagt til på 1 kort} other{Emneknaggen {tag} er lagt til på {count} kort}}",
   "flashcardsTagHint": "f.eks. verb",
   "flashcardsSelected": "{count} valgt",
   "flashcardsSelectAll": "Velg alle som vises",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "Plan for i dag",
   "learnPathMinutesPerDay": "{count, plural, =1{1 minutt om dagen} other{{count} minutter om dagen}}",
   "learnStoryEpisode": "Kapittel {n}",
+  "learnStorySeason": "Sesong {n}",
+  "learnFamilySafeStories": "Familiesikre historier",
+  "learnFamilySafeStoriesHint": "Kun historier for nybegynnere (A1–A2). Personer og sted vises først.",
   "learnGoalDailyLife": "Hverdagsliv",
   "learnPathReadyForLevel": "Du har god kontroll på det meste av dette nivået. Prøv nivå {level} når du føler deg klar.",
   "learnPathConsiderLevel": "Dette nivået er kanskje for vanskelig akkurat nå. Nivå {level} kan føles lettere.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "Saktere",
   "readingSpeedFaster": "Raskere",
   "readingFewerWords": "Færre ord per del",
-  "readingMoreWords": "Flere ord per del"
+  "readingMoreWords": "Flere ord per del",
+  "exportLearnedCards": "Lærte kort",
+  "exportLearnedSummary": "{learned} av {total} kort lært",
+  "exportWorkbookAnswers": "Svar"
 }

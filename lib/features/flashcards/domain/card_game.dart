@@ -3,9 +3,9 @@ import 'dart:math' as math;
 import 'package:intl/intl.dart' show Bidi;
 
 import '../../../core/database/app_database.dart';
+import '../../../core/speech/voice_fairness.dart';
 import 'sentence_rules.dart';
 import 'study.dart';
-import 'world_languages.dart';
 
 /// The training games of a deck. To add one: a value here, a board in
 /// presentation/card_game_screen/, a case in `_board` and in `gameTitle`/`gameIcon`
@@ -181,28 +181,15 @@ abstract final class GameRules {
     };
   }
 
-  /// Whether the phone can speak [tag]: its engine lists the language.
+  /// Whether the phone can speak [tag] without a substitute accent or
+  /// script, given the engine's languages.
   ///
-  /// Another region's accent is accepted here, unlike in the language
-  /// content, because these are the learner's own cards and a Brazilian
-  /// deck read by the only Portuguese voice on the phone is help, not a
-  /// claim about a variety. A script is different in kind: a Gurmukhi
-  /// voice cannot read Shahmukhi at all, so a tag that names a script
-  /// needs a voice that names the same one, and the listening game then
-  /// explains itself instead of playing silence as a question.
-  static bool canSpeak(String tag, Iterable<String> engineLanguages) {
-    if (tag.isEmpty) return false;
-    final code = languageCode(tag);
-    String? scriptOf(String t) => t
-        .replaceAll('_', '-')
-        .split('-')
-        .skip(1)
-        .where((p) => p.length == 4)
-        .map((p) => p.toLowerCase())
-        .firstOrNull;
-    final script = scriptOf(tag);
-    return engineLanguages.any(
-      (l) => languageCode(l) == code && (script == null || scriptOf(l) == script),
-    );
-  }
+  /// The listening game grades by ear, so it follows the same fairness
+  /// rule as the language content (voice_fairness.dart): another
+  /// region's accent is a wrong reading of a variety deck, not help,
+  /// and a Gurmukhi voice cannot read Shahmukhi at all. When no listed
+  /// voice passes, the game explains itself instead of playing a
+  /// substitute as a question.
+  static bool canSpeak(String tag, Iterable<String> engineLanguages) =>
+      voiceFairFor(tag, engineLanguages);
 }

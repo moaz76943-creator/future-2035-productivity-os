@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "先に別のデッキを作成してください。",
   "flashcardsMoved": "{count, plural, =1{カードを移動しました} other{{count}枚のカードを移動しました}}",
   "flashcardsAddTag": "タグを追加",
+  "flashcardsTagAdded": "{count, plural, =1{タグ {tag} を1枚のカードに追加しました} other{タグ {tag} を{count}枚のカードに追加しました}}",
   "flashcardsTagHint": "例：動詞",
   "flashcardsSelected": "{count}件選択中",
   "flashcardsSelectAll": "表示中をすべて選択",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "今日のプラン",
   "learnPathMinutesPerDay": "{count, plural, other{1日{count}分}}",
   "learnStoryEpisode": "第{n}話",
+  "learnStorySeason": "シーズン{n}",
+  "learnFamilySafeStories": "家族向けの安心な物語",
+  "learnFamilySafeStoriesHint": "初心者向けの物語のみ（A1–A2）。登場人物と場所を先に表示します。",
   "learnGoalDailyLife": "日常生活",
   "learnPathReadyForLevel": "このレベルのほとんどをよく身につけています。準備ができたと感じたら、レベル {level} を試してみましょう。",
   "learnPathConsiderLevel": "このレベルは今は難しすぎるかもしれません。レベル {level} のほうがやさしく感じるかもしれません。",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "遅く",
   "readingSpeedFaster": "速く",
   "readingFewerWords": "1部分の単語を減らす",
-  "readingMoreWords": "1部分の単語を増やす"
+  "readingMoreWords": "1部分の単語を増やす",
+  "exportLearnedCards": "学習済みのカード",
+  "exportLearnedSummary": "{total}枚中{learned}枚を学習済み",
+  "exportWorkbookAnswers": "答え"
 }

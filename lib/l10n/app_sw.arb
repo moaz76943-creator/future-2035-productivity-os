@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Unda kifurushi kingine kwanza.",
   "flashcardsMoved": "{count, plural, =1{Kadi imehamishwa} other{Kadi {count} zimehamishwa}}",
   "flashcardsAddTag": "Ongeza lebo",
+  "flashcardsTagAdded": "{count, plural, =1{Lebo {tag} imeongezwa kwenye kadi 1} other{Lebo {tag} imeongezwa kwenye kadi {count}}}",
   "flashcardsTagHint": "k.m. vitenzi",
   "flashcardsSelected": "{count} zimechaguliwa",
   "flashcardsSelectAll": "Chagua zote zinazoonyeshwa",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "Mpango wa leo",
   "learnPathMinutesPerDay": "{count, plural, =1{Dakika 1 kwa siku} other{Dakika {count} kwa siku}}",
   "learnStoryEpisode": "Sehemu ya {n}",
+  "learnStorySeason": "Msimu {n}",
+  "learnFamilySafeStories": "Hadithi salama kwa familia",
+  "learnFamilySafeStoriesHint": "Hadithi za wanaoanza pekee (A1–A2). Wahusika na mahali huonyeshwa kwanza.",
   "learnGoalDailyLife": "Maisha ya kila siku",
   "learnPathReadyForLevel": "Umejifunza vizuri sehemu kubwa ya kiwango hiki. Jaribu kiwango cha {level} utakapojisikia uko tayari.",
   "learnPathConsiderLevel": "Kiwango hiki kinaweza kuwa kigumu sana kwa sasa. Kiwango cha {level} kinaweza kuwa rahisi zaidi.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "Polepole zaidi",
   "readingSpeedFaster": "Haraka zaidi",
   "readingFewerWords": "Maneno machache kwa sehemu",
-  "readingMoreWords": "Maneno mengi kwa sehemu"
+  "readingMoreWords": "Maneno mengi kwa sehemu",
+  "exportLearnedCards": "Kadi ulizojifunza",
+  "exportLearnedSummary": "Umejifunza kadi {learned} kati ya {total}",
+  "exportWorkbookAnswers": "Majibu"
 }

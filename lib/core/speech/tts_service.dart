@@ -76,8 +76,11 @@ class PlatformTtsService implements TtsService {
       final code = await _channel.invokeMethod<String>('speak', {
         'text': text,
         'languageTag': languageTag,
-        'rate': rate,
-        'pitch': pitch,
+        // A non-finite or wild rate/pitch from a corrupt preference must
+        // never reach the engine: it can throw natively or speak at a
+        // speed nobody can follow. Wider than any UI range, safety only.
+        'rate': rate.isFinite ? rate.clamp(0.1, 3.0) : 1.0,
+        'pitch': pitch.isFinite ? pitch.clamp(0.5, 2.0) : 1.0,
         'repeat': repeat.clamp(1, 9),
         'voice': voice,
         'pauseMs': pauseMs.clamp(0, 10000),
@@ -103,13 +106,17 @@ class PlatformTtsService implements TtsService {
       final raw = await _channel.invokeListMethod<Map<Object?, Object?>>('voices') ?? const [];
       return [
         for (final m in raw)
-          if (m['name'] case final String name)
-            TtsVoice(
-              name: name,
-              localeTag: '${m['locale'] ?? ''}',
-              network: m['network'] == true,
-              notInstalled: m['notInstalled'] == true,
-            ),
+          // A voice with no name or no locale proves nothing about the
+          // language it speaks; listing it could let a fairness check
+          // pass on an empty tag. Honest absence beats a blank voice.
+          if (m['name'] case final String name when name.trim().isNotEmpty)
+            if (m['locale'] case final String locale when locale.trim().isNotEmpty)
+              TtsVoice(
+                name: name,
+                localeTag: locale,
+                network: m['network'] == true,
+                notInstalled: m['notInstalled'] == true,
+              ),
       ];
     } on MissingPluginException {
       return const [];

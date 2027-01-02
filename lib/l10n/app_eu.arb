@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Sortu beste sorta bat lehenik.",
   "flashcardsMoved": "{count, plural, =1{Txartela mugitu da} other{{count} txartel mugitu dira}}",
   "flashcardsAddTag": "Gehitu etiketa",
+  "flashcardsTagAdded": "{count, plural, =1{{tag} etiketa txartel 1i gehitu zaio} other{{tag} etiketa {count} txarteli gehitu zaie}}",
   "flashcardsTagHint": "adib. aditzak",
   "flashcardsSelected": "{count} hautatuta",
   "flashcardsSelectAll": "Hautatu ikusgai dauden guztiak",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "Gaurko plana",
   "learnPathMinutesPerDay": "{count, plural, =1{Minutu 1 egunean} other{{count} minutu egunean}}",
   "learnStoryEpisode": "{n}. atala",
+  "learnStorySeason": "Denboraldia {n}",
+  "learnFamilySafeStories": "Familientzat seguruak diren ipuinak",
+  "learnFamilySafeStoriesHint": "Hasiberrientzako ipuinak bakarrik (A1–A2). Lehenik pertsonaiak eta lekua erakusten dira.",
   "learnGoalDailyLife": "Eguneroko bizitza",
   "learnPathReadyForLevel": "Maila honen zati handiena ondo menderatzen duzu. Probatu {level} maila prest sentitzen zarenean.",
   "learnPathConsiderLevel": "Maila hau zailegia izan daiteke oraingoz. {level} maila errazagoa izan daiteke.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "Astiroago",
   "readingSpeedFaster": "Azkarrago",
   "readingFewerWords": "Hitz gutxiago zatiko",
-  "readingMoreWords": "Hitz gehiago zatiko"
+  "readingMoreWords": "Hitz gehiago zatiko",
+  "exportLearnedCards": "Ikasitako txartelak",
+  "exportLearnedSummary": "{total} txarteletatik {learned} ikasita",
+  "exportWorkbookAnswers": "Erantzunak"
 }

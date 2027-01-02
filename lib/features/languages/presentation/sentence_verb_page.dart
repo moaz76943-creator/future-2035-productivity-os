@@ -106,6 +106,9 @@ class _SentenceVerbPageState extends ConsumerState<SentenceVerbPage> {
         const SizedBox(height: Space.md),
         AsyncValueView<Rec?>(
           value: table,
+          onRetry: () => ref.invalidate(
+            verbTableProvider((code: args.contentCode, verbId: link.verbId, tierFile: entry.tierFile)),
+          ),
           // A tier that is not on the phone and cannot come down, or a verb
           // a later version dropped from it, leaves the sentence standing
           // with its meaning. The link failing is not the sentence failing.

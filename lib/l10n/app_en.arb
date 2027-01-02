@@ -4535,6 +4535,18 @@
     }
   },
   "flashcardsAddTag": "Add tag",
+  "flashcardsTagAdded": "{count, plural, =1{Tag {tag} added to 1 card} other{Tag {tag} added to {count} cards}}",
+  "@flashcardsTagAdded": {
+    "description": "Snackbar after adding a tag to selected cards",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "tag": {
+        "type": "String"
+      }
+    }
+  },
   "@flashcardsAddTag": {
     "description": "flashcardsAddTag"
   },
@@ -7758,6 +7770,23 @@
       }
     }
   },
+  "learnStorySeason": "Season {n}",
+  "@learnStorySeason": {
+    "description": "Season label on a story series page, above the longer second-season chapters built from the same series. The number is the season, never an episode count.",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "learnFamilySafeStories": "Family-safe stories",
+  "learnFamilySafeStoriesHint": "Beginner stories only (A1–A2), with cast and setting to preview first.",
+  "@learnFamilySafeStories": {
+    "description": "Toggle on the stories list that narrows it to beginner series a parent can preview for a child. Device-wide, off by default."
+  },
+  "@learnFamilySafeStoriesHint": {
+    "description": "Under the family-safe stories toggle: only A1-A2 series stay, and their cast and setting can be read before an episode is opened."
+  },
   "learnGoalDailyLife": "Daily life",
   "@learnGoalDailyLife": {
     "description": "Daily-path goal: home, food, shopping, health and family. It is a path goal, not one of the five goal tracks, so it cannot borrow a track name."
@@ -8227,5 +8256,25 @@
   "readingMoreWords": "More words per part",
   "@readingMoreWords": {
     "description": "Tooltip: more words in each reading part"
+  },
+  "exportLearnedCards": "Learned cards",
+  "@exportLearnedCards": {
+    "description": "Export group holding only the cards the learner has studied"
+  },
+  "exportLearnedSummary": "{learned} of {total} cards learned",
+  "@exportLearnedSummary": {
+    "description": "First line of the learned-cards workbook",
+    "placeholders": {
+      "learned": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "exportWorkbookAnswers": "Answers",
+  "@exportWorkbookAnswers": {
+    "description": "Answer key heading in the printable learned-cards workbook"
   }
 }

@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Creează mai întâi alt pachet.",
   "flashcardsMoved": "{count, plural, =1{Cartonaș mutat} few{{count} cartonașe mutate} other{{count} de cartonașe mutate}}",
   "flashcardsAddTag": "Adaugă etichetă",
+  "flashcardsTagAdded": "{count, plural, =1{Eticheta {tag} adăugată la 1 cartonaș} few{Eticheta {tag} adăugată la {count} cartonașe} other{Eticheta {tag} adăugată la {count} de cartonașe}}",
   "flashcardsTagHint": "de ex. verbe",
   "flashcardsSelected": "{count} selectate",
   "flashcardsSelectAll": "Selectează tot ce e afișat",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "Planul de azi",
   "learnPathMinutesPerDay": "{count, plural, one{{count} minut pe zi} few{{count} minute pe zi} other{{count} de minute pe zi}}",
   "learnStoryEpisode": "Episodul {n}",
+  "learnStorySeason": "Sezonul {n}",
+  "learnFamilySafeStories": "Povești sigure pentru familie",
+  "learnFamilySafeStoriesHint": "Doar povești pentru începători (A1–A2). Mai întâi sunt arătate personajele și locul.",
   "learnGoalDailyLife": "Viața de zi cu zi",
   "learnPathReadyForLevel": "Ai învățat bine cea mai mare parte a acestui nivel. Încearcă nivelul {level} când vrei.",
   "learnPathConsiderLevel": "Nivelul acesta poate fi prea greu deocamdată. Nivelul {level} ți se poate părea mai ușor.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "Mai încet",
   "readingSpeedFaster": "Mai repede",
   "readingFewerWords": "Mai puține cuvinte pe parte",
-  "readingMoreWords": "Mai multe cuvinte pe parte"
+  "readingMoreWords": "Mai multe cuvinte pe parte",
+  "exportLearnedCards": "Carduri învățate",
+  "exportLearnedSummary": "{learned} din {total} carduri învățate",
+  "exportWorkbookAnswers": "Răspunsuri"
 }

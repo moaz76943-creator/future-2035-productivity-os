@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "ముందుగా మరొక డెక్‌ను సృష్టించండి.",
   "flashcardsMoved": "{count, plural, =1{కార్డ్ తరలించబడింది} other{{count} కార్డ్‌లు తరలించబడ్డాయి}}",
   "flashcardsAddTag": "ట్యాగ్‌ను జోడించు",
+  "flashcardsTagAdded": "{count, plural, =1{ట్యాగ్ {tag} 1 కార్డ్‌కు జోడించబడింది} other{ట్యాగ్ {tag} {count} కార్డ్‌లకు జోడించబడింది}}",
   "flashcardsTagHint": "ఉదా. క్రియలు",
   "flashcardsSelected": "{count} ఎంచుకోబడ్డాయి",
   "flashcardsSelectAll": "చూపినవన్నీ ఎంచుకో",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "ఈరోజు ప్రణాళిక",
   "learnPathMinutesPerDay": "{count, plural, =1{రోజుకు 1 నిమిషం} other{రోజుకు {count} నిమిషాలు}}",
   "learnStoryEpisode": "భాగం {n}",
+  "learnStorySeason": "సీజన్ {n}",
+  "learnFamilySafeStories": "కుటుంబానికి సురక్షితమైన కథలు",
+  "learnFamilySafeStoriesHint": "ప్రారంభకుల కథలు మాత్రమే (A1–A2). ముందుగా పాత్రలు మరియు ప్రదేశం చూపబడతాయి.",
   "learnGoalDailyLife": "దైనందిన జీవితం",
   "learnPathReadyForLevel": "ఈ స్థాయిలో ఎక్కువ భాగాన్ని మీరు బాగా నేర్చుకున్నారు. సిద్ధంగా ఉన్నట్లు అనిపించినప్పుడు {level} స్థాయిని ప్రయత్నించండి.",
   "learnPathConsiderLevel": "ఈ స్థాయి ప్రస్తుతం చాలా కష్టంగా ఉండవచ్చు. {level} స్థాయి సులభంగా అనిపించవచ్చు.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "నెమ్మదిగా",
   "readingSpeedFaster": "వేగంగా",
   "readingFewerWords": "భాగానికి తక్కువ పదాలు",
-  "readingMoreWords": "భాగానికి ఎక్కువ పదాలు"
+  "readingMoreWords": "భాగానికి ఎక్కువ పదాలు",
+  "exportLearnedCards": "నేర్చుకున్న కార్డులు",
+  "exportLearnedSummary": "{total} కార్డులలో {learned} నేర్చుకోబడ్డాయి",
+  "exportWorkbookAnswers": "సమాధానాలు"
 }

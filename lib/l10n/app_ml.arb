@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "ആദ്യം മറ്റൊരു ഡെക്ക് സൃഷ്‌ടിക്കുക.",
   "flashcardsMoved": "{count, plural, =1{കാർഡ് നീക്കി} other{{count} കാർഡുകൾ നീക്കി}}",
   "flashcardsAddTag": "ടാഗ് ചേർക്കുക",
+  "flashcardsTagAdded": "{count, plural, =1{ടാഗ് {tag} 1 കാർഡിൽ ചേർത്തു} other{ടാഗ് {tag} {count} കാർഡുകളിൽ ചേർത്തു}}",
   "flashcardsTagHint": "ഉദാ. ക്രിയകൾ",
   "flashcardsSelected": "{count} തിരഞ്ഞെടുത്തു",
   "flashcardsSelectAll": "കാണിച്ചവയെല്ലാം തിരഞ്ഞെടുക്കുക",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "ഇന്നത്തെ പദ്ധതി",
   "learnPathMinutesPerDay": "{count, plural, =1{ദിവസം 1 മിനിറ്റ്} other{ദിവസം {count} മിനിറ്റ്}}",
   "learnStoryEpisode": "ഭാഗം {n}",
+  "learnStorySeason": "സീസൺ {n}",
+  "learnFamilySafeStories": "കുടുംബത്തിന് സുരക്ഷിതമായ കഥകൾ",
+  "learnFamilySafeStoriesHint": "തുടക്കക്കാർക്കുള്ള കഥകൾ മാത്രം (A1–A2). ആദ്യം കഥാപാത്രങ്ങളെയും സ്ഥലത്തെയും കാണിക്കുന്നു.",
   "learnGoalDailyLife": "ദൈനംദിന ജീവിതം",
   "learnPathReadyForLevel": "ഈ നിലയുടെ മിക്കതും നിങ്ങൾ നന്നായി പഠിച്ചുകഴിഞ്ഞു. തയ്യാറാണെന്ന് തോന്നുമ്പോൾ {level} നില ശ്രമിക്കൂ.",
   "learnPathConsiderLevel": "ഈ നില ഇപ്പോൾ വളരെ ബുദ്ധിമുട്ടായിരിക്കാം. {level} നില എളുപ്പമായി തോന്നിയേക്കാം.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "പതുക്കെ",
   "readingSpeedFaster": "വേഗത്തിൽ",
   "readingFewerWords": "ഭാഗത്തിന് കുറവ് വാക്കുകൾ",
-  "readingMoreWords": "ഭാഗത്തിന് കൂടുതൽ വാക്കുകൾ"
+  "readingMoreWords": "ഭാഗത്തിന് കൂടുതൽ വാക്കുകൾ",
+  "exportLearnedCards": "പഠിച്ച കാർഡുകൾ",
+  "exportLearnedSummary": "{total} കാർഡുകളിൽ {learned} എണ്ണം പഠിച്ചു",
+  "exportWorkbookAnswers": "ഉത്തരങ്ങൾ"
 }

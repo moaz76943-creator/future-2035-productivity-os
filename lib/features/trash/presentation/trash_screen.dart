@@ -56,8 +56,10 @@ class TrashScreen extends ConsumerWidget {
         SliverToBoxAdapter(
           child: AsyncValueView<List<TaskRow>>(
             value: tasksAsync,
+            onRetry: () => ref.invalidate(trashedTasksProvider),
             data: (tasks) => AsyncValueView<List<NoteRow>>(
               value: notesAsync,
+              onRetry: () => ref.invalidate(trashedNotesProvider),
               data: (notes) {
                 if (tasks.isEmpty && notes.isEmpty) {
                   return EmptyState(

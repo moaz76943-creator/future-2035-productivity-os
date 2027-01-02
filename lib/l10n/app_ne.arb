@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "पहिले अर्को डेक बनाउनुहोस्।",
   "flashcardsMoved": "{count, plural, =1{कार्ड सारियो} other{{count} कार्ड सारिए}}",
   "flashcardsAddTag": "ट्याग थप्नुहोस्",
+  "flashcardsTagAdded": "{count, plural, =1{ट्याग {tag} 1 कार्डमा थपियो} other{ट्याग {tag} {count} कार्डमा थपियो}}",
   "flashcardsTagHint": "जस्तै क्रियापदहरू",
   "flashcardsSelected": "{count} छानिएको",
   "flashcardsSelectAll": "देखाइएका सबै छान्नुहोस्",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "आजको योजना",
   "learnPathMinutesPerDay": "{count, plural, =1{रोज 1 मिनेट} other{रोज {count} मिनेट}}",
   "learnStoryEpisode": "भाग {n}",
+  "learnStorySeason": "सिजन {n}",
+  "learnFamilySafeStories": "परिवारका लागि सुरक्षित कथाहरू",
+  "learnFamilySafeStoriesHint": "शुरुआती कथाहरू मात्र (A1–A2)। पहिले पात्रहरू र स्थान देखाइन्छ।",
   "learnGoalDailyLife": "दैनिक जीवन",
   "learnPathReadyForLevel": "तपाईंले यो स्तरको धेरैजसो भाग राम्ररी सिकिसक्नुभएको छ। तयार भएको महसुस हुँदा {level} स्तर प्रयास गर्नुहोस्।",
   "learnPathConsiderLevel": "यो स्तर अहिले धेरै गाह्रो हुन सक्छ। {level} स्तर सजिलो लाग्न सक्छ।",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "बिस्तारै",
   "readingSpeedFaster": "छिटो",
   "readingFewerWords": "प्रति भाग कम शब्द",
-  "readingMoreWords": "प्रति भाग बढी शब्द"
+  "readingMoreWords": "प्रति भाग बढी शब्द",
+  "exportLearnedCards": "सिकेका कार्डहरू",
+  "exportLearnedSummary": "{total} कार्डमध्ये {learned} सिकियो",
+  "exportWorkbookAnswers": "उत्तरहरू"
 }

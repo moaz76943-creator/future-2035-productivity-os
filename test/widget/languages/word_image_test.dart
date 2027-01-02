@@ -6,6 +6,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:future_os/features/flashcards/data/curated_word_media.dart';
 import 'package:future_os/features/languages/domain/content_records.dart';
 import 'package:future_os/features/languages/presentation/word_image.dart';
+import 'package:future_os/l10n/gen/app_localizations.dart';
 import 'package:http/http.dart' as http;
 import 'package:material_ui/material_ui.dart';
 
@@ -144,5 +145,43 @@ void main() {
     );
     await tester.pump();
     expect(find.byType(Image), findsNothing);
+  });
+
+  testWidgets('audit D6: zoom dialog has a visible close button that dismisses', (tester) async {
+    final media = _FakeMedia({'home.furniture.chair': _png});
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [curatedWordMediaProvider.overrideWithValue(media)],
+        child: const MaterialApp(
+          localizationsDelegates: AppLocalizations.localizationsDelegates,
+          supportedLocales: AppLocalizations.supportedLocales,
+          home: Scaffold(
+            body: WordImage(
+              conceptKey: 'home.furniture.chair',
+              label: 'chair',
+              frontTag: 'en',
+              backTag: 'ar',
+            ),
+          ),
+        ),
+      ),
+    );
+    // The thumbnail slot is a fixed 56x56 even before its bytes decode:
+    // Image.memory alone measures zero until its first frame, which is
+    // how release runs 76/77 failed here (1646 passed, this one at width
+    // 0) while sharded CI happened to decode in time. No settle can wait
+    // for a decode, so the size must not depend on one.
+    await tester.pumpAndSettle();
+    final thumb = find.byKey(const Key('wordImage_home.furniture.chair'));
+    expect(thumb, findsOneWidget);
+    expect(tester.getSize(thumb), const Size(56, 56));
+    await tester.ensureVisible(thumb);
+    await tester.pumpAndSettle();
+    await tester.tap(thumb);
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('wordImageClose')), findsOneWidget);
+    await tester.tap(find.byKey(const Key('wordImageClose')));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('wordImageClose')), findsNothing);
   });
 }

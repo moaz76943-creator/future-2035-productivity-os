@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Алдымен басқа жинақ жасаңыз.",
   "flashcardsMoved": "{count, plural, =1{Карточка жылжытылды} other{{count} карточка жылжытылды}}",
   "flashcardsAddTag": "Тег қосу",
+  "flashcardsTagAdded": "{count, plural, =1{{tag} тегі 1 карточкаға қосылды} other{{tag} тегі {count} карточкаға қосылды}}",
   "flashcardsTagHint": "мыс. етістіктер",
   "flashcardsSelected": "{count} таңдалды",
   "flashcardsSelectAll": "Көрсетілгендердің барлығын таңдау",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "Бүгінгі жоспар",
   "learnPathMinutesPerDay": "{count, plural, =1{Күніне 1 минут} other{Күніне {count} минут}}",
   "learnStoryEpisode": "{n}-бөлім",
+  "learnStorySeason": "Маусым {n}",
+  "learnFamilySafeStories": "Отбасы үшін қауіпсіз әңгімелер",
+  "learnFamilySafeStoriesHint": "Тек бастаушыларға арналған әңгімелер (A1–A2). Алдымен кейіпкерлер мен орын көрсетіледі.",
   "learnGoalDailyLife": "Күнделікті өмір",
   "learnPathReadyForLevel": "Бұл деңгейдің көп бөлігін жақсы меңгердіңіз. Дайын екеніңізді сезгенде {level} деңгейін байқап көріңіз.",
   "learnPathConsiderLevel": "Бұл деңгей қазір тым қиын болуы мүмкін. {level} деңгейі оңайырақ көрінуі мүмкін.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "Баяуырақ",
   "readingSpeedFaster": "Жылдамырақ",
   "readingFewerWords": "Бөлімге аз сөз",
-  "readingMoreWords": "Бөлімге көп сөз"
+  "readingMoreWords": "Бөлімге көп сөз",
+  "exportLearnedCards": "Үйренген карталар",
+  "exportLearnedSummary": "{total} картаның {learned} үйренілді",
+  "exportWorkbookAnswers": "Жауаптар"
 }

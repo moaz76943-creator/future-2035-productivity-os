@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Vispirms izveidojiet citu komplektu.",
   "flashcardsMoved": "{count, plural, zero{Pārvietotas {count} kartītes} one{Pārvietota {count} kartīte} other{Pārvietotas {count} kartītes}}",
   "flashcardsAddTag": "Pievienot birku",
+  "flashcardsTagAdded": "{count, plural, zero{Birka {tag} pievienota {count} kartītēm} one{Birka {tag} pievienota {count} kartītei} other{Birka {tag} pievienota {count} kartītēm}}",
   "flashcardsTagHint": "piem., darbības vārdi",
   "flashcardsSelected": "Atlasīti: {count}",
   "flashcardsSelectAll": "Atlasīt visas redzamās",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "Šodienas plāns",
   "learnPathMinutesPerDay": "{count, plural, zero{{count} minūšu dienā} one{{count} minūte dienā} other{{count} minūtes dienā}}",
   "learnStoryEpisode": "{n}. sērija",
+  "learnStorySeason": "Sezona {n}",
+  "learnFamilySafeStories": "Ģimenei droši stāsti",
+  "learnFamilySafeStoriesHint": "Tikai stāsti iesācējiem (A1–A2). Vispirms tiek rādīti varoņi un vieta.",
   "learnGoalDailyLife": "Ikdienas dzīve",
   "learnPathReadyForLevel": "Lielāko šī līmeņa daļu jūs jau labi protat. Izmēģiniet {level} līmeni, kad vēlaties.",
   "learnPathConsiderLevel": "Šis līmenis pagaidām var būt par grūtu. {level} līmenis var šķist vieglāks.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "Lēnāk",
   "readingSpeedFaster": "Ātrāk",
   "readingFewerWords": "Mazāk vārdu daļā",
-  "readingMoreWords": "Vairāk vārdu daļā"
+  "readingMoreWords": "Vairāk vārdu daļā",
+  "exportLearnedCards": "Apgūtās kartītes",
+  "exportLearnedSummary": "Apgūtas {learned} no {total} kartītēm",
+  "exportWorkbookAnswers": "Atbildes"
 }

@@ -19,6 +19,7 @@ import '../domain/language_codes.dart';
 import 'add_to_study.dart';
 import 'learn_widgets.dart';
 import 'level_filter.dart';
+import 'search_field.dart';
 import 'word_image.dart';
 
 /// The words of one language, by topic, with meanings in the language the
@@ -51,6 +52,29 @@ class _WordsScreenState extends ConsumerState<WordsScreen> {
   String? _topic; // taxonomy section id, '' for general words, null for all
   final _search = TextEditingController();
   String _query = '';
+
+  /// Folded value+meaning per word, computed once: re-folding up to
+  /// 15,000 words on every keystroke is main-isolate work a weak phone
+  /// feels. Keyed by the text itself, so a changed word never serves
+  /// stale folded text; bounded so the cache cannot grow without limit.
+  final _folded = <(String, String), (String, String)>{};
+
+  (String, String) _foldWord(WordItem w) {
+    final key = (w.value, w.meaning ?? '');
+    final hit = _folded[key];
+    if (hit != null) return hit;
+    if (_folded.length > 20000) _folded.clear();
+    final folded = (
+      foldApostrophes(w.value.toLowerCase(), lang: widget.contentCode),
+      foldApostrophes((w.meaning ?? '').toLowerCase(), lang: widget.contentCode),
+    );
+    return _folded[key] = folded;
+  }
+
+  void _clearSearch() => setState(() {
+    _search.clear();
+    _query = '';
+  });
 
   @override
   void dispose() {
@@ -92,6 +116,8 @@ class _WordsScreenState extends ConsumerState<WordsScreen> {
         sectionPageSliver(
         SliverAsyncValueView<List<WordItem>>(
           value: words,
+          onRetry: () =>
+              ref.invalidate(wordsProvider((learn: widget.contentCode, back: backCode))),
           data: (all) {
             final browse = levels == null
                 ? null
@@ -116,11 +142,7 @@ class _WordsScreenState extends ConsumerState<WordsScreen> {
             final shown = _query.isNotEmpty
                 ? [
                     for (final w in all)
-                      if (foldApostrophes(w.value.toLowerCase(), lang: widget.contentCode)
-                              .contains(_query) ||
-                          foldApostrophes((w.meaning ?? '').toLowerCase(), lang: widget.contentCode)
-                              .contains(_query))
-                        w,
+                      if (_foldWord(w).$1.contains(_query) || _foldWord(w).$2.contains(_query)) w,
                   ]
                 : topic == null
                 ? inLevel
@@ -178,17 +200,16 @@ class _WordsScreenState extends ConsumerState<WordsScreen> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
-                      TextField(
-                        key: const Key('learnWordsSearch'),
+                      SectionSearchField(
+                        fieldKey: const Key('learnWordsSearch'),
                         controller: _search,
-                        decoration: InputDecoration(
-                          hintText: l10n.learnSearchInSection(l10n.secWords),
-                          prefixIcon: const Icon(Icons.search_rounded),
-                        ),
+                        hint: l10n.learnSearchInSection(l10n.secWords),
+                        hasQuery: _query.isNotEmpty,
                         onChanged: (v) => setState(
                           () => _query =
                               foldApostrophes(v.trim().toLowerCase(), lang: widget.contentCode),
                         ),
+                        onClear: _clearSearch,
                       ),
                       if (byLevel != null) ...[
                         const SizedBox(height: Space.sm),
@@ -223,7 +244,7 @@ class _WordsScreenState extends ConsumerState<WordsScreen> {
                         ),
                       ),
                       const SizedBox(height: Space.md),
-                      if (shown.isEmpty) Text(l10n.learnNoResults),
+                      if (shown.isEmpty) SearchNoResults(onClear: _clearSearch),
                     ],
                   ),
                 ),

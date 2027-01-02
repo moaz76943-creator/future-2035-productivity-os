@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Crea primeiro outra baralla.",
   "flashcardsMoved": "{count, plural, =1{Tarxeta movida} other{{count} tarxetas movidas}}",
   "flashcardsAddTag": "Engadir unha etiqueta",
+  "flashcardsTagAdded": "{count, plural, =1{Etiqueta {tag} engadida a 1 tarxeta} other{Etiqueta {tag} engadida a {count} tarxetas}}",
   "flashcardsTagHint": "p. ex. verbos",
   "flashcardsSelected": "{count} seleccionadas",
   "flashcardsSelectAll": "Seleccionar todas as visibles",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "Plan de hoxe",
   "learnPathMinutesPerDay": "{count, plural, =1{1 minuto ao día} other{{count} minutos ao día}}",
   "learnStoryEpisode": "Episodio {n}",
+  "learnStorySeason": "Tempada {n}",
+  "learnFamilySafeStories": "Historias seguras para a familia",
+  "learnFamilySafeStoriesHint": "Só historias para principiantes (A1–A2), con personaxes e escenario para ver primeiro.",
   "learnGoalDailyLife": "Vida cotiá",
   "learnPathReadyForLevel": "Xa dominas ben a maior parte deste nivel. Proba o nivel {level} cando queiras.",
   "learnPathConsiderLevel": "Este nivel pode ser demasiado difícil por agora. O nivel {level} pode resultarche máis doado.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "Máis lento",
   "readingSpeedFaster": "Máis rápido",
   "readingFewerWords": "Menos palabras por parte",
-  "readingMoreWords": "Máis palabras por parte"
+  "readingMoreWords": "Máis palabras por parte",
+  "exportLearnedCards": "Tarxetas aprendidas",
+  "exportLearnedSummary": "{learned} de {total} tarxetas aprendidas",
+  "exportWorkbookAnswers": "Respostas"
 }

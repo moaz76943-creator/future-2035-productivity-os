@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Спершу створіть іншу колоду.",
   "flashcardsMoved": "{count, plural, one{Переміщено {count} картку} few{Переміщено {count} картки} many{Переміщено {count} карток} other{Переміщено {count} картки}}",
   "flashcardsAddTag": "Додати тег",
+  "flashcardsTagAdded": "{count, plural, one{Тег {tag} додано до {count} картки} few{Тег {tag} додано до {count} карток} many{Тег {tag} додано до {count} карток} other{Тег {tag} додано до {count} картки}}",
   "flashcardsTagHint": "напр. дієслова",
   "flashcardsSelected": "Вибрано: {count}",
   "flashcardsSelectAll": "Вибрати всі показані",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "План на сьогодні",
   "learnPathMinutesPerDay": "{count, plural, one{{count} хвилина на день} few{{count} хвилини на день} many{{count} хвилин на день} other{{count} хвилини на день}}",
   "learnStoryEpisode": "Епізод {n}",
+  "learnStorySeason": "Сезон {n}",
+  "learnFamilySafeStories": "Історії, безпечні для родини",
+  "learnFamilySafeStoriesHint": "Лише історії для початківців (A1–A2). Спочатку показуються герої та місце.",
   "learnGoalDailyLife": "Повсякденне життя",
   "learnPathReadyForLevel": "Ви добре опанували більшу частину цього рівня. Спробуйте рівень {level}, коли відчуєте готовність.",
   "learnPathConsiderLevel": "Цей рівень поки може бути надто складним. Рівень {level} може здатися легшим.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "Повільніше",
   "readingSpeedFaster": "Швидше",
   "readingFewerWords": "Менше слів у частині",
-  "readingMoreWords": "Більше слів у частині"
+  "readingMoreWords": "Більше слів у частині",
+  "exportLearnedCards": "Вивчені картки",
+  "exportLearnedSummary": "Вивчено {learned} з {total} карток",
+  "exportWorkbookAnswers": "Відповіді"
 }

@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "پہلاں ہور سیٹ بناؤ۔",
   "flashcardsMoved": "{count, plural, =0{{count} کارڈ منتقل ہو گئے} =1{کارڈ منتقل ہو گیا} other{{count} کارڈ منتقل ہو گئے}}",
   "flashcardsAddTag": "ٹیگ جوڑو",
+  "flashcardsTagAdded": "{count, plural, =0{{count} کارڈاں وچ ٹیگ {tag} جوڑیا گیا} =1{1 کارڈ وچ ٹیگ {tag} جوڑیا گیا} other{{count} کارڈاں وچ ٹیگ {tag} جوڑیا گیا}}",
   "flashcardsTagHint": "مثال دے طور اتے فعل",
   "flashcardsSelected": "{count} چنے گئے",
   "flashcardsSelectAll": "وکھائے سارے چنو",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "اج دی منصوبہ بندی",
   "learnPathMinutesPerDay": "{count, plural, =0{روز {count} منٹ} =1{روز 1 منٹ} other{روز {count} منٹ}}",
   "learnStoryEpisode": "قسط {n}",
+  "learnStorySeason": "سیزن {n}",
+  "learnFamilySafeStories": "ٹبر لئی محفوظ کہانیاں",
+  "learnFamilySafeStoriesHint": "صرف شروعاتی کہانیاں (A1–A2)۔ پہلاں کردار تے تھاں وکھائی جاندی ہے۔",
   "learnGoalDailyLife": "روز دی زندگی",
   "learnPathReadyForLevel": "تسیں اس درجے دا بہتا حصہ چنگی طرح سکھ لیا اے۔ جدوں تیار لگو، {level} درجہ ازماؤ۔",
   "learnPathConsiderLevel": "ایہ درجہ ہن بہتا اوکھا ہو سکدا اے۔ {level} درجہ سوکھا لگ سکدا اے۔",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "ہولی",
   "readingSpeedFaster": "تیز",
   "readingFewerWords": "فی حصہ گھٹ لفظ",
-  "readingMoreWords": "فی حصہ ودھ لفظ"
+  "readingMoreWords": "فی حصہ ودھ لفظ",
+  "exportLearnedCards": "سکھے ہوئے کارڈ",
+  "exportLearnedSummary": "{total} کارڈاں وچوں {learned} سکھے",
+  "exportWorkbookAnswers": "جواب"
 }

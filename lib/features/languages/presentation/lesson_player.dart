@@ -54,6 +54,7 @@ class LessonPlayer extends ConsumerStatefulWidget {
     this.onItemFinished,
     this.onItemSkipped,
     this.treatment = false,
+    this.treatmentItems = const {},
   });
 
   final SectionArgs args;
@@ -78,9 +79,18 @@ class LessonPlayer extends ConsumerStatefulWidget {
   final void Function(ContentRef item)? onItemSkipped;
 
   /// A treatment session, which reorders what surrounds a record without
-  /// touching what grades it. The daily path never sets this, and the
-  /// leech screen that does has no door while its constant ships off.
+  /// touching what grades it. The leech screen sets this for a whole
+  /// manual session.
   final bool treatment;
+
+  /// Individual items inside an ordinary lesson that are treatment: the
+  /// automatic remedial dose at the head of today's path. Keyed by
+  /// [ContentRef.key], because the same record could in principle also
+  /// stand later in the day as itself. Only these steps reorder what
+  /// surrounds the record and carry the treatment heading; the rest of
+  /// the lesson is untouched, and the callbacks above account for these
+  /// items alone.
+  final Set<String> treatmentItems;
 
   @override
   ConsumerState<LessonPlayer> createState() => _LessonPlayerState();
@@ -124,7 +134,7 @@ class _LessonPlayerState extends ConsumerState<LessonPlayer> {
             .catchError((Object _) {}),
       );
     }
-    if (!_finished) widget.onItemShown?.call(widget.items[_index].item);
+    if (!_finished) _shown(widget.items[_index].item);
   }
 
   @override
@@ -209,7 +219,9 @@ class _LessonPlayerState extends ConsumerState<LessonPlayer> {
 
   void _onFinished(int correct, int total) {
     if (_answered) return;
-    widget.onItemFinished?.call(widget.items[_index].item, correct, total);
+    if (_isTreatment(widget.items[_index].item)) {
+      widget.onItemFinished?.call(widget.items[_index].item, correct, total);
+    }
     setState(() {
       _answered = true;
       _done++;
@@ -224,7 +236,18 @@ class _LessonPlayerState extends ConsumerState<LessonPlayer> {
       _index++;
       _answered = false;
     });
-    if (!_finished) widget.onItemShown?.call(widget.items[_index].item);
+    if (!_finished) _shown(widget.items[_index].item);
+  }
+
+  /// Treatment accounting hears only treatment items. In a manual
+  /// session that is every item; in today's lesson it is the remedial
+  /// dose alone, and an ordinary review must never acknowledge a leech
+  /// it merely happened to grade.
+  bool _isTreatment(ContentRef item) =>
+      widget.treatment || widget.treatmentItems.contains(item.key);
+
+  void _shown(ContentRef item) {
+    if (_isTreatment(item)) widget.onItemShown?.call(item);
   }
 
   @override
@@ -261,7 +284,11 @@ class _LessonPlayerState extends ConsumerState<LessonPlayer> {
               child: Text(
                 [
                   sectionName(l10n, section),
-                  step.review ? l10n.dashReview : l10n.deckNewCards,
+                  _isTreatment(item)
+                      ? l10n.learnLeechTitle
+                      : step.review
+                      ? l10n.dashReview
+                      : l10n.deckNewCards,
                 ].join(' · '),
                 style: context.text.titleSmall,
               ),
@@ -295,7 +322,7 @@ class _LessonPlayerState extends ConsumerState<LessonPlayer> {
             answered: _answered,
             choice: choice,
             onFinished: _onFinished,
-            treatment: widget.treatment,
+            treatment: _isTreatment(item),
           ),
         const SizedBox(height: Space.lg),
         Row(
@@ -309,7 +336,7 @@ class _LessonPlayerState extends ConsumerState<LessonPlayer> {
                 // still note that the item was passed over, because that is
                 // not the same fact as walking away mid-session.
                 onPressed: () {
-                  widget.onItemSkipped?.call(item);
+                  if (_isTreatment(item)) widget.onItemSkipped?.call(item);
                   _next();
                 },
                 child: Text(l10n.actionSkip),

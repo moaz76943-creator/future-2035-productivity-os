@@ -28,15 +28,23 @@ class _GameSpeaker {
   bool canSpeak(String text, {required bool front, required String deck}) =>
       GameRules.canSpeak(_tag(text, deck, front: front), engine);
 
-  Future<void> say(String text, {required bool front, required String deck}) async {
-    if (!canSpeak(text, front: front, deck: deck)) return;
+  Future<TtsResult> say(
+    String text, {
+    required bool front,
+    required String deck,
+    bool awaitDone = false,
+  }) async {
+    if (!canSpeak(text, front: front, deck: deck)) {
+      return TtsResult.languageUnavailable;
+    }
     final tag = _tag(text, deck, front: front);
     final s = settings();
-    await tts.speak(
+    return tts.speak(
       text,
       languageTag: tag,
       rate: s.flashSpeechRatePercent / 100,
       voice: s.flashVoices[languageCode(tag)],
+      awaitDone: awaitDone,
     );
   }
 }

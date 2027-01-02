@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Skep eers ’n ander stapel.",
   "flashcardsMoved": "{count, plural, =1{Kaart geskuif} other{{count} kaarte geskuif}}",
   "flashcardsAddTag": "Voeg etiket by",
+  "flashcardsTagAdded": "{count, plural, =1{Etiket {tag} by 1 kaart gevoeg} other{Etiket {tag} by {count} kaarte gevoeg}}",
   "flashcardsTagHint": "bv. werkwoorde",
   "flashcardsSelected": "{count} gekies",
   "flashcardsSelectAll": "Kies alles wat gewys word",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "Plan vir vandag",
   "learnPathMinutesPerDay": "{count, plural, =1{1 minuut per dag} other{{count} minute per dag}}",
   "learnStoryEpisode": "Deel {n}",
+  "learnStorySeason": "Seisoen {n}",
+  "learnFamilySafeStories": "Gesinsveilige verhale",
+  "learnFamilySafeStoriesHint": "Net beginnersverhale (A1–A2). Karakters en plek word eers gewys.",
   "learnGoalDailyLife": "Daaglikse lewe",
   "learnPathReadyForLevel": "Jy het die meeste van hierdie vlak goed gedek. Probeer vlak {level} wanneer jy gereed voel.",
   "learnPathConsiderLevel": "Hierdie vlak is dalk nou te moeilik. Vlak {level} kan makliker voel.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "Stadiger",
   "readingSpeedFaster": "Vinniger",
   "readingFewerWords": "Minder woorde per deel",
-  "readingMoreWords": "Meer woorde per deel"
+  "readingMoreWords": "Meer woorde per deel",
+  "exportLearnedCards": "Geleerde kaarte",
+  "exportLearnedSummary": "{learned} van {total} kaarte geleer",
+  "exportWorkbookAnswers": "Antwoorde"
 }

@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Hãy tạo một bộ thẻ khác trước.",
   "flashcardsMoved": "{count, plural, other{Đã chuyển {count} thẻ}}",
   "flashcardsAddTag": "Thêm nhãn",
+  "flashcardsTagAdded": "{count, plural, other{Đã thêm nhãn {tag} vào {count} thẻ}}",
   "flashcardsTagHint": "vd: động từ",
   "flashcardsSelected": "Đã chọn {count}",
   "flashcardsSelectAll": "Chọn tất cả đang hiện",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "Kế hoạch hôm nay",
   "learnPathMinutesPerDay": "{count, plural, other{{count} phút mỗi ngày}}",
   "learnStoryEpisode": "Tập {n}",
+  "learnStorySeason": "Mùa {n}",
+  "learnFamilySafeStories": "Truyện an toàn cho gia đình",
+  "learnFamilySafeStoriesHint": "Chỉ truyện cho người mới bắt đầu (A1–A2). Nhân vật và bối cảnh được hiển thị trước.",
   "learnGoalDailyLife": "Cuộc sống hằng ngày",
   "learnPathReadyForLevel": "Bạn đã học tốt phần lớn trình độ này. Hãy thử trình độ {level} khi bạn cảm thấy sẵn sàng.",
   "learnPathConsiderLevel": "Trình độ này có thể quá khó lúc này. Trình độ {level} có thể dễ hơn.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "Chậm hơn",
   "readingSpeedFaster": "Nhanh hơn",
   "readingFewerWords": "Ít từ hơn mỗi phần",
-  "readingMoreWords": "Nhiều từ hơn mỗi phần"
+  "readingMoreWords": "Nhiều từ hơn mỗi phần",
+  "exportLearnedCards": "Thẻ đã học",
+  "exportLearnedSummary": "Đã học {learned} trong số {total} thẻ",
+  "exportWorkbookAnswers": "Đáp án"
 }

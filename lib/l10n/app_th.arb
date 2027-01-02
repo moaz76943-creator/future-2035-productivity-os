@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "สร้างสำรับอื่นก่อน",
   "flashcardsMoved": "{count, plural, other{ย้ายบัตร {count} ใบแล้ว}}",
   "flashcardsAddTag": "เพิ่มแท็ก",
+  "flashcardsTagAdded": "{count, plural, other{เพิ่มแท็ก {tag} ในบัตร {count} ใบแล้ว}}",
   "flashcardsTagHint": "เช่น คำกริยา",
   "flashcardsSelected": "เลือกแล้ว {count}",
   "flashcardsSelectAll": "เลือกทั้งหมดที่แสดง",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "แผนของวันนี้",
   "learnPathMinutesPerDay": "{count, plural, other{วันละ {count} นาที}}",
   "learnStoryEpisode": "ตอนที่ {n}",
+  "learnStorySeason": "ซีซัน {n}",
+  "learnFamilySafeStories": "เรื่องที่ปลอดภัยสำหรับครอบครัว",
+  "learnFamilySafeStoriesHint": "เรื่องสำหรับผู้เริ่มต้นเท่านั้น (A1–A2) แสดงตัวละครและสถานที่ก่อน",
   "learnGoalDailyLife": "ชีวิตประจำวัน",
   "learnPathReadyForLevel": "คุณเรียนรู้ระดับนี้ได้ดีเป็นส่วนใหญ่แล้ว ลองระดับ {level} เมื่อรู้สึกพร้อม",
   "learnPathConsiderLevel": "ระดับนี้อาจยากเกินไปในตอนนี้ ระดับ {level} อาจรู้สึกง่ายกว่า",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "ช้าลง",
   "readingSpeedFaster": "เร็วขึ้น",
   "readingFewerWords": "คำต่อส่วนน้อยลง",
-  "readingMoreWords": "คำต่อส่วนมากขึ้น"
+  "readingMoreWords": "คำต่อส่วนมากขึ้น",
+  "exportLearnedCards": "การ์ดที่เรียนรู้แล้ว",
+  "exportLearnedSummary": "เรียนรู้แล้ว {learned} จาก {total} การ์ด",
+  "exportWorkbookAnswers": "เฉลย"
 }

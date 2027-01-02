@@ -83,5 +83,6 @@
   "readingDeleteText": "Supprimer ce texte?",
   "faqReadingQ": "Comment lire mes propres textes?",
   "exerciseWordMeaning": "Que signifie ce mot?",
-  "learnWhoSaidIt": "Qui a dit ça?"
+  "learnWhoSaidIt": "Qui a dit ça?",
+  "flashcardsTagAdded": "{count, plural, =0{L’étiquette {tag} a été ajoutée à {count} cartes} =1{L’étiquette {tag} a été ajoutée à 1 carte} other{L’étiquette {tag} a été ajoutée à {count} cartes}}"
 }

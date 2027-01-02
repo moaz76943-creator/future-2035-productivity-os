@@ -42,6 +42,7 @@ class GoalDetailScreen extends ConsumerWidget {
       slivers: [
         SliverAsyncValueView<GoalRow?>(
           value: goal,
+          onRetry: () => ref.invalidate(goalByIdProvider(goalId)),
           data: (g) {
             if (g == null || g.deletedAt != null) {
               return SliverToBoxAdapter(

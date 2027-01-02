@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Əvvəlcə başqa dəstə yaradın.",
   "flashcardsMoved": "{count, plural, =1{Kart köçürüldü} other{{count} kart köçürüldü}}",
   "flashcardsAddTag": "Etiket əlavə et",
+  "flashcardsTagAdded": "{count, plural, =1{{tag} etiketi 1 karta əlavə edildi} other{{tag} etiketi {count} karta əlavə edildi}}",
   "flashcardsTagHint": "məs. fellər",
   "flashcardsSelected": "{count} seçilib",
   "flashcardsSelectAll": "Göstərilənlərin hamısını seç",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "Bu günün planı",
   "learnPathMinutesPerDay": "{count, plural, =1{Gündə 1 dəqiqə} other{Gündə {count} dəqiqə}}",
   "learnStoryEpisode": "Hissə {n}",
+  "learnStorySeason": "Mövsüm {n}",
+  "learnFamilySafeStories": "Ailə üçün təhlükəsiz hekayələr",
+  "learnFamilySafeStoriesHint": "Yalnız başlanğıc hekayələri (A1–A2). Əvvəlcə personajlar və məkan göstərilir.",
   "learnGoalDailyLife": "Gündəlik həyat",
   "learnPathReadyForLevel": "Bu səviyyənin çox hissəsini yaxşı mənimsəmisiniz. Hazır olduğunuzu hiss edəndə {level} səviyyəsini sınayın.",
   "learnPathConsiderLevel": "Bu səviyyə indi çox çətin ola bilər. {level} səviyyəsi daha asan ola bilər.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "Daha yavaş",
   "readingSpeedFaster": "Daha sürətli",
   "readingFewerWords": "Hissə başına daha az söz",
-  "readingMoreWords": "Hissə başına daha çox söz"
+  "readingMoreWords": "Hissə başına daha çox söz",
+  "exportLearnedCards": "Öyrənilmiş kartlar",
+  "exportLearnedSummary": "{total} kartdan {learned} öyrənilib",
+  "exportWorkbookAnswers": "Cavablar"
 }

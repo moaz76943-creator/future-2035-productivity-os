@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Looge esmalt teine pakk.",
   "flashcardsMoved": "{count, plural, =1{Kaart teisaldatud} other{{count} kaarti teisaldatud}}",
   "flashcardsAddTag": "Lisa silt",
+  "flashcardsTagAdded": "{count, plural, =1{Silt {tag} lisatud 1 kaardile} other{Silt {tag} lisatud {count} kaardile}}",
   "flashcardsTagHint": "nt tegusõnad",
   "flashcardsSelected": "{count} valitud",
   "flashcardsSelectAll": "Vali kõik kuvatud",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "Tänane plaan",
   "learnPathMinutesPerDay": "{count, plural, =1{1 minut päevas} other{{count} minutit päevas}}",
   "learnStoryEpisode": "{n}. osa",
+  "learnStorySeason": "Hooaeg {n}",
+  "learnFamilySafeStories": "Perele ohutud lood",
+  "learnFamilySafeStoriesHint": "Ainult algajate lood (A1–A2). Esmalt näidatakse tegelasi ja kohta.",
   "learnGoalDailyLife": "Igapäevaelu",
   "learnPathReadyForLevel": "Olete selle taseme suurema osa hästi selgeks saanud. Proovige taset {level}, kui tunnete end valmis olevat.",
   "learnPathConsiderLevel": "See tase võib praegu liiga raske olla. Tase {level} võib kergem tunduda.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "Aeglasemalt",
   "readingSpeedFaster": "Kiiremini",
   "readingFewerWords": "Vähem sõnu osa kohta",
-  "readingMoreWords": "Rohkem sõnu osa kohta"
+  "readingMoreWords": "Rohkem sõnu osa kohta",
+  "exportLearnedCards": "Õpitud kaardid",
+  "exportLearnedSummary": "{total} kaardist õpitud {learned}",
+  "exportWorkbookAnswers": "Vastused"
 }

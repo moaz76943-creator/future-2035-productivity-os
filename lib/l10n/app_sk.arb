@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Najprv vytvorte iný balíček.",
   "flashcardsMoved": "{count, plural, =1{Kartička presunutá} few{{count} kartičky presunuté} other{{count} kartičiek presunutých}}",
   "flashcardsAddTag": "Pridať štítok",
+  "flashcardsTagAdded": "{count, plural, =1{Štítok {tag} pridaný k 1 kartičke} few{Štítok {tag} pridaný ku {count} kartičkám} other{Štítok {tag} pridaný ku {count} kartičkám}}",
   "flashcardsTagHint": "napr. slovesá",
   "flashcardsSelected": "Vybrané: {count}",
   "flashcardsSelectAll": "Vybrať všetko zobrazené",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "Plán na dnešok",
   "learnPathMinutesPerDay": "{count, plural, one{{count} minúta denne} few{{count} minúty denne} many{{count} minút denne} other{{count} minút denne}}",
   "learnStoryEpisode": "Diel {n}",
+  "learnStorySeason": "Séria {n}",
+  "learnFamilySafeStories": "Príbehy bezpečné pre rodinu",
+  "learnFamilySafeStoriesHint": "Len príbehy pre začiatočníkov (A1–A2). Najskôr sa zobrazia postavy a prostredie.",
   "learnGoalDailyLife": "Každodenný život",
   "learnPathReadyForLevel": "Väčšinu tejto úrovne už dobre ovládate. Vyskúšajte úroveň {level}, keď sa na ňu budete cítiť.",
   "learnPathConsiderLevel": "Táto úroveň môže byť zatiaľ príliš ťažká. Úroveň {level} môže byť ľahšia.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "Pomalšie",
   "readingSpeedFaster": "Rýchlejšie",
   "readingFewerWords": "Menej slov na časť",
-  "readingMoreWords": "Viac slov na časť"
+  "readingMoreWords": "Viac slov na časť",
+  "exportLearnedCards": "Naučené kartičky",
+  "exportLearnedSummary": "Naučených {learned} z {total} kartičiek",
+  "exportWorkbookAnswers": "Odpovede"
 }

@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Gumawa muna ng ibang deck.",
   "flashcardsMoved": "{count, plural, one{{count} card ang nailipat} other{{count} card ang nailipat}}",
   "flashcardsAddTag": "Magdagdag ng tag",
+  "flashcardsTagAdded": "{count, plural, one{Naidagdag ang tag na {tag} sa {count} card} other{Naidagdag ang tag na {tag} sa {count} card}}",
   "flashcardsTagHint": "hal. pandiwa",
   "flashcardsSelected": "{count} ang napili",
   "flashcardsSelectAll": "Piliin ang lahat ng nakikita",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "Plano ngayong araw",
   "learnPathMinutesPerDay": "{count, plural, =0{{count} minuto bawat araw} one{{count} minuto bawat araw} other{{count} minuto bawat araw}}",
   "learnStoryEpisode": "Kabanata {n}",
+  "learnStorySeason": "Panahon {n}",
+  "learnFamilySafeStories": "Mga kuwentong ligtas para sa pamilya",
+  "learnFamilySafeStoriesHint": "Mga kuwento para sa baguhan lamang (A1–A2). Ipinapakita muna ang mga tauhan at lugar.",
   "learnGoalDailyLife": "Pang-araw-araw na buhay",
   "learnPathReadyForLevel": "Maayos mo nang natutunan ang karamihan sa antas na ito. Subukan ang antas {level} kapag handa ka na.",
   "learnPathConsiderLevel": "Baka masyadong mahirap ang antas na ito sa ngayon. Baka mas madali ang antas {level}.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "Mas mabagal",
   "readingSpeedFaster": "Mas mabilis",
   "readingFewerWords": "Mas kaunting salita bawat bahagi",
-  "readingMoreWords": "Mas maraming salita bawat bahagi"
+  "readingMoreWords": "Mas maraming salita bawat bahagi",
+  "exportLearnedCards": "Mga natutunang kard",
+  "exportLearnedSummary": "{learned} sa {total} kard ang natutunan",
+  "exportWorkbookAnswers": "Mga sagot"
 }

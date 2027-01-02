@@ -34,8 +34,11 @@ class ListenBar extends ConsumerWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Row(
-              mainAxisSize: MainAxisSize.min,
+            // Wrap, not Row: at 200% text the progress label and three
+            // 48dp+ buttons must flow to a second line, never overflow.
+            Wrap(
+              alignment: WrapAlignment.center,
+              crossAxisAlignment: WrapCrossAlignment.center,
               children: [
                 Padding(
                   padding: const EdgeInsets.symmetric(horizontal: Space.xs),
@@ -52,7 +55,7 @@ class ListenBar extends ConsumerWidget {
                   key: const Key('listenPlayPause'),
                   tooltip: s.playing ? l10n.actionPause : l10n.actionResume,
                   style: IconButton.styleFrom(
-                    backgroundColor: ModuleHue.flashcards.a,
+                    backgroundColor: fillForWhiteText(ModuleHue.flashcards.a),
                     minimumSize: const Size(52, 52),
                   ),
                   icon: Icon(s.playing ? Icons.pause_rounded : Icons.play_arrow_rounded),

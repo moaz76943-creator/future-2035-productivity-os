@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "पहले दूसरा डेक बनाएँ।",
   "flashcardsMoved": "{count, plural, =0{{count} कार्ड ले जाए गए} =1{कार्ड ले जाया गया} other{{count} कार्ड ले जाए गए}}",
   "flashcardsAddTag": "टैग जोड़ें",
+  "flashcardsTagAdded": "{count, plural, =0{{count} कार्ड में टैग {tag} जोड़ा गया} =1{1 कार्ड में टैग {tag} जोड़ा गया} other{{count} कार्ड में टैग {tag} जोड़ा गया}}",
   "flashcardsTagHint": "जैसे क्रियाएँ",
   "flashcardsSelected": "{count} चुने गए",
   "flashcardsSelectAll": "दिखाए गए सभी चुनें",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "आज की योजना",
   "learnPathMinutesPerDay": "{count, plural, =0{{count} मिनट रोज़} =1{रोज़ 1 मिनट} other{{count} मिनट रोज़}}",
   "learnStoryEpisode": "कड़ी {n}",
+  "learnStorySeason": "सीज़न {n}",
+  "learnFamilySafeStories": "परिवार के लिए सुरक्षित कहानियाँ",
+  "learnFamilySafeStoriesHint": "केवल शुरुआती कहानियाँ (A1–A2)। पहले पात्र और स्थान दिखाए जाते हैं।",
   "learnGoalDailyLife": "रोज़मर्रा की ज़िंदगी",
   "learnPathReadyForLevel": "आपने इस स्तर का ज़्यादातर हिस्सा अच्छी तरह सीख लिया है। जब तैयार लगें, तो {level} स्तर आज़माएँ।",
   "learnPathConsiderLevel": "यह स्तर अभी बहुत कठिन हो सकता है। {level} स्तर आसान लग सकता है।",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "धीमा",
   "readingSpeedFaster": "तेज़",
   "readingFewerWords": "प्रति भाग कम शब्द",
-  "readingMoreWords": "प्रति भाग अधिक शब्द"
+  "readingMoreWords": "प्रति भाग अधिक शब्द",
+  "exportLearnedCards": "सीखे गए कार्ड",
+  "exportLearnedSummary": "{total} कार्डों में से {learned} सीखे गए",
+  "exportWorkbookAnswers": "उत्तर"
 }

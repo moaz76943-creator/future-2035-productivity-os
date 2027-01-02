@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Prvo napravite drugi špil.",
   "flashcardsMoved": "{count, plural, one{Premještena {count} kartica} few{Premještene {count} kartice} other{Premješteno {count} kartica}}",
   "flashcardsAddTag": "Dodaj oznaku",
+  "flashcardsTagAdded": "{count, plural, one{Oznaka {tag} dodana na {count} karticu} few{Oznaka {tag} dodana na {count} kartice} other{Oznaka {tag} dodana na {count} kartica}}",
   "flashcardsTagHint": "npr. glagoli",
   "flashcardsSelected": "Odabrano: {count}",
   "flashcardsSelectAll": "Odaberi sve prikazane",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "Plan za danas",
   "learnPathMinutesPerDay": "{count, plural, one{{count} minuta dnevno} few{{count} minute dnevno} other{{count} minuta dnevno}}",
   "learnStoryEpisode": "Epizoda {n}",
+  "learnStorySeason": "Sezona {n}",
+  "learnFamilySafeStories": "Priče sigurne za porodicu",
+  "learnFamilySafeStoriesHint": "Samo priče za početnike (A1–A2). Prvo se prikazuju likovi i mjesto.",
   "learnGoalDailyLife": "Svakodnevni život",
   "learnPathReadyForLevel": "Veći dio ovog nivoa već dobro poznajete. Probajte nivo {level} kad želite.",
   "learnPathConsiderLevel": "Ovaj nivo možda je zasad pretežak. Nivo {level} može biti lakši.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "Sporije",
   "readingSpeedFaster": "Brže",
   "readingFewerWords": "Manje riječi po dijelu",
-  "readingMoreWords": "Više riječi po dijelu"
+  "readingMoreWords": "Više riječi po dijelu",
+  "exportLearnedCards": "Naučene kartice",
+  "exportLearnedSummary": "Naučeno {learned} od {total} kartica",
+  "exportWorkbookAnswers": "Odgovori"
 }

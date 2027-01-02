@@ -13,6 +13,7 @@ import '../domain/content_levels.dart';
 import '../domain/content_manifest.dart';
 import '../domain/record_access.dart';
 import 'level_filter.dart';
+import 'search_field.dart';
 import 'section_common.dart';
 
 /// Search, level chips and a lazy list, shared by every section. Words and
@@ -33,6 +34,8 @@ class SectionList extends ConsumerStatefulWidget {
     this.levelOf,
     this.header,
     this.groupOf,
+    this.filter,
+    this.recordsOverride,
   });
 
   final SectionArgs args;
@@ -49,6 +52,18 @@ class SectionList extends ConsumerStatefulWidget {
   /// currency before counting.
   final String? Function(Rec)? groupOf;
 
+  /// A hard narrowing applied before search and levels, unlike the
+  /// level chip search deliberately looks past. Family-safe stories
+  /// are the case: a guard a search box can walk around is not a
+  /// guard, so a filtered-out record is absent from search results,
+  /// level counts and the list alike. Null keeps every record.
+  final bool Function(Rec)? filter;
+
+  /// Records the caller already composed (listening derives its pool
+  /// from two packs), instead of the section file read here. Null keeps
+  /// the file, with its loading and error states, exactly as before.
+  final List<Rec>? recordsOverride;
+
   @override
   ConsumerState<SectionList> createState() => _SectionListState();
 }
@@ -61,6 +76,23 @@ class _SectionListState extends ConsumerState<SectionList> {
   /// Search matches the word, not the keyboard that typed its apostrophe.
   String _fold(String s) => foldApostrophes(s.toLowerCase(), lang: widget.args.contentCode);
 
+  /// Folded search text per record text, computed once instead of on
+  /// every keystroke over up to 5,000 records. Keyed by the text, so
+  /// changed content never serves a stale fold; bounded in size.
+  final _folded = <String, String>{};
+
+  String _foldCached(String s) {
+    final hit = _folded[s];
+    if (hit != null) return hit;
+    if (_folded.length > 20000) _folded.clear();
+    return _folded[s] = _fold(s);
+  }
+
+  void _clearSearch() => setState(() {
+    _search.clear();
+    _query = '';
+  });
+
   @override
   void dispose() {
     _search.dispose();
@@ -70,12 +102,14 @@ class _SectionListState extends ConsumerState<SectionList> {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
-    final records = ref.watch(
-      sectionRecordsProvider((
-        code: widget.args.contentCode,
-        file: widget.file ?? widget.section.id,
-      )),
-    );
+    final records = widget.recordsOverride != null
+        ? AsyncData(widget.recordsOverride!)
+        : ref.watch(
+            sectionRecordsProvider((
+              code: widget.args.contentCode,
+              file: widget.file ?? widget.section.id,
+            )),
+          );
     final levels = ref.watch(levelIndexProvider(widget.args.contentCode)).value;
     final chosen = ref.watch(browseLevelProvider(widget.args.contentCode)).value;
     return ModuleScaffold(
@@ -85,7 +119,19 @@ class _SectionListState extends ConsumerState<SectionList> {
         sectionPageSliver(
         SliverAsyncValueView<List<Rec>>(
           value: records,
-          data: (all) {
+          onRetry: widget.recordsOverride != null
+              ? null
+              : () => ref.invalidate(
+                  sectionRecordsProvider((
+                    code: widget.args.contentCode,
+                    file: widget.file ?? widget.section.id,
+                  )),
+                ),
+          data: (records) {
+            final filter = widget.filter;
+            final all = filter == null
+                ? records
+                : [for (final r in records) if (filter(r)) r];
             final levelOf = widget.levelOf ?? (r) => r.cefr;
             final cefr = <String>{for (final r in all) ?levelOf(r)}.toList()..sort();
             final browse = levels == null
@@ -99,7 +145,7 @@ class _SectionListState extends ConsumerState<SectionList> {
             // that answered "no results" because of a chip they set in
             // another section would be lying about the content.
             final shown = _query.isNotEmpty
-                ? [for (final r in all) if (_fold(widget.searchText(r)).contains(_query)) r]
+                ? [for (final r in all) if (_foldCached(widget.searchText(r)).contains(_query)) r]
                 : byLevel != null
                 ? byLevel.at(selected)
                 : [for (final r in all) if (_level == null || levelOf(r) == _level) r];
@@ -113,14 +159,13 @@ class _SectionListState extends ConsumerState<SectionList> {
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
                       if (widget.header case final h?) ...[h, const SizedBox(height: Space.md)],
-                      TextField(
-                        key: Key('learnSearch_${widget.section.id}'),
+                      SectionSearchField(
+                        fieldKey: Key('learnSearch_${widget.section.id}'),
                         controller: _search,
-                        decoration: InputDecoration(
-                          hintText: l10n.learnSearchInSection(widget.title),
-                          prefixIcon: const Icon(Icons.search_rounded),
-                        ),
+                        hint: l10n.learnSearchInSection(widget.title),
+                        hasQuery: _query.isNotEmpty,
                         onChanged: (v) => setState(() => _query = _fold(v.trim())),
+                        onClear: _clearSearch,
                       ),
                       const SizedBox(height: Space.sm),
                       if (byLevel != null)
@@ -139,7 +184,7 @@ class _SectionListState extends ConsumerState<SectionList> {
                           onSelected: (v) => setState(() => _level = v),
                         ),
                       const SizedBox(height: Space.md),
-                      if (shown.isEmpty) Text(l10n.learnNoResults),
+                      if (shown.isEmpty) SearchNoResults(onClear: _clearSearch),
                     ],
                   ),
                 ),

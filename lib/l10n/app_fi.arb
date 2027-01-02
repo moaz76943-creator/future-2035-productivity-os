@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Luo ensin toinen pakka.",
   "flashcardsMoved": "{count, plural, =1{Kortti siirretty} other{{count} korttia siirretty}}",
   "flashcardsAddTag": "Lisää tunniste",
+  "flashcardsTagAdded": "{count, plural, =1{Tunniste {tag} lisätty 1 korttiin} other{Tunniste {tag} lisätty {count} korttiin}}",
   "flashcardsTagHint": "esim. verbit",
   "flashcardsSelected": "{count} valittu",
   "flashcardsSelectAll": "Valitse kaikki näytetyt",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "Tämän päivän suunnitelma",
   "learnPathMinutesPerDay": "{count, plural, =1{1 minuutti päivässä} other{{count} minuuttia päivässä}}",
   "learnStoryEpisode": "Jakso {n}",
+  "learnStorySeason": "Kausi {n}",
+  "learnFamilySafeStories": "Perheelle turvalliset tarinat",
+  "learnFamilySafeStoriesHint": "Vain aloittelijoiden tarinoita (A1–A2). Henkilöt ja paikka näytetään ensin.",
   "learnGoalDailyLife": "Arki",
   "learnPathReadyForLevel": "Olet oppinut suurimman osan tästä tasosta hyvin. Kokeile tasoa {level}, kun tunnet olevasi valmis.",
   "learnPathConsiderLevel": "Tämä taso voi olla nyt liian vaikea. Taso {level} voi tuntua helpommalta.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "Hitaammin",
   "readingSpeedFaster": "Nopeammin",
   "readingFewerWords": "Vähemmän sanoja osaa kohti",
-  "readingMoreWords": "Enemmän sanoja osaa kohti"
+  "readingMoreWords": "Enemmän sanoja osaa kohti",
+  "exportLearnedCards": "Opitut kortit",
+  "exportLearnedSummary": "Opittu {learned} korttia {total}:sta",
+  "exportWorkbookAnswers": "Vastaukset"
 }

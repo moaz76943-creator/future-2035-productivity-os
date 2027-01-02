@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "请先创建另一个卡组。",
   "flashcardsMoved": "{count, plural, other{已移动 {count} 张卡片}}",
   "flashcardsAddTag": "添加标签",
+  "flashcardsTagAdded": "{count, plural, other{已将标签 {tag} 添加到 {count} 张卡片}}",
   "flashcardsTagHint": "例如：动词",
   "flashcardsSelected": "已选 {count}",
   "flashcardsSelectAll": "全选当前显示的项目",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "今天的计划",
   "learnPathMinutesPerDay": "{count, plural, other{每天 {count} 分钟}}",
   "learnStoryEpisode": "第 {n} 集",
+  "learnStorySeason": "第{n}季",
+  "learnFamilySafeStories": "适合家庭的安全故事",
+  "learnFamilySafeStoriesHint": "仅限初学者故事（A1–A2）。先显示人物和地点。",
   "learnGoalDailyLife": "日常生活",
   "learnPathReadyForLevel": "你已经很好地掌握了这个级别的大部分内容。觉得准备好时，可以试试 {level} 级别。",
   "learnPathConsiderLevel": "这个级别现在可能太难了。{level} 级别可能会更容易一些。",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "更慢",
   "readingSpeedFaster": "更快",
   "readingFewerWords": "每部分更少的词",
-  "readingMoreWords": "每部分更多的词"
+  "readingMoreWords": "每部分更多的词",
+  "exportLearnedCards": "已学的卡片",
+  "exportLearnedSummary": "共 {total} 张卡片，已学 {learned} 张",
+  "exportWorkbookAnswers": "答案"
 }

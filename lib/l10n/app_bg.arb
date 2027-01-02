@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Първо създайте друго тесте.",
   "flashcardsMoved": "{count, plural, =1{Картата е преместена} other{Преместени са {count} карти}}",
   "flashcardsAddTag": "Добавяне на таг",
+  "flashcardsTagAdded": "{count, plural, =1{Тагът {tag} е добавен към 1 карта} other{Тагът {tag} е добавен към {count} карти}}",
   "flashcardsTagHint": "напр. глаголи",
   "flashcardsSelected": "Избрани: {count}",
   "flashcardsSelectAll": "Избиране на всички показани",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "План за днес",
   "learnPathMinutesPerDay": "{count, plural, =1{1 минута на ден} other{{count} минути на ден}}",
   "learnStoryEpisode": "Епизод {n}",
+  "learnStorySeason": "Сезон {n}",
+  "learnFamilySafeStories": "Истории, безопасни за семейството",
+  "learnFamilySafeStoriesHint": "Само истории за начинаещи (A1–A2). Първо се показват героите и мястото.",
   "learnGoalDailyLife": "Ежедневие",
   "learnPathReadyForLevel": "Усвоили сте добре по-голямата част от това ниво. Опитайте ниво {level}, когато се почувствате готови.",
   "learnPathConsiderLevel": "Това ниво може да е твърде трудно засега. Ниво {level} може да ви се стори по-лесно.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "По-бавно",
   "readingSpeedFaster": "По-бързо",
   "readingFewerWords": "По-малко думи на част",
-  "readingMoreWords": "Повече думи на част"
+  "readingMoreWords": "Повече думи на част",
+  "exportLearnedCards": "Научени карти",
+  "exportLearnedSummary": "Научени {learned} от {total} карти",
+  "exportWorkbookAnswers": "Отговори"
 }

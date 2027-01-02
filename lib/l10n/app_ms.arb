@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Cipta dek lain dahulu.",
   "flashcardsMoved": "{count, plural, =1{Kad dialihkan} other{{count} kad dialihkan}}",
   "flashcardsAddTag": "Tambah tag",
+  "flashcardsTagAdded": "{count, plural, =1{Tag {tag} ditambah pada 1 kad} other{Tag {tag} ditambah pada {count} kad}}",
   "flashcardsTagHint": "cth. kata kerja",
   "flashcardsSelected": "{count} dipilih",
   "flashcardsSelectAll": "Pilih semua yang dipaparkan",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "Rancangan hari ini",
   "learnPathMinutesPerDay": "{count, plural, other{{count} minit sehari}}",
   "learnStoryEpisode": "Episod {n}",
+  "learnStorySeason": "Musim {n}",
+  "learnFamilySafeStories": "Cerita selamat untuk keluarga",
+  "learnFamilySafeStoriesHint": "Cerita untuk pemula sahaja (A1–A2). Watak dan latar ditunjukkan terlebih dahulu.",
   "learnGoalDailyLife": "Kehidupan harian",
   "learnPathReadyForLevel": "Anda sudah menguasai sebahagian besar tahap ini dengan baik. Cuba tahap {level} apabila anda rasa bersedia.",
   "learnPathConsiderLevel": "Tahap ini mungkin terlalu sukar buat masa ini. Tahap {level} mungkin terasa lebih mudah.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "Lebih perlahan",
   "readingSpeedFaster": "Lebih laju",
   "readingFewerWords": "Kurang perkataan setiap bahagian",
-  "readingMoreWords": "Lebih perkataan setiap bahagian"
+  "readingMoreWords": "Lebih perkataan setiap bahagian",
+  "exportLearnedCards": "Kad yang dipelajari",
+  "exportLearnedSummary": "{learned} daripada {total} kad telah dipelajari",
+  "exportWorkbookAnswers": "Jawapan"
 }

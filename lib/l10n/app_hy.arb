@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Նախ ստեղծեք մեկ այլ կապուկ։",
   "flashcardsMoved": "{count, plural, one{Տեղափոխվեց {count} քարտ} other{Տեղափոխվեց {count} քարտ}}",
   "flashcardsAddTag": "Ավելացնել պիտակ",
+  "flashcardsTagAdded": "{count, plural, one{{tag} պիտակը ավելացվեց {count} քարտի} other{{tag} պիտակը ավելացվեց {count} քարտի}}",
   "flashcardsTagHint": "օր. բայեր",
   "flashcardsSelected": "Ընտրված է {count}",
   "flashcardsSelectAll": "Ընտրել բոլոր ցուցադրվածները",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "Այսօրվա ծրագիրը",
   "learnPathMinutesPerDay": "{count, plural, one{Օրական {count} րոպե} other{Օրական {count} րոպե}}",
   "learnStoryEpisode": "Մաս {n}",
+  "learnStorySeason": "Սեզոն {n}",
+  "learnFamilySafeStories": "Ընտանիքի համար անվտանգ պատմվածքներ",
+  "learnFamilySafeStoriesHint": "Միայն սկսնակների պատմվածքներ (A1–A2)։ Նախ ցուցադրվում են կերպարներն ու վայրը։",
   "learnGoalDailyLife": "Ամենօրյա կյանք",
   "learnPathReadyForLevel": "Այս մակարդակի մեծ մասը լավ եք յուրացրել։ Փորձեք {level} մակարդակը, երբ պատրաստ զգաք։",
   "learnPathConsiderLevel": "Այս մակարդակը հիմա կարող է շատ դժվար լինել։ {level} մակարդակը կարող է ավելի հեշտ լինել։",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "Ավելի դանդաղ",
   "readingSpeedFaster": "Ավելի արագ",
   "readingFewerWords": "Քիչ բառ մասում",
-  "readingMoreWords": "Շատ բառ մասում"
+  "readingMoreWords": "Շատ բառ մասում",
+  "exportLearnedCards": "Սովորած քարտեր",
+  "exportLearnedSummary": "{total} քարտից սովորվել է {learned}",
+  "exportWorkbookAnswers": "Պատասխաններ"
 }

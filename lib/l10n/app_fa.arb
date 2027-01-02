@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "اول یک دسته دیگر بسازید.",
   "flashcardsMoved": "{count, plural, =0{{count} کارت منتقل شد} =1{کارت منتقل شد} other{{count} کارت منتقل شد}}",
   "flashcardsAddTag": "افزودن برچسب",
+  "flashcardsTagAdded": "{count, plural, =0{برچسب {tag} به {count} کارت افزوده شد} =1{برچسب {tag} به 1 کارت افزوده شد} other{برچسب {tag} به {count} کارت افزوده شد}}",
   "flashcardsTagHint": "مثلاً فعل‌ها",
   "flashcardsSelected": "{count} انتخاب‌شده",
   "flashcardsSelectAll": "انتخاب همه موارد نمایش‌داده‌شده",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "برنامهٔ امروز",
   "learnPathMinutesPerDay": "{count, plural, =0{{count} دقیقه در روز} =1{روزی 1 دقیقه} other{{count} دقیقه در روز}}",
   "learnStoryEpisode": "قسمت {n}",
+  "learnStorySeason": "فصل {n}",
+  "learnFamilySafeStories": "داستان‌های امن برای خانواده",
+  "learnFamilySafeStoriesHint": "فقط داستان‌های مبتدی (A1–A2)، با نمایش شخصیت‌ها و مکان در ابتدا.",
   "learnGoalDailyLife": "زندگی روزانه",
   "learnPathReadyForLevel": "بیشتر این سطح را خوب یاد گرفته‌اید. هر وقت آماده بودید، سطح {level} را امتحان کنید.",
   "learnPathConsiderLevel": "این سطح شاید فعلاً خیلی سخت باشد. سطح {level} شاید آسان‌تر باشد.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "آهسته‌تر",
   "readingSpeedFaster": "سریع‌تر",
   "readingFewerWords": "واژه‌های کمتر در هر بخش",
-  "readingMoreWords": "واژه‌های بیشتر در هر بخش"
+  "readingMoreWords": "واژه‌های بیشتر در هر بخش",
+  "exportLearnedCards": "کارت‌های آموخته‌شده",
+  "exportLearnedSummary": "{learned} کارت از {total} کارت آموخته شده است",
+  "exportWorkbookAnswers": "پاسخ‌ها"
 }

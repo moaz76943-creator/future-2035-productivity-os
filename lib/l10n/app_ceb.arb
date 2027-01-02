@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Paghimo una og laing deck.",
   "flashcardsMoved": "{count, plural, =1{Nabalhin ang card} other{{count} ka card ang nabalhin}}",
   "flashcardsAddTag": "Pagdugang og tag",
+  "flashcardsTagAdded": "{count, plural, =1{Gidugang ang tag nga {tag} sa 1 ka card} other{Gidugang ang tag nga {tag} sa {count} ka card}}",
   "flashcardsTagHint": "pananglit mga berbo",
   "flashcardsSelected": "{count} ang gipili",
   "flashcardsSelectAll": "Pilia ang tanang gipakita",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "Plano karong adlawa",
   "learnPathMinutesPerDay": "{count, plural, =1{1 ka minuto matag adlaw} other{{count} ka minuto matag adlaw}}",
   "learnStoryEpisode": "Kapitulo {n}",
+  "learnStorySeason": "Panahon {n}",
+  "learnFamilySafeStories": "Mga sugilanon nga luwas sa pamilya",
+  "learnFamilySafeStoriesHint": "Mga sugilanon alang sa bag-ohan lamang (A1–A2). Ipakita una ang mga karakter ug dapit.",
   "learnGoalDailyLife": "Kinabuhi sa matag adlaw",
   "learnPathReadyForLevel": "Maayo na ang kadaghanan niining ang-anga alang kanimo. Sulayi ang ang-ang {level} kon andam na ka.",
   "learnPathConsiderLevel": "Basin lisod ra kaayo kini nga ang-ang karon. Basin mas sayon ang ang-ang {level}.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "Mas hinay",
   "readingSpeedFaster": "Mas paspas",
   "readingFewerWords": "Mas gamay nga pulong matag bahin",
-  "readingMoreWords": "Mas daghang pulong matag bahin"
+  "readingMoreWords": "Mas daghang pulong matag bahin",
+  "exportLearnedCards": "Mga kard nga nakat-onan",
+  "exportLearnedSummary": "{learned} sa {total} ka kard ang nakat-onan",
+  "exportWorkbookAnswers": "Mga tubag"
 }

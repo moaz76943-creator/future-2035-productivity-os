@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "먼저 다른 덱을 만드세요.",
   "flashcardsMoved": "{count, plural, =1{카드를 옮겼어요} other{카드 {count}장을 옮겼어요}}",
   "flashcardsAddTag": "태그 추가",
+  "flashcardsTagAdded": "{count, plural, =1{태그 {tag}를 카드 1장에 추가했어요} other{태그 {tag}를 카드 {count}장에 추가했어요}}",
   "flashcardsTagHint": "예: 동사",
   "flashcardsSelected": "{count}개 선택됨",
   "flashcardsSelectAll": "보이는 항목 모두 선택",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "오늘의 계획",
   "learnPathMinutesPerDay": "{count, plural, other{하루 {count}분}}",
   "learnStoryEpisode": "{n}화",
+  "learnStorySeason": "시즌 {n}",
+  "learnFamilySafeStories": "가족에게 안전한 이야기",
+  "learnFamilySafeStoriesHint": "초보자 이야기만 (A1–A2). 등장인물과 장소를 먼저 보여줍니다.",
   "learnGoalDailyLife": "일상생활",
   "learnPathReadyForLevel": "이 단계의 대부분을 잘 익혔어요. 준비됐다고 느낄 때 {level} 단계를 시도해 보세요.",
   "learnPathConsiderLevel": "이 단계는 지금 너무 어려울 수 있어요. {level} 단계가 더 쉽게 느껴질 수 있어요.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "더 느리게",
   "readingSpeedFaster": "더 빠르게",
   "readingFewerWords": "부분당 단어 줄이기",
-  "readingMoreWords": "부분당 단어 늘리기"
+  "readingMoreWords": "부분당 단어 늘리기",
+  "exportLearnedCards": "학습한 카드",
+  "exportLearnedSummary": "전체 {total}장 중 {learned}장 학습함",
+  "exportWorkbookAnswers": "정답"
 }

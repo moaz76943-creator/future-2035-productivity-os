@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Спачатку стварыце іншую калоду.",
   "flashcardsMoved": "{count, plural, one{Перамешчана {count} картка} few{Перамешчана {count} карткі} many{Перамешчана {count} картак} other{Перамешчана {count} карткі}}",
   "flashcardsAddTag": "Дадаць метку",
+  "flashcardsTagAdded": "{count, plural, one{Метка {tag} дададзена да {count} карткі} few{Метка {tag} дададзена да {count} картак} many{Метка {tag} дададзена да {count} картак} other{Метка {tag} дададзена да {count} карткі}}",
   "flashcardsTagHint": "напр. дзеясловы",
   "flashcardsSelected": "Выбрана: {count}",
   "flashcardsSelectAll": "Выбраць усе паказаныя",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "План на сёння",
   "learnPathMinutesPerDay": "{count, plural, one{{count} хвіліна ў дзень} few{{count} хвіліны ў дзень} many{{count} хвілін у дзень} other{{count} хвіліны ў дзень}}",
   "learnStoryEpisode": "Эпізод {n}",
+  "learnStorySeason": "Сезон {n}",
+  "learnFamilySafeStories": "Гісторыі, бяспечныя для сям'і",
+  "learnFamilySafeStoriesHint": "Толькі гісторыі для пачаткоўцаў (A1–A2). Спачатку паказваюцца персанажы і месца.",
   "learnGoalDailyLife": "Паўсядзённае жыццё",
   "learnPathReadyForLevel": "Вы добра асвоілі большую частку гэтага ўзроўню. Паспрабуйце ўзровень {level}, калі адчуеце гатоўнасць.",
   "learnPathConsiderLevel": "Гэты ўзровень можа быць цяпер занадта цяжкім. Узровень {level} можа быць лягчэйшым.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "Павольней",
   "readingSpeedFaster": "Хутчэй",
   "readingFewerWords": "Менш слоў у частцы",
-  "readingMoreWords": "Больш слоў у частцы"
+  "readingMoreWords": "Больш слоў у частцы",
+  "exportLearnedCards": "Вывучаныя карткі",
+  "exportLearnedSummary": "Вывучана {learned} з {total} картак",
+  "exportWorkbookAnswers": "Адказы"
 }

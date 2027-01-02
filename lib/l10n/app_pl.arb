@@ -931,6 +931,7 @@
   "flashcardsNoOtherDeck": "Najpierw utwórz inną talię.",
   "flashcardsMoved": "{count, plural, =1{Fiszkę przeniesiono} other{Przeniesiono fiszki: {count}}}",
   "flashcardsAddTag": "Dodaj tag",
+  "flashcardsTagAdded": "{count, plural, =1{Dodano tag {tag} do 1 fiszki} other{Dodano tag {tag} do fiszek: {count}}}",
   "flashcardsTagHint": "np. czasowniki",
   "flashcardsSelected": "Zaznaczono: {count}",
   "flashcardsSelectAll": "Zaznacz wszystkie widoczne",
@@ -1618,6 +1619,9 @@
   "learnPathToday": "Plan na dziś",
   "learnPathMinutesPerDay": "{count, plural, one{{count} minuta dziennie} few{{count} minuty dziennie} many{{count} minut dziennie} other{{count} minuty dziennie}}",
   "learnStoryEpisode": "Odcinek {n}",
+  "learnStorySeason": "Sezon {n}",
+  "learnFamilySafeStories": "Historie bezpieczne dla rodziny",
+  "learnFamilySafeStoriesHint": "Tylko historie dla początkujących (A1–A2). Najpierw pokazywane są postacie i miejsce.",
   "learnGoalDailyLife": "Życie codzienne",
   "learnPathReadyForLevel": "Większość tego poziomu idzie Ci już dobrze. Spróbuj poziomu {level}, kiedy zechcesz.",
   "learnPathConsiderLevel": "Ten poziom może być na razie za trudny. Poziom {level} może okazać się łatwiejszy.",
@@ -1706,5 +1710,8 @@
   "readingSpeedSlower": "Wolniej",
   "readingSpeedFaster": "Szybciej",
   "readingFewerWords": "Mniej słów w części",
-  "readingMoreWords": "Więcej słów w części"
+  "readingMoreWords": "Więcej słów w części",
+  "exportLearnedCards": "Nauczone karty",
+  "exportLearnedSummary": "Nauczono {learned} z {total} kart",
+  "exportWorkbookAnswers": "Odpowiedzi"
 }
