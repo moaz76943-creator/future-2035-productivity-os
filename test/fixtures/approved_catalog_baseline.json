@@ -2428,11 +2428,11 @@
         "life.body_health.bronchitis",
         "life.body_health.hair",
         "life.body_health.head",
-        "life.body_health.leg",
+        "world.common_02.leg",
         "life.body_health.rib",
         "life.body_health.skin",
         "life.body_health.stomach",
-        "life.body_health.tongue",
+        "world.common_02.tongue",
         "life.clothing.coveralls",
         "life.clothing.handkerchief",
         "life.clothing.jersey",
@@ -2532,8 +2532,8 @@
         "world.vehicles.dashboard",
         "world.vehicles.gondola"
       ],
-      "sha256_256": "ebe6ec150859d04289ab7b8b601ba87931d87e7a947abc8baece19007b028f9d",
-      "sha256_512": "1e2e5cbc1d8903ced2081aa53de7ed9dd7f22a581a5360088e4da9d88164b6cc"
+      "sha256_256": "6d2ed36f4316e8475c92402ceeeed3312dba750a7fc0ddaa354e5d2de7b02772",
+      "sha256_512": "159b060d560786f79f2e009721e401744ce770b4144a78819039a824faea927f"
     }
   ],
   "locale_holds": {

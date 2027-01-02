@@ -6,10 +6,15 @@ The picture key is branch + slug(English name) of the shared concept
 languages. An index key that matches no shipped concept
 (content-v2/shared/concepts.jsonl.gz) is a picture that never displays.
 Audit 2027-01-02 found 105 such orphans of 2,519; 41 unambiguous ones
-(branch moves, truncated phrase slugs) were rebound. The 64 below are
-known and deliberately kept: their concepts were dropped from the
-shipped catalog, or the slug is ambiguous across senses (bench, lemon,
-tablet) and guessing would show a wrong picture. Any NEW orphan fails.
+(branch moves, truncated phrase slugs) were rebound, then leg/tongue
+(life.body_health -> world.common_02, the only shipped concepts with
+those slugs; shipped Arabic ساق/لسان confirms the body sense). The 62
+below are known and deliberately kept: their concepts were dropped
+from the shipped catalog, or the slug is ambiguous across senses
+(bench, lemon, tablet) and guessing would show a wrong picture.
+Any NEW orphan fails, as does a stale allow-list entry, a NEW
+pictureKey collision (two shipped concepts, one key), or a NEW
+locale_holds key with no index item.
 
 Usage: check_index_keys.py <concepts.jsonl.gz> [index.json ...]
 Defaults to the two app indexes beside this tool's repo root.
@@ -19,8 +24,6 @@ from pathlib import Path
 
 KNOWN_ORPHANS = {
     "world.farm.pesticide",
-    "life.body_health.tongue",
-    "life.body_health.leg",
     "home.appliances.bread_maker",
     "home.appliances.clothes_steamer",
     "home.appliances.security_camera",
@@ -84,28 +87,62 @@ KNOWN_ORPHANS = {
     "world.farm_pets.turtle_pet",
 }
 
+# Shipped concepts colliding on one pictureKey (phrases differing only
+# by a comma). Fixing them is a content rebuild across 81 languages,
+# not an index edit; any NEW collision fails here.
+KNOWN_COLLISIONS = {
+    "phrases.call.hello_who_is_this",
+    "phrases.eat_table.a_table_for_two_please",
+    "phrases.transport.one_ticket_please",
+}
+
+# locale_holds keys with no index item (13 holds): kept on purpose, a
+# hold may precede its picture; any NEW one fails here.
+KNOWN_HOLDS_WITHOUT_ITEM = {
+    "home.tools_repair.pole",
+    "study.verbs_daily.block",
+    "world.birds_insects.termite",
+}
+
 def slug(name):
     return re.sub(r"^_+|_+$", "", re.sub(r"[^a-z0-9]+", "_", (name or "").strip().lower()))
 
 def picture_keys(concepts_gz):
     keys = set()
+    collisions = set()
     with gzip.open(concepts_gz, "rt", encoding="utf8") as f:
         for line in f:
             if line.strip():
                 r = json.loads(line)
                 if r.get("branch") and slug(r.get("en")):
-                    keys.add(f"{r['branch']}.{slug(r['en'])}")
-    return keys
+                    key = f"{r['branch']}.{slug(r['en'])}"
+                    if key in keys:
+                        collisions.add(key)
+                    keys.add(key)
+    return keys, collisions
 
 def check(concepts_gz, index_paths):
-    shipped = picture_keys(concepts_gz)
+    shipped, collisions = picture_keys(concepts_gz)
     problems = []
+    for key in sorted(collisions - KNOWN_COLLISIONS):
+        problems.append(f"new pictureKey collision {key}")
+    for key in sorted(KNOWN_COLLISIONS - collisions):
+        problems.append(f"stale known collision {key}")
     for path in index_paths:
-        items = json.loads(Path(path).read_text(encoding="utf8"))["items"]
+        data = json.loads(Path(path).read_text(encoding="utf8"))
+        items = data["items"]
         if len(set(items.values())) != len(items):
             problems.append(f"{path}: duplicate image id")
-        for key in sorted(set(items) - shipped - KNOWN_ORPHANS):
+        orphans = set(items) - shipped
+        for key in sorted(orphans - KNOWN_ORPHANS):
             problems.append(f"{path}: orphan key {key}")
+        for key in sorted(KNOWN_ORPHANS - orphans):
+            problems.append(f"{path}: stale known orphan {key}")
+        held = {k for ks in data.get("locale_holds", {}).values() for k in ks}
+        for key in sorted(held - set(items) - KNOWN_HOLDS_WITHOUT_ITEM):
+            problems.append(f"{path}: locale hold without item {key}")
+        for key in sorted(KNOWN_HOLDS_WITHOUT_ITEM - (held - set(items))):
+            problems.append(f"{path}: stale known hold {key}")
     return problems
 
 if __name__ == "__main__":
