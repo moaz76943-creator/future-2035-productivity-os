@@ -28,6 +28,16 @@ abstract final class Routes {
   static String cardGame(String deckId, String kind, {String? level}) =>
       '/flashcards/$deckId/game?kind=$kind${level == null ? '' : '&level=$level'}';
   static const dailyRound = '/flashcards-daily';
+
+  /// Downloaded language content. The language travels as its content code
+  /// (`en_GB`, `pa-Arab-PK`) and the meaning language as a tag, because a
+  /// deep link should open the same pair on a phone whose interface is in
+  /// another language entirely.
+  static const learn = '/learn';
+  static String learnLanguage(String contentCode, {required String back}) =>
+      Uri(path: '/learn/$contentCode', queryParameters: {'back': back}).toString();
+  static String learnSection(String contentCode, String section, {required String back}) =>
+      Uri(path: '/learn/$contentCode/$section', queryParameters: {'back': back}).toString();
   static const goals = '/goals';
   static String goal(String id) => '/goals/$id';
   static const habits = '/habits';

@@ -1,0 +1,118 @@
+kind,lang,branch,en,word,reason
+word,ja,common.objects,cane,杖,word already in the language
+word,ko,common.objects,cane,지팡이,word already in the language
+word,ja,common.objects,load,荷物,word already in the language
+word,ko,common.objects,load,짐,word already in the language
+word,ja,common.people,volunteer,ボランティア,word already in the language
+word,ja,common.qualities,gritty,ざらざらした,word already in the language
+word,ko,common.qualities,misty,안개 낀,word already in the language
+word,ja,common.verbs,allow,許可する,word already in the language
+word,ko,common.verbs,allow,허락하다,word already in the language
+word,zh,common.verbs,allow,允许,word already in the language
+word,zh_Hant,common.verbs,allow,允許,word already in the language
+word,ja,common.verbs,avoid,避ける,word already in the language
+word,ko,common.verbs,avoid,피하다,word already in the language
+word,ko,common.verbs,burn,타다,word already in the language
+word,ko,common.verbs,decrease,줄어들다,word already in the language
+word,zh,common.verbs,decrease,减少,word already in the language
+word,zh_Hant,common.verbs,decrease,減少,word already in the language
+word,zh,common.verbs,forgive,原谅,word already in the language
+word,zh_Hant,common.verbs,forgive,原諒,word already in the language
+word,zh,common.verbs,freeze,冻结,word already in the language
+word,zh_Hant,common.verbs,freeze,凍結,word already in the language
+word,ko,common.verbs,melt,녹다,word already in the language
+word,zh,common.verbs,melt,融化,word already in the language
+word,zh_Hant,common.verbs,melt,融化,word already in the language
+word,zh,common.verbs,refuse,拒绝,word already in the language
+word,zh_Hant,common.verbs,refuse,拒絕,word already in the language
+word,ja,home.appliances,mixer grinder,ミキサー,word already in the language
+word,ja,home.bathroom,bathrobe,バスローブ,word already in the language
+word,ko,home.bathroom,bathrobe,목욕 가운,word already in the language
+word,ja,home.bathroom,dental floss,デンタルフロス,word already in the language
+word,ko,home.bathroom,dental floss,치실,word already in the language
+word,zh,home.bathroom,scrub brush,刷子,word already in the language
+word,ja,home.bedding_laundry,comforter,掛け布団,word already in the language
+word,ja,home.bedding_laundry,fold clothes,服をたたむ,word already in the language
+word,zh,home.bedding_laundry,fold clothes,叠衣服,word already in the language
+word,ja,home.colors,azure,空色,word already in the language
+word,ko,home.colors,azure,하늘색,word already in the language
+word,ja,home.colors,chestnut,栗色,word already in the language
+word,ko,home.colors,chestnut,밤색,word already in the language
+word,ja,home.cooking_tools,chopsticks,箸,word already in the language
+word,zh,home.cooking_tools,chopsticks,筷子,word already in the language
+word,ja,home.decor_light,bulb,電球,word already in the language
+word,ko,home.decor_light,bulb,전구,word already in the language
+word,zh,home.decor_light,bulb,灯泡,word already in the language
+word,zh_Hant,home.decor_light,bulb,燈泡,word already in the language
+word,ja,home.doors_windows,mosquito screen,網戸,word already in the language
+word,ja,home.electronics,sim card,SIMカード,not in Jpan script
+word,ko,home.electronics,sim card,SIM 카드,not in Kore script
+word,zh,home.electronics,sim card,SIM卡,not in Hans script
+word,zh_Hant,home.electronics,sim card,SIM卡,not in Hant script
+word,ko,home.electronics,smart tv,스마트 TV,not in Kore script
+word,zh,home.furniture,floor cushion,地垫,word already in the language
+word,ja,home.garden_clean,broom,ほうき,word already in the language
+word,ko,home.garden_clean,broom,빗자루,word already in the language
+word,ja,home.garden_clean,hose,ホース,word already in the language
+word,ko,home.garden_clean,hose,호스,word already in the language
+word,zh,home.garden_clean,sweeping,扫地,word already in the language
+word,ja,home.house_rooms,first floor,1階,digits
+word,ko,home.house_rooms,first floor,1층,digits
+word,zh,home.house_rooms,first floor,一楼,word already in the language
+word,ja,home.kitchen,mug,マグカップ,word already in the language
+word,ko,home.kitchen,mug,머그잔,word already in the language
+word,ja,home.kitchen,sink,流し台,word already in the language
+word,ko,home.kitchen,sink,싱크대,word already in the language
+word,ja,home.living,slipcover,ソファカバー,word already in the language
+word,ko,home.tools_repair,knob,손잡이,word already in the language
+word,ja,home.tools_repair,rod,棒,same word as another concept in the topic
+word,ja,home.tools_repair,tong,トング,word already in the language
+word,ko,home.tools_repair,tong,집게,word already in the language
+word,zh,home.tools_repair,tong,夹子,word already in the language
+word,zh_Hant,home.tools_repair,tong,夾子,word already in the language
+word,ja,life.appearance,slim,ほっそりした,word already in the language
+word,ko,life.appearance,slim,날씬한,word already in the language
+word,ja,life.clothing,flipflops,ビーチサンダル,word already in the language
+word,zh_Hant,life.clothing,flipflops,人字拖,word already in the language
+word,ja,life.clothing,mask,マスク,word already in the language
+word,ko,life.clothing,mask,마스크,word already in the language
+word,zh,life.clothing,mask,口罩,word already in the language
+word,zh_Hant,life.clothing,mask,口罩,word already in the language
+word,ja,life.clothing,nightgown,ネグリジェ,word already in the language
+word,ko,life.clothing,nightgown,잠옷,word already in the language
+word,ja,life.clothing,school uniform,制服,word already in the language
+word,ja,life.clothing,slipper,スリッパ,word already in the language
+word,ko,life.clothing,slipper,슬리퍼,word already in the language
+word,ja,life.cooking_methods,fill,詰める,word already in the language
+word,ko,life.cooking_methods,saute,볶다,word already in the language
+word,ja,life.daily_routine,drowsy,眠い,word already in the language
+word,ko,life.daily_routine,drowsy,졸린,word already in the language
+word,zh,life.daily_routine,power-nap,小睡,word already in the language
+word,zh_Hant,life.daily_routine,power-nap,小睡,word already in the language
+word,ko,life.daily_routine,sluggish,나른한,word already in the language
+word,ja,life.daily_routine,unwind,くつろぐ,word already in the language
+word,ko,life.dairy_bakery,brown bread,통밀빵,word already in the language
+word,zh,life.feelings,moan,呻吟,word already in the language
+word,zh_Hant,life.feelings,moan,呻吟,word already in the language
+word,ja,life.feelings,scowl,しかめっ面,word already in the language
+word,zh,life.feelings,scowl,怒视,word already in the language
+word,zh_Hant,life.feelings,scowl,怒視,word already in the language
+word,ko,life.feelings,wince,움찔하다,word already in the language
+word,zh,life.feelings,wince,畏缩,word already in the language
+word,zh_Hant,life.feelings,wince,畏縮,word already in the language
+word,ko,life.food_drink,honeycomb,벌집,word already in the language
+word,zh,life.food_drink,honeycomb,蜂巢,word already in the language
+word,zh_Hant,life.food_drink,honeycomb,蜂巢,word already in the language
+word,ja,life.food_drink,noodles,麺,word already in the language
+word,zh_Hant,life.food_drink,noodles,麵條,word already in the language
+word,ja,life.hobbies,bike riding,サイクリング,word already in the language
+word,ko,life.hobbies,bike riding,자전거 타기,word already in the language
+word,ko,life.hobbies,riddle,수수께끼,word already in the language
+word,ja,life.hobbies,sketching,スケッチ,word already in the language
+word,ko,life.hobbies,sketching,스케치,word already in the language
+word,zh,life.hobbies,sketching,素描,word already in the language
+word,zh_Hant,life.hobbies,sketching,素描,word already in the language
+word,ja,life.kids_play,play clay,粘土,word already in the language
+word,zh_Hant,life.kids_play,play clay,黏土,word already in the language
+word,ko,life.medical,crutch,목발,word already in the language
+word,zh,life.medical,crutch,拐杖,word already in the language

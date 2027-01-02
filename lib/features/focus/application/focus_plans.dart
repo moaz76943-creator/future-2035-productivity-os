@@ -122,6 +122,20 @@ class FocusPlansNotifier extends AsyncNotifier<FocusPlans> {
       ),
     );
   }
+
+  /// Undo of [remove]: puts [p] back where it was, and back as the default
+  /// when it was one and nothing else took the mark meanwhile.
+  Future<void> restore(FocusPlan p, {required int index, required bool wasDefault}) async {
+    final cur = _now;
+    if (cur.contains(p)) return;
+    final saved = [...cur.saved]..insert(index.clamp(0, cur.saved.length), p);
+    await _save(
+      FocusPlans(
+        saved: saved,
+        defaultId: wasDefault && cur.defaultId == null ? p.id : cur.defaultId,
+      ),
+    );
+  }
 }
 
 final focusPlansProvider = AsyncNotifierProvider<FocusPlansNotifier, FocusPlans>(

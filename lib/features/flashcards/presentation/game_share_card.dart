@@ -41,13 +41,15 @@ abstract final class GameShareCard {
     c.drawRect(
       full,
       Paint()
-        ..shader = ui.Gradient.linear(
-          Offset.zero,
-          const Offset(side, side),
-          [accent, Color.lerp(accent, const Color(0xFF000000), 0.55)!],
-        ),
+        ..shader = ui.Gradient.linear(Offset.zero, const Offset(side, side), [
+          accent,
+          Color.lerp(accent, const Color(0xFF126A72), 0.55)!,
+        ]),
     );
-    void centered(TextPainter p, double y) => p.paint(c, Offset((side - p.width) / 2, y));
+    void centered(TextPainter p, double y) {
+      p.paint(c, Offset((side - p.width) / 2, y));
+      p.dispose();
+    }
 
     centered(_text(title, 64, const Color(0xFFFFFFFF), FontWeight.w600), 110);
     if (medal != null) {
@@ -64,16 +66,28 @@ abstract final class GameShareCard {
       c.drawCircle(center, 96, Paint()..color = const Color(0x33FFFFFF));
     }
     final big = _text(score, 190, const Color(0xFFFFFFFF), FontWeight.w700);
-    centered(big, medal == null ? 330 : 590);
     var y = (medal == null ? 330 : 590) + big.height + 10;
+    centered(big, medal == null ? 330 : 590);
     centered(_text(detail, 60, const Color(0xCCFFFFFF), FontWeight.w400), y);
     y += 90;
-    if (medalName != null) centered(_text(medalName, 54, const Color(0xFFFFFFFF), FontWeight.w600), y);
+    if (medalName != null) {
+      centered(_text(medalName, 54, const Color(0xFFFFFFFF), FontWeight.w600), y);
+    }
     centered(_text('Deep Focus', 48, const Color(0x99FFFFFF), FontWeight.w500), side - 120);
 
-    final img = await rec.endRecording().toImage(side.toInt(), side.toInt());
-    final data = await img.toByteData(format: ui.ImageByteFormat.png);
-    return data!.buffer.asUint8List();
+    final picture = rec.endRecording();
+    try {
+      final img = await picture.toImage(side.toInt(), side.toInt());
+      try {
+        final data = await img.toByteData(format: ui.ImageByteFormat.png);
+        if (data == null) throw StateError('PNG encoding failed');
+        return data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes);
+      } finally {
+        img.dispose();
+      }
+    } finally {
+      picture.dispose();
+    }
   }
 
   /// Shares the picture with [text]. Returns false when the picture could
@@ -100,7 +114,10 @@ abstract final class GameShareCard {
       final file = File('${dir.path}/deep_focus_result.png');
       await file.writeAsBytes(bytes, flush: true);
       await SharePlus.instance.share(
-        ShareParams(files: [XFile(file.path, mimeType: 'image/png')], text: text),
+        ShareParams(
+          files: [XFile(file.path, mimeType: 'image/png')],
+          text: text,
+        ),
       );
       return true;
     } on Object {

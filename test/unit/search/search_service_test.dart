@@ -40,4 +40,35 @@ void main() {
     expect(await s.watchRecent().first, ['one', 'two']);
     await env.dispose();
   });
+
+  test('a note snippet contains the match, however much normalization moved it', () async {
+    final env = TestEnv();
+    final notes = NotesRepository(env.db, env.clock);
+    // Harakat vanish under normalization and ß grows into ss, so an index
+    // into the normalized body drifted away from the body itself in both
+    // directions. Past a few dozen such words the snippet window held
+    // text the learner had not searched for, and none of what they had.
+    await notes.create(
+      title: 'مشكولة',
+      body: '${List.filled(40, 'كِتَابٌ جَدِيدٌ').join(' ')} الْمَدْرَسَةُ الْكَبِيرَةُ '
+          '${List.filled(40, 'قَلَمٌ صَغِيرٌ').join(' ')}',
+    );
+    await notes.create(
+      title: 'Straßen',
+      body: '${List.filled(80, 'Straße').join(' ')} Zielwort '
+          '${List.filled(80, 'Weg').join(' ')}',
+    );
+    // The SQL side and the query run the same function, which is what
+    // findDuplicates did not do: an apostrophe typed on one keyboard
+    // finds the front another keyboard wrote.
+    await notes.create(title: 'п’ять', body: 'здоровʼя');
+    final s = SearchService(env.db, env.clock);
+
+    expect((await s.search('المدرسه الكبيره')).single.subtitle, contains('الْمَدْرَسَةُ الْكَبِيرَةُ'));
+    expect((await s.search('zielwort')).single.subtitle, contains('Zielwort'));
+    expect((await s.search("п'ять")).single.title, 'п’ять');
+    expect((await s.search("здоров'я")).single.title, 'п’ять');
+    expect(await s.search('пять'), isEmpty, reason: 'the mark itself still counts');
+    await env.dispose();
+  });
 }

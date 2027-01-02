@@ -1675,7 +1675,7 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get assistantEndpoint => 'نقطة نهاية API (HTTPS)';
+  String get assistantEndpoint => 'عنوان واجهة API ‏(HTTPS)';
 
   @override
   String get assistantModel => 'النموذج';
@@ -1687,7 +1687,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get assistantApiKeyStored => 'مخزَّن بأمان على هذا الجهاز';
 
   @override
-  String get assistantHttpsOnly => 'يُسمح بنقاط نهاية HTTPS فقط';
+  String get assistantHttpsOnly => 'استخدم عنوان HTTPS من دون مفاتيح أو كلمات مرور';
 
   @override
   String get assistantConsentTitle => 'إرسال هذا المحتوى إلى مزوّد الذكاء الاصطناعي؟';
@@ -1741,7 +1741,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get themeLight => 'فاتح';
 
   @override
-  String get themeDark => 'داكن';
+  String get themeDark => 'هادئ';
 
   @override
   String get themeSystem => 'النظام';
@@ -2909,7 +2909,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get settingsLanguageHint => 'اختر لغة التطبيق بالكامل. تُعرض أسماء اللغات بلغتها.';
 
   @override
-  String get settingsThemeHint => 'فاتح أو داكن أو بحسب النظام';
+  String get settingsThemeHint => 'اختر مظهر التطبيق';
 
   @override
   String settingsDecrease(String setting) {
@@ -3322,7 +3322,7 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get focusPlanRounds => 'عدد الجلسات';
+  String get focusPlanRounds => 'عدد جلسات التركيز';
 
   @override
   String get focusPlanUnlimited => '∞';
@@ -3337,7 +3337,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get focusPlanAutoBreaks => 'بدء الراحة تلقائيًا';
 
   @override
-  String get focusPlanAutoFocus => 'بدء التركيز تلقائيًا بعد الراحة';
+  String get focusPlanAutoFocus => 'بدء جلسة تركيز تلقائيًا بعد الاستراحة';
 
   @override
   String get focusPlanSave => 'حفظ الخطة';
@@ -4057,10 +4057,11 @@ class AppLocalizationsAr extends AppLocalizations {
   String get errorLogClear => 'مسح';
 
   @override
-  String get soundsWithFocus => 'التشغيل مع جلسات التركيز';
+  String get soundsWithFocus => 'تشغيل الأصوات أثناء جلسات التركيز';
 
   @override
-  String get soundsWithFocusHint => 'يبدأ المزيج مع جلسة التركيز ويتوقف في الاستراحة.';
+  String get soundsWithFocusHint =>
+      'يبدأ تشغيل الأصوات مع جلسة التركيز ويتوقف مؤقتًا أثناء الاستراحة.';
 
   @override
   String get soundsSavedMixes => 'المزيجات المحفوظة';
@@ -4474,12 +4475,6 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get faqSoundsA =>
       'شغّل حتى ستة تسجيلات حقيقية، واضبط مستوى كل منها، واحفظ المزيج باسم. تستمر في الخلفية، ويمكن لمؤقت النوم إيقافها. لا تُستخدم أي موسيقى.';
-
-  @override
-  String get faqReadingQ => 'كيف أقرأ نصوصي الخاصة؟';
-
-  @override
-  String get faqReadingA => 'افتح التدريب على القراءة وأضف نصاً أو ملفاً واقرأه بطريقتك. المس جملة لتسمعها وتحفظها كبطاقة. ويمكن تشغيل أصوات طبيعة هادئة أثناء القراءة.';
 
   @override
   String get faqCalendarQ => 'هل يعرض التقويم التاريخ الهجري؟';
@@ -5687,4 +5682,11 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'الصورة الافتراضية';
+
+  @override
+  String get faqReadingQ => 'كيف أقرأ نصوصي الخاصة؟';
+
+  @override
+  String get faqReadingA =>
+      'افتح التدريب على القراءة وأضف نصاً أو ملفاً واقرأه بطريقتك. المس جملة لتسمعها وتحفظها كبطاقة. ويمكن تشغيل أصوات طبيعة هادئة أثناء القراءة.';
 }

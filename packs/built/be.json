@@ -361,7 +361,7 @@
       "main": "home",
       "sub": "bathroom",
       "ar": "رداء استحمام",
-      "target": "халаat"
+      "target": "халат"
     },
     {
       "id": "be_0073",
@@ -3277,7 +3277,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يلعب",
-      "target": "ிருக்க"
+      "target": "гуляць"
     },
     {
       "id": "be_0465",
@@ -5113,7 +5113,7 @@
       "main": "world",
       "sub": "city_directions",
       "ar": "يمين",
-      "target": "правa"
+      "target": "справа"
     },
     {
       "id": "be_0642",
@@ -5122,7 +5122,7 @@
       "main": "world",
       "sub": "city_directions",
       "ar": "يسار",
-      "target": "левa"
+      "target": "злева"
     },
     {
       "id": "be_0644",
@@ -5968,7 +5968,7 @@
       "main": "world",
       "sub": "nature_weather",
       "ar": "عاصفة",
-      "target": "שטorm"
+      "target": "бура"
     },
     {
       "id": "be_0561",

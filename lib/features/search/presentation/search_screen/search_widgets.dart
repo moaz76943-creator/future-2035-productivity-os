@@ -96,7 +96,12 @@ class _Results extends ConsumerWidget {
       skipLoadingOnReload: true,
       loading: () => SliverToBoxAdapter(child: LoadingState(label: l10n.stateLoading, rows: 3)),
       error: (_, _) => SliverToBoxAdapter(
-        child: ErrorState(title: l10n.errorGenericTitle, message: l10n.errorLoadFailed),
+        child: ErrorState(
+          title: l10n.errorGenericTitle,
+          message: l10n.errorLoadFailed,
+          retryLabel: l10n.actionRetry,
+          onRetry: () => ref.invalidate(searchResultsProvider(request)),
+        ),
       ),
       data: (results) {
         if (results.isEmpty) {

@@ -1583,7 +1583,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get themeLight => '浅色';
 
   @override
-  String get themeDark => '深色';
+  String get themeDark => '柔和';
 
   @override
   String get themeSystem => '跟随系统';
@@ -2635,7 +2635,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get settingsLanguageHint => '选择整个应用的语言。语言名称以其自身语言显示。';
 
   @override
-  String get settingsThemeHint => '浅色、深色或跟随系统';
+  String get settingsThemeHint => '选择主题';
 
   @override
   String settingsDecrease(String setting) {
@@ -4099,12 +4099,6 @@ class AppLocalizationsZh extends AppLocalizations {
   String get faqSoundsA => '最多同时开启六种真实录音，分别调节音量并命名保存。可在后台播放，睡眠定时器可自动停止。不含任何音乐。';
 
   @override
-  String get faqReadingQ => '如何阅读我自己的文本？';
-
-  @override
-  String get faqReadingA => '打开阅读工作室，添加文本或文件，用你喜欢的方式阅读。点按句子即可收听，并保存为卡片。阅读时还可以播放轻柔的自然声音。';
-
-  @override
   String get faqCalendarQ => '日历能显示伊斯兰历吗？';
 
   @override
@@ -5238,6 +5232,12 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get focusBgDefault => '默认图片';
+
+  @override
+  String get faqReadingQ => '如何阅读我自己的文本？';
+
+  @override
+  String get faqReadingA => '打开阅读工作室，添加文本或文件，用你喜欢的方式阅读。点按句子即可收听，并保存为卡片。阅读时还可以播放轻柔的自然声音。';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -6817,7 +6817,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get themeLight => '淺色';
 
   @override
-  String get themeDark => '深色';
+  String get themeDark => '柔和';
 
   @override
   String get themeSystem => '系統';
@@ -7865,7 +7865,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get settingsLanguageHint => '選擇整個應用程式的語言。語言名稱以各自的語言顯示。';
 
   @override
-  String get settingsThemeHint => '淺色、深色或跟隨系統';
+  String get settingsThemeHint => '選擇主題';
 
   @override
   String settingsDecrease(String setting) {
@@ -9336,12 +9336,6 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get faqSoundsA => '最多開啟六種真實錄音，分別調整音量，並為混音命名儲存。聲音會在背景持續播放，也可以用睡眠定時器停止。不使用音樂。';
 
   @override
-  String get faqReadingQ => '如何閱讀我自己的文字？';
-
-  @override
-  String get faqReadingA => '開啟閱讀工作室，新增文字或檔案，用你喜歡的方式閱讀。點一下句子即可聆聽，並儲存為卡片。閱讀時還可以播放輕柔的自然聲音。';
-
-  @override
   String get faqCalendarQ => '行事曆可以顯示伊斯蘭曆日期嗎？';
 
   @override
@@ -10488,4 +10482,10 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get focusBgDefault => '預設圖片';
+
+  @override
+  String get faqReadingQ => '如何閱讀我自己的文字？';
+
+  @override
+  String get faqReadingA => '開啟閱讀工作室，新增文字或檔案，用你喜歡的方式閱讀。點一下句子即可聆聽，並儲存為卡片。閱讀時還可以播放輕柔的自然聲音。';
 }

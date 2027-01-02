@@ -44,7 +44,12 @@ class ProjectDetailScreen extends ConsumerWidget {
       loading: () => const Scaffold(body: Center(child: CircularProgressIndicator())),
       error: (_, _) => Scaffold(
         appBar: AppBar(),
-        body: ErrorState(title: l10n.errorGenericTitle, message: l10n.errorLoadFailed),
+        body: ErrorState(
+          title: l10n.errorGenericTitle,
+          message: l10n.errorLoadFailed,
+          retryLabel: l10n.actionRetry,
+          onRetry: () => ref.invalidate(projectByIdProvider(projectId)),
+        ),
       ),
       data: (p) => p == null || p.deletedAt != null
           ? Scaffold(

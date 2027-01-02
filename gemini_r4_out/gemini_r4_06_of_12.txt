@@ -1,0 +1,163 @@
+PART 6 of 12
+
+# Task: write vocabulary translations (CSV file)
+
+Below is a CSV. Columns: `english`, `arabic`, `topic`, then one column per language code:
+- `pa` = Punjabi (Gurmukhi script, India)
+- `te` = Telugu
+- `mr` = Marathi
+- `ta` = Tamil
+- `kn` = Kannada
+- `gu` = Gujarati
+- `ml` = Malayalam
+- `uz` = Uzbek (Latin)
+- `kk` = Kazakh (Cyrillic)
+- `ne` = Nepali
+- `hy` = Armenian (Eastern)
+- `ka` = Georgian
+- `mn` = Mongolian (Cyrillic, Khalkha)
+
+The ENGLISH text is the source of truth. The `arabic` column is only a hint; if it disagrees with the English, ignore it and translate the English. `topic` tells you the domain (e.g. study.business, phrases.shop_price).
+
+## How to translate (important)
+- Do NOT translate word by word. Give the natural, correct word or expression a native speaker would really use for that meaning in that topic. Respect each language's own grammar, idioms, politeness level, word order, and natural collocations (e.g. a phrase like "i would like a return ticket" must sound like what a native says at a ticket counter).
+- Pick the right sense using `topic` (a "bank" in study.geography is a river bank, "bat" in sports is not the animal).
+- Use the everyday, common, modern standard word. Avoid rare, literary, dialectal, or machine-sounding forms. Established loanwords are fine when that is what native speakers really say.
+- If you are not sure the word or phrase is correct and natural, LEAVE THE CELL EMPTY. Never guess and never fill a similar but different meaning. An empty cell is better than a wrong one.
+
+## Rules (strict)
+0. Never give two different English words the same translation unless they are true synonyms; if only one fits, leave the other empty. Never use a question mark of any kind (including the Armenian mark ՞). Use only each language's own script: no Hebrew, Telugu, Latin letters inside other scripts.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+
+## OUTPUT FORMAT
+Return the completed table as a downloadable **CSV file** (UTF-8) named `gemini_r4_06_of_12_completed.csv`. If you cannot attach a file, output only one CSV code block.
+
+## The CSV to complete
+
+english,arabic,topic,pa,te,mr,ta,kn,gu,ml,uz,kk,ne,hy,ka,mn
+bring an umbrella,أحضر مظلة,phrases.weather,,,,,,,,,,,,,
+"dress warmly, it is cold outside",ارتدِ ملابس دافئة فالجو بارد في الخارج,phrases.weather,,,,,,,,,,,,,
+"hopefully, it will clear up soon",آمل أن يصفو الجو قريبًا,phrases.weather,,,,,,,,,,,,,
+it feels like autumn,الجو يشبه الخريف,phrases.weather,,,,,,,,,,,,,
+it is a beautiful day,إنه يوم جميل,phrases.weather,,,,,,,,,,,,,
+it is a bit chilly,الجو بارد قليلًا,phrases.weather,,,,,,,,,,,,,
+it is a bit chilly today,الجو بارد قليلا اليوم,phrases.weather,,,,,,,,,,,,,
+it is cloudy,الجو غائم,phrases.weather,,,,,,,,,,,,,
+it is cloudy today,الجو غائم اليوم,phrases.weather,,,,,,,,,,,,,
+it is foggy,هناك ضباب,phrases.weather,,,,,,,,,,,,,
+it is freezing cold outside,البرد قارس في الخارج,phrases.weather,,,,,,,,,,,,,
+it is freezing outside,الجو متجمد في الخارج,phrases.weather,,,,,,,,,,,,,
+it is getting cloudy,بدأت السماء تتلبد بالغيوم,phrases.weather,,,,,,,,,,,,,
+it is going to rain,ستمطر قريبًا,phrases.weather,,,,,,,,,,,,,
+it is hot today,الجو حار اليوم,phrases.weather,,,,,,,,,,,,,
+it is really humid today,الرطوبة عالية اليوم,phrases.weather,,,,,,,,,,,,,
+it is snowing,الثلج يتساقط,phrases.weather,,,,,,,,,,,,,
+it is sunny and warm,الجو مشمس ودافئ,phrases.weather,,,,,,,,,,,,,
+it is supposed to clear up later,من المتوقع أن يصفو الجو لاحقًا,phrases.weather,,,,,,,,,,,,,
+it is very humid,الجو رطب جدًا,phrases.weather,,,,,,,,,,,,,
+it is very windy,الرياح قوية جدا,phrases.weather,,,,,,,,,,,,,
+it is very windy today,الرياح قوية اليوم,phrases.weather,,,,,,,,,,,,,
+it is warm and humid,الجو دافئ ورطب,phrases.weather,,,,,,,,,,,,,
+it is warm today,الجو دافئ اليوم,phrases.weather,,,,,,,,,,,,,
+it is windy,الجو عاصف,phrases.weather,,,,,,,,,,,,,
+it looks like it will rain,يبدو أنها ستمطر,phrases.weather,,,,,,,,,,,,,
+it might snow tomorrow,قد تثلج غدا,phrases.weather,,,,,,,,,,,,,
+take an umbrella,خذ مظلة,phrases.weather,,,,,,,,,,,,,
+the rain has stopped,توقف المطر,phrases.weather,,,,,,,,,,,,,
+the sky is clear,السماء صافية,phrases.weather,,,,,,,,,,,,,
+the sky is clear tonight,السماء صافية الليلة,phrases.weather,,,,,,,,,,,,,
+the weather is changing,الطقس يتغير,phrases.weather,,,,,,,,,,,,,
+the weather is lovely today,الطقس جميل اليوم,phrases.weather,,,,,,,,,,,,,
+there is a storm coming,عاصفة قادمة,phrases.weather,,,,,,,,,,,,,
+there is thick fog outside,ضباب كثيف في الخارج,phrases.weather,,,,,,,,,,,,,
+what is the forecast for tomorrow,ما توقعات الطقس لغدٍ,phrases.weather,,,,,,,,,,,,,
+all the best for the future,أتمنى لك كل الخير في المستقبل,phrases.wishes,,,,,,,,,,,,,
+believe in yourself,ثق بنفسك,phrases.wishes,,,,,,,,,,,,,
+best wishes for the new year,أطيب التمنيات للعام الجديد,phrases.wishes,,,,,,,,,,,,,
+best wishes to you both,أطيب التمنيات لكما,phrases.wishes,,,,,,,,,,,,,
+congratulations on your graduation,تهانينا بمناسبة التخرج,phrases.wishes,,,,,,,,,,,,,
+congratulations on your new job,تهانينا على وظيفتك الجديدة,phrases.wishes,,,,,,,,,,,,,
+enjoy your holiday,أتمنى لك إجازة ممتعة,phrases.wishes,,,,,,,,,,,,,
+enjoy your trip,استمتع برحلتك,phrases.wishes,,,,,,,,,,,,,
+enjoy your vacation,أتمنى لك إجازة ممتعة,phrases.wishes,,,,,,,,,,,,,
+every small step counts,كل خطوة صغيرة لها قيمتها,phrases.wishes,,,,,,,,,,,,,
+good luck with your exam,حظًا موفقًا في امتحانك,phrases.wishes,,,,,,,,,,,,,
+hang in there,اصمد,phrases.wishes,,,,,,,,,,,,,
+happy birthday to you,عيد ميلاد سعيد لك,phrases.wishes,,,,,,,,,,,,,
+have a nice weekend,أتمنى لك عطلة أسبوع سعيدة,phrases.wishes,,,,,,,,,,,,,
+have a safe flight,رحلة جوية آمنة,phrases.wishes,,,,,,,,,,,,,
+have a wonderful holiday,عطلة رائعة,phrases.wishes,,,,,,,,,,,,,
+have fun at the party,استمتع بالحفلة,phrases.wishes,,,,,,,,,,,,,
+i believe in you,أؤمن بك,phrases.wishes,,,,,,,,,,,,,
+i hope everything goes well,آمل أن يسير كل شيء على ما يرام,phrases.wishes,,,,,,,,,,,,,
+i hope you feel better soon,أتمنى أن تتحسن قريبا,phrases.wishes,,,,,,,,,,,,,
+i wish you all the best,أتمنى لك كل الخير,phrases.wishes,,,,,,,,,,,,,
+keep pushing forward,واصل التقدم,phrases.wishes,,,,,,,,,,,,,
+may your new home bring you happiness,أتمنى أن يجلب لك بيتك الجديد السعادة,phrases.wishes,,,,,,,,,,,,,
+mistakes help you grow,الأخطاء تساعدك على النمو,phrases.wishes,,,,,,,,,,,,,
+never stop learning,لا تتوقف عن التعلم أبدًا,phrases.wishes,,,,,,,,,,,,,
+practice makes perfect,التكرار يصنع الإتقان,phrases.wishes,,,,,,,,,,,,,
+take it one step at a time,خذها خطوة بخطوة,phrases.wishes,,,,,,,,,,,,,
+warmest congratulations on your success,أحرّ التهاني بنجاحك,phrases.wishes,,,,,,,,,,,,,
+welcome home,أهلًا بعودتك إلى البيت,phrases.wishes,,,,,,,,,,,,,
+wishing you a speedy recovery,أتمنى لك شفاءً سريعًا,phrases.wishes,,,,,,,,,,,,,
+wishing you all the best,أتمنى لك كل التوفيق,phrases.wishes,,,,,,,,,,,,,
+wishing you continued success,أتمنى لك النجاح المستمر,phrases.wishes,,,,,,,,,,,,,
+you are making great progress,تحرز تقدمًا رائعًا,phrases.wishes,,,,,,,,,,,,,
+you can do it,أنت قادر على ذلك,phrases.wishes,,,,,,,,,,,,,
+you deserve it,أنت تستحق ذلك,phrases.wishes,,,,,,,,,,,,,
+you handled that really well,تعاملت مع ذلك بشكل رائع,phrases.wishes,,,,,,,,,,,,,
+you have got this,أنت قادر على هذا,phrases.wishes,,,,,,,,,,,,,
+at home,في المنزل,study.adverbs,,,,,,,,,,,,,
+far away,بعيدا,study.adverbs,,,,,,,,,,,,,
+first of all,أولا,study.adverbs,,,,,,,,,,,,,
+for example,على سبيل المثال,study.adverbs,,,,,,,,,,,,,
+branch office,فرع,study.business,,,,,,,,,,,,,
+business card,بطاقة عمل,study.business,,,,,,,,,,,,,
+job application,طلب توظيف,study.business,,,,,,,,,,,,,
+overtime,ساعات إضافية,study.business,,,,,,,,,,,,,
+startup,شركة ناشئة,study.business,,,,,,,,,,,,,
+work schedule,جدول العمل,study.business,,,,,,,,,,,,,
+artificial intelligence,ذكاء اصطناعي,study.computing,,,,,,,,,,,,,
+cloud storage,تخزين سحابي,study.computing,,,,,,,,,,,,,
+copy text,نسخ,study.computing,,,,,,,,,,,,,
+cyber security,أمن سيبراني,study.computing,,,,,,,,,,,,,
+hyperlink,رابط تشعبي,study.computing,,,,,,,,,,,,,
+mobile app,تطبيق جوال,study.computing,,,,,,,,,,,,,
+social media,وسائل التواصل,study.computing,,,,,,,,,,,,,
+website address,عنوان الموقع,study.computing,,,,,,,,,,,,,
+application letter,رسالة طلب,study.documents,,,,,,,,,,,,,
+attested copy,نسخة مصدقة,study.documents,,,,,,,,,,,,,
+birth certificate,شهادة ميلاد,study.documents,,,,,,,,,,,,,
+driving licence,رخصة قيادة,study.documents,,,,,,,,,,,,,
+id number,رقم الهوية,study.documents,,,,,,,,,,,,,
+marriage certificate,عقد زواج,study.documents,,,,,,,,,,,,,
+official letter,خطاب رسمي,study.documents,,,,,,,,,,,,,
+passport photo,صورة جواز,study.documents,,,,,,,,,,,,,
+place of birth,مكان الميلاد,study.documents,,,,,,,,,,,,,
+residence permit,إقامة,study.documents,,,,,,,,,,,,,
+visa application,طلب تأشيرة,study.documents,,,,,,,,,,,,,
+answer sheet,ورقة الإجابة,study.exams_study,,,,,,,,,,,,,
+entrance exam,امتحان القبول,study.exams_study,,,,,,,,,,,,,
+exam hall,قاعة الامتحان,study.exams_study,,,,,,,,,,,,,
+graduation ceremony,حفل التخرج,study.exams_study,,,,,,,,,,,,,
+oral exam,امتحان شفهي,study.exams_study,,,,,,,,,,,,,
+pass mark,درجة النجاح,study.exams_study,,,,,,,,,,,,,
+question paper,ورقة الأسئلة,study.exams_study,,,,,,,,,,,,,
+report card,بطاقة التقرير,study.exams_study,,,,,,,,,,,,,
+revision notes,ملاحظات المراجعة,study.exams_study,,,,,,,,,,,,,
+study group,مجموعة دراسة,study.exams_study,,,,,,,,,,,,,
+study plan,خطة دراسة,study.exams_study,,,,,,,,,,,,,
+breaking news,خبر عاجل,study.media_news,,,,,,,,,,,,,
+fake news,أخبار كاذبة,study.media_news,,,,,,,,,,,,,
+newspaper stand,كشك جرائد,study.media_news,,,,,,,,,,,,,
+social media post,منشور,study.media_news,,,,,,,,,,,,,
+sports news,أخبار رياضية,study.media_news,,,,,,,,,,,,,
+weather report,تقرير الطقس,study.media_news,,,,,,,,,,,,,
+conference call,مكالمة جماعية,study.office_tech,,,,,,,,,,,,,

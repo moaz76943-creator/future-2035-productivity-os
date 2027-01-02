@@ -4,7 +4,7 @@ A, B = 0, 74
 CODES = ['pl', 'tr', 'uk', 'cs', 'sv']
 SCRIPT = {'pl': 'Latn', 'tr': 'Latn', 'uk': 'Cyrl', 'cs': 'Latn', 'sv': 'Latn'}
 LANG = {}
-LANG['pl'] = """001 Zostań w kontakcie
+LANG['pl'] = """001 Bądźmy w kontakcie
 002 Szczęśliwej podróży
 003 Wróć bezpiecznie do domu
 004 Cała przyjemność po mojej stronie
@@ -12,7 +12,7 @@ LANG['pl'] = """001 Zostań w kontakcie
 006 To ma sens
 007 Nawiasem mówiąc
 008 Cóż za zbieg okoliczności
-009 A propos
+009 Skoro już o tym mowa
 010 Nie spiesz się
 011 Chwileczkę
 012 Wszystko było pyszne
@@ -24,18 +24,18 @@ LANG['pl'] = """001 Zostań w kontakcie
 018 Jedź ostrożnie
 019 Wszyscy zapnijcie pasy
 020 Dokładnie
-021 Dobra uwaga
-022 Z szacunkiem się nie zgadzam
+021 Słuszna uwaga
+022 Pozwolę sobie się nie zgodzić
 023 Wręcz przeciwnie
 024 Ktoś jest ranny
-025 Czy wszyscy są w porządku
-026 Uważaj na kroki
+025 Czy wszyscy czują się dobrze
+026 Patrz pod nogi
 027 Podsumowując
 028 Jak wcześniej omówiono
 029 Dla twojej informacji
 030 Czy obecność jest obowiązkowa
 031 Może innym razem
-032 Liczcie na mnie
+032 Ja też się na to piszę
 033 Proszę bez spoilerów
 034 Mój laptop się zawiesił
 035 Udanego urlopu
@@ -45,7 +45,7 @@ LANG['pl'] = """001 Zostań w kontakcie
 039 Praktyka czyni mistrza
 040 Trzymaj się
 041 Nigdy nie przestawaj się uczyć
-042 Dąż dalej do przodu
+042 Idź dalej przed siebie
 043 W rezultacie
 044 Właściwie
 045 W zasadzie
@@ -59,13 +59,13 @@ LANG['pl'] = """001 Zostań w kontakcie
 053 Na zakończenie
 054 Jak się masz
 055 Jak leci
-056 Jak ci się wiodło
+056 Co u ciebie ostatnio słychać
 057 Miłego weekendu
 058 Porozmawiamy później
 059 Gdzie mieszkasz
 060 Mówię trochę po angielsku
 061 Miło mi cię poznać
-062 Czy to twój pierwszy raz tutaj
+062 Jesteś tu od niedawna
 063 Żaden problem
 064 Czy możesz to powtórzyć
 065 Nie martw się tym
@@ -73,16 +73,16 @@ LANG['pl'] = """001 Zostań w kontakcie
 067 Dziękuję za propozycję
 068 Bardzo przepraszam
 069 To był mój błąd
-070 Przepraszam za czekanie
+070 Przepraszam za zwłokę
 071 Masz jakieś plany na weekend
 072 Niewiele, po prostu pracuję
 073 Opowiedz mi więcej
 074 Jaki ten świat mały"""
-LANG['tr'] = """001 Görüşmeye devam edelim
+LANG['tr'] = """001 İletişimde kalalım
 002 İyi yolculuklar
 003 Eve sağ salim dön
 004 Rica ederim
-005 Lütfen buyur
+005 Buyur lütfen
 006 Mantıklı
 007 Bu arada
 008 Ne tesadüf
@@ -98,8 +98,8 @@ LANG['tr'] = """001 Görüşmeye devam edelim
 018 Dikkatli sür
 019 Herkes kemerini bağlasın
 020 Kesinlikle
-021 İyi bir nokta
-022 Saygıyla katılmıyorum
+021 Güzel bir noktaya değindin
+022 Görüşünüze saygı duyuyorum ama aynı fikirde değilim
 023 Tam tersine
 024 Biri yaralı
 025 Herkes iyi mi
@@ -109,14 +109,14 @@ LANG['tr'] = """001 Görüşmeye devam edelim
 029 Bilgin olsun
 030 Katılım zorunlu mu
 031 Belki başka zaman
-032 Bana güvenebilirsiniz
+032 Beni de sayın
 033 Lütfen sonunu söyleme
 034 Dizüstü bilgisayarım dondu
 035 İyi tatiller
 036 Bunu hak ediyorsun
-037 Hoş geldin
+037 Evine hoş geldin
 038 Kendine güven
-039 Pratik mükemmelleştirir
+039 İnsan pratik yaparak ustalaşır
 040 Dayan
 041 Öğrenmeyi asla bırakma
 042 İlerlemeye devam et
@@ -139,7 +139,7 @@ LANG['tr'] = """001 Görüşmeye devam edelim
 059 Nerede yaşıyorsun
 060 Biraz İngilizce konuşuyorum
 061 Tanıştığıma memnun oldum
-062 Burada ilk defa mı bulunuyorsun
+062 Burada yeni misin
 063 Hiç sorun değil
 064 Lütfen tekrar eder misin
 065 Bunu dert etme
@@ -154,43 +154,43 @@ LANG['tr'] = """001 Görüşmeye devam edelim
 074 Dünya ne kadar küçük"""
 LANG['uk'] = """001 Залишайся на зв'язку
 002 Щасливої дороги
-003 Безпечно дістанься додому
-004 Звертайтеся
+003 Щасливо дістатися додому
+004 Із задоволенням
 005 Пригощайся
 006 Це логічно
 007 До речі
-008 Яка випадковість
+008 Який збіг
 009 До слова
 010 Не поспішай
 011 Одну секунду
 012 Усе було смачно
 013 Пахне чудово
-014 Підходить ідеально
-015 Нічого декларувати
+014 Сидить ідеально
+015 Мені нічого декларувати
 016 Іди прямо
 017 Обережно
 018 Їдь обережно
-019 Усім пристебнути паски
+019 Усі пристебніть паски безпеки
 020 Саме так
 021 Слушна думка
-022 З повагою, я маю іншу думку
+022 Даруйте, але я не погоджуюся
 023 Навпаки
 024 Хтось поранений
-025 Чи всі в порядку
+025 З усіма все гаразд
 026 Дивися під ноги
 027 Підсумовуючи
-028 Як обговорювали раніше
+028 Як ми раніше обговорювали
 029 До твого відома
 030 Чи обов'язкова присутність
 031 Можливо, іншим разом
-032 Розраховуйте на мене
+032 Я з вами
 033 Будь ласка, без спойлерів
 034 Мій ноутбук завис
 035 Гарної відпустки
 036 Ти на це заслуговуєш
 037 Ласкаво просимо додому
 038 Вір у себе
-039 Повторення — мати навчання
+039 Майстерність приходить із практикою
 040 Тримайся
 041 Ніколи не припиняй вчитися
 042 Продовжуй рухатися вперед
@@ -207,13 +207,13 @@ LANG['uk'] = """001 Залишайся на зв'язку
 053 На завершення
 054 Як справи
 055 Як ідуть справи
-056 Як тобі живеться
+056 Як у тебе справи останнім часом
 057 Гарних вихідних
 058 Поговоримо пізніше
 059 Де ти живеш
 060 Я трохи розмовляю англійською
 061 Приємно познайомитися
-062 Ти тут уперше
+062 Ти тут недавно
 063 Жодних проблем
 064 Повтори, будь ласка
 065 Не хвилюйся про це
@@ -221,12 +221,12 @@ LANG['uk'] = """001 Залишайся на зв'язку
 067 Дякую за пропозицію
 068 Мені дуже шкода
 069 Це була моя помилка
-070 Перепрошую, що змусили чекати
+070 Перепрошую, що довелося чекати
 071 Маєш плани на вихідні
 072 Нічого особливого, просто працюю
 073 Розкажи більше
 074 Який тісний світ"""
-LANG['cs'] = """001 Zůstaň v kontaktu
+LANG['cs'] = """001 Zůstaňme v kontaktu
 002 Šťastnou cestu
 003 Dojeď v pořádku domů
 004 Rádo se stalo
@@ -247,11 +247,11 @@ LANG['cs'] = """001 Zůstaň v kontaktu
 019 Všichni se připoutejte
 020 Přesně
 021 Dobrý postřeh
-022 S úctou nesouhlasím
+022 Dovolím si nesouhlasit
 023 Naopak
 024 Někdo je zraněný
 025 Jsou všichni v pořádku
-026 Dávej pozor na krok
+026 Dívej se pod nohy
 027 Shrnuto
 028 Jak jsme již probrali
 029 Pro tvou informaci
@@ -283,11 +283,11 @@ LANG['cs'] = """001 Zůstaň v kontaktu
 055 Jak to jde
 056 Jak se ti vedlo
 057 Hezký víkend
-058 Promluvíme později
+058 Ozveme se později
 059 Kde bydlíš
 060 Mluvím trochu anglicky
 061 Těší mě
-062 Jsi tu poprvé
+062 Jsi tu krátce
 063 Vůbec žádný problém
 064 Můžeš to prosím zopakovat
 065 Nedělej si s tím starosti
@@ -297,14 +297,14 @@ LANG['cs'] = """001 Zůstaň v kontaktu
 069 To byla moje chyba
 070 Omlouvám se za čekání
 071 Máš nějaké plány na víkend
-072 Moc ne, jen pracuji
+072 Nic zvláštního, jen pracuju
 073 Řekni mi víc
 074 Ten svět je malý"""
 LANG['sv'] = """001 Håll kontakten
 002 Trevlig resa
 003 Ta dig hem säkert
 004 Det var så lite
-005 Varsågod och ta
+005 Ta för dig
 006 Det låter logiskt
 007 Förresten
 008 Vilken slump
@@ -318,10 +318,10 @@ LANG['sv'] = """001 Håll kontakten
 016 Gå rakt fram
 017 Se upp
 018 Kör försiktigt
-019 Alla ska spänna fast sig
+019 Spänn fast er allihop
 020 Precis
 021 Bra poäng
-022 Jag tycker respektfullt annorlunda
+022 Med all respekt tycker jag annorlunda
 023 Tvärtom
 024 Någon är skadad
 025 Mår alla bra
@@ -373,5 +373,5 @@ LANG['sv'] = """001 Håll kontakten
 071 Har du några planer för helgen
 072 Inte mycket, jag jobbar bara
 073 Berätta mer
-074 Vilken liten värld"""
+074 Vad världen är liten"""
 T = build(LANG, A, B)

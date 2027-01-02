@@ -76,7 +76,9 @@ import rules  # noqa: E402
 
 _INVISIBLE = re.compile('[​‍‎‏‪-‮⁠﻿­]')
 _CONTROL = re.compile(r'[\x00-\x08\x0b-\x1f\x7f]')
-_PERSIAN_LANGS = {'fa', 'ur'}
+# Shahmukhi writes ی ک like Persian and Urdu do; leaving pa_Arab out
+# kept Arabic ي ك ى in Punjabi words whenever the code arrived whole.
+_PERSIAN_LANGS = {'fa', 'ur', 'pa_Arab', 'pa-Arab-PK'}
 _ARAB_MAP = {'ي': 'ی', 'ك': 'ک', 'ى': 'ی'}   # ي ك ى -> ی ک ی
 _ZWNJ_SCRIPTS = {'Arab'}
 _EDGE_PUNCT = re.compile(r'^[\s.,;:!?"“”()\[\]/\\-]+|[\s.,;:!?"“”()\[\]/\\-]+$')
@@ -90,7 +92,7 @@ def normalize(text, code, script='Latn'):
     t = _INVISIBLE.sub('', t)
     if script not in _ZWNJ_SCRIPTS:
         t = t.replace('‌', '')
-    if code.split('-')[0] in _PERSIAN_LANGS:
+    if code in _PERSIAN_LANGS or code.split('-')[0] in _PERSIAN_LANGS:
         t = ''.join(_ARAB_MAP.get(ch, ch) for ch in t)
     return re.sub(r'\s+', ' ', t).strip()
 
@@ -99,7 +101,7 @@ REDUPLICATING = {'vi', 'id', 'ms', 'fil', 'tl', 'sw', 'th', 'km', 'my', 'lo', 'j
                  'pa', 'gu', 'mr', 'ne', 'ta', 'te', 'kn', 'ml', 'si', 'fa', 'tr', 'ja', 'ko', 'zh', 'zh_Hant'}
 
 
-def word_problems(word, code, script, trusted=False):
+def word_problems(word, code, script, trusted=False, *, phrase=False):
     """(errors, warnings) for one word. Errors are certain defects (the word is quarantined and
     redone); warnings are only reported. `trusted` = the user's own list word (long phrases and
     Latin letters only warn); `script` None = a language the app has no script table for."""
@@ -113,13 +115,29 @@ def word_problems(word, code, script, trusted=False):
     # reduplication is a normal word-building device in many languages (vi chuồn chuồn, id laba-laba as
     # 'laba laba', hi धीरे धीरे, ...): exactly two identical tokens pass there; anything longer is degenerate
     redup_ok = code in REDUPLICATING and len(tokens) == 2 and tokens[0] == tokens[1]
-    if not redup_ok and any(a == b and len(a) > 1 for a, b in zip(tokens, tokens[1:])) \
-            or any(tokens.count(t) >= 3 for t in set(tokens)):
+    # In Vietnamese "năm năm" means five years and "từ từ" means slowly.
+    # Both can occur inside a sentence. Still reject triples and other repeats.
+    pairs = {a for a, b in zip(tokens, tokens[1:]) if a == b and len(a) > 1}
+    if code == 'vi':
+        pairs.difference_update({'năm', 'từ'})
+    if phrase and code == 'fr' and len(tokens) > 2:
+        pairs.difference_update({'nous', 'vous'})
+    # Albanian grammar itself doubles the token: subjunctive të plus the clitic të
+    # ("Do të të dërgoj mesazh" = I will text you), sometimes with a third të later.
+    if phrase and code == 'sq':
+        pairs.discard('të')
+    # A phrase is a sentence, so its short function words repeat freely (fr la x3,
+    # es de x3, ar في x3); a content word three times, or any token three times in
+    # a row, is still degenerate in every mode.
+    tripled = any(a == b == c for a, b, c in zip(tokens, tokens[1:], tokens[2:]))
+    frequent = any(tokens.count(t) >= 3 for t in set(tokens) if not phrase or len(t) > 2)
+    if (pairs and not redup_ok) or tripled or frequent:
         errors.append('repeated word (degenerate text)')
-    if len(w) > 48:
-        (warns if trusted else errors).append('longer than 48 characters')
+    limit = rules.PHRASE_LIMIT if phrase else 48
+    if len(w) > limit:
+        (warns if trusted else errors).append(f'longer than {limit} characters')
     if script:
-        problem = rules.term_problem(w[:48], script)
+        problem = rules.term_problem(w[:limit], script, phrase=phrase)
         if problem and problem != 'bad text':
             errors.append(problem)
         if script != 'Latn' and _LATIN.search(w):
@@ -136,7 +154,8 @@ def audit_pack(pack, code, script, concept_keys):
     out = {'errors': [], 'warnings': []}
     seen = {}
     for key, word in pack.get('items', {}).items():
-        errs, warns = word_problems(word, code, script, trusted=key not in concept_keys)
+        errs, warns = word_problems(word, code, script, trusted=key not in concept_keys,
+                                    phrase=key.startswith('phrases.'))
         out['errors'] += [(key, e) for e in errs]
         out['warnings'] += [(key, w) for w in warns]
         branch = '.'.join(key.split('.')[:2])

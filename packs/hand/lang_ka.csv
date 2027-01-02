@@ -48,7 +48,7 @@ home.house_rooms,floor,იატაკი
 home.house_rooms,wall,კედელი
 home.house_rooms,window sill,ფანჯრის რაფა
 home.tools_repair,hammer,ჩაქუჩი
-home.tools_repair,screwdriver,ხრახნისსახსნელი
+home.tools_repair,screwdriver,სახრახნისი
 home.tools_repair,wrench,ქანჩის გასაღები
 home.tools_repair,pliers,ბრტყელტუჩა
 home.tools_repair,saw,ხერხი
@@ -57,7 +57,7 @@ home.tools_repair,nail,ლურსმანი
 home.tools_repair,screw,ხრახნი
 home.tools_repair,bolt,ჭანჭიკი
 home.tools_repair,nut,ქანჩი
-home.tools_repair,ladder,მოსახსნელი კიბე
+home.tools_repair,ladder,მისადგმელი კიბე
 home.tools_repair,toolbox,ხელსაწყოების ყუთი
 home.tools_repair,tape measure,რულეტი
 home.tools_repair,glue,წებო
@@ -66,7 +66,7 @@ home.tools_repair,sandpaper,სახეხი ქაღალდი
 home.tools_repair,spirit level,თარაზო
 home.tools_repair,flashlight,ფანარი
 home.tools_repair,extension cord,დამაგრძელებელი
-home.tools_repair,spanner,მექანიკური გასაღები
+home.tools_repair,spanner,ქანჩის გასაღები
 home.tools_repair,chisel,საჭრეთელი
 home.tools_repair,shovel,ნიჩაბი
 home.tools_repair,rope,ბაწარი
@@ -89,7 +89,7 @@ home.electronics,router,როუტერი
 home.electronics,cable,კაბელი
 home.electronics,plug,შტეფსელი
 home.electronics,socket,როზეტი
-home.electronics,switch,ამომრთველი
+home.electronics,switch,ჩამრთველი
 home.electronics,power bank,პაუერბანკი
 home.electronics,speaker,დინამიკი
 home.electronics,display,ეკრანი
@@ -116,12 +116,12 @@ home.bedding_laundry,folded clothes,დაკეცილი ტანსაც�
 home.bedding_laundry,bed cover,საწოლის გადასაფარებელი
 home.bedding_laundry,prayer mat,სალოცავი ხალიჩა
 home.cooking_tools,pot,ქვაბი
-home.cooking_tools,pan,პატარა ქვაბი
-home.cooking_tools,frying pan,მოსაწვავი ტაფა
+home.cooking_tools,pan,ტაფა
+home.cooking_tools,frying pan,ტაფა
 home.cooking_tools,kettle,ჩაიდანი
 home.cooking_tools,ladle,ჩამჩა
 home.cooking_tools,spatula,სპატულა
-home.cooking_tools,whisk,ათქვეფი
+home.cooking_tools,whisk,სათქვეფი
 home.cooking_tools,grater,სახეხი
 home.cooking_tools,colander,მაკარონის საწური
 home.cooking_tools,cutting board,საჭრელი დაფა
@@ -133,7 +133,7 @@ home.cooking_tools,tongs,მაშა
 home.cooking_tools,peeler,კარტოფილის სათლელი
 home.cooking_tools,baking tray,საცხობი ლანგარი
 home.cooking_tools,lid,სახურავი
-home.cooking_tools,mortar and pestle,როდინი
+home.cooking_tools,mortar and pestle,როდინი და სანაყი
 home.cooking_tools,oven mitt,ხელთათმანი ღუმელისთვის
 home.cooking_tools,blender,ბლენდერი
 home.cooking_tools,strainer,საწური
@@ -143,7 +143,7 @@ home.doors_windows,window,ფანჯარა
 home.doors_windows,handle,სახელური
 home.doors_windows,lock,საკეტი
 home.doors_windows,key,გასაღები
-home.doors_windows,doorbell,ზარი
+home.doors_windows,doorbell,კარის ზარი
 home.doors_windows,hinge,ანჯამა
 home.doors_windows,gate,ჭიშკარი
 home.doors_windows,glass,მინა
@@ -197,7 +197,7 @@ life.drinks,coconut water,ქოქოსის წყალი
 life.drinks,pomegranate juice,ბროწეულის წვენი
 life.drinks,carrot juice,სტაფილოს წვენი
 life.drinks,ice,ყინული
-life.drinks,cold drink,გრილი სასმელი
+life.drinks,cold drink,ცივი სასმელი
 life.drinks,hot drink,ცხელი სასმელი
 life.drinks,thirsty,მწყურვალი
 life.dairy_bakery,bread,პური
@@ -235,7 +235,7 @@ life.meat_fish,salmon,ორაგული
 life.meat_fish,minced meat,ფარში
 life.meat_fish,meatball,ხორცის ბურთულა
 life.meat_fish,kebab,შაშლიკი
-life.meat_fish,grilled chicken,შებრაწული ქათამი
+life.meat_fish,grilled chicken,გრილზე შემწვარი ქათამი
 life.meat_fish,roast,შემწვარი ხორცი
 life.meat_fish,steak,სტეიკი
 life.meat_fish,liver,ღვიძლი
@@ -251,9 +251,9 @@ life.meat_fish,butcher,ყასაბი
 life.sweets_snacks,chocolate,შოკოლადი
 life.sweets_snacks,candy,კანფეტი
 life.sweets_snacks,ice cream,ნაყინი
-life.sweets_snacks,cookie,ნამცხვარი
+life.sweets_snacks,cookie,ორცხობილა
 life.sweets_snacks,chips,ჩიფსი
-life.sweets_snacks,popcorn,ფოპკორნი
+life.sweets_snacks,popcorn,პოპკორნი
 life.sweets_snacks,nuts,თხილეული
 life.sweets_snacks,almond,ნუში
 life.sweets_snacks,peanut,არაქისი
@@ -269,14 +269,14 @@ life.sweets_snacks,donut,პონჩიკი
 life.sweets_snacks,dried fruit,ხმელი ხილი
 life.sweets_snacks,granola,გრანოლა
 life.sweets_snacks,pancake,ბლინი
-life.sweets_snacks,snack,წახემსება
+life.sweets_snacks,snack,წასახემსებელი
 life.sweets_snacks,sugar,შაქარი
 life.sweets_snacks,sweetness,სიტკბო
 life.sweets_snacks,dessert,დესერტი
 life.cooking_methods,boil,მოხარშვა
 life.cooking_methods,fry,შეწვა
 life.cooking_methods,bake,გამოცხობა
-life.cooking_methods,grill,დაწვა
+life.cooking_methods,grill,გრილზე შეწვა
 life.cooking_methods,steam,ორთქლზე მოხარშვა
 life.cooking_methods,roast,გამოწვა
 life.cooking_methods,stir,მორევა
@@ -289,7 +289,7 @@ life.cooking_methods,pour,ჩასხმა
 life.cooking_methods,season,შეზავება
 life.cooking_methods,wash vegetables,ბოსტნეულის გარეცხვა
 life.cooking_methods,cook,მომზადება
-life.cooking_methods,heat,გათბობა
+life.cooking_methods,heat,გაცხელება
 life.cooking_methods,cool down,გაცივება
 life.cooking_methods,taste,გასინჯვა
 life.cooking_methods,serve,მიტანა
@@ -301,12 +301,12 @@ life.restaurant,restaurant,რესტორანი
 life.restaurant,menu,მენიუ
 life.restaurant,waiter,ოფიციანტი
 life.restaurant,bill,ანგარიში
-life.restaurant,table for two,მაგიდა ორზე
+life.restaurant,table for two,მაგიდა ორისთვის
 life.restaurant,order,შეკვეთა
 life.restaurant,breakfast,საუზმე
 life.restaurant,lunch,სადილი
 life.restaurant,dinner,ვახშამი
-life.restaurant,starter,წინა კერძი
+life.restaurant,starter,წასახემსებელი კერძი
 life.restaurant,main course,მთავარი კერძი
 life.restaurant,tip,ჩაის ფული
 life.restaurant,napkin,ხელსახოცი
@@ -339,8 +339,8 @@ life.personal_care,hair oil,თმის ზეთი
 life.personal_care,cotton,ბამბა
 life.personal_care,mouthwash,პირის სავლები
 life.personal_care,miswak,
-life.personal_care,face wash,სახის დასარეცხი
-life.personal_care,hand wash,ხელის დასარეცხი
+life.personal_care,face wash,სახის გამწმენდი
+life.personal_care,hand wash,ხელის დასაბანი საშუალება
 life.personal_care,bath,ბანაობა
 life.personal_care,haircut,თმის შეჭრა
 life.personal_care,beard,წვერი
@@ -377,7 +377,7 @@ life.personality,brave,მამაცი
 life.personality,patient,მომთმენი
 life.personality,polite,თავაზიანი
 life.personality,generous,გულუხვი
-life.personality,funny,სახალისო
+life.personality,funny,სასაცილო
 life.personality,smart,ჭკვიანი
 life.personality,shy,მორცხვი
 life.personality,lazy,ზარმაცი
@@ -479,11 +479,11 @@ life.kids_play,playground,სათამაშო მოედანი
 life.kids_play,kite,ფრანი
 life.kids_play,balloon,ბუშტი
 life.kids_play,crayon,ცვილის ფანქარი
-life.kids_play,coloring book,საღებავი წიგნი
+life.kids_play,coloring book,გასაფერადებელი წიგნი
 life.kids_play,story,ზღაპარი
-life.kids_play,hide and seek,მალულობანა
+life.kids_play,hide and seek,დამალობანა
 life.kids_play,jump rope,სახტუნავი თოკი
-life.kids_play,marbles,მარმარილოს ბურთულები
+life.kids_play,marbles,შუშის ბურთულები
 life.kids_play,toy car,სათამაშო მანქანა
 life.kids_play,sandbox,ქვიშის ყუთი
 life.kids_play,bicycle,ველოსიპედი
@@ -519,7 +519,7 @@ life.appearance,weight,წონა
 life.senses,sight,მხედველობა
 life.senses,hearing,სმენა
 life.senses,smell,ყნოსვა
-life.senses,taste,გემო
+life.senses,taste,გემოვნება
 life.senses,touch,შეხება
 life.senses,see,ხედვა
 life.senses,hear,გაგონება
@@ -619,7 +619,7 @@ study.computing,file,ფაილი
 study.computing,folder,საქაღალდე
 study.computing,password,პაროლი
 study.computing,internet,ინტერნეტი
-study.computing,website,ვებგვერდი
+study.computing,website,ვებსაიტი
 study.computing,email,ელფოსტა
 study.computing,download,ჩამოტვირთვა
 study.computing,upload,ატვირთვა
@@ -706,7 +706,7 @@ study.prepositions,about,შესახებ
 study.prepositions,before,ადრე
 study.prepositions,after,შემდეგ
 study.prepositions,during,დროს
-study.prepositions,until,მანამ
+study.prepositions,until,მანამდე
 study.prepositions,across,გავლით
 study.prepositions,through,მეშვეობით
 study.prepositions,towards,მიმართულებით
@@ -731,13 +731,13 @@ study.verbs_motion,move,გადაადგილება
 study.verbs_motion,travel,მგზავრობა
 study.verbs_motion,fly,ფრენა
 study.verbs_motion,swim,ცურვა
-study.verbs_motion,ride,ტარებით მგზავრობა
+study.verbs_motion,ride,მგზავრობა
 study.verbs_motion,drive,მართვა
 study.verbs_motion,carry,ტარება
-study.verbs_motion,push,ბიძგი
+study.verbs_motion,push,მიწოლა
 study.verbs_motion,pull,მოზიდვა
 study.verbs_mind,think,ფიქრი
-study.verbs_mind,know,ვიცი
+study.verbs_mind,know,ცოდნა
 study.verbs_mind,understand,გაგება
 study.verbs_mind,remember,დამახსოვრება
 study.verbs_mind,forget,დავიწყება
@@ -769,7 +769,7 @@ study.business,customer service,მომხმარებელთა მო�
 study.business,profit,მოგება
 study.business,price list,ფასების სია
 study.business,invoice,ინვოისი
-study.business,meeting room,სხდომათა დარბაზი
+study.business,meeting room,შეხვედრების ოთახი
 study.business,project,პროექტი
 study.business,deadline,ბოლო ვადა
 study.business,budget,ბიუჯეტი
@@ -817,7 +817,7 @@ study.media_news,headline,სათაური
 study.media_news,article,სტატია
 study.media_news,report,რეპორტაჟი
 study.media_news,journalist,ჟურნალისტი
-study.media_news,interview,გამოკითხვა
+study.media_news,interview,ინტერვიუ
 study.media_news,documentary,დოკუმენტური ფილმი
 study.media_news,weather forecast,ამინდის პროგნოზი
 study.media_news,advertisement,რეკლამა
@@ -880,7 +880,7 @@ study.exams_study,university,უნივერსიტეტი
 study.exams_study,school,სკოლა
 study.exams_study,research,კვლევა
 study.exams_study,knowledge,ცოდნა
-study.exams_study,concentrate,კონცენტრაცია
+study.exams_study,concentrate,კონცენტრირება
 study.quantities,a lot,ბევრი
 study.quantities,a little,ცოტა
 study.quantities,many,მრავალი
@@ -1095,7 +1095,7 @@ world.space,universe,სამყარო
 world.space,satellite,თანამგზავრი
 world.space,space,კოსმოსი
 world.space,light year,სინათლის წელი
-world.space,crescent moon,ახალი მთვარე
+world.space,crescent moon,ნახევარმთვარე
 world.space,full moon,სავსე მთვარე
 world.space,night sky,ღამის ცა
 world.environment,nature,ბუნება
@@ -1221,7 +1221,7 @@ world.sports_fitness,exercise,ვარჯიში
 world.sports_fitness,run,სირბილი
 world.sports_fitness,walk,სეირნობა
 world.sports_fitness,stretch,გაჭიმვა
-world.sports_fitness,push-up,ხელზე ზეაწევა
+world.sports_fitness,push-up,აზიდვა
 world.sports_fitness,sit-up,მუცლის პრესზე ვარჯიში
 world.sports_fitness,yoga,იოგა
 world.sports_fitness,gym,სპორტდარბაზი
@@ -1328,7 +1328,7 @@ world.directions,intersection,გზაჯვარედინი
 world.directions,turn left,მარცხნივ შეუხვიე
 world.directions,turn right,მარჯვნივ შეუხვიე
 world.directions,go straight,წადი პირდაპირ
-world.directions,opposite,პირისპირ
+world.directions,opposite,მოპირდაპირე
 world.directions,beside,გვერდზე
 world.directions,middle,შუა
 world.directions,where is,სად არის
@@ -1431,7 +1431,7 @@ world.farm_pets,lamb animal,ბატკანი
 world.farm_pets,pet food,შინაური ცხოველების საკვები
 world.farm_pets,pet,შინაური ცხოველი
 world.farm_pets,cage,გალია
-world.farm_pets,leash,თასმა
+world.farm_pets,leash,საბელი
 world.birds_insects,bird,ჩიტი
 world.birds_insects,eagle,არწივი
 world.birds_insects,owl,ბუ
@@ -1558,7 +1558,7 @@ study.verbs_daily,whisper,ჩურჩული
 study.verbs_daily,teach,სწავლება
 study.verbs_daily,count,თვლა
 study.verbs_daily,draw,დახატვა
-study.verbs_daily,sweep,ცოცხვა
+study.verbs_daily,sweep,დაგვა
 study.verbs_daily,pray,ლოცვა
 study.verbs_daily,rest,დასვენება
 study.verbs_daily,born,დაბადება
@@ -1604,7 +1604,7 @@ life.spices_grains,cardamom,ჰილი
 life.spices_grains,clove,მიხაკი
 life.spices_grains,vinegar,ძმარი
 life.spices_grains,lentils,ოსპი
-life.spices_grains,chickpeas,ცერცვი
+life.spices_grains,chickpeas,მუხუდო
 life.spices_grains,oats,შვრია
 life.spices_grains,semolina,მანანა
 life.spices_grains,yeast,საფუარი
@@ -1654,11 +1654,11 @@ home.house_rooms,terrace,ტერასა
 home.house_rooms,porch,ვერანდა
 home.house_rooms,courtyard,შიდა ეზო
 home.house_rooms,pantry,საკუჭნაო
-home.house_rooms,stairs,საფეხურები
+home.house_rooms,stairs,კიბე
 home.house_rooms,chimney,კვამლსადენი
 home.house_rooms,fence,ღობე
 home.tools_repair,paint,საღებავი
-home.tools_repair,paint roller,სავალცო
+home.tools_repair,paint roller,საღებავის ლილვაკი
 home.tools_repair,wire,მავთული
 home.tools_repair,pipe,მილი
 home.tools_repair,tap,ონკანი
@@ -1696,7 +1696,7 @@ life.drinks,cup of water,ჭიქა წყალი
 life.drinks,glass,სტაქანი
 life.drinks,bottle,ბოთლი
 life.drinks,jug,დოქი
-life.drinks,straw,საწოვარა
+life.drinks,straw,საწრუპი
 life.drinks,sugar in tea,ჩაი შაქრით
 life.drinks,black tea,შავი ჩაი
 life.drinks,spiced tea,სანელებლიანი ჩაი
@@ -1715,8 +1715,8 @@ life.dairy_bakery,cereal,ბურღულეული
 life.dairy_bakery,omelette,ომლეტი
 life.dairy_bakery,boiled egg,მოხარშული კვერცხი
 life.dairy_bakery,fried egg,შემწვარი კვერცხი
-life.dairy_bakery,whipped cream,გამოქნილი ნაღები
-life.dairy_bakery,loaf,პურის ცალი
+life.dairy_bakery,whipped cream,ათქვეფილი ნაღები
+life.dairy_bakery,loaf,მთლიანი პური
 life.dairy_bakery,crumb,ნამცეცი
 life.dairy_bakery,crust,ქერქი
 life.meat_fish,rice and chicken,ბრინჯი ქათმით
@@ -1752,7 +1752,7 @@ life.personal_care,bathroom mirror,აბაზანის სარკე
 life.personal_care,bath towel,აბაზანის პირსახოცი
 life.personal_care,hair dryer,ფენი
 life.personal_care,cream,კრემი
-life.personal_care,henna,ხნა
+life.personal_care,henna,ინა
 life.personal_care,kohl,სურმა
 life.personal_care,oil massage,ზეთით მასაჟი
 life.medical,sick,ავადმყოფი

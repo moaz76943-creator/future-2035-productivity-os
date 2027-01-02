@@ -1,0 +1,93 @@
+kind,lang,branch,en,word,reason
+word,fil,home.kitchen,spice box,lalagyan ng pampalasa,word already in the language
+word,fil,home.living,slipcover,takip ng sopa,word already in the language
+word,fil,life.clothing,smock,bata,word already in the language
+word,sw,world.farm_animals,colt,mwanafarasi,word already in the language
+word,ar,x,auto rickshaw,توك توك,repeated word (degenerate text)
+word,sw,phrases.opinion,exactly,kabisa,word already in the language
+word,eu,phrases.opinion,i am afraid i do not agree,tamalez ez nago ados,word already in the language
+word,az,phrases.opinion,i am afraid i do not agree,təəssüf ki razı deyiləm,word already in the language
+word,az,phrases.reply,above all,hər şeydən əvvəl,word already in the language
+word,sw,phrases.reply,actually,kwa kweli,word already in the language
+word,is,phrases.reply,in conclusion,að lokum,word already in the language
+word,sw,phrases.reply,meanwhile,wakati huo,word already in the language
+word,sw,phrases.request,would you be able to help me,unaweza kunisaidia,word already in the language
+word,eu,phrases.request,would you be able to help me,lagundu ahal didazu,word already in the language
+word,az,phrases.request,would you be able to help me,mənə kömək edə bilərsiniz,word already in the language
+word,eu,phrases.shop_price,that works for me,ondo iruditzen zait,word already in the language
+word,ar,x,think about the long-term benefits,فكر في الفوائد بعيدة المدى,blocked (Arabic rules)
+word,eu,phrases.sights,are audio guides available,ba al dago audiogidarik,word already in the language
+word,az,phrases.smalltalk,how is the family,ailəniz necədir,word already in the language
+word,is,phrases.smalltalk,what a small world,heimurinn er lítill,word already in the language
+word,sw,phrases.intro,pleased to meet you,nimefurahi kukutana nawe,word already in the language
+word,eu,phrases.intro,pleased to meet you,pozten naiz zu ezagutzeaz,word already in the language
+word,sw,phrases.language_help,can you write it for me,unaweza kuniandikia,word already in the language
+word,is,phrases.meeting,could you repeat the question,gætirðu endurtekið spurninguna,word already in the language
+word,sw,phrases.hello_bye,have a lovely day,uwe na siku njema,word already in the language
+word,is,phrases.hello_bye,how are you doing,hvernig hefurðu það,word already in the language
+word,eu,phrases.hello_bye,how are you doing,zer moduz zaude,word already in the language
+word,az,phrases.hello_bye,how are you doing,necəsən,word already in the language
+word,sw,phrases.hello_bye,i have to go now,lazima niondoke sasa,word already in the language
+word,sw,phrases.hello_bye,i will see you around,tutaonana,word already in the language
+word,az,phrases.hello_bye,until tomorrow,sabaha qədər,word already in the language
+word,sw,phrases.home_talk,can you open the window,unaweza kufungua dirisha,word already in the language
+word,sw,phrases.hotel,where is the lift,lifti iko wapi,same word as another concept in the topic
+word,is,phrases.hotel,where is the lift,hvar er lyftan,same word as another concept in the topic
+word,eu,phrases.hotel,where is the lift,non dago igogailua,same word as another concept in the topic
+word,az,phrases.hotel,where is the lift,lift haradadır,same word as another concept in the topic
+word,sw,phrases.emergency,do you have a first-aid kit,una sanduku la huduma ya kwanza,word already in the language
+word,eu,phrases.feel,i am so tired,oso nekatuta nago,word already in the language
+word,az,phrases.feel,it does not matter to me,mənim üçün fərqi yoxdur,word already in the language
+word,is,phrases.formal,i hope this finds you well,ég vona að þú hafir það gott,word already in the language
+word,is,phrases.formal,please excuse the late reply,afsakið seint svar,word already in the language
+word,eu,phrases.formal,please excuse the late reply,barkatu berandu erantzuteagatik,word already in the language
+word,eu,phrases.formal,thank you for your prompt reply,eskerrik asko azkar erantzuteagatik,word already in the language
+word,sw,phrases.friends,i trust you,ninakuamini,word already in the language
+word,is,phrases.friends,it is good to see you again,gaman að sjá þig aftur,word already in the language
+word,sw,phrases.friends,let us stay in touch,tuendelee kuwasiliana,word already in the language
+word,is,phrases.friends,let us stay in touch,höldum sambandi,word already in the language
+word,az,phrases.friends,let us stay in touch,əlaqə saxlayaq,word already in the language
+word,az,phrases.airport,where is the check-in desk,qeydiyyat masası haradadır,same word as another concept in the topic
+word,sw,phrases.call,"hold on a moment, please",tafadhali subiri kidogo,word already in the language
+word,eu,phrases.call,"hold on a moment, please",itxaron une bat mesedez,word already in the language
+word,az,phrases.dir_ask,how far is it,nə qədər uzaqdır,word already in the language
+word,is,phrases.thanks,no problem at all,ekkert mál,word already in the language
+word,sw,study.verbs_daily,glare,kukodolea macho,word already in the language
+word,eu,study.verbs_motion,trudge,arrastaka ibili,word already in the language
+word,sw,phrases.eat_bill,could i get a receipt,naweza kupata risiti,word already in the language
+word,az,phrases.eat_bill,could i get a receipt,qəbz ala bilərəm,word already in the language
+word,sw,phrases.eat_bill,could we pay separately,tunaweza kulipa kila mtu peke yake,same word as another concept in the topic
+word,az,phrases.eat_bill,could we pay separately,ayrı-ayrı ödəyə bilərik,same word as another concept in the topic
+word,az,phrases.eat_bill,is the service included,xidmət haqqı daxildir,same word as another concept in the topic
+word,sw,phrases.eat_order,can i have the same,naweza kupata hicho hicho,repeated word (degenerate text)
+word,sw,phrases.eat_order,could i have some water,naomba maji,word already in the language
+word,sw,phrases.eat_order,i will have the same,nitachukua hicho hicho,repeated word (degenerate text)
+word,is,phrases.eat_order,i would like the soup,ég ætla að fá súpuna,same word as another concept in the topic
+word,sw,phrases.eat_table,could we move to another table,tunaweza kuhamia meza nyingine,same word as another concept in the topic
+word,eu,phrases.eat_table,could we move to another table,beste mahai batera alda gaitezke,same word as another concept in the topic
+word,az,phrases.eat_table,could we move to another table,başqa masaya keçə bilərik,same word as another concept in the topic
+word,sw,phrases.eat_table,could we sit by the window,tunaweza kukaa karibu na dirisha,same word as another concept in the topic
+word,eu,phrases.eat_table,could we sit by the window,leiho ondoan eser gaitezke,same word as another concept in the topic
+word,az,phrases.eat_table,could we sit by the window,pəncərə kənarında otura bilərik,same word as another concept in the topic
+word,sw,common.qualities,crisp,kaukau,review doubt (meaning or existence not certain)
+word,sw,life.hobbies,sketching,uchoraji,review doubt (meaning or existence not certain)
+word,sw,life.kids_play,tag game,kibe,review doubt (meaning or existence not certain)
+word,be,life.produce,bottle gourd,гарлянка,review doubt (meaning or existence not certain)
+word,eu,world.materials_shop,bargaining,merke-tratu,review doubt (meaning or existence not certain)
+word,is,world.sea_life,catfish,granfiskur,review doubt (meaning or existence not certain)
+word,sl,world.sea_life,halibut,navadni jezik,review doubt (meaning or existence not certain)
+word,eu,world.sports_fitness,squats,kukubilko,review doubt (meaning or existence not certain)
+word,fil,world.wild_animals,mongoose,munggos,review doubt (meaning or existence not certain)
+word,az,phrases.time_plans,it is half past three,saat dördün yarısıdır,review doubt (meaning or existence not certain)
+word,fil,study.grammar_links,granted,sabagay,review doubt (meaning or existence not certain)
+word,az,study.language_learning,preposition word,sözönü,review doubt (meaning or existence not certain)
+word,fil,study.office_tech,power strip,extension cord,review doubt (meaning or existence not certain)
+word,be,study.school,compass box,гатоўня,review doubt (meaning or existence not certain)
+word,sq,study.verbs_daily,curl,përdridh,review doubt (meaning or existence not certain)
+word,eu,study.verbs_daily,engage,engaiatu,review doubt (meaning or existence not certain)
+word,gl,study.verbs_daily,haunt,asombrar,review doubt (meaning or existence not certain)
+word,sq,study.verbs_daily,haunt,përndjek,review doubt (meaning or existence not certain)
+word,az,world.birds_insects,robin,şəfəq quşu,review doubt (meaning or existence not certain)
+word,sq,world.birds_insects,weevil,gjoc,review doubt (meaning or existence not certain)
+word,is,phrases.routine_talk,my muscles are really sore,ég er með mikla harðsperrur,review doubt (meaning or existence not certain)
+word,sw,phrases.shop_price,is that your final offer,hilo ndilo dau lako la mwisho,review doubt (meaning or existence not certain)

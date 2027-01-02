@@ -34,7 +34,7 @@ home.house_rooms,garage,வாகனக் கொட்டகை
 home.house_rooms,attic,மாடியறை
 home.house_rooms,basement,அடித்தளம்
 home.house_rooms,roof,கூரை
-home.house_rooms,corridor,நடைபாதை
+home.house_rooms,corridor,தாழ்வாரம்
 home.house_rooms,staircase,படிக்கட்டு
 home.house_rooms,yard,முற்றம்
 home.house_rooms,garden,தோட்டம்
@@ -51,7 +51,7 @@ home.tools_repair,hammer,சுத்தி
 home.tools_repair,screwdriver,திருப்புளி
 home.tools_repair,wrench,திருகுசாவி
 home.tools_repair,pliers,இடுக்கி
-home.tools_repair,saw,வாள்
+home.tools_repair,saw,ரம்பம்
 home.tools_repair,drill,துளைப்பான்
 home.tools_repair,nail,ஆணி
 home.tools_repair,screw,திருகாணி
@@ -133,7 +133,7 @@ home.cooking_tools,tongs,இடுக்கிக் கருவி
 home.cooking_tools,peeler,தோல் சீவி
 home.cooking_tools,baking tray,பேக்கிங் தட்டு
 home.cooking_tools,lid,மூடி
-home.cooking_tools,mortar and pestle,அம்மி
+home.cooking_tools,mortar and pestle,உரல் உலக்கை
 home.cooking_tools,oven mitt,அடுப்புக் கையுறை
 home.cooking_tools,blender,மிக்ஸி
 home.cooking_tools,strainer,சல்லடை
@@ -429,7 +429,7 @@ life.shopping,cash,ரொக்கம்
 life.shopping,receipt,ரசீது
 life.shopping,basket,கூடை
 life.shopping,shopping cart,வண்டி
-life.shopping,cashier,கணக்கர்
+life.shopping,cashier,காசாளர்
 life.shopping,customer,வாடிக்கையாளர்
 life.shopping,seller,விற்பவர்
 life.shopping,buy,வாங்குதல்
@@ -506,7 +506,7 @@ life.appearance,long hair,நீண்ட முடி
 life.appearance,curly hair,சுருள் முடி
 life.appearance,brown eyes,பழுப்புக் கண்கள்
 life.appearance,smile,புன்னகை
-life.appearance,glasses,கண்ணாடி அணி
+life.appearance,glasses,மூக்குக் கண்ணாடி
 life.appearance,hat,தொப்பி
 life.appearance,scarf,கழுத்துத் துண்டு
 life.appearance,clean clothes,தூய்மையான ஆடை
@@ -518,7 +518,7 @@ life.appearance,height,உயரம்
 life.appearance,weight,எடை
 life.senses,sight,பார்வை
 life.senses,hearing,கேட்கும் திறன்
-life.senses,smell,நுகர்வு
+life.senses,smell,வாசனை உணர்வு
 life.senses,taste,சுவை உணர்வு
 life.senses,touch,தொடு உணர்வு
 life.senses,see,பார்த்தல்
@@ -694,7 +694,7 @@ study.prepositions,between,இடையே
 study.prepositions,behind,பின்னால்
 study.prepositions,in front of,முன்னால்
 study.prepositions,next to,அருகில்
-study.prepositions,near,சமீபத்தில்
+study.prepositions,near,அருகில்
 study.prepositions,inside,உட்புறம்
 study.prepositions,outside,வெளிப்புறம்
 study.prepositions,with,உடன்
@@ -751,11 +751,11 @@ study.verbs_mind,doubt,சந்தேகித்தல்
 study.verbs_mind,hope,நம்பிக்கை கொள்ளுதல்
 study.verbs_mind,want,விரும்புதல்
 study.verbs_mind,need,தேவைப்படுதல்
-study.verbs_mind,like,பிடித்தல்
+study.verbs_mind,like,விருப்பம் கொள்ளுதல்
 study.verbs_mind,prefer,முன்னுரிமை அளித்தல்
 study.verbs_mind,choose,தேர்ந்தெடுத்தல்
 study.verbs_mind,agree,ஒப்புக்கொள்ளுதல்
-study.verbs_mind,disagree,மறுத்தல்
+study.verbs_mind,disagree,கருத்தில் மாறுபடுதல்
 study.verbs_mind,focus,கவனம் செலுத்துதல்
 study.verbs_mind,notice,கவனித்தல்
 study.verbs_mind,realize,உணர்ந்துகொள்ளுதல்
@@ -775,7 +775,7 @@ study.business,deadline,இறுதித் தேதி
 study.business,budget,வரவு செலவுத் திட்டம்
 study.business,client,கட்சிக்காரர்
 study.business,partner,கூட்டாளி
-study.business,market,சந்தை வாய்ப்பு
+study.business,market,சந்தை
 study.business,product,தயாரிப்பு
 study.business,service,சேவை
 study.business,report,அறிக்கை
@@ -831,7 +831,7 @@ study.media_news,photo,புகைப்படம்
 study.media_news,subscribe,சந்தா செலுத்துதல்
 study.media_news,publish,வெளியிடுதல்
 study.media_news,read the news,செய்தி வாசித்தல்
-study.media_news,watch,பார்த்தல் நிகழ்ச்சி
+study.media_news,watch,நிகழ்ச்சி பார்த்தல்
 study.media_news,broadcast,ஒளிபரப்பு
 study.language_learning,word,சொல்
 study.language_learning,sentence,வாக்கியம்
@@ -849,7 +849,7 @@ study.language_learning,example,எடுத்துக்காட்டு
 study.language_learning,mistake,பிழை
 study.language_learning,correct,திருத்துதல்
 study.language_learning,practice,பயிற்சி
-study.language_learning,lesson,பாடம் கற்றல்
+study.language_learning,lesson,பாடம்
 study.language_learning,accent,உச்சரிப்புச் சாயல்
 study.language_learning,native speaker,தாய்மொழிப் பேச்சாளர்
 study.language_learning,fluent,சரளமான
@@ -1082,7 +1082,7 @@ world.space,earth,பூமி
 world.space,Mars,செவ்வாய்
 world.space,Jupiter,வியாழன்
 world.space,Saturn,சனி
-world.space,galaxy,பால்வெளி
+world.space,galaxy,விண்மீன் திரள்
 world.space,sky,வானம்
 world.space,cloud,மேகம்
 world.space,comet,வால் நட்சத்திரம்
@@ -1139,7 +1139,7 @@ world.buildings_places,stadium,விளையாட்டரங்கம்
 world.buildings_places,factory,தொழிற்சாலை
 world.buildings_places,bakery,ரொட்டிக் கடை
 world.buildings_places,pharmacy,மருந்துக் கடை
-world.buildings_places,university,பல்கலைக்கழக வளாகம்
+world.buildings_places,university,பல்கலைக்கழகம்
 world.buildings_places,bridge,பாலம்
 world.buildings_places,tower,கோபுரம்
 world.buildings_places,castle,கோட்டை
@@ -1243,12 +1243,12 @@ world.sports_fitness,sweat,வியர்வை
 world.sports_fitness,warm up,உடலைத் தயார்ப்படுத்துதல்
 world.sports_fitness,fit,உடற்தகுதி
 world.professions,doctor,மருத்துவர்
-world.professions,teacher,ஆசிரியப் பணி
+world.professions,teacher,ஆசிரியர்
 world.professions,engineer,பொறியாளர்
 world.professions,farmer,உழவர்
 world.professions,driver,ஓட்டுநர்
 world.professions,pilot,விமான ஓட்டி
-world.professions,nurse,செவிலியர் பணி
+world.professions,nurse,செவிலியர்
 world.professions,lawyer,வழக்கறிஞர்
 world.professions,judge,நீதிபதி
 world.professions,police officer,காவலர்
@@ -1431,7 +1431,7 @@ world.farm_pets,lamb animal,ஆட்டுக்குட்டி
 world.farm_pets,pet food,செல்லப்பிராணி உணவு
 world.farm_pets,pet,செல்லப்பிராணி
 world.farm_pets,cage,கூண்டு
-world.farm_pets,leash,கழுத்துப் பட்டை
+world.farm_pets,leash,நாய்க் கயிறு
 world.birds_insects,bird,பறவை
 world.birds_insects,eagle,கழுகு
 world.birds_insects,owl,ஆந்தை
@@ -1456,7 +1456,7 @@ world.birds_insects,wing,இறக்கை
 world.birds_insects,nest,கூடு
 world.birds_insects,feather,சிறகு
 world.birds_insects,beehive,தேன்கூடு
-world.sea_life,fish,மீன் இனம்
+world.sea_life,fish,மீன்
 world.sea_life,whale,திமிங்கிலம்
 world.sea_life,dolphin,டால்பின்
 world.sea_life,shark,சுறா
@@ -1465,10 +1465,10 @@ world.sea_life,jellyfish,ஜெல்லி மீன்
 world.sea_life,starfish,நட்சத்திர மீன்
 world.sea_life,seahorse,கடல் குதிரை
 world.sea_life,crab animal,கடல் நண்டு
-world.sea_life,lobster,பெரிய இறால்
+world.sea_life,lobster,சிங்கி இறால்
 world.sea_life,seal,கடல் நாய்
 world.sea_life,turtle sea,கடல் ஆமை
-world.sea_life,clam,நத்தை
+world.sea_life,clam,மட்டி
 world.sea_life,seaweed,கடற்பாசி
 world.sea_life,fin,துடுப்பு
 world.sea_life,scales,செதில்
@@ -1554,7 +1554,7 @@ study.verbs_daily,love,அன்பு செலுத்துதல்
 study.verbs_daily,smile,புன்னகைத்தல்
 study.verbs_daily,cry,அழுதல்
 study.verbs_daily,shout,கத்துதல்
-study.verbs_daily,whisper,முணுமுணுத்தல்
+study.verbs_daily,whisper,கிசுகிசுத்தல்
 study.verbs_daily,teach,கற்பித்தல்
 study.verbs_daily,count,எண்ணுதல்
 study.verbs_daily,draw,படம் வரைதல்
@@ -1594,7 +1594,7 @@ life.produce,coriander,கொத்தமல்லி
 life.produce,parsley,வோக்கோசு
 life.produce,mint,புதினா
 life.produce,green chili,பச்சை மிளகாய்
-life.spices_grains,oil,சமையல் எண்ணெய்
+life.spices_grains,oil,எண்ணெய்
 life.spices_grains,salt,உப்பு
 life.spices_grains,black pepper,கருமிளகு
 life.spices_grains,cumin,சீரகம்
@@ -1613,7 +1613,7 @@ life.spices_grains,sesame,எள்
 life.spices_grains,saffron spice,குங்குமப்பூ
 life.spices_grains,ginger root,இஞ்சி
 life.spices_grains,garlic clove,பூண்டுப் பல்
-life.spices_grains,cooking oil,சுத்திகரித்த எண்ணெய்
+life.spices_grains,cooking oil,சமையல் எண்ணெய்
 life.clothing,shirt,சட்டை
 life.clothing,trousers,கால்சட்டை
 life.clothing,dress,பெண்கள் உடை

@@ -3,9 +3,9 @@ import 'dart:math' as math;
 import 'package:intl/intl.dart' show Bidi;
 
 import '../../../core/database/app_database.dart';
+import '../../../core/speech/voice_fairness.dart';
 import 'sentence_rules.dart';
 import 'study.dart';
-import 'world_languages.dart';
 
 /// The training games of a deck. To add one: a value here, a board in
 /// presentation/card_game_screen/, a case in `_board` and in `gameTitle`/`gameIcon`
@@ -15,6 +15,9 @@ import 'world_languages.dart';
 enum GameKind { match, drill, type, listen, blitz, sentence }
 
 GameKind? gameKindFromName(String? s) => GameKind.values.asNameMap()[s];
+
+/// Why a game cannot start, in the terms the learner can act on.
+enum GameBlock { none, needCards, notTypable, noVoice, needSentences }
 
 /// Pure rules shared by the games (no Flutter, no database writes).
 /// Medal for a best score (percent). Calm, colour only: no pictures.
@@ -159,10 +162,34 @@ abstract final class GameRules {
     return out;
   }
 
-  /// Whether the phone can speak [tag]: its engine lists the language.
-  static bool canSpeak(String tag, Iterable<String> engineLanguages) {
-    if (tag.isEmpty) return false;
-    final code = languageCode(tag);
-    return engineLanguages.any((l) => languageCode(l) == code);
+  /// The reason [eligible] cards are not enough for [kind], given how
+  /// many distinct playable cards exist at all.
+  ///
+  /// The sentence game used to claim its own reason unconditionally, so
+  /// a deck of two cards was told to add sentences when the truth was
+  /// simpler and the same as every other game's: there are not four
+  /// cards yet. A specific reason is only honest once the general one
+  /// has been met, which the typing and listening games already knew.
+  static GameBlock blockFor(GameKind kind, {required int eligible, required int playable}) {
+    if (eligible >= minCards) return GameBlock.none;
+    if (playable < minCards) return GameBlock.needCards;
+    return switch (kind) {
+      GameKind.type => GameBlock.notTypable,
+      GameKind.listen => GameBlock.noVoice,
+      GameKind.sentence => GameBlock.needSentences,
+      _ => GameBlock.needCards,
+    };
   }
+
+  /// Whether the phone can speak [tag] without a substitute accent or
+  /// script, given the engine's languages.
+  ///
+  /// The listening game grades by ear, so it follows the same fairness
+  /// rule as the language content (voice_fairness.dart): another
+  /// region's accent is a wrong reading of a variety deck, not help,
+  /// and a Gurmukhi voice cannot read Shahmukhi at all. When no listed
+  /// voice passes, the game explains itself instead of playing a
+  /// substitute as a question.
+  static bool canSpeak(String tag, Iterable<String> engineLanguages) =>
+      voiceFairFor(tag, engineLanguages);
 }

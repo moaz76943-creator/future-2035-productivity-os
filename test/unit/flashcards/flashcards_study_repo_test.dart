@@ -2,6 +2,7 @@ import 'dart:math' as math;
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:future_os/features/flashcards/data/flashcards_repository.dart';
+import 'package:future_os/features/flashcards/domain/card_import.dart';
 import 'package:future_os/features/flashcards/domain/srs_scheduler.dart';
 
 import '../../helpers.dart';
@@ -29,14 +30,50 @@ void main() {
     expect(await repo.reviewQueue(deck), hasLength(2));
   });
 
-  test('import skips duplicates (case/diacritics-insensitive) and counts invalid rows', () async {
+  test('import keeps what only resembles a card, and says how many', () async {
+    // This test used to assert the opposite: `cafe` and `the` were counted
+    // as duplicates of `Café` and `thé` and dropped, because an import
+    // decided identity with the search key. The same rule deleted `qol`
+    // beside `qoʻl`. A search key is allowed to be broad; a deletion is not.
     final deck = await repo.createDeck('D', color: 1);
     await repo.addCard(deck, 'Café', 'coffee');
-    final r = await repo.importCards(deck, 'front,back\ncafe,x\nthé,tea\nthe,tea again\n,empty\n');
-    expect(r.added, 1);
-    expect(r.duplicates, 2);
+    final r = await repo.importCards(
+      deck,
+      'front,back\ncafe,x\nthé,tea\nthe,the article\n,empty\n',
+    );
+    expect(r.added, 3);
+    expect(r.duplicates, 0);
+    expect(r.similar, 2);
     expect(r.invalid, 1);
-    expect((await repo.findDuplicate(deck, 'THE'))?.front, 'thé');
+    expect((await repo.watchCards(deck).first).map((c) => c.front).toSet(), {
+      'Café',
+      'cafe',
+      'thé',
+      'the',
+    });
+    // The manual form still asks first, so its broader look stays broad.
+    expect((await repo.findDuplicate(deck, 'THE'))?.front, isIn(['thé', 'the']));
+  });
+
+  test('an Uzbek pack keeps qoʻl and qol, and the same file again adds nothing', () async {
+    final deck = await repo.createDeck('Uzbek', color: 1);
+    await repo.setDeckLanguages(deck, front: 'uz', back: 'ar');
+    const cards = [ImportedCard('qoʻl', 'يد'), ImportedCard('qol', 'ابقَ')];
+    final first = await repo.importParsed(deck, cards);
+    expect((first.added, first.duplicates, first.similar), (2, 0, 1));
+    expect((await repo.watchCards(deck).first).map((c) => c.front).toSet(), {'qoʻl', 'qol'});
+    // Keeping the ambiguous card does not cost idempotence, and neither does
+    // a word processor turning every apostrophe into a smart quote.
+    final again = await repo.importParsed(deck, cards);
+    expect((again.added, again.duplicates), (0, 2));
+    final quoted = await repo.importParsed(deck, const [ImportedCard('qo’l', 'يد')]);
+    expect((quoted.added, quoted.duplicates), (0, 1));
+    // A downloaded pack tops its deck up by word, whatever the gloss says now.
+    final pack = await repo.importParsed(deck, const [
+      ImportedCard('qoʻl', 'يد الإنسان'),
+      ImportedCard('yurak', 'قلب'),
+    ], frontOnly: true);
+    expect((pack.added, pack.duplicates), (1, 1));
   });
 
   test('JSON deck import still works and rejects other JSON', () async {

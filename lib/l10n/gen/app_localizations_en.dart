@@ -1654,7 +1654,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get themeLight => 'Light';
 
   @override
-  String get themeDark => 'Dark';
+  String get themeDark => 'Soft';
 
   @override
   String get themeSystem => 'System';
@@ -2769,7 +2769,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'Choose the language for the whole app. Names are shown in their own language.';
 
   @override
-  String get settingsThemeHint => 'Light, dark or follow the system';
+  String get settingsThemeHint => 'Choose an app theme';
 
   @override
   String settingsDecrease(String setting) {
@@ -3889,7 +3889,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get soundsWithFocus => 'Play with focus sessions';
 
   @override
-  String get soundsWithFocusHint => 'Your mix starts with a focus session and pauses at breaks.';
+  String get soundsWithFocusHint =>
+      'Your sound mix starts when you focus and pauses during breaks.';
 
   @override
   String get soundsSavedMixes => 'Saved mixes';
@@ -4292,12 +4293,6 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get faqSoundsA =>
       'Turn on up to six real recordings, set each volume and save the mix by name. They keep playing in the background, and a sleep timer can stop them. No music is used.';
-
-  @override
-  String get faqReadingQ => 'How do I read my own texts?';
-
-  @override
-  String get faqReadingA => 'Open Reading practice, add a text or a file and read it your way. Tap a sentence to hear it and save it as a flashcard. Quiet nature sounds can play while you read.';
 
   @override
   String get faqCalendarQ => 'Can the calendar show Hijri dates?';
@@ -5500,6 +5495,13 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Default picture';
+
+  @override
+  String get faqReadingQ => 'How do I read my own texts?';
+
+  @override
+  String get faqReadingA =>
+      'Open Reading practice, add a text or a file and read it your way. Tap a sentence to hear it and save it as a flashcard. Quiet nature sounds can play while you read.';
 }
 
 /// The translations for English, as used in the United Kingdom (`en_GB`).

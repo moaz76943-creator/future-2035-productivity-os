@@ -12,12 +12,15 @@ abstract class IncomingFilePlatform {
   /// Files received while the app is running.
   Stream<String> get opened;
 
+  void dispose();
+
   static IncomingFilePlatform create() =>
       Platform.isAndroid ? ChannelIncomingFile() : MemoryIncomingFile();
 }
 
 class ChannelIncomingFile implements IncomingFilePlatform {
   ChannelIncomingFile() {
+    _owner = this;
     _channel.setMethodCallHandler((call) async {
       if (call.method == 'opened' && call.arguments is String) {
         _opened.add(call.arguments as String);
@@ -25,6 +28,7 @@ class ChannelIncomingFile implements IncomingFilePlatform {
     });
   }
 
+  static ChannelIncomingFile? _owner;
   static const _channel = MethodChannel('future_os/incoming');
   final _opened = StreamController<String>.broadcast();
 
@@ -39,6 +43,15 @@ class ChannelIncomingFile implements IncomingFilePlatform {
 
   @override
   Stream<String> get opened => _opened.stream;
+
+  @override
+  void dispose() {
+    if (identical(_owner, this)) {
+      _channel.setMethodCallHandler(null);
+      _owner = null;
+    }
+    unawaited(_opened.close());
+  }
 }
 
 /// Tests and desktop.
@@ -57,4 +70,9 @@ class MemoryIncomingFile implements IncomingFilePlatform {
 
   @override
   Stream<String> get opened => _opened.stream;
+
+  @override
+  void dispose() {
+    unawaited(_opened.close());
+  }
 }

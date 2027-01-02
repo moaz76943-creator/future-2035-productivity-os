@@ -7,7 +7,8 @@ import purge, hand
 class T(unittest.TestCase):
     def test_removals_keys(self):
         d = tempfile.mkdtemp(); os.makedirs(d + '/packs/hand')
-        open(d + '/packs/hand/remove.csv', 'w', encoding='utf-8').write('lang,branch,en,reason\nsw,life.feelings,hopeful,x\n')
+        with open(d + '/packs/hand/remove.csv', 'w', encoding='utf-8') as stream:
+            stream.write('lang,branch,en,reason\nsw,life.feelings,hopeful,x\n')
         self.assertEqual(purge.hand_removals(d), {'sw': {'life.feelings.' + hand.concept_id('hopeful')}})
 
 

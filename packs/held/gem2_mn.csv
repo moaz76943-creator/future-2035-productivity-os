@@ -1,0 +1,501 @@
+kind,lang,branch,en,word,reason
+word,mn,common.ideas,humor,хошигнол,word already in the language
+word,mn,common.ideas,security,хамгаалалт,word already in the language
+word,mn,common.ideas,success,амжилт,word already in the language
+word,mn,common.ideas,tendency,хандлага,word already in the language
+word,mn,common.ideas,trouble,асуудал,word already in the language
+word,mn,common.objects,beacon,гэрэлт цамхаг,word already in the language
+word,mn,common.objects,bin,хогийн сав,word already in the language
+word,mn,common.objects,load,ачаа,word already in the language
+word,mn,common.objects,strip,зурвас,word already in the language
+word,mn,common.objects,thread,утас,word already in the language
+word,mn,common.objects,vessel,сав,word already in the language
+word,mn,common.people,buyer,худалдан авагч,word already in the language
+word,mn,common.qualities,curved,муруй,word already in the language
+word,mn,common.qualities,elastic,уян хатан,word already in the language
+word,mn,common.qualities,ordinary,энгийн,word already in the language
+word,mn,common.qualities,pure,цэвэр,word already in the language
+word,mn,common.qualities,scarce,ховор,word already in the language
+word,mn,common.qualities,sleepy,нойрмог,word already in the language
+word,mn,common.verbs,accept,хүлээн авах,word already in the language
+word,mn,common.verbs,allow,зөвшөөрөх,word already in the language
+word,mn,common.verbs,increase,нэмэгдүүлэх,word already in the language
+word,mn,home.bathroom,bubble,бөмбөлөг,word already in the language
+word,mn,home.bathroom,dental floss,шүдний утас,word already in the language
+word,mn,home.bedding_laundry,washing powder,угаалгын нунтаг,word already in the language
+word,mn,home.cooking_tools,saucepan,жижиг тогоо,word already in the language
+word,mn,home.cooking_tools,sieve,шигшүүр,word already in the language
+word,mn,home.electronics,earbuds,чихэвч,word already in the language
+word,mn,home.furniture,wall unit,ханын шүүгээ,word already in the language
+word,mn,home.garden_clean,broom,шүүр,word already in the language
+word,mn,home.garden_clean,sweeping,шүүрдэх,word already in the language
+word,mn,home.house_rooms,gutter,ус зайлуулах хоолой,word already in the language
+word,mn,home.house_rooms,lift,цахилгаан шат,word already in the language
+word,mn,home.house_rooms,mat,дэвсгэр,word already in the language
+word,mn,home.house_rooms,rooftop,дээвэр,word already in the language
+word,mn,home.house_rooms,sitting room,зочны өрөө,word already in the language
+word,mn,home.tools_repair,clamp,хавчаар,word already in the language
+word,mn,home.tools_repair,knob,бариул,word already in the language
+word,mn,home.tools_repair,mortar,уур,word already in the language
+word,mn,home.tools_repair,net,тор,word already in the language
+word,mn,home.tools_repair,plank,банз,word already in the language
+word,mn,home.tools_repair,rod,саваа,word already in the language
+word,mn,home.tools_repair,spade,хүрз,word already in the language
+word,mn,home.tools_repair,strap,оосор,word already in the language
+word,mn,life.body_health,cavity,хөндий,word already in the language
+word,mn,common.ideas,absence,эзгүйдэл,unverified: no independent check available for this language yet
+word,mn,common.ideas,activity,үйл ажиллагаа,unverified: no independent check available for this language yet
+word,mn,common.ideas,adventure,адал явдал,unverified: no independent check available for this language yet
+word,mn,common.ideas,business,бизнес,unverified: no independent check available for this language yet
+word,mn,common.ideas,comfort,тав тух,unverified: no independent check available for this language yet
+word,mn,common.ideas,consequence,үр дагавар,unverified: no independent check available for this language yet
+word,mn,common.ideas,destiny,хувь заяа,unverified: no independent check available for this language yet
+word,mn,common.ideas,dilemma,хүнд сонголт,unverified: no independent check available for this language yet
+word,mn,common.ideas,diversity,олон янз байдал,unverified: no independent check available for this language yet
+word,mn,common.ideas,effort,хичээл зүтгэл,unverified: no independent check available for this language yet
+word,mn,common.ideas,emergency,онцгой байдал,unverified: no independent check available for this language yet
+word,mn,common.ideas,emotion,сэтгэл хөдлөл,unverified: no independent check available for this language yet
+word,mn,common.ideas,equality,тэгш эрх,unverified: no independent check available for this language yet
+word,mn,common.ideas,exception,онцгой тохиолдол,unverified: no independent check available for this language yet
+word,mn,common.ideas,favor,ач тус,unverified: no independent check available for this language yet
+word,mn,common.ideas,freedom,эрх чөлөө,unverified: no independent check available for this language yet
+word,mn,common.ideas,frontier,хил хязгаар,unverified: no independent check available for this language yet
+word,mn,common.ideas,glory,алдар суу,unverified: no independent check available for this language yet
+word,mn,common.ideas,honesty,шударга байдал,unverified: no independent check available for this language yet
+word,mn,common.ideas,identity,мөн чанар,unverified: no independent check available for this language yet
+word,mn,common.ideas,importance,ач холбогдол,unverified: no independent check available for this language yet
+word,mn,common.ideas,instinct,зөн совин,unverified: no independent check available for this language yet
+word,mn,common.ideas,invention,шинэ бүтээл,unverified: no independent check available for this language yet
+word,mn,common.ideas,justice,шударга ёс,unverified: no independent check available for this language yet
+word,mn,common.ideas,leisure,чөлөөт цаг,unverified: no independent check available for this language yet
+word,mn,common.ideas,liberty,чөлөөт байдал,unverified: no independent check available for this language yet
+word,mn,common.ideas,loyalty,үнэнч байдал,unverified: no independent check available for this language yet
+word,mn,common.ideas,mess,эмх замбараагүй байдал,unverified: no independent check available for this language yet
+word,mn,common.ideas,mold,хөгц,unverified: no independent check available for this language yet
+word,mn,common.ideas,obstacle,саад бэрхшээл,unverified: no independent check available for this language yet
+word,mn,common.ideas,origin,гарал үүсэл,unverified: no independent check available for this language yet
+word,mn,common.ideas,personality,зан чанар,unverified: no independent check available for this language yet
+word,mn,common.ideas,pride,бахархал,unverified: no independent check available for this language yet
+word,mn,common.ideas,priority,нэн тэргүүний зүйл,unverified: no independent check available for this language yet
+word,mn,common.ideas,process,үйл явц,unverified: no independent check available for this language yet
+word,mn,common.ideas,quantity,тоо хэмжээ,unverified: no independent check available for this language yet
+word,mn,common.ideas,reality,бодит байдал,unverified: no independent check available for this language yet
+word,mn,common.ideas,reputation,нэр хүнд,unverified: no independent check available for this language yet
+word,mn,common.ideas,rhyme,холбоц,unverified: no independent check available for this language yet
+word,mn,common.ideas,safety,аюулгүй байдал,unverified: no independent check available for this language yet
+word,mn,common.ideas,scene,үзэгдэл,unverified: no independent check available for this language yet
+word,mn,common.ideas,skill,ур чадвар,unverified: no independent check available for this language yet
+word,mn,common.ideas,strength,хүч чадал,unverified: no independent check available for this language yet
+word,mn,common.ideas,stress,сэтгэл зүйн дарамт,unverified: no independent check available for this language yet
+word,mn,common.ideas,structure,бүтэц,unverified: no independent check available for this language yet
+word,mn,common.ideas,suggestion,санал,unverified: no independent check available for this language yet
+word,mn,common.ideas,support,дэмжлэг,unverified: no independent check available for this language yet
+word,mn,common.ideas,symbol,бэлгэдэл,unverified: no independent check available for this language yet
+word,mn,common.ideas,talent,авьяас,unverified: no independent check available for this language yet
+word,mn,common.ideas,target,зорилт,unverified: no independent check available for this language yet
+word,mn,common.ideas,task,даалгавар,unverified: no independent check available for this language yet
+word,mn,common.ideas,technique,арга барил,unverified: no independent check available for this language yet
+word,mn,common.ideas,tension,хурцадмал байдал,unverified: no independent check available for this language yet
+word,mn,common.ideas,theory,онол,unverified: no independent check available for this language yet
+word,mn,common.ideas,thought,бодол,unverified: no independent check available for this language yet
+word,mn,common.ideas,threat,заналхийлэл,unverified: no independent check available for this language yet
+word,mn,common.ideas,topic,сэдэв,unverified: no independent check available for this language yet
+word,mn,common.ideas,tradition,уламжлал,unverified: no independent check available for this language yet
+word,mn,common.ideas,tragedy,эмгэнэлт явдал,unverified: no independent check available for this language yet
+word,mn,common.ideas,treasure,эрдэнэс,unverified: no independent check available for this language yet
+word,mn,common.ideas,trend,чиг хандлага,unverified: no independent check available for this language yet
+word,mn,common.ideas,trick,заль мэх,unverified: no independent check available for this language yet
+word,mn,common.ideas,unity,эв нэгдэл,unverified: no independent check available for this language yet
+word,mn,common.ideas,variety,олон төрөл,unverified: no independent check available for this language yet
+word,mn,common.ideas,victory,ялалт,unverified: no independent check available for this language yet
+word,mn,common.ideas,virtue,эрхэм чанар,unverified: no independent check available for this language yet
+word,mn,common.ideas,vision,алсын хараа,unverified: no independent check available for this language yet
+word,mn,common.ideas,weakness,сул тал,unverified: no independent check available for this language yet
+word,mn,common.ideas,wealth,эд баялаг,unverified: no independent check available for this language yet
+word,mn,common.ideas,wisdom,цэцэн ухаан,unverified: no independent check available for this language yet
+word,mn,common.ideas,youth,залуу нас,unverified: no independent check available for this language yet
+word,mn,common.objects,equipment,тоног төхөөрөмж,unverified: no independent check available for this language yet
+word,mn,common.objects,fountain,усан оргилуур,unverified: no independent check available for this language yet
+word,mn,common.objects,gadget,жижиг төхөөрөмж,unverified: no independent check available for this language yet
+word,mn,common.objects,goblet,хундага,unverified: no independent check available for this language yet
+word,mn,common.objects,snail,эмгэн хумс,unverified: no independent check available for this language yet
+word,mn,common.objects,tent,майхан,unverified: no independent check available for this language yet
+word,mn,common.objects,torch,бамбар,unverified: no independent check available for this language yet
+word,mn,common.objects,trap,занга,unverified: no independent check available for this language yet
+word,mn,common.objects,vehicle,тээврийн хэрэгсэл,unverified: no independent check available for this language yet
+word,mn,common.objects,wand,шидэт саваа,unverified: no independent check available for this language yet
+word,mn,common.objects,wick,зулын гол,unverified: no independent check available for this language yet
+word,mn,common.objects,wreath,цэцгэн титэм,unverified: no independent check available for this language yet
+word,mn,common.people,inventor,зохион бүтээгч,unverified: no independent check available for this language yet
+word,mn,common.people,volunteer,сайн дурын ажилтан,unverified: no independent check available for this language yet
+word,mn,common.people,worker,ажилчин,unverified: no independent check available for this language yet
+word,mn,common.qualities,chilly,сэрүүхэн,unverified: no independent check available for this language yet
+word,mn,common.qualities,crisp,шаржигнуур,unverified: no independent check available for this language yet
+word,mn,common.qualities,cruel,харгис,unverified: no independent check available for this language yet
+word,mn,common.qualities,digital,цахим,unverified: no independent check available for this language yet
+word,mn,common.qualities,dusty,тоостой,unverified: no independent check available for this language yet
+word,mn,common.qualities,fertile,үржил шимтэй,unverified: no independent check available for this language yet
+word,mn,common.qualities,fluffy,сэвсгэр,unverified: no independent check available for this language yet
+word,mn,common.qualities,foggy,манантай,unverified: no independent check available for this language yet
+word,mn,common.qualities,glossy,гялгар,unverified: no independent check available for this language yet
+word,mn,common.qualities,gritty,элсэрхэг ширүүн,unverified: no independent check available for this language yet
+word,mn,common.qualities,icy,мөстсөн,unverified: no independent check available for this language yet
+word,mn,common.qualities,juicy,шүүслэг,unverified: no independent check available for this language yet
+word,mn,common.qualities,lukewarm,бүлээн,unverified: no independent check available for this language yet
+word,mn,common.qualities,misty,будантай,unverified: no independent check available for this language yet
+word,mn,common.qualities,muddy,шавартай,unverified: no independent check available for this language yet
+word,mn,common.qualities,murky,булингартай,unverified: no independent check available for this language yet
+word,mn,common.qualities,plump,махлаг,unverified: no independent check available for this language yet
+word,mn,common.qualities,rotten,ялзарсан,unverified: no independent check available for this language yet
+word,mn,common.qualities,rusty,зэвэрсэн,unverified: no independent check available for this language yet
+word,mn,common.qualities,silky,торгомсог,unverified: no independent check available for this language yet
+word,mn,common.qualities,sloppy,хайнга,unverified: no independent check available for this language yet
+word,mn,common.qualities,stormy,шуургатай,unverified: no independent check available for this language yet
+word,mn,common.qualities,tangled,орооцолдсон,unverified: no independent check available for this language yet
+word,mn,common.qualities,weak,сул дорой,unverified: no independent check available for this language yet
+word,mn,common.qualities,wild,зэрлэг,unverified: no independent check available for this language yet
+word,mn,common.qualities,wrinkled,үрчгэр,unverified: no independent check available for this language yet
+word,mn,common.verbs,avoid,зайлсхийх,unverified: no independent check available for this language yet
+word,mn,common.verbs,borrow,зээлж авах,unverified: no independent check available for this language yet
+word,mn,common.verbs,burn,шатах,unverified: no independent check available for this language yet
+word,mn,common.verbs,continue,үргэлжлүүлэх,unverified: no independent check available for this language yet
+word,mn,common.verbs,decrease,багасгах,unverified: no independent check available for this language yet
+word,mn,common.verbs,dig,ухах,unverified: no independent check available for this language yet
+word,mn,common.verbs,float,хөвөх,unverified: no independent check available for this language yet
+word,mn,common.verbs,fold,эвхэх,unverified: no independent check available for this language yet
+word,mn,common.verbs,forgive,уучлах,unverified: no independent check available for this language yet
+word,mn,common.verbs,freeze,хөлдөх,unverified: no independent check available for this language yet
+word,mn,common.verbs,lend,зээлдүүлэх,unverified: no independent check available for this language yet
+word,mn,common.verbs,melt,хайлах,unverified: no independent check available for this language yet
+word,mn,common.verbs,refuse,татгалзах,unverified: no independent check available for this language yet
+word,mn,common.verbs,yawn,эвшээх,unverified: no independent check available for this language yet
+word,mn,home.appliances,air fryer,тосгүй шарагч,unverified: no independent check available for this language yet
+word,mn,home.appliances,ceiling fan,таазны сэнс,unverified: no independent check available for this language yet
+word,mn,home.appliances,coffee maker,кофе чанагч,unverified: no independent check available for this language yet
+word,mn,home.appliances,electric oven,цахилгаан шарах шүүгээ,unverified: no independent check available for this language yet
+word,mn,home.appliances,exhaust fan,агаар сорогч сэнс,unverified: no independent check available for this language yet
+word,mn,home.appliances,extension board,цахилгаан уртасгагч,unverified: no independent check available for this language yet
+word,mn,home.appliances,gas stove,хийн зуух,unverified: no independent check available for this language yet
+word,mn,home.appliances,induction cooker,индукц зуух,unverified: no independent check available for this language yet
+word,mn,home.appliances,juicer,шүүс шахагч,unverified: no independent check available for this language yet
+word,mn,home.appliances,mixer grinder,холигч бутлагч,unverified: no independent check available for this language yet
+word,mn,home.appliances,rice cooker,будаа агшаагч,unverified: no independent check available for this language yet
+word,mn,home.appliances,sewing machine,оёдлын машин,unverified: no independent check available for this language yet
+word,mn,home.appliances,voltage stabilizer,хүчдэл тогтворжуулагч,unverified: no independent check available for this language yet
+word,mn,home.appliances,water dispenser,ус түгээгч,unverified: no independent check available for this language yet
+word,mn,home.appliances,water purifier,ус цэвэршүүлэгч,unverified: no independent check available for this language yet
+word,mn,home.bathroom,bath mug,усанд орох шанага,unverified: no independent check available for this language yet
+word,mn,home.bathroom,bath soap,биеийн саван,unverified: no independent check available for this language yet
+word,mn,home.bathroom,bathrobe,угаалгын халат,unverified: no independent check available for this language yet
+word,mn,home.bathroom,bathroom shelf,угаалгын өрөөний тавиур,unverified: no independent check available for this language yet
+word,mn,home.bathroom,bathroom slippers,угаалгын өрөөний углааш,unverified: no independent check available for this language yet
+word,mn,home.bathroom,faucet,усны цорго,unverified: no independent check available for this language yet
+word,mn,home.bathroom,hand towel,гарын алчуур,unverified: no independent check available for this language yet
+word,mn,home.bathroom,liquid soap,шингэн саван,unverified: no independent check available for this language yet
+word,mn,home.bathroom,loofah,бие үрэгч,unverified: no independent check available for this language yet
+word,mn,home.bathroom,scrub brush,үрэх сойз,unverified: no independent check available for this language yet
+word,mn,home.bathroom,shower head,шүршүүрийн толгой,unverified: no independent check available for this language yet
+word,mn,home.bathroom,toilet brush,суултуурын сойз,unverified: no independent check available for this language yet
+word,mn,home.bathroom,toilet paper,ариун цэврийн цаас,unverified: no independent check available for this language yet
+word,mn,home.bathroom,toilet seat,суултуурын суудал,unverified: no independent check available for this language yet
+word,mn,home.bedding_laundry,bed linen,орны цагаан хэрэглэл,unverified: no independent check available for this language yet
+word,mn,home.bedding_laundry,bleach,цайруулагч,unverified: no independent check available for this language yet
+word,mn,home.bedding_laundry,clean sheets,цэвэр орны даавуу,unverified: no independent check available for this language yet
+word,mn,home.bedding_laundry,comforter,зузаан хөнжил,unverified: no independent check available for this language yet
+word,mn,home.bedding_laundry,dirty clothes,бохир хувцас,unverified: no independent check available for this language yet
+word,mn,home.bedding_laundry,fitted sheet,резинтэй орны даавуу,unverified: no independent check available for this language yet
+word,mn,home.bedding_laundry,fold clothes,хувцас эвхэх,unverified: no independent check available for this language yet
+word,mn,home.bedding_laundry,hand wash clothes,хувцас гараар угаах,unverified: no independent check available for this language yet
+word,mn,home.bedding_laundry,hang clothes,хувцас өлгөж хатаах,unverified: no independent check available for this language yet
+word,mn,home.bedding_laundry,iron the clothes,хувцас индүүдэх,unverified: no independent check available for this language yet
+word,mn,home.bedding_laundry,laundry bag,угаалгын уут,unverified: no independent check available for this language yet
+word,mn,home.bedding_laundry,mosquito net,шумуулын тор,unverified: no independent check available for this language yet
+word,mn,home.bedding_laundry,neck pillow,хүзүүний дэр,unverified: no independent check available for this language yet
+word,mn,home.bedding_laundry,squeeze clothes,хувцас мушгих,unverified: no independent check available for this language yet
+word,mn,home.bedroom,bed frame,орны хүрээ,unverified: no independent check available for this language yet
+word,mn,home.bedroom,bedroom door,унтлагын өрөөний хаалга,unverified: no independent check available for this language yet
+word,mn,home.bedroom,bedroom slippers,гэрийн углааш,unverified: no independent check available for this language yet
+word,mn,home.bedroom,bedside lamp,орны дэргэдэх гэрэл,unverified: no independent check available for this language yet
+word,mn,home.bedroom,double bed,хоёр хүний ор,unverified: no independent check available for this language yet
+word,mn,home.bedroom,lullaby,бүүвэйн дуу,unverified: no independent check available for this language yet
+word,mn,home.bedroom,mattress cover,гудасны бүрээс,unverified: no independent check available for this language yet
+word,mn,home.bedroom,night dress,унтлагын даашинз,unverified: no independent check available for this language yet
+word,mn,home.bedroom,sleep mask,унтлагын нүдний хаалт,unverified: no independent check available for this language yet
+word,mn,home.bedroom,sleeping bag,унтлагын уут,unverified: no independent check available for this language yet
+word,mn,home.bedroom,wall mirror,ханын толь,unverified: no independent check available for this language yet
+word,mn,home.colors,alabaster,гантиг цагаан,unverified: no independent check available for this language yet
+word,mn,home.colors,mauve,цайвар нил ягаан,unverified: no independent check available for this language yet
+word,mn,home.colors,periwinkle,хөх ягаан,unverified: no independent check available for this language yet
+word,mn,home.colors,slate,хар саарал,unverified: no independent check available for this language yet
+word,mn,home.cooking_tools,baking mold,жигнэх хэв,unverified: no independent check available for this language yet
+word,mn,home.cooking_tools,bottle opener,лонх онгойлгогч,unverified: no independent check available for this language yet
+word,mn,home.cooking_tools,chopsticks,савх,unverified: no independent check available for this language yet
+word,mn,home.cooking_tools,griddle,хавтгай хайруулын таваг,unverified: no independent check available for this language yet
+word,mn,home.cooking_tools,knife sharpener,хутга ирлэгч,unverified: no independent check available for this language yet
+word,mn,home.cooking_tools,masher,нухагч,unverified: no independent check available for this language yet
+word,mn,home.cooking_tools,mixing bowl,холих сав,unverified: no independent check available for this language yet
+word,mn,home.cooking_tools,non-stick pan,наалддаггүй хайруулын таваг,unverified: no independent check available for this language yet
+word,mn,home.cooking_tools,pizza cutter,пицца зүсэгч,unverified: no independent check available for this language yet
+word,mn,home.cooking_tools,serving spoon,хоол хутгах халбага,unverified: no independent check available for this language yet
+word,mn,home.cooking_tools,steamer,уурын жигнүүр,unverified: no independent check available for this language yet
+word,mn,home.cooking_tools,tea strainer,цайны шүүлтүүр,unverified: no independent check available for this language yet
+word,mn,home.cooking_tools,wok,гүн хайруулын таваг,unverified: no independent check available for this language yet
+word,mn,home.decor_light,bulb,гэрлийн шил,unverified: no independent check available for this language yet
+word,mn,home.decor_light,decorative plate,гоёлын таваг,unverified: no independent check available for this language yet
+word,mn,home.decor_light,fairy lights,гоёлын жижиг гэрэл,unverified: no independent check available for this language yet
+word,mn,home.decor_light,floor lamp,шалны гэрэл,unverified: no independent check available for this language yet
+word,mn,home.decor_light,flower arrangement,цэцгийн чимэглэл,unverified: no independent check available for this language yet
+word,mn,home.decor_light,mirror frame,толины хүрээ,unverified: no independent check available for this language yet
+word,mn,home.decor_light,mosaic,шигтгэмэл зураг,unverified: no independent check available for this language yet
+word,mn,home.decor_light,oil lamp,тосон дэнлүү,unverified: no independent check available for this language yet
+word,mn,home.decor_light,paper lantern,цаасан дэнлүү,unverified: no independent check available for this language yet
+word,mn,home.decor_light,photo album,зургийн цомог,unverified: no independent check available for this language yet
+word,mn,home.decor_light,ribbon,тууз,unverified: no independent check available for this language yet
+word,mn,home.decor_light,tea light,жижиг лаа,unverified: no independent check available for this language yet
+word,mn,home.decor_light,wall art,ханын зураг,unverified: no independent check available for this language yet
+word,mn,home.doors_windows,back door,арын хаалга,unverified: no independent check available for this language yet
+word,mn,home.doors_windows,bell button,хонхны товчлуур,unverified: no independent check available for this language yet
+word,mn,home.doors_windows,door lock,хаалганы цоож,unverified: no independent check available for this language yet
+word,mn,home.doors_windows,door mat,үүдний дэвсгэр,unverified: no independent check available for this language yet
+word,mn,home.doors_windows,doormat,хөл арчигч,unverified: no independent check available for this language yet
+word,mn,home.doors_windows,doorstep,үүдний гишгүүр,unverified: no independent check available for this language yet
+word,mn,home.doors_windows,exit door,гарах хаалга,unverified: no independent check available for this language yet
+word,mn,home.doors_windows,front door,урд хаалга,unverified: no independent check available for this language yet
+word,mn,home.doors_windows,mosquito screen,цонхны шумуулын тор,unverified: no independent check available for this language yet
+word,mn,home.doors_windows,padlock,дүүжин цоож,unverified: no independent check available for this language yet
+word,mn,home.doors_windows,skylight,дээврийн цонх,unverified: no independent check available for this language yet
+word,mn,home.doors_windows,sliding door,гүйдэг хаалга,unverified: no independent check available for this language yet
+word,mn,home.doors_windows,window frame,цонхны хүрээ,unverified: no independent check available for this language yet
+word,mn,home.doors_windows,window glass,цонхны шил,unverified: no independent check available for this language yet
+word,mn,home.doors_windows,window grill,цонхны төмөр тор,unverified: no independent check available for this language yet
+word,mn,home.electronics,charging cable,цэнэглэгч утас,unverified: no independent check available for this language yet
+word,mn,home.electronics,fitness tracker,фитнесс бугуйвч,unverified: no independent check available for this language yet
+word,mn,home.electronics,game controller,тоглоомын гар,unverified: no independent check available for this language yet
+word,mn,home.electronics,laptop bag,зөөврийн компьютерийн цүнх,unverified: no independent check available for this language yet
+word,mn,home.electronics,memory card,санах ойн карт,unverified: no independent check available for this language yet
+word,mn,home.electronics,phone case,утасны гэр,unverified: no independent check available for this language yet
+word,mn,home.electronics,screen protector,дэлгэцийн хамгаалалт,unverified: no independent check available for this language yet
+word,mn,home.electronics,sim card,сим карт,unverified: no independent check available for this language yet
+word,mn,home.electronics,smart speaker,ухаалаг чанга яригч,unverified: no independent check available for this language yet
+word,mn,home.electronics,smart tv,ухаалаг зурагт,unverified: no independent check available for this language yet
+word,mn,home.electronics,solar panel,нарны хавтан,unverified: no independent check available for this language yet
+word,mn,home.electronics,video game,видео тоглоом,unverified: no independent check available for this language yet
+word,mn,home.electronics,voice assistant,дуут туслах,unverified: no independent check available for this language yet
+word,mn,home.electronics,wireless mouse,утасгүй хулгана,unverified: no independent check available for this language yet
+word,mn,home.furniture,bean bag,уутан сандал,unverified: no independent check available for this language yet
+word,mn,home.furniture,computer chair,компьютерийн сандал,unverified: no independent check available for this language yet
+word,mn,home.furniture,dining chair,хоолны сандал,unverified: no independent check available for this language yet
+word,mn,home.furniture,floor cushion,шалны олбог,unverified: no independent check available for this language yet
+word,mn,home.furniture,highchair,хүүхдийн өндөр сандал,unverified: no independent check available for this language yet
+word,mn,home.furniture,rocking chair,ганхдаг сандал,unverified: no independent check available for this language yet
+word,mn,home.furniture,sofa set,буйдангийн иж бүрдэл,unverified: no independent check available for this language yet
+word,mn,home.furniture,study table,хичээлийн ширээ,unverified: no independent check available for this language yet
+word,mn,home.furniture,swing chair,дүүжин сандал,unverified: no independent check available for this language yet
+word,mn,home.furniture,tv stand,зурагтын тавиур,unverified: no independent check available for this language yet
+word,mn,home.garden_clean,backyard,арын хашаа,unverified: no independent check available for this language yet
+word,mn,home.garden_clean,bird feeder,шувууны тэжээлийн сав,unverified: no independent check available for this language yet
+word,mn,home.garden_clean,birdhouse,шувууны үүр,unverified: no independent check available for this language yet
+word,mn,home.garden_clean,cobweb,аалзны тор,unverified: no independent check available for this language yet
+word,mn,home.garden_clean,dust,тоос,unverified: no independent check available for this language yet
+word,mn,home.garden_clean,floor cleaner,шал цэвэрлэгч,unverified: no independent check available for this language yet
+word,mn,home.garden_clean,flower bed,цэцгийн мандал,unverified: no independent check available for this language yet
+word,mn,home.garden_clean,garbage bag,хогийн уут,unverified: no independent check available for this language yet
+word,mn,home.garden_clean,gardening gloves,цэцэрлэгийн бээлий,unverified: no independent check available for this language yet
+word,mn,home.garden_clean,hose,усны хоолой,unverified: no independent check available for this language yet
+word,mn,home.garden_clean,kennel,нохойн үүр,unverified: no independent check available for this language yet
+word,mn,home.garden_clean,mop bucket,шал угаах хувин,unverified: no independent check available for this language yet
+word,mn,home.garden_clean,seedling,суулгац,unverified: no independent check available for this language yet
+word,mn,home.garden_clean,spray bottle,шүршигч сав,unverified: no independent check available for this language yet
+word,mn,home.garden_clean,sprinkler,ус шүршигч,unverified: no independent check available for this language yet
+word,mn,home.garden_clean,window cleaner,цонх цэвэрлэгч,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,acorn,царсны үр,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,antenna,антен,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,basin,түмпэн,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,bookmark,номын хавчуурга,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,buckle,бүсний арал,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,cabin,дүнзэн байшин,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,canvas,зотон даавуу,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,cellar,зоорь,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,cork,үйсэн бөглөө,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,diary,өдрийн тэмдэглэл,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,dressing room,хувцасны өрөө,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,first floor,нэгдүгээр давхар,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,funnel,юүлүүр,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,furnace,хайлуулах зуух,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,ground floor,доод давхар,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,hammock,дүүжин ор,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,home office,гэрийн ажлын өрөө,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,hook,дэгээ,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,hut,овоохой,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,ink,бэх,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,knot,зангилаа,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,landlord,байрны эзэн,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,lobby,хүлээлгийн танхим,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,mailbox,шуудангийн хайрцаг,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,master bedroom,гол унтлагын өрөө,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,pail,жижиг хувин,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,pebble,жижиг чулуу,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,pillar,багана,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,playroom,тоглоомын өрөө,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,rack,төмөр тавиур,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,sack,шуудай,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,saddle,эмээл,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,shelter,хоргодох байр,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,stairwell,шатны хонгил,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,tenant,түрээслэгч,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,threshold,босго,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,tile,хавтанцар,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,top floor,дээд давхар,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,vault,газар доорх агуулах,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,veranda,сүүдрэвчтэй тагт,unverified: no independent check available for this language yet
+word,mn,home.house_rooms,whistle,шүгэл,unverified: no independent check available for this language yet
+word,mn,home.kitchen,casserole dish,жигнэх сав,unverified: no independent check available for this language yet
+word,mn,home.kitchen,citrus juicer,цитрус шүүс шахагч,unverified: no independent check available for this language yet
+word,mn,home.kitchen,coffee grinder,кофе бутлагч,unverified: no independent check available for this language yet
+word,mn,home.kitchen,compost bin,бордооны сав,unverified: no independent check available for this language yet
+word,mn,home.kitchen,dish rack,аяга таваг хатаагч,unverified: no independent check available for this language yet
+word,mn,home.kitchen,dish soap,аяга таваг угаагч,unverified: no independent check available for this language yet
+word,mn,home.kitchen,dish towel,аяганы алчуур,unverified: no independent check available for this language yet
+word,mn,home.kitchen,dishwasher,аяга таваг угаагч машин,unverified: no independent check available for this language yet
+word,mn,home.kitchen,double boiler,усан жигнүүр,unverified: no independent check available for this language yet
+word,mn,home.kitchen,espresso machine,эспрессо машин,unverified: no independent check available for this language yet
+word,mn,home.kitchen,food processor,хүнс боловсруулагч,unverified: no independent check available for this language yet
+word,mn,home.kitchen,garlic press,сармис шахагч,unverified: no independent check available for this language yet
+word,mn,home.kitchen,ice cube tray,мөс хөлдөөх хэв,unverified: no independent check available for this language yet
+word,mn,home.kitchen,kitchen counter,гал тогооны тавцан,unverified: no independent check available for this language yet
+word,mn,home.kitchen,kitchen scale,гал тогооны жин,unverified: no independent check available for this language yet
+word,mn,home.kitchen,kitchen shears,гал тогооны хайч,unverified: no independent check available for this language yet
+word,mn,home.kitchen,kitchen timer,гал тогооны цаг тоолуур,unverified: no independent check available for this language yet
+word,mn,home.kitchen,lunch box,өдрийн хоолны сав,unverified: no independent check available for this language yet
+word,mn,home.kitchen,mandoline,ногоо нимгэн зүсэгч,unverified: no independent check available for this language yet
+word,mn,home.kitchen,measuring spoon,хэмжүүр халбага,unverified: no independent check available for this language yet
+word,mn,home.kitchen,muffin tin,маффин жигнэх хэв,unverified: no independent check available for this language yet
+word,mn,home.kitchen,mug,сэнжтэй аяга,unverified: no independent check available for this language yet
+word,mn,home.kitchen,parchment paper,жигнэмэгийн цаас,unverified: no independent check available for this language yet
+word,mn,home.kitchen,pastry brush,нарийн боовны бийр,unverified: no independent check available for this language yet
+word,mn,home.kitchen,pie dish,пийрог жигнэх хэв,unverified: no independent check available for this language yet
+word,mn,home.kitchen,ramekin,жижиг жигнэх аяга,unverified: no independent check available for this language yet
+word,mn,home.kitchen,range hood,уур сорогч,unverified: no independent check available for this language yet
+word,mn,home.kitchen,roasting pan,шарах тавцан,unverified: no independent check available for this language yet
+word,mn,home.kitchen,salt and pepper,давс ба хар перец,unverified: no independent check available for this language yet
+word,mn,home.kitchen,serving dish,хоол тавих таваг,unverified: no independent check available for this language yet
+word,mn,home.kitchen,sink,гал тогооны угаалтуур,unverified: no independent check available for this language yet
+word,mn,home.kitchen,slotted spoon,нүхтэй халбага,unverified: no independent check available for this language yet
+word,mn,home.kitchen,soup bowl,шөлний аяга,unverified: no independent check available for this language yet
+word,mn,home.kitchen,spice box,амтлагчны хайрцаг,unverified: no independent check available for this language yet
+word,mn,home.kitchen,spice rack,амтлагчны тавиур,unverified: no independent check available for this language yet
+word,mn,home.kitchen,springform pan,салдаг бялууны хэв,unverified: no independent check available for this language yet
+word,mn,home.kitchen,stand mixer,суурин холигч,unverified: no independent check available for this language yet
+word,mn,home.kitchen,storage container,хүнс хадгалах сав,unverified: no independent check available for this language yet
+word,mn,home.kitchen,thermos,халуун сав,unverified: no independent check available for this language yet
+word,mn,home.kitchen,waffle iron,вафли шарагч,unverified: no independent check available for this language yet
+word,mn,home.kitchen,water bottle,усны сав,unverified: no independent check available for this language yet
+word,mn,home.kitchen,wooden spoon,модон халбага,unverified: no independent check available for this language yet
+word,mn,home.living,air freshener,агаар цэнгэгжүүлэгч,unverified: no independent check available for this language yet
+word,mn,home.living,coaster,аяганы суурь,unverified: no independent check available for this language yet
+word,mn,home.living,family photo,гэр бүлийн зураг,unverified: no independent check available for this language yet
+word,mn,home.living,floor mat,шалны дэвсгэр,unverified: no independent check available for this language yet
+word,mn,home.living,indoor plant,тасалгааны ургамал,unverified: no independent check available for this language yet
+word,mn,home.living,magazine rack,сэтгүүлийн тавиур,unverified: no independent check available for this language yet
+word,mn,home.living,newspaper rack,сонины тавиур,unverified: no independent check available for this language yet
+word,mn,home.living,ottoman,түшлэггүй зөөлөн сандал,unverified: no independent check available for this language yet
+word,mn,home.living,power outlet,цахилгааны залгуур,unverified: no independent check available for this language yet
+word,mn,home.living,recliner,налдаг буйдан сандал,unverified: no independent check available for this language yet
+word,mn,home.living,sitting area,суух хэсэг,unverified: no independent check available for this language yet
+word,mn,home.living,slipcover,тавилгын бүрээс,unverified: no independent check available for this language yet
+word,mn,home.living,sofa cover,буйдангийн бүрээс,unverified: no independent check available for this language yet
+word,mn,home.living,throw blanket,буйдангийн бүтээлэг,unverified: no independent check available for this language yet
+word,mn,home.living,throw pillow,гоёлын дэр,unverified: no independent check available for this language yet
+word,mn,home.living,upholstery,тавилгын доторлогоо,unverified: no independent check available for this language yet
+word,mn,home.living,wall paint,ханын будаг,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,adhesive tape,наалддаг тууз,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,anvil,дөш,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,axle,дугуйны тэнхлэг,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,beam,дам нуруу,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,bellows,хөөрөг,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,blade,ир,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,cord,нарийн олс,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,crowbar,лоом,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,electrical tape,тусгаарлагч тууз,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,filter,шүүлтүүр,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,gauge,хэмжигч,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,hacksaw,төмрийн хөрөө,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,hand drill,гар өрөм,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,keychain,түлхүүрийн оосор,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,lever,хөшүүрэг,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,loom,нэхмэлийн суурь машин,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,mallet,модон алх,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,metal file,хуурай,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,nozzle,хошуу,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,paint can,будгийн лааз,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,pestle,нүдүүр,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,pin,сүлбээр зүү,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,pipe wrench,хоолойн түлхүүр,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,plaster,гипс,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,pole,шон,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,pump,шахуурга,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,putty knife,шаваасны хутга,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,reel,ороомог,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,repair shop,засварын газар,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,rivet,тав хадаас,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,roller,будгийн өнхрүүш,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,safety goggles,хамгаалалтын нүдний шил,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,spindle,ээрүүл,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,spoke,хигээс,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,spool,утасны дамар,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,stake,гадас,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,stitch,оёдол,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,string,уяа,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,tank,нөөцийн сав,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,thimble,хуруувч,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,tong,том хавчуур,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,trowel,нийвий,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,valve,хавхлага,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,vise,ширээний хавчаар,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,wall plug,дюбель,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,wedge,шаантаг,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,winch,эргүүлэг,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,workshop,дархны газар,unverified: no independent check available for this language yet
+word,mn,home.tools_repair,yoke,буулга,unverified: no independent check available for this language yet
+word,mn,life.appearance,bald,халзан,unverified: no independent check available for this language yet
+word,mn,life.appearance,bangs,духны үс,unverified: no independent check available for this language yet
+word,mn,life.appearance,black eyes,хар нүд,unverified: no independent check available for this language yet
+word,mn,life.appearance,blond hair,шаргал үс,unverified: no independent check available for this language yet
+word,mn,life.appearance,chubby,булцгар,unverified: no independent check available for this language yet
+word,mn,life.appearance,dark skin,бараан арьс,unverified: no independent check available for this language yet
+word,mn,life.appearance,dimples,хацрын хонхорхой,unverified: no independent check available for this language yet
+word,mn,life.appearance,elderly,өндөр настан,unverified: no independent check available for this language yet
+word,mn,life.appearance,fair skin,цайвар арьс,unverified: no independent check available for this language yet
+word,mn,life.appearance,freckles,сэвх,unverified: no independent check available for this language yet
+word,mn,life.appearance,gray hair,буурал үс,unverified: no independent check available for this language yet
+word,mn,life.appearance,middle-aged,дунд насны,unverified: no independent check available for this language yet
+word,mn,life.appearance,mustache,живэр сахал,unverified: no independent check available for this language yet
+word,mn,life.appearance,slim,гуалиг,unverified: no independent check available for this language yet
+word,mn,life.appearance,straight hair,шулуун үс,unverified: no independent check available for this language yet
+word,mn,life.appearance,well dressed,дэгжин хувцасласан,unverified: no independent check available for this language yet
+word,mn,life.body_health,abdomen,хэвлий,unverified: no independent check available for this language yet
+word,mn,life.body_health,allergy,харшил,unverified: no independent check available for this language yet
+word,mn,life.body_health,antibiotic,антибиотик,unverified: no independent check available for this language yet
+word,mn,life.body_health,artery,тараагуур судас,unverified: no independent check available for this language yet
+word,mn,life.body_health,arthritis,үе мөчний үрэвсэл,unverified: no independent check available for this language yet
+word,mn,life.body_health,asthma,багтраа,unverified: no independent check available for this language yet
+word,mn,life.body_health,belch,хэхрэх,unverified: no independent check available for this language yet
+word,mn,life.body_health,bladder,давсаг,unverified: no independent check available for this language yet
+word,mn,life.body_health,bleed,цус алдах,unverified: no independent check available for this language yet
+word,mn,life.body_health,blister,цэврүү,unverified: no independent check available for this language yet
+word,mn,life.body_health,blush,ичиж улайх,unverified: no independent check available for this language yet
+word,mn,life.body_health,body temperature,биеийн халуун,unverified: no independent check available for this language yet
+word,mn,life.body_health,bone,яс,unverified: no independent check available for this language yet
+word,mn,life.body_health,brain,тархи,unverified: no independent check available for this language yet
+word,mn,life.body_health,breath,амьсгал,unverified: no independent check available for this language yet
+word,mn,life.body_health,bronchitis,гуурсан хоолойн үрэвсэл,unverified: no independent check available for this language yet
+word,mn,life.body_health,bruise,хөхрөлт,unverified: no independent check available for this language yet
+word,mn,life.body_health,callus,эвэр,unverified: no independent check available for this language yet
+word,mn,life.body_health,cartilage,мөгөөрс,unverified: no independent check available for this language yet
+word,mn,life.body_health,cerebellum,бага тархи,unverified: no independent check available for this language yet
+word,mn,life.body_health,cheek,хацар,unverified: no independent check available for this language yet
+word,mn,life.body_health,chin,эрүү,unverified: no independent check available for this language yet
+word,mn,life.body_health,cholesterol,холестерин,unverified: no independent check available for this language yet
+word,mn,life.body_health,clinic,клиник,unverified: no independent check available for this language yet
+word,mn,life.body_health,concussion,тархины доргилт,unverified: no independent check available for this language yet
+word,mn,life.body_health,cramp,булчин татах,unverified: no independent check available for this language yet

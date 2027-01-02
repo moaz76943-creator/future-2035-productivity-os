@@ -1667,7 +1667,7 @@ class AppLocalizationsBg extends AppLocalizations {
   String get themeLight => 'Светла';
 
   @override
-  String get themeDark => 'Тъмна';
+  String get themeDark => 'Мека';
 
   @override
   String get themeSystem => 'Системна';
@@ -2785,7 +2785,7 @@ class AppLocalizationsBg extends AppLocalizations {
       'Изберете езика на цялото приложение. Имената са изписани на собствения им език.';
 
   @override
-  String get settingsThemeHint => 'Светла, тъмна или като системата';
+  String get settingsThemeHint => 'Изберете тема';
 
   @override
   String settingsDecrease(String setting) {
@@ -4322,12 +4322,6 @@ class AppLocalizationsBg extends AppLocalizations {
       'Включете до шест истински записа, задайте силата на всеки и запазете микса с име. Те продължават да звучат на заден план, а таймер за сън може да ги спре. Не се използва музика.';
 
   @override
-  String get faqReadingQ => 'Как да чета собствените си текстове?';
-
-  @override
-  String get faqReadingA => 'Отворете Студио за четене, добавете текст или файл и четете по свой начин. Докоснете изречение, за да го чуете и запазите като карта. Докато четете, може да звучат тихи природни звуци.';
-
-  @override
   String get faqCalendarQ => 'Може ли календарът да показва дати по Хиджра?';
 
   @override
@@ -5531,4 +5525,11 @@ class AppLocalizationsBg extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Картина по подразбиране';
+
+  @override
+  String get faqReadingQ => 'Как да чета собствените си текстове?';
+
+  @override
+  String get faqReadingA =>
+      'Отворете Студио за четене, добавете текст или файл и четете по свой начин. Докоснете изречение, за да го чуете и запазите като карта. Докато четете, може да звучат тихи природни звуци.';
 }

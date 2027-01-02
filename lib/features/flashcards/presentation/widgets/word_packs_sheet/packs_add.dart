@@ -39,7 +39,10 @@ extension _PacksAdd on _WordPacksSheetState {
                   .toARGB32(),
             );
         if (same == null) await repo.setDeckLanguages(id, front: front, back: myTag);
-        imported = (await repo.importParsed(id, cards)).added;
+        // The word is the identity here, as written: a pack that grew must
+        // not add a second card for a front the deck has, and qoʻl must not
+        // swallow qol on the way in.
+        imported = (await repo.importParsed(id, cards, frontOnly: true)).added;
       }
       if (!mounted) return;
       _update(() => _added.addAll([for (final b in plan.branches) _addedKey(b, plan.level)]));
@@ -82,7 +85,17 @@ extension _PacksAdd on _WordPacksSheetState {
         topic,
         if (leaf != null) 'sec_$leaf',
       ].where((t) => t.isNotEmpty).join(' ');
-      cards.add(ImportedCard(e.value, back, tags: tags));
+      final learned = learn.sourceConceptOf(e.key);
+      final translated = mine.sourceConceptOf(e.key);
+      final source = mine.items[e.key] == meaning && learned == translated ? learned : null;
+      cards.add(
+        ImportedCard(
+          e.value,
+          back,
+          tags: tags,
+          extras: CardExtras(const {}, CardExtras.checkedConceptKey(source)),
+        ),
+      );
     }
     return cards;
   }

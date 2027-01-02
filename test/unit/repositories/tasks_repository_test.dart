@@ -164,4 +164,23 @@ void main() {
     expect(await titles(TaskView.inbox), ['loose']);
     expect((await repo.byId(sub))!.archivedAt, isNull);
   });
+
+  test('deleted checklist item restores with done state and position', () async {
+    final id = await repo.create(const TaskDraft(title: 'trip'));
+    await repo.addChecklistItem(id, 'passport');
+    await repo.addChecklistItem(id, 'charger');
+    var items = await repo.watchChecklist(id).first;
+    await repo.toggleChecklistItem(items.first.id, true);
+    items = await repo.watchChecklist(id).first;
+    final removed = items.first;
+    await repo.deleteChecklistItem(removed.id);
+    expect((await repo.watchChecklist(id).first).map((i) => i.label), ['charger']);
+    await repo.restoreChecklistItem(removed);
+    await repo.restoreChecklistItem(removed); // double undo is a no-op
+    items = await repo.watchChecklist(id).first;
+    expect(items.map((i) => i.label), ['passport', 'charger']);
+    expect(items.first.id, removed.id);
+    expect(items.first.done, isTrue);
+    expect(items.first.position, removed.position);
+  });
 }

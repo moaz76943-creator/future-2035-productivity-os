@@ -1700,7 +1700,7 @@ class AppLocalizationsSk extends AppLocalizations {
   String get themeLight => 'Svetlý';
 
   @override
-  String get themeDark => 'Tmavý';
+  String get themeDark => 'Jemný';
 
   @override
   String get themeSystem => 'Podľa systému';
@@ -2831,7 +2831,7 @@ class AppLocalizationsSk extends AppLocalizations {
       'Vyberte jazyk celej aplikácie. Názvy sú uvedené vo vlastnom jazyku.';
 
   @override
-  String get settingsThemeHint => 'Svetlý, tmavý alebo podľa systému';
+  String get settingsThemeHint => 'Vyberte motív';
 
   @override
   String settingsDecrease(String setting) {
@@ -3968,7 +3968,7 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get soundsWithFocusHint =>
-      'Váš mix sa spustí so sedením sústredenia a cez prestávky sa pozastaví.';
+      'Vybrané zvuky sa spustia na začiatku sústredenia a počas prestávok stíchnu.';
 
   @override
   String get soundsSavedMixes => 'Uložené mixy';
@@ -4376,12 +4376,6 @@ class AppLocalizationsSk extends AppLocalizations {
   @override
   String get faqSoundsA =>
       'Zapnite až šesť skutočných nahrávok, každej nastavte hlasitosť a mix si uložte pod názvom. Hrajú ďalej na pozadí a časovač spánku ich môže zastaviť. Žiadna hudba sa nepoužíva.';
-
-  @override
-  String get faqReadingQ => 'Ako si prečítam vlastné texty?';
-
-  @override
-  String get faqReadingA => 'Otvorte Čítaciu štúdiu, pridajte text alebo súbor a čítajte po svojom. Ťuknutím na vetu ju počujete a uložíte ako kartu. Pri čítaní môžu hrať tiché zvuky prírody.';
 
   @override
   String get faqCalendarQ => 'Dokáže kalendár zobraziť dátumy podľa hidžry?';
@@ -5588,4 +5582,11 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Predvolený obrázok';
+
+  @override
+  String get faqReadingQ => 'Ako si prečítam vlastné texty?';
+
+  @override
+  String get faqReadingA =>
+      'Otvorte Čítaciu štúdiu, pridajte text alebo súbor a čítajte po svojom. Ťuknutím na vetu ju počujete a uložíte ako kartu. Pri čítaní môžu hrať tiché zvuky prírody.';
 }

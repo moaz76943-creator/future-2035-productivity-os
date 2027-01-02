@@ -38,16 +38,20 @@ object MusicTrack {
         if (app != null) return
         app = context.applicationContext
         val p = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
-        uri = p.getString("uri", null)
+        uri = p.getString("uri", null)?.takeIf { accepts(Uri.parse(it)) }
         name = p.getString("name", "").orEmpty()
         volume = p.getFloat("volume", 0.8f)
     }
+
+    fun accepts(value: Uri): Boolean =
+        value.scheme == "content" && !value.authority.isNullOrBlank() && value.userInfo == null
 
     fun has(): Boolean = uri != null
     fun isPlaying(): Boolean = try { player?.isPlaying == true } catch (_: Exception) { false }
 
     /** Remembers a newly picked file (the caller already took the persisted permission). */
     fun choose(value: Uri) {
+        if (!accepts(value)) return
         release()
         uri = value.toString()
         name = displayName(value)
@@ -117,6 +121,8 @@ object MusicTrack {
         val u = uri ?: return null
         return try {
             MediaPlayer().also { p ->
+                player = p
+                prepared = false
                 p.setAudioAttributes(
                     AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA)
                         .setContentType(AudioAttributes.CONTENT_TYPE_MUSIC).build()
@@ -124,19 +130,22 @@ object MusicTrack {
                 p.isLooping = true
                 p.setDataSource(ctx, Uri.parse(u))
                 p.setOnPreparedListener {
+                    if (player !== it) return@setOnPreparedListener
                     prepared = true
                     apply()
                     if (wantPlay) it.start()
                     onChange()
                 }
-                p.setOnErrorListener { _, _, _ -> main.post { clear() }; true }
-                player = p
-                prepared = false
+                p.setOnErrorListener { failed, _, _ ->
+                    main.post { if (player === failed) clear() }
+                    true
+                }
                 p.prepareAsync()
             }
         } catch (e: Exception) {
             // Moved, deleted or permission gone: forget it instead of failing every time.
-            main.post { clear() }
+            release()
+            main.post { if (player == null && uri == u) clear() }
             null
         }
     }

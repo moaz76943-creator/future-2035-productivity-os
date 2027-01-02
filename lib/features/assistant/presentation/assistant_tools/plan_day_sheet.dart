@@ -55,6 +55,7 @@ class _PlanDaySheetState extends ConsumerState<PlanDaySheet> {
     final async = ref.watch(todayPlanProvider);
     return AsyncValueView<TodayPlan>(
       value: async,
+      onRetry: () => ref.invalidate(todayPlanProvider),
       data: (tp) {
         final p = tp.plan;
         final children = <Widget>[
@@ -196,6 +197,7 @@ class NoteChooser extends ConsumerWidget {
     final now = ref.watch(clockProvider).now();
     return AsyncValueView<List<NoteRow>>(
       value: ref.watch(_allNotesProvider),
+      onRetry: () => ref.invalidate(_allNotesProvider),
       data: (notes) => ToolSheetFrame(
         title: title,
         children: [
@@ -313,7 +315,7 @@ class _ExtractTasksSheetState extends ConsumerState<ExtractTasksSheet> {
 class _NoteHeader extends StatelessWidget {
   const _NoteHeader({required this.note, required this.onChange});
   final NoteRow note;
-  final VoidCallback onChange;
+  final VoidCallback? onChange;
 
   @override
   Widget build(BuildContext context) {

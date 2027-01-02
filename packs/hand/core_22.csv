@@ -17,7 +17,7 @@ life.family_traits,balanced,균형 잡힌,バランスの取れた,संतु�
 life.family_traits,diligent,부지런한,勤勉な,परिश्रमी,পরিশ্রমী
 life.family_traits,faithful,충직한,忠実な,निष्ठावान,বিশ্বস্ত
 life.family_traits,flexible,유연한,柔軟な,लचीला,নমনীয়
-life.family_traits,gracious,품위 있는,優雅な,शालीन,দয়ালু
+life.family_traits,gracious,품위 있는,思いやりのある,शालीन,দয়ালু
 life.family_traits,obedient,순종적인,従順な,आज्ञाकारी,বাধ্য
 life.family_traits,punctual,시간을 잘 지키는,時間に正確な,समय का पाबंद,সময়নিষ্ঠ
 life.family_traits,reliable,믿을 수 있는,信頼できる,भरोसेमंद,নির্ভরযোগ্য
@@ -31,7 +31,7 @@ life.family_traits,courteous,예의 바른,礼儀正しい,शिष्ट,ভ�
 life.family_traits,forgiving,용서하는,寛大な,क्षमाशील,ক্ষমাশীল
 life.family_traits,impartial,공평한,公平中立な,निष्पक्ष,নিরপেক্ষ
 life.family_traits,nurturing,보살피는,育む,पालन-पोषण करने वाला,লালনশীল
-life.family_traits,resilient,회복력 있는,立ち直りの早い,लचीला,স্থিতিস্থাপক
+life.family_traits,resilient,회복력 있는,立ち直りの早い,लचीला,প্রতিকূলতা কাটিয়ে উঠতে সক্ষম
 life.family_traits,steadfast,확고한,揺るぎない,अटल,অবিচল
 life.family_traits,altruistic,이타적인,利他的な,परोपकारी,পরোপকারী
 life.family_traits,benevolent,자애로운,慈悲深い,उदार,দয়ালু
@@ -54,7 +54,7 @@ life.family_traits,encouraging,격려하는,励ましになる,प्रोत�
 life.family_traits,hardworking,열심히 일하는,働き者の,मेहनती,পরিশ্রমী
 life.family_traits,imaginative,상상력이 풍부한,想像力豊かな,कल्पनाशील,কল্পনাপ্রবণ
 life.family_traits,independent,독립적인,自立した,स्वतंत्र,স্বাধীন
-life.family_traits,industrious,근면한,勤勉な,उद्यमी,অধ্যবসায়ী
+life.family_traits,industrious,근면한,勤勉な,परिश्रमी,অধ্যবসায়ী
 life.family_traits,trustworthy,신뢰할 수 있는,信頼に足る,विश्वसनीय,বিশ্বাসযোগ্য
 life.family_traits,affectionate,다정한,愛情深い,स्नेहशील,স্নেহময়
 life.family_traits,collaborative,협력적인,協働的な,सहयोगात्मक,সহযোগিতামূলক
@@ -75,7 +75,7 @@ study.core_verbs,clarify,명확히 하다,明確にする,स्पष्ट क
 study.core_verbs,compile,편집하다,編集する,संकलित करना,সংকলন করা
 study.core_verbs,enhance,향상시키다,高める,बढ़ाना,উন্নত করা
 study.core_verbs,iterate,반복하다,繰り返す,दोहराना,পুনরাবৃত্তি করা
-study.core_verbs,mediate,중재하다,仲裁する,मध्यस्थता करना,মধ্যস্থতা করা
+study.core_verbs,mediate,중재하다,調停する,मध्यस्थता करना,মধ্যস্থতা করা
 study.core_verbs,monitor,모니터링하다,監視する,निगरानी करना,পর্যবেক্ষণ করা
 study.core_verbs,allocate,배분하다,割り当てる,आवंटित करना,বরাদ্দ করা
 study.core_verbs,automate,자동화하다,自動化する,स्वचालित करना,স্বয়ংক্রিয় করা
@@ -86,9 +86,9 @@ study.core_verbs,innovate,혁신하다,革新する,नवाचार करन
 study.core_verbs,optimize,최적화하다,最適化する,अनुकूलित करना,অপটিমাইজ করা
 study.core_verbs,validate,검증하다,検証する,सत्यापित करना,যাচাই করা
 study.core_verbs,implement,시행하다,実施する,लागू करना,বাস্তবায়ন করা
-study.core_verbs,integrate,통합하다,統合する,एकीकृत करना,সংযুক্ত করা
+study.core_verbs,integrate,통합하다,統合する,एकीकृत करना,একীভূত করা
 study.core_verbs,negotiate,협상하다,交渉する,बातचीत करना,আলোচনা করা
-study.core_verbs,visualize,시각화하다,可視化する,दृश्य रूप देना,কল্পনা করা
+study.core_verbs,visualize,시각화하다,可視化する,दृश्य रूप देना,দৃশ্যায়িত করা
 study.core_verbs,brainstorm,아이디어를 모으다,ブレインストーミングする,विचार-मंथन करना,ধারণা সংগ্রহ করা
 study.core_verbs,coordinate,조율하다,調整する,समन्वय करना,সমন্বয় করা
 study.core_verbs,facilitate,원활하게 하다,促進する,सुगम बनाना,সহজতর করা
@@ -108,14 +108,14 @@ life.greetings_manners,listen,귀 기울이다,耳を傾ける,सुनना,�
 life.greetings_manners,polite,공손한,丁寧な,विनम्र,ভদ্র
 life.greetings_manners,respect,존중하다,尊敬する,सम्मान करना,সম্মান করা
 life.greetings_manners,respond,응답하다,応答する,प्रतिक्रिया देना,সাড়া দেওয়া
-life.greetings_manners,gracious,품위 있는,優雅な,शालीन,দয়ালু
+life.greetings_manners,gracious,품위 있는,思いやりのある,शालीन,দয়ালু
 life.greetings_manners,courteous,예의 바른,礼儀正しい,शिष्ट,ভদ্র
 study.polite_phrases,Sincerely,진심을 담아,敬具,सादर,আন্তরিকভাবে
 study.polite_phrases,certainly,물론이죠,もちろん,ज़रूर,অবশ্যই
 life.greetings_manners,hospitable,손님을 잘 대접하는,もてなし好きな,मेहमाननवाज़,অতিথিপরায়ণ
 life.greetings_manners,considerate,배려심 있는,思いやりのある,विचारवान,বিবেচনাশীল
 life.greetings_manners,hospitality,환대,おもてなし,आतिथ्य,আতিথেয়তা
-life.greetings_manners,approachable,다가가기 쉬운,親しみやすい,मिलनसार,সহজলভ্য
+life.greetings_manners,approachable,다가가기 쉬운,親しみやすい,मिलनसार,মিশুক
 study.polite_phrases,Respectfully,정중히,謹んで,सम्मान सहित,শ্রদ্ধার সাথে
 study.polite_phrases,after you,먼저 가세요,お先にどうぞ,पहले आप,আপনি আগে
 study.polite_phrases,pardon me,실례합니다,失礼します,माफ़ कीजिए,মাফ করবেন

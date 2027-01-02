@@ -1,0 +1,163 @@
+PART 2 of 12
+
+# Task: write vocabulary translations (CSV file)
+
+Below is a CSV. Columns: `english`, `arabic`, `topic`, then one column per language code:
+- `pa` = Punjabi (Gurmukhi script, India)
+- `te` = Telugu
+- `mr` = Marathi
+- `ta` = Tamil
+- `kn` = Kannada
+- `gu` = Gujarati
+- `ml` = Malayalam
+- `uz` = Uzbek (Latin)
+- `kk` = Kazakh (Cyrillic)
+- `ne` = Nepali
+- `hy` = Armenian (Eastern)
+- `ka` = Georgian
+- `mn` = Mongolian (Cyrillic, Khalkha)
+
+The ENGLISH text is the source of truth. The `arabic` column is only a hint; if it disagrees with the English, ignore it and translate the English. `topic` tells you the domain (e.g. study.business, phrases.shop_price).
+
+## How to translate (important)
+- Do NOT translate word by word. Give the natural, correct word or expression a native speaker would really use for that meaning in that topic. Respect each language's own grammar, idioms, politeness level, word order, and natural collocations (e.g. a phrase like "i would like a return ticket" must sound like what a native says at a ticket counter).
+- Pick the right sense using `topic` (a "bank" in study.geography is a river bank, "bat" in sports is not the animal).
+- Use the everyday, common, modern standard word. Avoid rare, literary, dialectal, or machine-sounding forms. Established loanwords are fine when that is what native speakers really say.
+- If you are not sure the word or phrase is correct and natural, LEAVE THE CELL EMPTY. Never guess and never fill a similar but different meaning. An empty cell is better than a wrong one.
+
+## Rules (strict)
+0. Never give two different English words the same translation unless they are true synonyms; if only one fits, leave the other empty. Never use a question mark of any kind (including the Armenian mark ՞). Use only each language's own script: no Hebrew, Telugu, Latin letters inside other scripts.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+
+## OUTPUT FORMAT
+Return the completed table as a downloadable **CSV file** (UTF-8) named `gemini_r4_02_of_12_completed.csv`. If you cannot attach a file, output only one CSV code block.
+
+## The CSV to complete
+
+english,arabic,topic,pa,te,mr,ta,kn,gu,ml,uz,kk,ne,hy,ka,mn
+i am home,أنا في البيت,phrases.home_talk,,,,,,,,,,,,,
+i forgot my keys inside,نسيت مفاتيحي بالداخل,phrases.home_talk,,,,,,,,,,,,,
+i need to cook dinner,أحتاج إلى طهي العشاء,phrases.home_talk,,,,,,,,,,,,,
+i need to do the laundry,يجب أن أغسل الملابس,phrases.home_talk,,,,,,,,,,,,,
+i need to iron my clothes,يجب أن أكوي ملابسي,phrases.home_talk,,,,,,,,,,,,,
+i need to wash the dishes,يجب أن أغسل الأطباق,phrases.home_talk,,,,,,,,,,,,,
+i will cook tonight,سأطبخ الليلة,phrases.home_talk,,,,,,,,,,,,,
+i will wash the dishes,سأغسل الأطباق,phrases.home_talk,,,,,,,,,,,,,
+i will water the plants,سأسقي النباتات,phrases.home_talk,,,,,,,,,,,,,
+let it simmer for ten minutes,اتركه على نار هادئة عشر دقائق,phrases.home_talk,,,,,,,,,,,,,
+let us do the dishes,لنغسل الأطباق,phrases.home_talk,,,,,,,,,,,,,
+let us organize the closet,لنرتب الخزانة,phrases.home_talk,,,,,,,,,,,,,
+let us tidy up the living room,لنرتب غرفة المعيشة,phrases.home_talk,,,,,,,,,,,,,
+let us tidy up together,لنرتب معا,phrases.home_talk,,,,,,,,,,,,,
+please clean the table,نظّف الطاولة من فضلك,phrases.home_talk,,,,,,,,,,,,,
+can you recommend something,هل يمكنك أن تقترح شيئا,phrases.pharmacy,,,,,,,,,,,,,
+could you explain the treatment,هل يمكنك شرح العلاج,phrases.pharmacy,,,,,,,,,,,,,
+do i need a prescription,هل أحتاج إلى وصفة طبية,phrases.pharmacy,,,,,,,,,,,,,
+do i need to take it with food,هل علي تناوله مع الطعام,phrases.pharmacy,,,,,,,,,,,,,
+do you have cough syrup,هل لديكم شراب للسعال,phrases.pharmacy,,,,,,,,,,,,,
+do you have eye drops,هل لديكم قطرات للعين,phrases.pharmacy,,,,,,,,,,,,,
+do you have something for a cold,هل لديكم شيء للزكام,phrases.pharmacy,,,,,,,,,,,,,
+do you have something for pain,هل لديكم شيء للألم,phrases.pharmacy,,,,,,,,,,,,,
+do you have vitamins,هل لديكم فيتامينات,phrases.pharmacy,,,,,,,,,,,,,
+how long will it take to recover,كم سيستغرق التعافي,phrases.pharmacy,,,,,,,,,,,,,
+how many tablets should i take,كم قرصا يجب أن أتناول,phrases.pharmacy,,,,,,,,,,,,,
+how many times a day,كم مرة في اليوم,phrases.pharmacy,,,,,,,,,,,,,
+how often should i take it,كم مرة يجب أن أتناوله,phrases.pharmacy,,,,,,,,,,,,,
+how often should i take this medicine,كم مرة يجب أن أتناول هذا الدواء,phrases.pharmacy,,,,,,,,,,,,,
+how should i use it,كيف أستعمله,phrases.pharmacy,,,,,,,,,,,,,
+i have an appointment,لدي موعد,phrases.pharmacy,,,,,,,,,,,,,
+i need a bandage,أحتاج إلى ضمادة,phrases.pharmacy,,,,,,,,,,,,,
+i need some medicine,أحتاج إلى دواء,phrases.pharmacy,,,,,,,,,,,,,
+i need something for a headache,أحتاج إلى شيء للصداع,phrases.pharmacy,,,,,,,,,,,,,
+is this safe for children,هل هذا آمن للأطفال,phrases.pharmacy,,,,,,,,,,,,,
+should i rest,هل عليّ أن أرتاح,phrases.pharmacy,,,,,,,,,,,,,
+should i take it with food,هل أتناوله مع الطعام,phrases.pharmacy,,,,,,,,,,,,,
+where is the nearest pharmacy,أين أقرب صيدلية,phrases.pharmacy,,,,,,,,,,,,,
+where is the pharmacy,أين الصيدلية,phrases.pharmacy,,,,,,,,,,,,,
+after all,في النهاية,phrases.reply,,,,,,,,,,,,,
+as a result,ونتيجة لذلك,phrases.reply,,,,,,,,,,,,,
+i am afraid i cannot,أخشى أنني لا أستطيع,phrases.reply,,,,,,,,,,,,,
+i am afraid i disagree,أخشى أنني لا أوافق,phrases.reply,,,,,,,,,,,,,
+i am not sure,لست متأكدًا,phrases.reply,,,,,,,,,,,,,
+i am not sure yet,لا أعلم بعد,phrases.reply,,,,,,,,,,,,,
+i completely agree with you,أوافقك تمامًا,phrases.reply,,,,,,,,,,,,,
+i do not know yet,لا أعرف بعد,phrases.reply,,,,,,,,,,,,,
+i do not mind,لا مانع لدي,phrases.reply,,,,,,,,,,,,,
+i see your point,أفهم وجهة نظرك,phrases.reply,,,,,,,,,,,,,
+i will do my best,سأبذل قصارى جهدي,phrases.reply,,,,,,,,,,,,,
+in addition to that,إضافة إلى ذلك,phrases.reply,,,,,,,,,,,,,
+in fact,في الحقيقة,phrases.reply,,,,,,,,,,,,,
+let me check for you,دعني أتحقق لك,phrases.reply,,,,,,,,,,,,,
+let me think about it,دعني أفكر في الأمر,phrases.reply,,,,,,,,,,,,,
+not at the moment,ليس في الوقت الحالي,phrases.reply,,,,,,,,,,,,,
+of course not,بالطبع لا,phrases.reply,,,,,,,,,,,,,
+"of course, no problem",بالطبع، لا مشكلة,phrases.reply,,,,,,,,,,,,,
+on the other hand,من ناحية أخرى,phrases.reply,,,,,,,,,,,,,
+sure thing,بكل تأكيد,phrases.reply,,,,,,,,,,,,,
+that is a fair point but,هذه نقطة وجيهة لكن,phrases.reply,,,,,,,,,,,,,
+that is fine,هذا جيد,phrases.reply,,,,,,,,,,,,,
+that is true,هذا صحيح,phrases.reply,,,,,,,,,,,,,
+that sounds good to me,يبدو لي ذلك جيدا,phrases.reply,,,,,,,,,,,,,
+can i ask you a quick question,هل يمكنني طرح سؤال سريع,phrases.request,,,,,,,,,,,,,
+can you show me how it works,هل يمكنك أن تريني كيف يعمل,phrases.request,,,,,,,,,,,,,
+could i ask you something,هل يمكنني أن أسألك شيئا,phrases.request,,,,,,,,,,,,,
+could you do me a favor,هل يمكنك أن تسدي إليّ معروفًا,phrases.request,,,,,,,,,,,,,
+could you give me a moment,هل يمكنك أن تمهلني لحظة,phrases.request,,,,,,,,,,,,,
+could you help me with this,هل يمكنك مساعدتي في هذا,phrases.request,,,,,,,,,,,,,
+could you hold this for me,هل يمكنك حمل هذا لي,phrases.request,,,,,,,,,,,,,
+could you keep an eye on my bag,هل يمكنك مراقبة حقيبتي,phrases.request,,,,,,,,,,,,,
+could you open the door,هل يمكنك فتح الباب,phrases.request,,,,,,,,,,,,,
+could you open the window,هل يمكنك فتح النافذة,phrases.request,,,,,,,,,,,,,
+could you pass me that book,هل يمكنك أن تناولني ذلك الكتاب,phrases.request,,,,,,,,,,,,,
+could you pass the salt,هل يمكنك أن تناولني الملح,phrases.request,,,,,,,,,,,,,
+could you speak louder,هل يمكنك التحدث بصوت أعلى,phrases.request,,,,,,,,,,,,,
+could you speak more slowly,هل يمكنك التحدث ببطء أكثر,phrases.request,,,,,,,,,,,,,
+could you write it down for me,هل يمكنك كتابته لي,phrases.request,,,,,,,,,,,,,
+count me in,احسبني معكم,phrases.request,,,,,,,,,,,,,
+how about going for a walk,ما رأيك في الذهاب للمشي,phrases.request,,,,,,,,,,,,,
+how can we fix this,كيف يمكننا إصلاح هذا,phrases.request,,,,,,,,,,,,,
+i am not satisfied with this service,هذه الخدمة لا ترضيني,phrases.request,,,,,,,,,,,,,
+i appreciate your patience,أقدّر صبرك,phrases.request,,,,,,,,,,,,,
+i recommend starting early,أنصح بالبدء مبكرًا,phrases.request,,,,,,,,,,,,,
+i would like to ask for your advice,أود أن أطلب نصيحتك,phrases.request,,,,,,,,,,,,,
+i would like to file a complaint,أود تقديم شكوى,phrases.request,,,,,,,,,,,,,
+let us plan ahead,لنخطط مسبقًا,phrases.request,,,,,,,,,,,,,
+may i borrow your pen,هل يمكنني استعارة قلمك,phrases.request,,,,,,,,,,,,,
+maybe another time,ربما في وقت آخر,phrases.request,,,,,,,,,,,,,
+please give me a hand,من فضلك ساعدني,phrases.request,,,,,,,,,,,,,
+please turn down the volume,من فضلك اخفض الصوت,phrases.request,,,,,,,,,,,,,
+why do not we grab some lunch,ما رأيك أن نتناول الغداء,phrases.request,,,,,,,,,,,,,
+would you mind opening the window,هل تمانع في فتح النافذة,phrases.request,,,,,,,,,,,,,
+would you mind waiting a moment,هل تمانع الانتظار لحظة,phrases.request,,,,,,,,,,,,,
+do not forget to warm up first,لا تنس الإحماء أولا,phrases.routine_talk,,,,,,,,,,,,,
+gardening helps me relax,البستنة تساعدني على الاسترخاء,phrases.routine_talk,,,,,,,,,,,,,
+have a restful sleep,أتمنى لك نومًا هانئًا,phrases.routine_talk,,,,,,,,,,,,,
+i am getting ready for work,أستعد للذهاب إلى العمل,phrases.routine_talk,,,,,,,,,,,,,
+i am going to take a quick nap,سآخذ غفوة قصيرة,phrases.routine_talk,,,,,,,,,,,,,
+i am going to the gym,أنا ذاهب إلى النادي الرياضي,phrases.routine_talk,,,,,,,,,,,,,
+i am heading to bed now,أتجه إلى النوم الآن,phrases.routine_talk,,,,,,,,,,,,,
+i am learning a new language,أتعلم لغة جديدة,phrases.routine_talk,,,,,,,,,,,,,
+i am looking for a two-bedroom apartment,أبحث عن شقة بغرفتي نوم,phrases.routine_talk,,,,,,,,,,,,,
+i am really into photography,أحب التصوير كثيرًا,phrases.routine_talk,,,,,,,,,,,,,
+i am trying to get into a routine,أحاول بناء روتين ثابت,phrases.routine_talk,,,,,,,,,,,,,
+i brush my teeth,أنظف أسناني,phrases.routine_talk,,,,,,,,,,,,,
+i brush my teeth twice a day,أنظف أسناني مرتين في اليوم,phrases.routine_talk,,,,,,,,,,,,,
+i drink water all day,أشرب الماء طوال اليوم,phrases.routine_talk,,,,,,,,,,,,,
+i eat lunch at noon,أتناول الغداء عند الظهر,phrases.routine_talk,,,,,,,,,,,,,
+i enjoy reading history books,أستمتع بقراءة كتب التاريخ,phrases.routine_talk,,,,,,,,,,,,,
+i get up early,أستيقظ مبكرًا,phrases.routine_talk,,,,,,,,,,,,,
+i go for a walk after dinner,أتمشى بعد العشاء,phrases.routine_talk,,,,,,,,,,,,,
+i go for a walk every day,أتمشى كل يوم,phrases.routine_talk,,,,,,,,,,,,,
+i go to bed early,أنام مبكرًا,phrases.routine_talk,,,,,,,,,,,,,
+i go to work,أذهب إلى العمل,phrases.routine_talk,,,,,,,,,,,,,
+i go to work by bus,أذهب إلى العمل بالحافلة,phrases.routine_talk,,,,,,,,,,,,,
+i have breakfast at eight,أتناول الفطور في الثامنة,phrases.routine_talk,,,,,,,,,,,,,
+i have breakfast every morning,أتناول الفطور كل صباح,phrases.routine_talk,,,,,,,,,,,,,
+i have lunch at noon,أتناول الغداء عند الظهر,phrases.routine_talk,,,,,,,,,,,,,
+i leave home at eight,أغادر المنزل في الثامنة,phrases.routine_talk,,,,,,,,,,,,,

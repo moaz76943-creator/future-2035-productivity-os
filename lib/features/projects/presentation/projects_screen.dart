@@ -58,6 +58,7 @@ class _ProjectsScreenState extends ConsumerState<ProjectsScreen> {
         ),
         SliverAsyncValueView(
           value: projects,
+          onRetry: () => ref.invalidate(projectsProvider(_archived)),
           data: (list) => list.isEmpty
               ? SliverToBoxAdapter(
                   child: EmptyState(

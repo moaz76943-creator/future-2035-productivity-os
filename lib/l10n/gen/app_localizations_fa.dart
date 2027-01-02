@@ -1678,7 +1678,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get themeLight => 'روشن';
 
   @override
-  String get themeDark => 'تیره';
+  String get themeDark => 'ملایم';
 
   @override
   String get themeSystem => 'سیستم';
@@ -2794,7 +2794,7 @@ class AppLocalizationsFa extends AppLocalizations {
       'زبان کل برنامه را انتخاب کنید. نام‌ها به زبان خودشان نمایش داده می‌شوند.';
 
   @override
-  String get settingsThemeHint => 'روشن، تیره یا مطابق سیستم';
+  String get settingsThemeHint => 'یک پوسته انتخاب کنید';
 
   @override
   String settingsDecrease(String setting) {
@@ -4329,12 +4329,6 @@ class AppLocalizationsFa extends AppLocalizations {
       'تا شش ضبط واقعی را روشن کنید، بلندی هرکدام را تنظیم کنید و ترکیب را با یک نام ذخیره کنید. در پس‌زمینه پخش می‌شوند و زمان‌سنج خواب می‌تواند متوقفشان کند. از موسیقی استفاده نمی‌شود.';
 
   @override
-  String get faqReadingQ => 'چگونه متن‌های خودم را بخوانم؟';
-
-  @override
-  String get faqReadingA => 'استودیوی مطالعه را باز کنید، متن یا فایلی اضافه کنید و به شیوهٔ خودتان بخوانید. روی یک جمله بزنید تا آن را بشنوید و به‌عنوان کارت ذخیره کنید. هنگام خواندن می‌توان صداهای آرام طبیعت را پخش کرد.';
-
-  @override
   String get faqCalendarQ => 'تقویم می‌تواند تاریخ قمری نشان دهد؟';
 
   @override
@@ -5537,4 +5531,11 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'تصویر پیش‌فرض';
+
+  @override
+  String get faqReadingQ => 'چگونه متن‌های خودم را بخوانم؟';
+
+  @override
+  String get faqReadingA =>
+      'استودیوی مطالعه را باز کنید، متن یا فایلی اضافه کنید و به شیوهٔ خودتان بخوانید. روی یک جمله بزنید تا آن را بشنوید و به‌عنوان کارت ذخیره کنید. هنگام خواندن می‌توان صداهای آرام طبیعت را پخش کرد.';
 }

@@ -1,0 +1,318 @@
+kind,lang,branch,en,word,reason
+word,lt,home.bathroom,bathrobe,chalatas,word already in the language
+word,et,home.bathroom,bathrobe,hommikumantel,word already in the language
+word,sl,home.bathroom,bathrobe,kopalni plašč,word already in the language
+word,gl,home.bathroom,bathrobe,bata,word already in the language
+word,af,home.bathroom,bathrobe,badjas,word already in the language
+word,sq,home.bathroom,bathrobe,peshqir banje,word already in the language
+word,mk,home.bathroom,bathrobe,бањарка,word already in the language
+word,lt,home.bathroom,dental floss,dantų siūlas,word already in the language
+word,lv,home.bathroom,dental floss,zobu diegs,word already in the language
+word,et,home.bathroom,dental floss,hambaniit,word already in the language
+word,sl,home.bathroom,dental floss,zobna nitka,word already in the language
+word,gl,home.bathroom,dental floss,fío dental,word already in the language
+word,mk,home.bathroom,dental floss,конец за заби,word already in the language
+word,az,home.bathroom,dental floss,diş sapı,word already in the language
+word,sw,home.bathroom,dental floss,uzi wa meno,word already in the language
+word,fil,home.bathroom,dental floss,dental floss,word already in the language
+word,mk,home.bedroom,lullaby,успивanka,not in Cyrl script
+word,lt,home.cooking_tools,frying pan,keptuvė,word already in the language
+word,lt,home.cooking_tools,saucepan,puodas,word already in the language
+word,sq,home.cooking_tools,saucepan,tenxhere,word already in the language
+word,mk,home.cooking_tools,saucepan,тенџере,word already in the language
+word,be,home.cooking_tools,saucepan,каструля,word already in the language
+word,sw,home.cooking_tools,saucepan,sufuria,word already in the language
+word,sl,home.cooking_tools,serving spoon,zajemalka,word already in the language
+word,gl,home.cooking_tools,serving spoon,culler de servir,word already in the language
+word,af,home.cooking_tools,serving spoon,opskeplepel,word already in the language
+word,lt,home.cooking_tools,wok,vokas,word already in the language
+word,lt,home.decor_light,bulb,lemputė,word already in the language
+word,lv,home.decor_light,bulb,spuldze,word already in the language
+word,et,home.decor_light,bulb,lambipirn,word already in the language
+word,sl,home.decor_light,bulb,žarnica,word already in the language
+word,gl,home.decor_light,bulb,bombilla,word already in the language
+word,af,home.decor_light,bulb,gloeilamp,word already in the language
+word,mk,home.decor_light,bulb,сијалица,word already in the language
+word,be,home.decor_light,bulb,лямпачка,word already in the language
+word,az,home.decor_light,bulb,lampa,word already in the language
+word,sw,home.decor_light,bulb,balbu,word already in the language
+word,fil,home.decor_light,bulb,bombilya,word already in the language
+word,sl,home.decor_light,ribbon,trak,word already in the language
+word,sq,home.decor_light,ribbon,shirit,word already in the language
+word,mk,home.decor_light,ribbon,лента,word already in the language
+word,az,home.decor_light,ribbon,lent,blocked by content rules
+word,sl,home.doors_windows,door lock,ključavnica,word already in the language
+word,gl,home.doors_windows,door lock,pechadura,word already in the language
+word,mk,home.doors_windows,door lock,брава,word already in the language
+word,lt,home.doors_windows,doorstep,slenkstis,word already in the language
+word,et,home.doors_windows,doorstep,lävi,word already in the language
+word,sl,home.doors_windows,doorstep,prag,word already in the language
+word,af,home.doors_windows,doorstep,drumpel,blocked by content rules
+word,sq,home.doors_windows,doorstep,prag,word already in the language
+word,mk,home.doors_windows,doorstep,праг,word already in the language
+word,be,home.doors_windows,doorstep,парог,word already in the language
+word,az,home.doors_windows,doorstep,astana,word already in the language
+word,sl,home.doors_windows,padlock,ključavnica,word already in the language
+word,mk,home.doors_windows,padlock,катанец,word already in the language
+word,sw,home.doors_windows,padlock,kufuli,word already in the language
+word,fil,home.doors_windows,padlock,kandado,word already in the language
+word,lv,home.electronics,earbuds,austiņas,word already in the language
+word,et,home.electronics,earbuds,kõrvaklapid,word already in the language
+word,sl,home.electronics,earbuds,slušalke,word already in the language
+word,gl,home.electronics,earbuds,auriculares,word already in the language
+word,af,home.electronics,earbuds,oorstukkies,word already in the language
+word,sq,home.electronics,earbuds,kufje,word already in the language
+word,mk,home.electronics,earbuds,слушалки,word already in the language
+word,be,home.electronics,earbuds,навушнікі,word already in the language
+word,az,home.electronics,earbuds,qulaqcıq,word already in the language
+word,fil,home.electronics,earbuds,earphones,word already in the language
+word,be,home.electronics,sim card,SIM-карта,not in Cyrl script
+word,sl,home.furniture,bean bag,nahrbtnik,word already in the language
+word,sl,home.furniture,computer chair,pisarniški stol,word already in the language
+word,lt,home.furniture,study table,rašomasis stalas,word already in the language
+word,lv,home.furniture,study table,rakstāmgalds,word already in the language
+word,et,home.furniture,study table,kirjutuslaud,word already in the language
+word,sl,home.furniture,study table,pisalna miza,word already in the language
+word,be,home.furniture,study table,пісьмовы стол,word already in the language
+word,lt,home.garden_clean,backyard,kiemas,word already in the language
+word,lv,home.garden_clean,backyard,pagalms,word already in the language
+word,be,home.garden_clean,backyard,заднi двор,not in Cyrl script
+word,lt,home.garden_clean,broom,šluota,word already in the language
+word,et,home.garden_clean,broom,luud,word already in the language
+word,sl,home.garden_clean,broom,metla,word already in the language
+word,gl,home.garden_clean,broom,vasoira,word already in the language
+word,af,home.garden_clean,broom,besem,word already in the language
+word,sq,home.garden_clean,broom,fshesë,word already in the language
+word,mk,home.garden_clean,broom,метла,word already in the language
+word,az,home.garden_clean,broom,süpürgə,word already in the language
+word,fil,home.garden_clean,broom,walis,word already in the language
+word,lt,home.garden_clean,hose,žarna,word already in the language
+word,lv,home.garden_clean,hose,šļūtene,word already in the language
+word,et,home.garden_clean,hose,voolik,word already in the language
+word,sl,home.garden_clean,hose,cev,word already in the language
+word,gl,home.garden_clean,hose,mangueira,word already in the language
+word,af,home.garden_clean,hose,slang,word already in the language
+word,sq,home.garden_clean,hose,zorrë,word already in the language
+word,mk,home.garden_clean,hose,црево,word already in the language
+word,be,home.garden_clean,hose,шланг,word already in the language
+word,az,home.garden_clean,hose,şlanq,word already in the language
+word,sw,home.garden_clean,hose,bomba,word already in the language
+word,fil,home.garden_clean,hose,hose,word already in the language
+word,gl,home.garden_clean,sweeping,varrer,word already in the language
+word,af,home.garden_clean,sweeping,vee,word already in the language
+word,lv,home.house_rooms,basin,izlietne,word already in the language
+word,et,home.house_rooms,basin,kauss,word already in the language
+word,sl,home.house_rooms,basin,umivalnik,word already in the language
+word,gl,home.house_rooms,basin,pía,word already in the language
+word,af,home.house_rooms,basin,wasbak,word already in the language
+word,lt,home.house_rooms,ground floor,pirmas aukštas,same word as another concept in the topic
+word,lv,home.house_rooms,ground floor,pirmais stāvs,same word as another concept in the topic
+word,et,home.house_rooms,ground floor,esimene korrus,same word as another concept in the topic
+word,be,home.house_rooms,ground floor,першы паверх,same word as another concept in the topic
+word,lt,home.house_rooms,lift,liftas,word already in the language
+word,lv,home.house_rooms,lift,lifts,word already in the language
+word,et,home.house_rooms,lift,lift,word already in the language
+word,sl,home.house_rooms,lift,dvigalo,word already in the language
+word,gl,home.house_rooms,lift,ascensor,word already in the language
+word,af,home.house_rooms,lift,hysbak,word already in the language
+word,sq,home.house_rooms,lift,ashensor,word already in the language
+word,mk,home.house_rooms,lift,лифт,word already in the language
+word,be,home.house_rooms,lift,ліфт,word already in the language
+word,gl,home.house_rooms,lobby,vestíbulo,word already in the language
+word,lt,home.house_rooms,pail,kibiras,word already in the language
+word,lv,home.house_rooms,pail,spainis,word already in the language
+word,et,home.house_rooms,pail,ämber,word already in the language
+word,sl,home.house_rooms,pail,vedro,word already in the language
+word,gl,home.house_rooms,pail,balde,word already in the language
+word,af,home.house_rooms,pail,emmer,word already in the language
+word,sq,home.house_rooms,pail,kovë,word already in the language
+word,mk,home.house_rooms,pail,кофа,word already in the language
+word,be,home.house_rooms,pail,вядро,word already in the language
+word,lt,home.house_rooms,rooftop,stogas,word already in the language
+word,lv,home.house_rooms,rooftop,jumts,word already in the language
+word,et,home.house_rooms,rooftop,katus,word already in the language
+word,sl,home.house_rooms,rooftop,streha,word already in the language
+word,af,home.house_rooms,rooftop,dak,word already in the language
+word,sq,home.house_rooms,rooftop,çati,word already in the language
+word,mk,home.house_rooms,rooftop,покрив,word already in the language
+word,be,home.house_rooms,rooftop,дах,word already in the language
+word,az,home.house_rooms,rooftop,dam,word already in the language
+word,sw,home.house_rooms,rooftop,paa,word already in the language
+word,lt,home.house_rooms,sitting room,svetainė,word already in the language
+word,lv,home.house_rooms,sitting room,viesistaba,word already in the language
+word,et,home.house_rooms,sitting room,elutuba,word already in the language
+word,sl,home.house_rooms,sitting room,dnevna soba,word already in the language
+word,af,home.house_rooms,sitting room,sitkamer,word already in the language
+word,sq,home.house_rooms,sitting room,dhomë ndenjeje,word already in the language
+word,mk,home.house_rooms,sitting room,дневна соба,word already in the language
+word,be,home.house_rooms,sitting room,гасцёўня,word already in the language
+word,et,home.kitchen,casserole dish,vorm,word already in the language
+word,be,home.kitchen,coffee grinder,кававаркa,not in Cyrl script
+word,gl,home.kitchen,dish rack,escorredor,word already in the language
+word,lv,home.kitchen,food processor,virtuves kombains,word already in the language
+word,et,home.kitchen,food processor,köögikombain,word already in the language
+word,af,home.kitchen,food processor,voedselverwerker,word already in the language
+word,sq,home.kitchen,food processor,përpunues ushqimi,word already in the language
+word,mk,home.kitchen,kitchen scale,кујнска ваga,not in Cyrl script
+word,et,home.kitchen,range hood,õhupuhasti,word already in the language
+word,lt,home.kitchen,roasting pan,kepimo skarda,word already in the language
+word,lv,home.kitchen,roasting pan,cepešpanna,word already in the language
+word,et,home.kitchen,roasting pan,praepann,word already in the language
+word,sl,home.kitchen,roasting pan,pekač,word already in the language
+word,af,home.kitchen,roasting pan,braaipan,word already in the language
+word,lt,home.kitchen,sink,kriauklė,word already in the language
+word,lv,home.kitchen,sink,izlietne,word already in the language
+word,gl,home.kitchen,sink,pía,word already in the language
+word,af,home.kitchen,sink,wasbak,word already in the language
+word,sq,home.kitchen,sink,lavaman,word already in the language
+word,mk,home.kitchen,sink,мијалник,word already in the language
+word,be,home.kitchen,sink,ракавіна,word already in the language
+word,fil,home.kitchen,sink,lababo,word already in the language
+word,lt,home.kitchen,slotted spoon,kiaurasamtis,word already in the language
+word,gl,home.living,floor mat,alfombra,word already in the language
+word,lt,home.living,power outlet,elektros lizdas,word already in the language
+word,et,home.living,power outlet,pistikupesa,word already in the language
+word,sl,home.living,power outlet,vtičnica,word already in the language
+word,gl,home.living,power outlet,enchufe,word already in the language
+word,sq,home.living,power outlet,prizë,word already in the language
+word,mk,home.living,power outlet,штекер,word already in the language
+word,be,home.living,power outlet,разетка,word already in the language
+word,lv,home.living,recliner,atpūtas krēsls,word already in the language
+word,af,home.living,recliner,leunstoel,word already in the language
+word,mk,home.living,recliner,фотелја,word already in the language
+word,gl,home.living,throw blanket,manta,word already in the language
+word,af,home.living,throw blanket,kombers,word already in the language
+word,mk,home.living,throw blanket,ќебе,word already in the language
+word,af,home.living,throw pillow,kussing,word already in the language
+word,sq,home.living,throw pillow,jastëk dekorativ,word already in the language
+word,lv,home.tools_repair,axle,ass,word already in the language
+word,af,home.tools_repair,axle,as,word already in the language
+word,gl,home.tools_repair,blade,folla,word already in the language
+word,lt,home.tools_repair,bolt,varžtas,word already in the language
+word,lv,home.tools_repair,bolt,skrūve,word already in the language
+word,sl,home.tools_repair,bolt,vijak,word already in the language
+word,gl,home.tools_repair,clamp,pinza,word already in the language
+word,lt,home.tools_repair,cord,virvė,word already in the language
+word,gl,home.tools_repair,cord,corda,word already in the language
+word,af,home.tools_repair,cord,tou,word already in the language
+word,af,home.tools_repair,gauge,meter,word already in the language
+word,lv,home.tools_repair,knob,rokturis,word already in the language
+word,sl,home.tools_repair,knob,gumb,word already in the language
+word,gl,home.tools_repair,knob,pomo,word already in the language
+word,sq,home.tools_repair,knob,dorezë,word already in the language
+word,mk,home.tools_repair,knob,рачка,word already in the language
+word,be,home.tools_repair,knob,ручка,word already in the language
+word,sq,home.tools_repair,lever,levë,same word as another concept in the topic
+word,mk,home.tools_repair,lever,лост,same word as another concept in the topic
+word,lv,home.tools_repair,mallet,āmurs,word already in the language
+word,et,home.tools_repair,mallet,haamer,word already in the language
+word,sl,home.tools_repair,mallet,kladivo,word already in the language
+word,af,home.tools_repair,mallet,hamer,word already in the language
+word,sq,home.tools_repair,mallet,çekiç,word already in the language
+word,mk,home.tools_repair,mallet,чекан,word already in the language
+word,gl,home.tools_repair,metal file,lima,word already in the language
+word,gl,home.tools_repair,mortar,morteiro,word already in the language
+word,lt,home.tools_repair,pestle,grūstuvė,word already in the language
+word,gl,home.tools_repair,pestle,mazo,same word as another concept in the topic
+word,et,home.tools_repair,pin,nööp,word already in the language
+word,sq,home.tools_repair,pin,gjilpërë,word already in the language
+word,mk,home.tools_repair,pin,иглa,not in Cyrl script
+word,lt,home.tools_repair,plank,lenta,word already in the language
+word,et,home.tools_repair,plank,laud,word already in the language
+word,sq,home.tools_repair,plank,dërrasë,word already in the language
+word,be,home.tools_repair,plank,дошка,word already in the language
+word,mk,home.tools_repair,plaster,малтер,same word as another concept in the topic
+word,af,home.tools_repair,reel,spoel,word already in the language
+word,sq,home.tools_repair,rivet,kudhër,same word as another concept in the topic
+word,sl,home.tools_repair,rod,palica,word already in the language
+word,et,home.tools_repair,roller,rull,same word as another concept in the topic
+word,sl,home.tools_repair,roller,valj,word already in the language
+word,lt,home.tools_repair,spade,kastuvas,word already in the language
+word,lv,home.tools_repair,spade,lāpsta,word already in the language
+word,et,home.tools_repair,spade,labidas,word already in the language
+word,sl,home.tools_repair,spade,lopata,word already in the language
+word,gl,home.tools_repair,spade,pa,word already in the language
+word,af,home.tools_repair,spade,graaf,word already in the language
+word,sq,home.tools_repair,spade,lopatë,word already in the language
+word,mk,home.tools_repair,spade,лопата,word already in the language
+word,be,home.tools_repair,spade,рыдлёўка,word already in the language
+word,lt,home.tools_repair,spanner,veržliaraktis,word already in the language
+word,lt,home.tools_repair,spool,ritė,same word as another concept in the topic
+word,lv,home.tools_repair,spool,spole,same word as another concept in the topic
+word,et,home.tools_repair,spool,pool,word already in the language
+word,sl,home.tools_repair,spool,kolut,same word as another concept in the topic
+word,af,home.tools_repair,spool,spoel,word already in the language
+word,mk,home.tools_repair,spool,калем,same word as another concept in the topic
+word,et,home.tools_repair,strap,rihm,word already in the language
+word,sl,home.tools_repair,strap,pas,word already in the language
+word,gl,home.tools_repair,strap,correa,word already in the language
+word,af,home.tools_repair,strap,band,word already in the language
+word,sq,home.tools_repair,strap,rrip,word already in the language
+word,mk,home.tools_repair,strap,ремен,word already in the language
+word,be,home.tools_repair,strap,рэмень,word already in the language
+word,lv,home.tools_repair,string,aukla,same word as another concept in the topic
+word,et,home.tools_repair,string,nöör,same word as another concept in the topic
+word,sl,home.tools_repair,string,vrvica,same word as another concept in the topic
+word,af,home.tools_repair,string,tou,word already in the language
+word,be,home.tools_repair,string,вяроўка,word already in the language
+word,sq,home.tools_repair,tank,depozitë,word already in the language
+word,lt,home.tools_repair,tong,žnyplės,word already in the language
+word,lv,home.tools_repair,tong,knaibles,word already in the language
+word,et,home.tools_repair,tong,tangid,word already in the language
+word,gl,home.tools_repair,tong,pinzas,word already in the language
+word,af,home.tools_repair,tong,tang,word already in the language
+word,sq,home.tools_repair,tong,darë,word already in the language
+word,mk,home.tools_repair,tong,клешти,word already in the language
+word,be,home.tools_repair,tong,шчыпцы,word already in the language
+word,et,home.tools_repair,wedge,kiil,word already in the language
+word,sq,home.tools_repair,winch,vinç,word already in the language
+word,lt,home.furniture,bean bag,sėdmaišis,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,home.garden_clean,bird feeder,lesyklėlė,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,home.kitchen,citrus juicer,citrusinių sulčiaspaudė,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,home.kitchen,ice cube tray,ledukų formelė,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,home.kitchen,kitchen counter,virtuvės stalviršis,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,home.kitchen,ramekin,porcijinis indelis,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,home.kitchen,spice rack,prieskonių lentynėlė,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,home.kitchen,stand mixer,virtuvinis mikseris,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,home.living,throw pillow,dekoratyvinė pagalvėlė,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,home.tools_repair,bellows,dumplės,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,home.tools_repair,strap,dirželis,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,home.cooking_tools,wok,voks,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,home.electronics,smart tv,viedtelevizors,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,home.furniture,bean bag,sēdmaiss,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,home.house_rooms,gutter,notekrenne,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,home.kitchen,kitchen counter,virtuves galdvirsma,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,home.kitchen,muffin tin,mafinu forma,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,home.kitchen,stand mixer,virtuves mikseris,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,home.tools_repair,pin,needle,spelling doubt: unknown to the dictionary and the frequency list
+word,et,home.cooking_tools,wok,wokk,spelling doubt: unknown to the dictionary and the frequency list
+word,et,home.electronics,sim card,SIM-kaart,spelling doubt: unknown to the dictionary and the frequency list
+word,et,home.kitchen,espresso machine,espressomasin,spelling doubt: unknown to the dictionary and the frequency list
+word,et,home.kitchen,kitchen timer,köögitaimer,spelling doubt: unknown to the dictionary and the frequency list
+word,et,home.kitchen,muffin tin,muffinivorm,spelling doubt: unknown to the dictionary and the frequency list
+word,et,home.kitchen,pie dish,piruvorm,spelling doubt: unknown to the dictionary and the frequency list
+word,et,home.living,throw pillow,dekoratiivpadi,spelling doubt: unknown to the dictionary and the frequency list
+word,et,home.tools_repair,electrical tape,isolatsioonteip,spelling doubt: unknown to the dictionary and the frequency list
+word,et,home.tools_repair,pipe wrench,torukey,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,home.kitchen,citrus juicer,ožemalnik citrusov,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,home.kitchen,compost bin,kompostnik,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,home.kitchen,muffin tin,model za mafine,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,home.kitchen,ramekin,ramekin,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,home.cooking_tools,tea strainer,colador de té,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,home.garden_clean,bird feeder,comedoiro de aves,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,home.house_rooms,gutter,canalón,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,home.kitchen,compost bin,compostador,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,home.kitchen,ice cube tray,cubitera,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,home.kitchen,kitchen counter,encimeira,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,home.kitchen,measuring spoon,culler medidora,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,home.kitchen,muffin tin,molde de madalenas,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,home.kitchen,ramekin,ramequín,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,home.kitchen,roasting pan,asadeira,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,home.kitchen,waffle iron,máquina de gofres,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,home.living,coaster,posavasos,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,home.tools_repair,anvil,xunque,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,home.tools_repair,bolt,perno,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,home.tools_repair,gauge,medidor,spelling doubt: unknown to the dictionary and the frequency list
+word,mk,home.kitchen,dish rack,сушарка за садови,spelling doubt: unknown to the dictionary and the frequency list
+word,mk,home.kitchen,ramekin,рамекин,spelling doubt: unknown to the dictionary and the frequency list
+word,mk,home.tools_repair,pestle,тучак,spelling doubt: unknown to the dictionary and the frequency list

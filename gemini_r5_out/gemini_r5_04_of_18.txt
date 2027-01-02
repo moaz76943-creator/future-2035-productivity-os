@@ -1,0 +1,170 @@
+PART 4 of 18
+
+# Task: write vocabulary translations (CSV file)
+
+Below is a CSV. Columns: `english`, `arabic`, `topic`, then one column per language code:
+- `pa` = Punjabi (Gurmukhi script, India)
+- `te` = Telugu
+- `mr` = Marathi
+- `ta` = Tamil
+- `kn` = Kannada
+- `gu` = Gujarati
+- `ml` = Malayalam
+- `uz` = Uzbek (Latin)
+- `kk` = Kazakh (Cyrillic)
+- `ne` = Nepali
+- `hy` = Armenian (Eastern)
+- `ka` = Georgian
+- `mn` = Mongolian (Cyrillic, Khalkha)
+
+The ENGLISH text is the source of truth. The `arabic` column is only a hint; if it disagrees with the English, ignore it and translate the English. `topic` tells you the domain (e.g. study.business, phrases.shop_price).
+
+## How to translate (important)
+- Do NOT translate word by word. Give the natural, correct word or expression a native speaker would really use for that meaning in that topic. Respect each language's own grammar, idioms, politeness level, word order, and natural collocations (e.g. a phrase like "i would like a return ticket" must sound like what a native says at a ticket counter).
+- Pick the right sense using `topic` (a "bank" in study.geography is a river bank, "bat" in sports is not the animal).
+- Use the everyday, common, modern standard word. Avoid rare, literary, dialectal, or machine-sounding forms. Established loanwords are fine when that is what native speakers really say.
+- If you are not sure the word or phrase is correct and natural, LEAVE THE CELL EMPTY. Never guess and never fill a similar but different meaning. An empty cell is better than a wrong one.
+
+## Rules (strict)
+0. Never give two different English words the same translation unless they are true synonyms; if only one fits, leave the other empty. Never use a question mark of any kind (including the Armenian mark ՞). Use only each language's own script: no Hebrew, Telugu, Latin letters inside other scripts.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+
+## OUTPUT FORMAT
+Return the completed table as a downloadable **CSV file** (UTF-8) named `gemini_r5_04_of_18_completed.csv`. If you cannot attach a file, output only one CSV code block.
+
+## The CSV to complete
+
+english,arabic,topic,pa,te,mr,ta,kn,gu,ml,uz,kk,ne,hy,ka,mn
+i am working on the report,أعمل على التقرير,phrases.office,,,,,,,,,,,,,
+i enjoy solving complex problems,أستمتع بحل المشكلات المعقدة,phrases.office,,,,,,,,,,,,,
+i have a meeting,لدي اجتماع,phrases.office,,,,,,,,,,,,,
+i have a tight deadline,موعد التسليم ضيق عندي,phrases.office,,,,,,,,,,,,,
+i have five years of experience,لدي خبرة خمس سنوات,phrases.office,,,,,,,,,,,,,
+i need a short break,أحتاج إلى استراحة قصيرة,phrases.office,,,,,,,,,,,,,
+i need more time for this,أحتاج إلى مزيد من الوقت لهذا,phrases.office,,,,,,,,,,,,,
+i need more time to finish this,أحتاج إلى مزيد من الوقت لإنهاء هذا,phrases.office,,,,,,,,,,,,,
+i need to take a day off,أحتاج إلى يوم إجازة,phrases.office,,,,,,,,,,,,,
+i will be on leave tomorrow,سأكون في إجازة غدًا,phrases.office,,,,,,,,,,,,,
+i will get back to you on that,سأعود إليك بخصوص ذلك,phrases.office,,,,,,,,,,,,,
+i will get back to you shortly,سأعود إليك قريبا,phrases.office,,,,,,,,,,,,,
+i will get back to you soon,سأعود إليك قريبًا,phrases.office,,,,,,,,,,,,,
+i will get back to you today,سأعود إليك اليوم,phrases.office,,,,,,,,,,,,,
+i will send it by evening,سأرسله قبل المساء,phrases.office,,,,,,,,,,,,,
+i will send you an email,سأرسل لك بريدًا إلكترونيًا,phrases.office,,,,,,,,,,,,,
+i will send you the report,سأرسل لك التقرير,phrases.office,,,,,,,,,,,,,
+i will take care of it right away,سأهتم بالأمر فورا,phrases.office,,,,,,,,,,,,,
+i will update the schedule,سأحدّث الجدول,phrases.office,,,,,,,,,,,,,
+let me check my calendar,دعني أراجع التقويم,phrases.office,,,,,,,,,,,,,
+let me check my schedule,دعني أراجع جدولي,phrases.office,,,,,,,,,,,,,
+let me forward the email,دعني أحول البريد الإلكتروني,phrases.office,,,,,,,,,,,,,
+let us divide the tasks,لنقسّم المهام,phrases.office,,,,,,,,,,,,,
+let us double-check the details,لندقق في التفاصيل مرة أخرى,phrases.office,,,,,,,,,,,,,
+let us schedule a meeting,لنحدد موعدًا للاجتماع,phrases.office,,,,,,,,,,,,,
+let us touch base later,لنتواصل لاحقًا,phrases.office,,,,,,,,,,,,,
+please call me back later,اتصل بي لاحقًا من فضلك,phrases.office,,,,,,,,,,,,,
+please check the document,يرجى مراجعة المستند,phrases.office,,,,,,,,,,,,,
+please send it by tomorrow,يرجى إرساله بحلول الغد,phrases.office,,,,,,,,,,,,,
+please send me the final version,أرجو أن ترسل لي النسخة النهائية,phrases.office,,,,,,,,,,,,,
+please share the document with the team,يرجى مشاركة المستند مع الفريق,phrases.office,,,,,,,,,,,,,
+tell me a little about yourself,حدثني قليلا عن نفسك,phrases.office,,,,,,,,,,,,,
+thank you for the opportunity,شكرًا على الفرصة,phrases.office,,,,,,,,,,,,,
+thank you for your hard work,شكرا على جهدك,phrases.office,,,,,,,,,,,,,
+the deadline is tomorrow,الموعد النهائي غدًا,phrases.office,,,,,,,,,,,,,
+walk me through your resume,اعرض عليّ سيرتك الذاتية,phrases.office,,,,,,,,,,,,,
+we are ahead of schedule,نحن متقدمون عن الجدول,phrases.office,,,,,,,,,,,,,
+what are your career goals,ما أهدافك المهنية,phrases.office,,,,,,,,,,,,,
+what are your greatest strengths,ما أبرز نقاط قوتك,phrases.office,,,,,,,,,,,,,
+what does a typical day look like here,كيف يبدو اليوم المعتاد هنا,phrases.office,,,,,,,,,,,,,
+what is our top priority today,ما أولويتنا القصوى اليوم,phrases.office,,,,,,,,,,,,,
+what is your biggest achievement,ما أكبر إنجاز لك,phrases.office,,,,,,,,,,,,,
+what skills can you bring to this role,ما المهارات التي يمكنك تقديمها لهذا الدور,phrases.office,,,,,,,,,,,,,
+when can you start,متى يمكنك البدء,phrases.office,,,,,,,,,,,,,
+where is the meeting room,أين غرفة الاجتماعات,phrases.office,,,,,,,,,,,,,
+who is in charge of this project,من المسؤول عن هذا المشروع,phrases.office,,,,,,,,,,,,,
+why did you leave your last job,لماذا تركت عملك السابق,phrases.office,,,,,,,,,,,,,
+why do you want to work here,لماذا تريد العمل هنا,phrases.office,,,,,,,,,,,,,
+from my point of view,من وجهة نظري,phrases.opinion,,,,,,,,,,,,,
+good point,نقطة جيدة,phrases.opinion,,,,,,,,,,,,,
+i am afraid i do not agree,لا أتفق مع هذا,phrases.opinion,,,,,,,,,,,,,
+i am not so sure about that,لدي بعض التردد في هذا,phrases.opinion,,,,,,,,,,,,,
+i am with you on that,أنا معك في ذلك,phrases.opinion,,,,,,,,,,,,,
+i could not agree more,أتفق معك تمامًا,phrases.opinion,,,,,,,,,,,,,
+i do not think so,لا أعتقد ذلك,phrases.opinion,,,,,,,,,,,,,
+i have mixed feelings about it,لدي مشاعر متباينة تجاهها,phrases.opinion,,,,,,,,,,,,,
+i have no idea,ليس لدي أي فكرة,phrases.opinion,,,,,,,,,,,,,
+i have no preference,ليس لدي تفضيل,phrases.opinion,,,,,,,,,,,,,
+i prefer tea to coffee,أفضل الشاي على القهوة,phrases.opinion,,,,,,,,,,,,,
+i prefer this one,أفضّل هذا,phrases.opinion,,,,,,,,,,,,,
+i respectfully disagree,أختلف معك باحترام,phrases.opinion,,,,,,,,,,,,,
+i see it a bit differently,أرى الأمر بشكل مختلف قليلا,phrases.opinion,,,,,,,,,,,,,
+i see it differently,أرى الأمر بشكل مختلف,phrases.opinion,,,,,,,,,,,,,
+i see where you are coming from,أفهم وجهة نظرك,phrases.opinion,,,,,,,,,,,,,
+i think i am lost,لا أعرف مكاني,phrases.opinion,,,,,,,,,,,,,
+i think so,أعتقد ذلك,phrases.opinion,,,,,,,,,,,,,
+i think so too,أظن ذلك أيضًا,phrases.opinion,,,,,,,,,,,,,
+i think we should wait,أعتقد أنه ينبغي أن ننتظر,phrases.opinion,,,,,,,,,,,,,
+i would rather stay at home,أفضّل البقاء في المنزل,phrases.opinion,,,,,,,,,,,,,
+if you ask me,إن سألتني,phrases.opinion,,,,,,,,,,,,,
+in my opinion,في رأيي,phrases.opinion,,,,,,,,,,,,,
+in my opinion it is a good idea,في رأيي هذه فكرة جيدة,phrases.opinion,,,,,,,,,,,,,
+it depends,هذا يعتمد,phrases.opinion,,,,,,,,,,,,,
+it depends on the situation,هذا يعتمد على الموقف,phrases.opinion,,,,,,,,,,,,,
+it is up to you,الأمر لك,phrases.opinion,,,,,,,,,,,,,
+let us agree to disagree,لنتفق على أن نختلف,phrases.opinion,,,,,,,,,,,,,
+let us look at both sides,لننظر إلى الجانبين,phrases.opinion,,,,,,,,,,,,,
+on the contrary,على العكس,phrases.opinion,,,,,,,,,,,,,
+on the one hand but on the other hand,من جهة لكن من جهة أخرى,phrases.opinion,,,,,,,,,,,,,
+that is a good question,هذا سؤال جيد,phrases.opinion,,,,,,,,,,,,,
+that is a great idea,هذه فكرة رائعة,phrases.opinion,,,,,,,,,,,,,
+that is a matter of taste,هذا أمر يعود إلى الذوق,phrases.opinion,,,,,,,,,,,,,
+that is a very fair point,هذه نقطة وجيهة جدا,phrases.opinion,,,,,,,,,,,,,
+that is exactly what i think,هذا بالضبط ما أفكر فيه,phrases.opinion,,,,,,,,,,,,,
+that is not true,هذا غير صحيح,phrases.opinion,,,,,,,,,,,,,
+that is worth considering,هذا يستحق التفكير,phrases.opinion,,,,,,,,,,,,,
+that makes a lot of sense,هذا منطقي جدا,phrases.opinion,,,,,,,,,,,,,
+that sounds interesting,يبدو هذا مثيرًا للاهتمام,phrases.opinion,,,,,,,,,,,,,
+to be honest,بصراحة,phrases.opinion,,,,,,,,,,,,,
+what do you think,ما رأيك,phrases.opinion,,,,,,,,,,,,,
+what do you think about this,ما رأيك في هذا,phrases.opinion,,,,,,,,,,,,,
+you are absolutely right,معك حق تمامًا,phrases.opinion,,,,,,,,,,,,,
+could you give me something for the pain,هل يمكنك إعطائي شيئًا للألم,phrases.pain,,,,,,,,,,,,,
+drink plenty of water,اشرب كثيرًا من الماء,phrases.pain,,,,,,,,,,,,,
+i do not feel well,لست على ما يرام,phrases.pain,,,,,,,,,,,,,
+i feel dizzy,أشعر بالدوار,phrases.pain,,,,,,,,,,,,,
+i feel very tired,أشعر بتعب شديد,phrases.pain,,,,,,,,,,,,,
+i have a cough,عندي سعال,phrases.pain,,,,,,,,,,,,,
+i have a fever and a cough,عندي حمى وسعال,phrases.pain,,,,,,,,,,,,,
+i have a runny nose,أنفي يسيل,phrases.pain,,,,,,,,,,,,,
+i have a sore throat,أشعر بألم في حلقي,phrases.pain,,,,,,,,,,,,,
+i have a stomachache,أشعر بألم في المعدة,phrases.pain,,,,,,,,,,,,,
+i have a toothache,أشعر بألم في أسناني,phrases.pain,,,,,,,,,,,,,
+i have been feeling tired lately,أشعر بالتعب مؤخرًا,phrases.pain,,,,,,,,,,,,,
+i have been sneezing all day,أعطس طوال اليوم,phrases.pain,,,,,,,,,,,,,
+i have had a fever since yesterday,لدي حمّى منذ أمس,phrases.pain,,,,,,,,,,,,,
+i have had this for two days,أعاني من هذا منذ يومين,phrases.pain,,,,,,,,,,,,,
+i need to lie down,أحتاج إلى الاستلقاء,phrases.pain,,,,,,,,,,,,,
+i need to see a doctor,أحتاج إلى مراجعة طبيب,phrases.pain,,,,,,,,,,,,,
+it hurts when i move,يؤلمني عندما أتحرك,phrases.pain,,,,,,,,,,,,,
+my arm hurts,ذراعي تؤلمني,phrases.pain,,,,,,,,,,,,,
+my back hurts,ظهري يؤلمني,phrases.pain,,,,,,,,,,,,,
+my back hurts a lot,ظهري يؤلمني كثيرا,phrases.pain,,,,,,,,,,,,,
+my head hurts,رأسي يؤلمني,phrases.pain,,,,,,,,,,,,,
+my leg hurts,ساقي تؤلمني,phrases.pain,,,,,,,,,,,,,
+my throat is sore,حلقي يؤلمني,phrases.pain,,,,,,,,,,,,,
+my tooth hurts,سني يؤلمني,phrases.pain,,,,,,,,,,,,,
+please take a deep breath,تنفس بعمق من فضلك,phrases.pain,,,,,,,,,,,,,
+take it twice a day after meals,تناوله مرتين يوميا بعد الوجبات,phrases.pain,,,,,,,,,,,,,
+you need to get plenty of rest,تحتاج إلى قسط كبير من الراحة,phrases.pain,,,,,,,,,,,,,

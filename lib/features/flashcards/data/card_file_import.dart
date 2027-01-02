@@ -62,10 +62,18 @@ abstract final class CardFileImport {
     try {
       final db = sqlite3.open(file.path, mode: OpenMode.readOnly);
       try {
-        final notes = db.select('SELECT flds, tags FROM notes ORDER BY id');
+        // Bounded: a crafted package must not load unbounded rows/fields.
+        // The database itself already passed the ZIP entry cap (64 MiB).
+        final notes = db.select('SELECT flds, tags FROM notes ORDER BY id LIMIT 100001');
+        if (notes.length > 100000) {
+          throw const CardFileException(CardFileError.unreadable);
+        }
         final rows = <List<String>>[];
         var width = 2;
         for (final r in notes) {
+          if ((r['flds'] as String).length > 200000) {
+            throw const CardFileException(CardFileError.unreadable);
+          }
           final fields = (r['flds'] as String).split('\u001f').map(_fromHtml).toList();
           if (fields.length > width) width = fields.length.clamp(2, 8);
           rows.add([...fields.take(8), (r['tags'] as String).trim()]);

@@ -44,28 +44,32 @@ class _ProviderSettingsSheetState extends ConsumerState<ProviderSettingsSheet> {
     super.dispose();
   }
 
-  Future<void> _save(bool hasKey) async {
+  Future<void> _save() async {
     if (!(_form.currentState?.validate() ?? false)) return;
     final l10n = context.l10n;
     setState(() => _busy = true);
     try {
       final remote = ref.read(remoteAssistantProvider);
-      if (_key.text.trim().isNotEmpty) await remote.saveKey(_key.text);
       final endpoint = _endpoint.text.trim();
       final model = _model.text.trim();
+      if (_key.text.trim().isNotEmpty) {
+        await remote.saveKey(_key.text, endpoint: endpoint);
+        if (!mounted) return;
+        ref.invalidate(assistantHasKeyProvider);
+      }
       await ref.read(settingsProvider.notifier).update((s) {
         final sameProvider =
-            AssistantEndpoint.host(s.assistantEndpoint) == AssistantEndpoint.host(endpoint);
+            AssistantEndpoint.origin(s.assistantEndpoint) == AssistantEndpoint.origin(endpoint);
         return s.copyWith(
           assistantEndpoint: endpoint,
           assistantModel: model,
-          // Consent is tied to one provider: a new host asks again.
+          // Consent is tied to one provider: a new origin asks again.
           assistantRemoteConsent: sameProvider && s.assistantRemoteConsent,
         );
       });
+      if (!mounted) return;
       ref.invalidate(assistantHasKeyProvider);
       _key.clear();
-      if (!mounted) return;
       showMessage(context, l10n.assistantProviderSaved);
       Navigator.of(context).pop();
     } on Object {
@@ -85,17 +89,28 @@ class _ProviderSettingsSheetState extends ConsumerState<ProviderSettingsSheet> {
       destructive: true,
     );
     if (!ok || !mounted) return;
-    await ref.read(remoteAssistantProvider).deleteKey();
-    await ref
-        .read(settingsProvider.notifier)
-        .update(
-          (s) =>
-              s.copyWith(assistantEndpoint: '', assistantModel: '', assistantRemoteConsent: false),
-        );
-    ref.invalidate(assistantHasKeyProvider);
-    if (!mounted) return;
-    showMessage(context, l10n.assistantProviderRemoved);
-    Navigator.of(context).pop();
+    setState(() => _busy = true);
+    try {
+      await ref.read(remoteAssistantProvider).deleteKey();
+      if (!mounted) return;
+      ref.invalidate(assistantHasKeyProvider);
+      await ref
+          .read(settingsProvider.notifier)
+          .update(
+            (s) => s.copyWith(
+              assistantEndpoint: '',
+              assistantModel: '',
+              assistantRemoteConsent: false,
+            ),
+          );
+      if (!mounted) return;
+      showMessage(context, l10n.assistantProviderRemoved);
+      Navigator.of(context).pop();
+    } on Object {
+      if (mounted) showMessage(context, l10n.errorSaveFailed);
+    } finally {
+      if (mounted) setState(() => _busy = false);
+    }
   }
 
   @override
@@ -108,10 +123,7 @@ class _ProviderSettingsSheetState extends ConsumerState<ProviderSettingsSheet> {
       key: _form,
       child: ToolSheetFrame(
         title: l10n.assistantProviderTitle,
-        footer: FilledButton(
-          onPressed: _busy ? null : () => _save(hasKey),
-          child: Text(l10n.actionSave),
-        ),
+        footer: FilledButton(onPressed: _busy ? null : _save, child: Text(l10n.actionSave)),
         children: [
           Text(l10n.assistantProviderHint, style: context.text.bodySmall),
           const SizedBox(height: Space.md),
@@ -150,7 +162,12 @@ class _ProviderSettingsSheetState extends ConsumerState<ProviderSettingsSheet> {
               prefixIcon: const Icon(Icons.key_rounded),
             ),
             validator: (v) =>
-                !hasKey && (v ?? '').trim().isEmpty ? l10n.assistantApiKeyRequired : null,
+                (v ?? '').trim().isEmpty &&
+                    (!hasKey ||
+                        AssistantEndpoint.origin(_endpoint.text) !=
+                            AssistantEndpoint.origin(settings.assistantEndpoint))
+                ? l10n.assistantApiKeyRequired
+                : null,
           ),
           const SizedBox(height: Space.sm),
           SwitchListTile(

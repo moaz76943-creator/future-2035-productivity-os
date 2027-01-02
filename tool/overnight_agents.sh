@@ -44,7 +44,7 @@ for item in "${BATCHES[@]}"; do
   fi
 
   log "▶️ بدء الدفعة: $BATCH_ID"
-  PROMPT="اقرأ packs/AGENT_EXPANSION_GUIDE.md و packs/LANGUAGE_RULES.md و packs/language_rules.json أولاً.
+  PROMPT="اقرأ packs/language_rules.json أولاً (الملف الوحيد للقواعد: السقوف والفلاتر وخصوصية كل لغة).
 المهمة المطلوبة الآن ($BATCH_ID): $TASK_DESC.
 شروط صارمة:
 1. تنسيق CSV بالأعمدة: tier,topic,lang,term,gender_article,pos,translation

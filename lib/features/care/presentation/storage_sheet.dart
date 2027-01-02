@@ -85,21 +85,25 @@ class _StorageSheetState extends ConsumerState<_StorageSheet> {
                   ),
                 ),
               if (phone.freeBytes >= 0)
-                _row(Icons.sd_storage_outlined, l10n.storageFree, formatBytes(phone.freeBytes)),
+                _row(
+                  Icons.sd_storage_outlined,
+                  l10n.storageFree,
+                  formatBytes(phone.freeBytes, number: (v, d) => fmt.number(v, decimals: d)),
+                ),
               _row(
                 Icons.image_outlined,
                 '${l10n.storagePictures} (${fmt.number(u.pictureCount)})',
-                formatBytes(u.pictureBytes),
+                formatBytes(u.pictureBytes, number: (v, d) => fmt.number(v, decimals: d)),
               ),
               _row(
                 Icons.perm_media_outlined,
                 '${l10n.storageCardMedia} (${fmt.number(u.mediaCount)})',
-                formatBytes(u.mediaBytes),
+                formatBytes(u.mediaBytes, number: (v, d) => fmt.number(v, decimals: d)),
               ),
               _row(
                 Icons.sticky_note_2_outlined,
                 '${l10n.storageText} (${fmt.number(u.noteCount)})',
-                formatBytes(u.notesBytes),
+                formatBytes(u.notesBytes, number: (v, d) => fmt.number(v, decimals: d)),
               ),
               const Divider(),
               if (u.unusedCount == 0)
@@ -109,7 +113,10 @@ class _StorageSheetState extends ConsumerState<_StorageSheet> {
                 )
               else ...[
                 Text(
-                  l10n.storageUnused(u.unusedCount, formatBytes(u.unusedBytes)),
+                  l10n.storageUnused(
+                    u.unusedCount,
+                    formatBytes(u.unusedBytes, number: (v, d) => fmt.number(v, decimals: d)),
+                  ),
                   key: const Key('storageUnused'),
                 ),
                 const SizedBox(height: Space.sm),

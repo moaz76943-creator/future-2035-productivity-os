@@ -1,56 +1,134 @@
-"""Language priority tiers, caps, and proficiency scales (CEFR/JLPT/HSK/TOPIK)."""
+"""Language ability classes, caps and proficiency scales (CEFR/JLPT/HSK/TOPIK), all read from the ONE rules file
+packs/language_rules.json (ability_classes, languages[code].ability, scales, branch_tiers, pivot_langs)."""
 import json
 import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CFG_PATH = os.path.normpath(os.path.join(HERE, '..', '..', '..', 'packs', 'expansion_config.json'))
+CFG_PATH = os.path.normpath(os.path.join(HERE, '..', '..', '..', 'packs', 'language_rules.json'))
 _CACHE = None
+_DEFAULT_CLASS = {'tier': 4, 'max_items': 4000, 'per_branch': 30, 'max_level': 3}
 
 
 def cfg():
     global _CACHE
     if _CACHE is None:
         try:
-            _CACHE = json.load(open(CFG_PATH, encoding='utf-8'))
+            with open(CFG_PATH, encoding='utf-8') as f:
+                _CACHE = json.load(f)
         except (OSError, ValueError):
             _CACHE = {}
     return _CACHE
 
 
+LANGS_PATH = os.path.normpath(os.path.join(HERE, '..', '..', '..', 'lib', 'l10n', 'languages.json'))
+_ALIASES = None
+
+
+def _norm(code):
+    return str(code).strip().replace('_', '-').lower()
+
+
+def _aliases():
+    """Declared spellings only: every rules key, plus the code, tag and
+    intl locale lib/l10n/languages.json declares for a registered
+    language (pa-Arab-PK and pa_Arab_PK are pa_Arab, pt-BR is pt because
+    the manifest says pt IS Brazilian, zh-TW is zh_Hant).  Nothing here
+    is derived by truncation, so an undeclared variant stays unknown
+    instead of quietly becoming its neighbour."""
+    global _ALIASES
+    if _ALIASES is None:
+        out = {}
+        for key in cfg().get('languages', {}):
+            out.setdefault(_norm(key), key)
+        try:
+            with open(LANGS_PATH, encoding='utf-8') as f:
+                manifest = json.load(f)
+        except (OSError, ValueError):
+            manifest = []
+        registered = set()
+        for row in manifest:
+            code = row.get('code')
+            if not code:
+                continue
+            registered.add(code)
+            for field in ('code', 'tag', 'intl'):
+                if row.get(field):
+                    out.setdefault(_norm(row[field]), code)
+        _ALIASES = (out, registered)
+    return _ALIASES
+
+
+def resolve_code(code):
+    """The rules-file code a declared spelling names, or None.
+
+    Raises LookupError in the two cases where a silent answer would be
+    a wrong language rather than a missing one: a registered language
+    with no entry in packs/language_rules.json, and an undeclared
+    variant of a known language (fr-BE, pa-Guru-PK, en-IN).  The old
+    code fell back to the base, so pa_Arab was handed the Gurmukhi
+    script and 'never Shahmukhi' for a day, ceb/nn/tg got an empty rule
+    line, and six Englishes took class A.  A wholly unknown code from
+    the historical seed CSVs (bo, cy, dv) still resolves to None and
+    gets the careful default, because no neighbour is being claimed.
+    """
+    aliases, registered = _aliases()
+    hit = aliases.get(_norm(code))
+    if hit is not None:
+        if hit in registered and hit not in cfg().get('languages', {}):
+            raise LookupError(
+                f"{code!r} is the registered language {hit!r}, which has no entry in "
+                "packs/language_rules.json. Write its own entry; do not let it "
+                "inherit a neighbour's script, class or rules.")
+        return hit
+    base = _norm(code).split('-')[0]
+    if base != _norm(code) and (base in aliases or base in {_norm(c) for c in registered}):
+        raise LookupError(
+            f"{code!r} is not a declared spelling of any language in "
+            "lib/l10n/languages.json or packs/language_rules.json, and its base "
+            f"{base!r} is known. Refusing to hand it {base!r}'s script, class or "
+            "rules: register the variant with its own entry, or pass the code "
+            "the manifest declares.")
+    return None
+
+
+def _entry(code):
+    resolved = resolve_code(code)
+    return cfg().get('languages', {}).get(resolved, {}) if resolved else {}
+
+
+def lang_script(code):
+    return _entry(code).get('script')
+
+
+def lang_class(code):
+    """Ability class letter of a language (A very natural ... D hard, V variant).
+
+    A registered language with no entry, and an undeclared variant of a
+    known one, raise in resolve_code; only a wholly unknown historical
+    code gets the default class."""
+    return _entry(code).get('ability') or cfg().get('default_rule_for_other_languages', {}).get('ability', 'D')
+
+
+def _class_cfg(code):
+    return cfg().get('ability_classes', {}).get(lang_class(code)) or _DEFAULT_CLASS
+
+
 def lang_tier(code):
-    tiers = cfg().get('tiers', {})
-    base = code.split('-')[0]
-    for t in ('1', '2'):
-        langs = tiers.get(t, {}).get('langs', [])
-        if code in langs or base in langs:
-            return int(t)
-    return 3
+    return int(_class_cfg(code).get('tier', 4))
 
 
 def lang_cap(code):
-    t = str(lang_tier(code))
-    d = cfg().get('tiers', {}).get(t, {'per_branch': 25, 'max_items': 625, 'max_level': 2})
-    ov = cfg().get('lang_overrides', {})
-    ov = ov.get(code) or ov.get(code.split('-')[0]) or {}
-    d = {**d, **ov}
+    """{'tier','per_branch','max_items','max_level'}: a CEILING per language. Packs already above it are left alone."""
+    d = _class_cfg(code)
     pb = int(os.environ.get('DF_WORDS_PER_BRANCH') or d.get('per_branch', 25))
-    return {'tier': int(t), 'per_branch': max(20, pb), 'max_items': int(d.get('max_items', pb * 25)), 'max_level': int(d.get('max_level', 2))}
-
-
-_RULES = None
+    known = _entry(code)   # a language the rules file does not know gets the most careful cap
+    return {'tier': int(d.get('tier', 4)), 'per_branch': max(20, pb), 'max_items': int(known.get('max_items') or 2500),
+            'max_level': int(d.get('max_level', 2))}
 
 
 def lang_rules(code, limit=1500):
     """The project's language-specific rules (packs/language_rules.json) as one prompt line."""
-    global _RULES
-    if _RULES is None:
-        try:
-            with open(os.path.join(os.path.dirname(CFG_PATH), 'language_rules.json'), encoding='utf-8') as f:
-                _RULES = json.load(f).get('languages', {})
-        except (OSError, ValueError):
-            _RULES = {}
-    e = _RULES.get(code) or _RULES.get(code.split('-')[0]) or {}
-    text = ' '.join(str(r) for r in e.get('rules', []))
+    text = ' '.join(str(r) for r in _entry(code).get('rules', []))
     return text[:limit]
 
 
@@ -65,14 +143,17 @@ def pivot_langs():
 
 
 def max_per_branch():
-    tiers = cfg().get('tiers', {})
-    vals = [int(v.get('per_branch', 40)) for v in tiers.values()] or [40]
+    classes = cfg().get('ability_classes', {})
+    vals = [int(v.get('per_branch', 40)) for v in classes.values()] or [40]
     return max(20, int(os.environ.get('DF_WORDS_PER_BRANCH') or max(vals)))
 
 
 def scale_for(code):
     scales = cfg().get('scales', {})
-    s = scales.get(code) or scales.get(code.split('-')[0]) or scales.get('default') or {'name': 'CEFR', 'labels': ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']}
+    # The resolved code or the file's declared default, never the base:
+    # zh_Hant has its own HSK entry, and zh-HK must raise rather than
+    # borrow Simplified's scale by truncation.
+    s = scales.get(resolve_code(code)) or scales.get('default') or {'name': 'CEFR', 'labels': ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']}
     return s['name'], s['labels']
 
 

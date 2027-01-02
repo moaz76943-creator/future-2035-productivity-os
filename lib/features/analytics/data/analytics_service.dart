@@ -3,35 +3,11 @@ import 'package:drift/drift.dart';
 import '../../../core/database/app_database.dart';
 import '../../../core/time/clock.dart';
 import '../../habits/data/habits_repository.dart';
+import '../domain/analytics_types.dart';
+
+export '../domain/analytics_types.dart';
 
 enum AnalyticsRange { week, month, quarter }
-
-class DayValue {
-  const DayValue(this.day, this.value);
-  final DateTime day;
-  final double value;
-}
-
-class ProjectSlice {
-  const ProjectSlice({
-    required this.projectId,
-    required this.name,
-    required this.color,
-    required this.seconds,
-  });
-  final String? projectId;
-  final String name;
-  final int? color;
-  final int seconds;
-}
-
-class ProjectCompletion {
-  const ProjectCompletion(this.project, this.total, this.done);
-  final ProjectRow project;
-  final int total;
-  final int done;
-  double get ratio => total == 0 ? 0 : done / total;
-}
 
 /// Every number here is derived from stored rows. Values that come from
 /// user-entered estimates are kept separate from measured values.
@@ -54,6 +30,12 @@ class AnalyticsSnapshot {
     required this.activeGoals,
     required this.focusByProject,
     required this.projects,
+    required this.againReviews,
+    required this.stuckSections,
+    required this.openedUnfinished,
+    required this.treatmentUnfinished,
+    required this.treatmentFailed,
+    required this.treatmentFinished,
   });
 
   final DateTime from;
@@ -91,6 +73,39 @@ class AnalyticsSnapshot {
   final List<ProjectCompletion> projects;
 
   double? get completionRate => tasksDue == 0 ? null : tasksDueCompleted / tasksDue;
+
+  /// Share of decided focus sessions that ran to completion, null when
+  /// no session was decided in the range. Zero sessions is unmeasured,
+  /// never 0%: a learner who never sat down did not fail every sitting.
+  double? get sessionCompletionRate {
+    final decided = completedSessions + interruptedSessions;
+    return decided == 0 ? null : completedSessions / decided;
+  }
+
+  /// Flashcard reviews rated "again" in the range.
+  final int againReviews;
+
+  /// Share of flashcard reviews rated "again", null with no reviews.
+  double? get againRate => reviewCount == 0 ? null : againReviews / reviewCount;
+
+  /// Language sections by how often graded answers there were "again",
+  /// worst first. Empty when nothing was graded in the range.
+  final List<StuckSection> stuckSections;
+
+  /// Content items opened in the range and not finished: started,
+  /// then left. The count itself is the signal; there is no rate to
+  /// invent a denominator for.
+  final int openedUnfinished;
+
+  /// Leech-treatment items started in the range and never finished,
+  /// and of the finished ones how many failed. [treatmentFailureRate]
+  /// is null when nothing finished.
+  final int treatmentUnfinished;
+  final int treatmentFailed;
+  final int treatmentFinished;
+
+  double? get treatmentFailureRate =>
+      treatmentFinished == 0 ? null : treatmentFailed / treatmentFinished;
 }
 
 class AnalyticsService {
@@ -189,10 +204,23 @@ class AnalyticsService {
               .get();
       final today = Days.startOfDay(_clock.now());
       var total = 0.0;
+      var counted = 0;
       for (final h in habits) {
         final counts = {for (final l in logs.where((l) => l.habitId == h.id)) l.day: l.count};
         final created = Days.startOfDay(h.createdAt.toLocal());
         final start = created.isAfter(from) ? created : from;
+        // A habit with no scheduled day in the window is unmeasured,
+        // not 0% consistent: averaging its zero in would punish the
+        // learner for days the habit never asked for.
+        var scheduled = false;
+        for (var d = start; !d.isAfter(today); d = Days.addDays(d, 1)) {
+          if (HabitMath.scheduledOn(h.weekdays, d)) {
+            scheduled = true;
+            break;
+          }
+        }
+        if (!scheduled) continue;
+        counted++;
         total += HabitMath.consistency(
           weekdayMask: h.weekdays,
           targetPerDay: h.targetPerDay,
@@ -201,7 +229,7 @@ class AnalyticsService {
           to: today,
         );
       }
-      habitConsistency = total / habits.length;
+      habitConsistency = counted == 0 ? null : total / counted;
     }
 
     // Flashcards
@@ -258,6 +286,57 @@ class AnalyticsService {
         ),
     ];
 
+    // Where the learner stumbles, from graded rows already on the
+    // phone. Local arithmetic only: no sending, no identifier, no
+    // tracking library, and a section with no answers stays absent
+    // instead of appearing as 0%.
+    final contentLogs =
+        await (_db.select(_db.contentReviewLogs)..where(
+              (r) =>
+                  r.reviewedAt.isBiggerOrEqualValue(fromUtc) &
+                  r.reviewedAt.isSmallerThanValue(toUtc),
+            ))
+            .get();
+    final bySection = <(String, String), ({int attempts, int again})>{};
+    for (final r in contentLogs) {
+      final k = (r.language, r.section);
+      final cur = bySection[k] ?? (attempts: 0, again: 0);
+      bySection[k] = (
+        attempts: cur.attempts + 1,
+        again: cur.again + (r.rating == 1 ? 1 : 0),
+      );
+    }
+    final stuck =
+        [
+          for (final e in bySection.entries)
+            StuckSection(
+              language: e.key.$1,
+              section: e.key.$2,
+              attempts: e.value.attempts,
+              again: e.value.again,
+            ),
+        ]..sort((a, b) {
+          final byRate = b.againRate.compareTo(a.againRate);
+          return byRate != 0 ? byRate : b.attempts.compareTo(a.attempts);
+        });
+
+    final progress =
+        await (_db.select(_db.learningProgress)..where(
+              (r) =>
+                  r.updatedAt.isBiggerOrEqualValue(fromUtc) &
+                  r.updatedAt.isSmallerThanValue(toUtc),
+            ))
+            .get();
+
+    final treatments =
+        await (_db.select(_db.contentTreatmentLogs)..where(
+              (r) =>
+                  r.startedAt.isBiggerOrEqualValue(fromUtc) &
+                  r.startedAt.isSmallerThanValue(toUtc),
+            ))
+            .get();
+    final treatmentFinished = treatments.where((r) => r.finishedAt != null).toList();
+
     return AnalyticsSnapshot(
       from: from,
       to: to,
@@ -284,6 +363,12 @@ class AnalyticsService {
       activeGoals: activeGoals,
       focusByProject: slices,
       projects: completion,
+      againReviews: reviews.where((r) => r.rating == 1).length,
+      stuckSections: stuck,
+      openedUnfinished: progress.where((r) => r.state != 'done').length,
+      treatmentUnfinished: treatments.length - treatmentFinished.length,
+      treatmentFailed: treatmentFinished.where((r) => r.result == 'failed').length,
+      treatmentFinished: treatmentFinished.length,
     );
   }
 }

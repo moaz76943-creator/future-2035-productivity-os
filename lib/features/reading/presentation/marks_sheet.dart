@@ -5,18 +5,24 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../../app/localization/app_format.dart';
 import '../../../core/design_system/components/app_sheet.dart';
+import '../../../shared/widgets/dialogs.dart';
 import '../application/reading_player.dart';
 
 Future<void> showMarksSheet(BuildContext context) => showAppSheet<void>(
   context: context,
   isScrollControlled: true,
   showDragHandle: true,
-  builder: (_) => const _MarksSheet(),
+  builder: (_) => _MarksSheet(hostContext: context),
 );
 
 /// Saved places and (for books) chapters; a tap jumps there and closes the sheet.
 class _MarksSheet extends ConsumerWidget {
-  const _MarksSheet();
+  const _MarksSheet({required this.hostContext});
+
+  /// The reader's context, kept so the undo SnackBar can be shown on the
+  /// reader after this sheet closes (a SnackBar raised from inside the
+  /// modal sheet would sit hidden behind it).
+  final BuildContext hostContext;
 
   String _snippet(String text, int at) {
     final end = (at + 60).clamp(0, text.length);
@@ -62,11 +68,20 @@ class _MarksSheet extends ConsumerWidget {
             trailing: IconButton(
               tooltip: l10n.actionDelete,
               icon: const Icon(Icons.close_rounded),
-              onPressed: () async {
-                final was = ref.read(readingPlayerProvider).start;
-                await player.seekOffset(b, play: false);
-                await player.toggleBookmark();
-                await player.seekOffset(was, play: false);
+              onPressed: () {
+                // One mistaken tap must not lose a saved place for good:
+                // snapshot the mark, delete it, and offer undo in place
+                // restoring the same offset.
+                final snippet = _snippet(state.text, b);
+                unawaited(player.setBookmark(b, false));
+                Navigator.of(context).pop();
+                if (hostContext.mounted) {
+                  showUndoSnack(
+                    hostContext,
+                    '${l10n.readingBookmarks} · $snippet',
+                    onUndo: () => unawaited(player.setBookmark(b, true)),
+                  );
+                }
               },
             ),
             onTap: () => go(b),

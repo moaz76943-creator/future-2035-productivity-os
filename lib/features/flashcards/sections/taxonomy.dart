@@ -35,7 +35,14 @@ class SecNode {
 /// tool/taxonomy/build.py). Pack keys are 'oldBranch.concept'; [remapKey] turns them into
 /// 'group.section.concept', the same for every language.
 class Taxonomy {
-  Taxonomy._(this.groups, this._defaults, this._split, this._legacy, this._oldSections) {
+  Taxonomy._(
+    this.groups,
+    this._defaults,
+    this._split,
+    this._legacy,
+    this._oldSections,
+    this._retired,
+  ) {
     for (final g in groups) {
       for (final s in g.children) {
         _sectionGroup[s.id] = g.id;
@@ -55,6 +62,10 @@ class Taxonomy {
 
   /// Earlier middle level: old section id -> its group id.
   final Map<String, String> _oldSections;
+
+  /// Sections split into several ('bedroom_bath' -> 'bedroom'): a saved edit follows the
+  /// first successor, unlike a leaf merged into a bigger section.
+  final Map<String, String> _retired;
   final _sectionGroup = <String, String>{};
   final _sections = <String, SecNode>{};
   final _byUid = <String, SecNode>{};
@@ -70,7 +81,8 @@ class Taxonomy {
       children: kids,
     );
     Map<String, String> strings(Object? v) => {
-      if (v is Map<String, dynamic>) for (final e in v.entries) e.key: '${e.value}',
+      if (v is Map<String, dynamic>)
+        for (final e in v.entries) e.key: '${e.value}',
     };
     List<SecNode> groupsOf(Map<String, dynamic> json) => [
       for (final g in (json['groups'] as List<dynamic>).cast<Map<String, dynamic>>())
@@ -86,11 +98,10 @@ class Taxonomy {
     return Taxonomy._(
       groups,
       strings(a['defaults']),
-      {
-        for (final e in (a['split'] as Map<String, dynamic>).entries) e.key: strings(e.value),
-      },
+      {for (final e in (a['split'] as Map<String, dynamic>).entries) e.key: strings(e.value)},
       strings(a['leaves']),
       strings(a['oldSections']),
+      strings(a['retired']),
     );
   }
 
@@ -111,7 +122,11 @@ class Taxonomy {
 
   String? groupOfSection(String id) => _sectionGroup[canonicalId(id)];
 
-  /// Today's uid for a uid saved by an older version ('l:bathroom' -> 'l:bedroom_bath'); a
+  /// Whether an edit saved on [uid] should follow it to today's uid. True for a section
+  /// that was split; a leaf merged into a bigger section keeps its cards, not its title.
+  bool editFollows(String uid) => uid.startsWith('l:') && _retired.containsKey(uid.substring(2));
+
+  /// Today's uid for a uid saved by an older version ('l:bedroom_bath' -> 'l:bedroom'); a
   /// removed middle level ('s:kitchen') maps to its group ('g:home'); anything else is unchanged.
   String migrateUid(String uid) {
     if (uid.startsWith('l:')) return 'l:${canonicalId(uid.substring(2))}';
@@ -130,7 +145,16 @@ class Taxonomy {
     final branch = key.substring(0, dot);
     final cid = key.substring(dot + 1);
     final fallback = _defaults[branch];
-    if (fallback == null) return key;
+    if (fallback == null) {
+      // Already in 'group.section' form, but the section may be retired: list maps built
+      // before the split still say 'home.bedroom_bath'.
+      final p = branch.split('.');
+      if (p.length == 2) {
+        final id = canonicalId(p[1]);
+        if (id != p[1] && _sectionGroup[id] == p[0]) return '${p[0]}.$id.$cid';
+      }
+      return key;
+    }
     final section = _split[branch]?[cid] ?? fallback;
     final group = _sectionGroup[section];
     return group == null ? key : '$group.$section.$cid';
@@ -163,9 +187,6 @@ class Taxonomy {
 
   /// English titles by id ('home', 'home.kitchen'), the fallback for every language.
   Map<String, String> get englishNames => {
-    for (final g in groups) ...{
-      g.id: g.en,
-      for (final s in g.children) '${g.id}.${s.id}': s.en,
-    },
+    for (final g in groups) ...{g.id: g.en, for (final s in g.children) '${g.id}.${s.id}': s.en},
   };
 }

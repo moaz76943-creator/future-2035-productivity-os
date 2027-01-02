@@ -1,0 +1,163 @@
+PART 1 of 12
+
+# Task: write vocabulary translations (CSV file)
+
+Below is a CSV. Columns: `english`, `arabic`, `topic`, then one column per language code:
+- `pa` = Punjabi (Gurmukhi script, India)
+- `te` = Telugu
+- `mr` = Marathi
+- `ta` = Tamil
+- `kn` = Kannada
+- `gu` = Gujarati
+- `ml` = Malayalam
+- `uz` = Uzbek (Latin)
+- `kk` = Kazakh (Cyrillic)
+- `ne` = Nepali
+- `hy` = Armenian (Eastern)
+- `ka` = Georgian
+- `mn` = Mongolian (Cyrillic, Khalkha)
+
+The ENGLISH text is the source of truth. The `arabic` column is only a hint; if it disagrees with the English, ignore it and translate the English. `topic` tells you the domain (e.g. study.business, phrases.shop_price).
+
+## How to translate (important)
+- Do NOT translate word by word. Give the natural, correct word or expression a native speaker would really use for that meaning in that topic. Respect each language's own grammar, idioms, politeness level, word order, and natural collocations (e.g. a phrase like "i would like a return ticket" must sound like what a native says at a ticket counter).
+- Pick the right sense using `topic` (a "bank" in study.geography is a river bank, "bat" in sports is not the animal).
+- Use the everyday, common, modern standard word. Avoid rare, literary, dialectal, or machine-sounding forms. Established loanwords are fine when that is what native speakers really say.
+- If you are not sure the word or phrase is correct and natural, LEAVE THE CELL EMPTY. Never guess and never fill a similar but different meaning. An empty cell is better than a wrong one.
+
+## Rules (strict)
+0. Never give two different English words the same translation unless they are true synonyms; if only one fits, leave the other empty. Never use a question mark of any kind (including the Armenian mark ՞). Use only each language's own script: no Hebrew, Telugu, Latin letters inside other scripts.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+
+## OUTPUT FORMAT
+Return the completed table as a downloadable **CSV file** (UTF-8) named `gemini_r4_01_of_12_completed.csv`. If you cannot attach a file, output only one CSV code block.
+
+## The CSV to complete
+
+english,arabic,topic,pa,te,mr,ta,kn,gu,ml,uz,kk,ne,hy,ka,mn
+i missed your call earlier,فاتتني مكالمتك سابقًا,phrases.call,,,,,,,,,,,,,
+i think you have the wrong number,أظن أن الرقم خاطئ,phrases.call,,,,,,,,,,,,,
+i will call you back,سأعاود الاتصال بك,phrases.call,,,,,,,,,,,,,
+i will call you back in ten minutes,سأعاود الاتصال بك بعد عشر دقائق,phrases.call,,,,,,,,,,,,,
+i will call you in the evening,سأتصل بك في المساء,phrases.call,,,,,,,,,,,,,
+i will call you tomorrow,سأتصل بك غدًا,phrases.call,,,,,,,,,,,,,
+let me call you from a better spot,دعني أتصل بك من مكان أفضل,phrases.call,,,,,,,,,,,,,
+please call me back,من فضلك اتصل بي مرة أخرى,phrases.call,,,,,,,,,,,,,
+please hold on,من فضلك انتظر على الخط,phrases.call,,,,,,,,,,,,,
+please hold on a moment,انتظر لحظة من فضلك,phrases.call,,,,,,,,,,,,,
+please hold the line,من فضلك انتظر على الخط,phrases.call,,,,,,,,,,,,,
+please transfer me to customer service,من فضلك حولني إلى خدمة العملاء,phrases.call,,,,,,,,,,,,,
+thank you for calling,شكرًا على اتصالك,phrases.call,,,,,,,,,,,,,
+who is calling,من المتصل,phrases.call,,,,,,,,,,,,,
+who is calling please,من المتصل من فضلك,phrases.call,,,,,,,,,,,,,
+i feel calm and relaxed,أشعر بالهدوء والاسترخاء,phrases.feel,,,,,,,,,,,,,
+i feel great today,أشعر بحال ممتازة اليوم,phrases.feel,,,,,,,,,,,,,
+i feel much better now,أشعر بتحسن كبير الآن,phrases.feel,,,,,,,,,,,,,
+i feel much more confident now,أشعر بثقة أكبر الآن,phrases.feel,,,,,,,,,,,,,
+i feel relaxed,أشعر بالراحة,phrases.feel,,,,,,,,,,,,,
+i need some sleep,أحتاج إلى النوم قليلًا,phrases.feel,,,,,,,,,,,,,
+i was really surprised,كانت مفاجأة حقيقية,phrases.feel,,,,,,,,,,,,,
+it does not matter to me,الأمر سيان بالنسبة لي,phrases.feel,,,,,,,,,,,,,
+it makes me very happy,هذا يسعدني كثيرًا,phrases.feel,,,,,,,,,,,,,
+that is a huge relief,يا له من ارتياح كبير,phrases.feel,,,,,,,,,,,,,
+that makes me happy,هذا يسعدني,phrases.feel,,,,,,,,,,,,,
+"good morning, everyone",صباح الخير للجميع,phrases.formal,,,,,,,,,,,,,
+i am available at your convenience,يمكنني التواصل في الوقت المناسب لك,phrases.formal,,,,,,,,,,,,,
+i am writing to inquire about this,أكتب للاستفسار عن هذا,phrases.formal,,,,,,,,,,,,,
+i appreciate your understanding,أقدّر تفهمك,phrases.formal,,,,,,,,,,,,,
+i hope this finds you well,آمل أن تكون بخير,phrases.formal,,,,,,,,,,,,,
+it is a pleasure to meet you,يسرّني لقاؤكم,phrases.formal,,,,,,,,,,,,,
+kindly confirm your attendance,يرجى تأكيد حضورك,phrases.formal,,,,,,,,,,,,,
+please accept our sincere apologies,يرجى قبول اعتذارنا الصادق,phrases.formal,,,,,,,,,,,,,
+please excuse the late reply,أعتذر عن تأخر الرد,phrases.formal,,,,,,,,,,,,,
+please find the attached document,تجد المستند المرفق,phrases.formal,,,,,,,,,,,,,
+thank you for coming,شكرًا لحضوركم,phrases.formal,,,,,,,,,,,,,
+thank you for your prompt reply,شكرا على ردك السريع,phrases.formal,,,,,,,,,,,,,
+we regret any inconvenience caused,نأسف على أي إزعاج,phrases.formal,,,,,,,,,,,,,
+we would be grateful for your assistance,سنكون ممتنين لمساعدتكم,phrases.formal,,,,,,,,,,,,,
+are we still on for tonight,هل ما زلنا على موعدنا الليلة,phrases.friends,,,,,,,,,,,,,
+do you have any siblings,هل لديك إخوة,phrases.friends,,,,,,,,,,,,,
+family always comes first,العائلة تأتي أولًا دائمًا,phrases.friends,,,,,,,,,,,,,
+he is my best friend,هو أعز أصدقائي,phrases.friends,,,,,,,,,,,,,
+how was your weekend,كيف كانت عطلة نهاية أسبوعك,phrases.friends,,,,,,,,,,,,,
+i am an only child,كانت مفاجأة حقيقية,phrases.friends,,,,,,,,,,,,,
+i am glad we stayed in touch,يسعدني أننا بقينا على تواصل,phrases.friends,,,,,,,,,,,,,
+i enjoy your company,أستمتع بصحبتك,phrases.friends,,,,,,,,,,,,,
+i had a lot of fun,استمتعت كثيرا,phrases.friends,,,,,,,,,,,,,
+i have a close friend,لدي صديق مقرب,phrases.friends,,,,,,,,,,,,,
+i have two brothers and one sister,لدي أخوان وأخت واحدة,phrases.friends,,,,,,,,,,,,,
+i have two children,لدي طفلان,phrases.friends,,,,,,,,,,,,,
+i miss my family,أشتاق إلى عائلتي,phrases.friends,,,,,,,,,,,,,
+i miss you,اشتقت إليك,phrases.friends,,,,,,,,,,,,,
+i really miss you,اشتقت إليك كثيرًا,phrases.friends,,,,,,,,,,,,,
+i trust you,أثق بك,phrases.friends,,,,,,,,,,,,,
+i will introduce you to my friends,سأعرفك على أصدقائي,phrases.friends,,,,,,,,,,,,,
+it is good to see you again,من الجيد رؤيتك مرة أخرى,phrases.friends,,,,,,,,,,,,,
+let us catch up soon,لنلتقِ قريبًا ونتحدث,phrases.friends,,,,,,,,,,,,,
+let us do something fun together,لنفعل شيئا ممتعا معا,phrases.friends,,,,,,,,,,,,,
+let us invite them over for dinner,لندعهم إلى العشاء,phrases.friends,,,,,,,,,,,,,
+let us stay in touch,لنبق على تواصل,phrases.friends,,,,,,,,,,,,,
+let us visit them this weekend,لنزرهم في عطلة هذا الأسبوع,phrases.friends,,,,,,,,,,,,,
+my parents live in,يسكن والداي في,phrases.friends,,,,,,,,,,,,,
+my parents live nearby,والداي يعيشان قريبًا,phrases.friends,,,,,,,,,,,,,
+say hello to everyone for me,سلم لي على الجميع,phrases.friends,,,,,,,,,,,,,
+thanks for always being there for me,شكرا لأنك دائما بجانبي,phrases.friends,,,,,,,,,,,,,
+thanks for being my friend,شكرا لصداقتك,phrases.friends,,,,,,,,,,,,,
+this is my brother,هذا أخي,phrases.friends,,,,,,,,,,,,,
+this is my sister,هذه أختي,phrases.friends,,,,,,,,,,,,,
+we are having a family gathering,سنقيم لقاء عائليا,phrases.friends,,,,,,,,,,,,,
+we are neighbors,نحن جيران,phrases.friends,,,,,,,,,,,,,
+we get along very well,نتفاهم جيدًا,phrases.friends,,,,,,,,,,,,,
+we grew up together,كبرنا معًا,phrases.friends,,,,,,,,,,,,,
+we have been friends for years,نحن أصدقاء منذ سنوات,phrases.friends,,,,,,,,,,,,,
+we have known each other for years,نعرف بعضنا منذ سنوات,phrases.friends,,,,,,,,,,,,,
+we keep in touch regularly,نتواصل بانتظام,phrases.friends,,,,,,,,,,,,,
+we meet every week,نلتقي كل أسبوع,phrases.friends,,,,,,,,,,,,,
+we should meet up soon,يجب أن نلتقي قريبا,phrases.friends,,,,,,,,,,,,,
+what are your friends like,كيف هم أصدقاؤك,phrases.friends,,,,,,,,,,,,,
+you are a great friend,صداقتك رائعة,phrases.friends,,,,,,,,,,,,,
+you can always count on me,يمكنك دائما الاعتماد علي,phrases.friends,,,,,,,,,,,,,
+enjoy the rest of your day,استمتع ببقية يومك,phrases.hello_bye,,,,,,,,,,,,,
+get home safely,عد إلى البيت بسلام,phrases.hello_bye,,,,,,,,,,,,,
+good to see you,سعدت برؤيتك,phrases.hello_bye,,,,,,,,,,,,,
+have a good evening,أتمنى لك مساءً جميلًا,phrases.hello_bye,,,,,,,,,,,,,
+have a great weekend,أتمنى لك عطلة أسبوع رائعة,phrases.hello_bye,,,,,,,,,,,,,
+have a lovely day,أتمنى لك يومًا جميلًا,phrases.hello_bye,,,,,,,,,,,,,
+have a safe trip home,رحلة آمنة إلى البيت,phrases.hello_bye,,,,,,,,,,,,,
+how are you doing,أتحدث الإنجليزية قليلًا,phrases.hello_bye,,,,,,,,,,,,,
+how have you been,كيف كانت أحوالك,phrases.hello_bye,,,,,,,,,,,,,
+how is it going,كيف تسير الأمور,phrases.hello_bye,,,,,,,,,,,,,
+i have to go now,يجب أن أذهب الآن,phrases.hello_bye,,,,,,,,,,,,,
+i will see you around,سأراك في الأرجاء,phrases.hello_bye,,,,,,,,,,,,,
+it was a pleasure seeing you again,سررت برؤيتك مجددًا,phrases.hello_bye,,,,,,,,,,,,,
+it was great seeing you,كان من الرائع رؤيتك,phrases.hello_bye,,,,,,,,,,,,,
+it was lovely to meet you,كان من الجميل لقاؤك,phrases.hello_bye,,,,,,,,,,,,,
+it was nice talking to you,سعدت بالحديث معك,phrases.hello_bye,,,,,,,,,,,,,
+it was nice to see you,سررت برؤيتك,phrases.hello_bye,,,,,,,,,,,,,
+keep in touch,ابقَ على تواصل,phrases.hello_bye,,,,,,,,,,,,,
+nice talking with you,سعدت بالحديث معك,phrases.hello_bye,,,,,,,,,,,,,
+please say hello to your family,سلّم لي على أسرتك,phrases.hello_bye,,,,,,,,,,,,,
+safe travels,رحلة آمنة,phrases.hello_bye,,,,,,,,,,,,,
+say hi to your family for me,سلم لي على عائلتك,phrases.hello_bye,,,,,,,,,,,,,
+see you next week,أراك الأسبوع القادم,phrases.hello_bye,,,,,,,,,,,,,
+see you on monday,أراك يوم الإثنين,phrases.hello_bye,,,,,,,,,,,,,
+talk to you later,أحدثك لاحقًا,phrases.hello_bye,,,,,,,,,,,,,
+welcome back,أهلًا بعودتك,phrases.hello_bye,,,,,,,,,,,,,
+can you give me the recipe,هل يمكنك إعطائي الوصفة,phrases.home_talk,,,,,,,,,,,,,
+can you help me with the cooking,هل يمكنك مساعدتي في الطبخ,phrases.home_talk,,,,,,,,,,,,,
+can you open the window,هل يمكنك فتح النافذة,phrases.home_talk,,,,,,,,,,,,,
+chop the onions finely,قطّع البصل ناعمًا,phrases.home_talk,,,,,,,,,,,,,
+could you close the door,هل يمكنك إغلاق الباب,phrases.home_talk,,,,,,,,,,,,,
+could you keep the noise down,هل يمكنك خفض الضوضاء,phrases.home_talk,,,,,,,,,,,,,
+could you take out the trash,هل يمكنك إخراج القمامة,phrases.home_talk,,,,,,,,,,,,,
+could you turn on the heating,هل يمكنك تشغيل التدفئة,phrases.home_talk,,,,,,,,,,,,,
+could you turn on the light,هل يمكنك تشغيل الضوء,phrases.home_talk,,,,,,,,,,,,,
+could you water the plants,هل يمكنك سقي النباتات,phrases.home_talk,,,,,,,,,,,,,
+did you lock the front door,هل أقفلت الباب الأمامي,phrases.home_talk,,,,,,,,,,,,,
+i am going to sweep the floor,سأكنس الأرضية,phrases.home_talk,,,,,,,,,,,,,

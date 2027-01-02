@@ -9,7 +9,7 @@ home.furniture,desk,γραφείο
 home.furniture,drawer,συρτάρι
 home.furniture,stool,σκαμπό
 home.furniture,armchair,πολυθρόνα
-home.furniture,cabinet,βιτρίνα
+home.furniture,cabinet,ντουλάπι
 home.furniture,shelf,ράφι
 home.furniture,dining table,τραπέζι τραπεζαρίας
 home.furniture,coffee table,τραπεζάκι σαλονιού
@@ -18,7 +18,7 @@ home.furniture,carpet,χαλί
 home.furniture,curtain,κουρτίνα
 home.furniture,cushion,διακοσμητικό μαξιλάρι
 home.furniture,bench,παγκάκι
-home.furniture,cupboard,μπουφές
+home.furniture,cupboard,ντουλάπι
 home.furniture,crib,βρεφικό κρεβάτι
 home.furniture,hanger,κρεμάστρα
 home.furniture,shoe rack,παπουτσοθήκη
@@ -65,7 +65,7 @@ home.tools_repair,paintbrush,πινέλο
 home.tools_repair,sandpaper,γυαλόχαρτο
 home.tools_repair,spirit level,αλφάδι
 home.tools_repair,flashlight,φακός
-home.tools_repair,extension cord,προέκταση
+home.tools_repair,extension cord,καλώδιο προέκτασης
 home.tools_repair,spanner,γερμανικό κλειδί
 home.tools_repair,chisel,καλέμι
 home.tools_repair,shovel,φτυάρι
@@ -75,7 +75,7 @@ home.electronics,television,τηλεόραση
 home.electronics,remote control,τηλεχειριστήριο
 home.electronics,computer,υπολογιστής
 home.electronics,laptop,φορητός υπολογιστής
-home.electronics,tablet,ταμπλέτα
+home.electronics,tablet,τάμπλετ
 home.electronics,mobile phone,κινητό τηλέφωνο
 home.electronics,charger,φορτιστής
 home.electronics,battery,μπαταρία
@@ -101,7 +101,7 @@ home.bedding_laundry,bed sheet,σεντόνι
 home.bedding_laundry,mattress,στρώμα
 home.bedding_laundry,quilt,πάπλωμα
 home.bedding_laundry,pillowcase,μαξιλαροθήκη
-home.bedding_laundry,duvet,παπλωματοθήκη
+home.bedding_laundry,duvet,πάπλωμα
 home.bedding_laundry,detergent,απορρυπαντικό
 home.bedding_laundry,washing machine,πλυντήριο ρούχων
 home.bedding_laundry,clothesline,σκοινί απλώματος
@@ -133,7 +133,7 @@ home.cooking_tools,tongs,λαβίδα
 home.cooking_tools,peeler,αποφλοιωτής
 home.cooking_tools,baking tray,ταψί
 home.cooking_tools,lid,καπάκι
-home.cooking_tools,mortar and pestle,γουδί
+home.cooking_tools,mortar and pestle,γουδί και γουδοχέρι
 home.cooking_tools,oven mitt,γάντι φούρνου
 home.cooking_tools,blender,μπλέντερ
 home.cooking_tools,strainer,σίτα
@@ -164,7 +164,7 @@ home.decor_light,vase,βάζο
 home.decor_light,picture frame,κορνίζα
 home.decor_light,painting,πίνακας
 home.decor_light,wallpaper,ταπετσαρία
-home.decor_light,clock,ρολόι τοίχου
+home.decor_light,clock,ρολόι
 home.decor_light,rug,ταπέτο
 home.decor_light,flower pot,γλάστρα
 home.decor_light,night light,φωτάκι νυκτός
@@ -265,7 +265,7 @@ life.sweets_snacks,jam,μαρμελάδα
 life.sweets_snacks,pudding,πουτίγκα
 life.sweets_snacks,sweet,γλυκό
 life.sweets_snacks,baklava,μπακλαβάς
-life.sweets_snacks,donut,λουκουμάς
+life.sweets_snacks,donut,ντόνατ
 life.sweets_snacks,dried fruit,αποξηραμένα φρούτα
 life.sweets_snacks,granola,γκρανόλα
 life.sweets_snacks,pancake,τηγανίτα
@@ -280,7 +280,7 @@ life.cooking_methods,grill,ψήνω στη σχάρα
 life.cooking_methods,steam,μαγειρεύω στον ατμό
 life.cooking_methods,roast,καβουρδίζω
 life.cooking_methods,stir,ανακατεύω
-life.cooking_methods,chop,ψιλοκόβω
+life.cooking_methods,chop,κόβω σε κομμάτια
 life.cooking_methods,slice,κόβω σε φέτες
 life.cooking_methods,peel,ξεφλουδίζω
 life.cooking_methods,mix,αναμειγνύω
@@ -340,7 +340,7 @@ life.personal_care,cotton,βαμβάκι
 life.personal_care,mouthwash,στοματικό διάλυμα
 life.personal_care,miswak,
 life.personal_care,face wash,καθαριστικό προσώπου
-life.personal_care,hand wash,υγρό σαπούνι
+life.personal_care,hand wash,υγρό σαπούνι χεριών
 life.personal_care,bath,λουτρό
 life.personal_care,haircut,κούρεμα
 life.personal_care,beard,γένια
@@ -368,7 +368,7 @@ life.medical,nurse,νοσοκόμα
 life.medical,dentist,οδοντίατρος
 life.medical,patient,ασθενής
 life.medical,prescription,συνταγή
-life.medical,surgery,χειρουργείο
+life.medical,surgery,εγχείρηση
 life.medical,recovery,ανάρρωση
 life.medical,healthy,υγιής
 life.personality,kind,καλοσυνάτος
@@ -411,7 +411,7 @@ life.relationships,grandmother,γιαγιά
 life.relationships,nephew,ανιψιός
 life.relationships,niece,ανιψιά
 life.relationships,twin,δίδυμο
-life.relationships,husband,άνδρας
+life.relationships,husband,σύζυγος
 life.relationships,wife,σύζυγος
 life.relationships,in-laws,πεθερικά
 life.relationships,stranger,ξένος
@@ -478,7 +478,7 @@ life.kids_play,swing,κούνια
 life.kids_play,playground,παιδική χαρά
 life.kids_play,kite,χαρταετός
 life.kids_play,balloon,μπαλόνι
-life.kids_play,crayon,κηρομπογιές
+life.kids_play,crayon,κηρομπογιά
 life.kids_play,coloring book,βιβλίο ζωγραφικής
 life.kids_play,story,ιστορία
 life.kids_play,hide and seek,κρυφτό
@@ -553,14 +553,14 @@ study.subjects,grammar,γραμματική
 study.subjects,art,τέχνη
 study.subjects,physical education,φυσική αγωγή
 study.subjects,computer science,πληροφορική
-study.subjects,economics,οικονομία
+study.subjects,economics,οικονομικά
 study.subjects,philosophy,φιλοσοφία
 study.subjects,psychology,ψυχολογία
 study.subjects,medicine,ιατρική
 study.subjects,engineering,μηχανική
 study.subjects,law,νομική
 study.subjects,astronomy,αστρονομία
-study.subjects,handwriting,γραφή
+study.subjects,handwriting,γραφικός χαρακτήρας
 study.subjects,reading,ανάγνωση
 study.subjects,spelling,ορθογραφία
 study.subjects,subject,μάθημα
@@ -570,7 +570,7 @@ study.math,subtraction,αφαίρεση
 study.math,multiplication,πολλαπλασιασμός
 study.math,division,διαίρεση
 study.math,fraction,κλάσμα
-study.math,decimal,δεκαδικός
+study.math,decimal,δεκαδικός αριθμός
 study.math,percentage,ποσοστό
 study.math,equation,εξίσωση
 study.math,angle,γωνία
@@ -647,7 +647,7 @@ study.phone_comm,video call,βιντεοκλήση
 study.phone_comm,ring,χτυπάω
 study.phone_comm,answer the phone,σηκώνω το τηλέφωνο
 study.phone_comm,hang up,κλείνω το τηλέφωνο
-study.phone_comm,busy line,κατειλημμένο
+study.phone_comm,busy line,κατειλημμένη γραμμή
 study.phone_comm,wrong number,λάθος νούμερο
 study.phone_comm,speak slowly,μιλήστε αργά
 study.phone_comm,repeat please,επαναλάβετε παρακαλώ
@@ -709,7 +709,7 @@ study.prepositions,during,κατά τη διάρκεια
 study.prepositions,until,μέχρι
 study.prepositions,across,απέναντι
 study.prepositions,through,μέσα από
-study.prepositions,towards,προς το
+study.prepositions,towards,προς
 study.prepositions,around,γύρω από
 study.verbs_motion,go,πηγαίνω
 study.verbs_motion,come,έρχομαι
@@ -775,7 +775,7 @@ study.business,deadline,προθεσμία
 study.business,budget,προϋπολογισμός
 study.business,client,πελάτης
 study.business,partner,συνεργάτης
-study.business,market,αγορά αγαθών
+study.business,market,αγορά
 study.business,product,προϊόν
 study.business,service,υπηρεσία
 study.business,report,αναφορά
@@ -795,7 +795,7 @@ study.documents,envelope,φάκελος
 study.documents,stamp,γραμματόσημο
 study.documents,copy,αντίγραφο
 study.documents,original,πρωτότυπο
-study.documents,application form,αίτηση
+study.documents,application form,έντυπο αίτησης
 study.documents,address,διεύθυνση
 study.documents,year of birth,έτος γέννησης
 study.documents,name,όνομα
@@ -813,7 +813,7 @@ study.media_news,newspaper,εφημερίδα
 study.media_news,magazine,περιοδικό
 study.media_news,radio,ραδιόφωνο
 study.media_news,television channel,τηλεοπτικό κανάλι
-study.media_news,headline,τίτλος
+study.media_news,headline,τίτλος είδησης
 study.media_news,article,άρθρο
 study.media_news,report,ρεπορτάζ
 study.media_news,journalist,δημοσιογράφος
@@ -852,7 +852,7 @@ study.language_learning,practice,εξάσκηση
 study.language_learning,lesson,μάθημα
 study.language_learning,accent,τόνος φωνής
 study.language_learning,native speaker,φυσικός ομιλητής
-study.language_learning,fluent,άνετος
+study.language_learning,fluent,ευχερής
 study.language_learning,beginner,αρχάριος
 study.language_learning,advanced,προχωρημένος
 study.language_learning,memorize,απομνημονεύω
@@ -867,7 +867,7 @@ study.exams_study,notebook,τετράδιο
 study.exams_study,textbook,σχολικό βιβλίο
 study.exams_study,timetable,ωρολόγιο πρόγραμμα
 study.exams_study,schedule,πρόγραμμα
-study.exams_study,revision,αναθεώρηση
+study.exams_study,revision,επανάληψη
 study.exams_study,score,βαθμολογία
 study.exams_study,diploma,δίπλωμα
 study.exams_study,degree,πτυχίο
@@ -942,7 +942,7 @@ study.calendar,second,δευτερόλεπτο
 study.calendar,noon,μεσημέρι
 study.calendar,midnight,μεσάνυχτα
 study.calendar,calendar,ημερολόγιο
-study.calendar,day of the month,ημερομηνία
+study.calendar,day of the month,ημέρα του μήνα
 study.calendar,holiday,γιορτή
 study.calendar,Ramadan,Ραμαζάνι
 study.calendar,Eid,Μπαϊράμι
@@ -1132,7 +1132,7 @@ world.buildings_places,library,βιβλιοθήκη
 world.buildings_places,post office,ταχυδρομείο
 world.buildings_places,police station,αστυνομικό τμήμα
 world.buildings_places,fire station,πυροσβεστικός σταθμός
-world.buildings_places,market place,λαϊκή αγορά
+world.buildings_places,market place,αγορά
 world.buildings_places,park,πάρκο
 world.buildings_places,museum,μουσείο
 world.buildings_places,stadium,στάδιο
@@ -1159,7 +1159,7 @@ world.vehicles,metro,μετρό
 world.vehicles,helicopter,ελικόπτερο
 world.vehicles,ambulance car,ασθενοφόρο
 world.vehicles,tractor,τρακτέρ
-world.vehicles,scooter,πατίνι
+world.vehicles,scooter,σκούτερ
 world.vehicles,rickshaw,ρίκσο
 world.vehicles,wheel,τροχός
 world.vehicles,engine,κινητήρας
@@ -1185,27 +1185,27 @@ world.airport,passenger,επιβάτης
 world.airport,departure,αναχώρηση
 world.airport,arrival,άφιξη
 world.airport,delay,καθυστέρηση
-world.airport,check-in,παράδοση αποσκευών
+world.airport,check-in,τσεκ-ιν
 world.airport,window seat,θέση δίπλα στο παράθυρο
 world.airport,security check,έλεγχος ασφαλείας
 world.airport,visa,βίζα
 world.airport,baggage claim,παραλαβή αποσκευών
 world.airport,take off,απογειώνομαι
 world.airport,land,προσγειώνομαι
-world.airport,round trip,εισιτήριο με επιστροφή
+world.airport,round trip,ταξίδι με επιστροφή
 world.airport,terminal,τερματικός σταθμός
 world.hotel_tourism,hotel,ξενοδοχείο
 world.hotel_tourism,room,δωμάτιο
 world.hotel_tourism,reception,ρεσεψιόν
 world.hotel_tourism,reservation,κράτηση δωματίου
-world.hotel_tourism,key card,κάρτα δωματίου
+world.hotel_tourism,key card,κάρτα-κλειδί
 world.hotel_tourism,breakfast included,πρωινό περιλαμβάνεται
 world.hotel_tourism,tourist,τουρίστας
 world.hotel_tourism,guide,ξεναγός
 world.hotel_tourism,tour,εκδρομή
 world.hotel_tourism,souvenir,σουβενίρ
 world.hotel_tourism,postcard,καρτ ποστάλ
-world.hotel_tourism,sightseeing,αξιοθέατα
+world.hotel_tourism,sightseeing,περιήγηση στα αξιοθέατα
 world.hotel_tourism,camera,φωτογραφική μηχανή
 world.hotel_tourism,map,χάρτης
 world.hotel_tourism,vacation,διακοπές
@@ -1358,7 +1358,7 @@ world.shapes_sizes,flat,επίπεδος
 world.shapes_sizes,deep hole,βαθιά τρύπα
 world.shapes_sizes,pattern,μοτίβο
 world.shapes_sizes,striped,ριγέ
-world.shapes_sizes,dotted,βούλες
+world.shapes_sizes,dotted,πουά
 world.shapes_sizes,size,μέγεθος
 world.shapes_sizes,shape,σχήμα
 world.shapes_sizes,corner point,κορυφή γωνίας
@@ -1468,7 +1468,7 @@ world.sea_life,crab animal,καβούρι
 world.sea_life,lobster,αστακός
 world.sea_life,seal,φώκια
 world.sea_life,turtle sea,θαλάσσια χελώνα
-world.sea_life,clam,μύδι
+world.sea_life,clam,αχιβάδα
 world.sea_life,seaweed,φύκια
 world.sea_life,fin,πτερύγιο
 world.sea_life,scales,λέπια
@@ -1562,7 +1562,7 @@ study.verbs_daily,sweep,σκουπίζω
 study.verbs_daily,pray,προσεύχομαι
 study.verbs_daily,rest,ξεκουράζομαι
 study.verbs_daily,born,γεννημένος
-study.verbs_daily,grow up,ενηλικιώνομαι
+study.verbs_daily,grow up,μεγαλώνω
 study.verbs_daily,die,πεθαίνω
 life.produce,grape,σταφύλι
 life.produce,apple,μήλο
@@ -1675,7 +1675,7 @@ home.electronics,microphone,μικρόφωνο
 home.electronics,webcam,διαδικτυακή κάμερα
 home.electronics,hard drive,σκληρός δίσκος
 home.electronics,wifi,ασύρματο δίκτυο
-home.electronics,bluetooth,μπλουτουθ
+home.electronics,bluetooth,μπλουτούθ
 home.electronics,touch screen,οθόνη αφής
 home.electronics,fan,ανεμιστήρας
 home.electronics,air conditioner,κλιματιστικό
@@ -1707,7 +1707,7 @@ life.drinks,pour water,ρίχνω νερό
 life.drinks,boiled water,βρασμένο νερό
 life.dairy_bakery,paneer,ινδικό τυρί
 life.dairy_bakery,naan,ψωμί νααν
-life.dairy_bakery,roti,πλακέ ψωμί
+life.dairy_bakery,roti,πλατύ ψωμί
 life.dairy_bakery,paratha,σφολιάτα ψωμί
 life.dairy_bakery,sandwich,σάντουιτς
 life.dairy_bakery,pizza,πίτσα
@@ -1717,10 +1717,10 @@ life.dairy_bakery,boiled egg,βραστό αυγό
 life.dairy_bakery,fried egg,τηγανητό αυγό
 life.dairy_bakery,whipped cream,σαντιγί
 life.dairy_bakery,loaf,καρβέλι
-life.dairy_bakery,crumb,ψίχουλα
+life.dairy_bakery,crumb,ψίχουλο
 life.dairy_bakery,crust,κόρα ψωμιού
 life.meat_fish,rice and chicken,ρύζι με κοτόπουλο
-life.meat_fish,fish curry,ψαρόσουπα
+life.meat_fish,fish curry,ψάρι με κάρι
 life.meat_fish,chicken breast,στήθος κοτόπουλου
 life.meat_fish,goat meat,κρέας κατσίκας
 life.meat_fish,sausage,λουκάνικο
@@ -1786,7 +1786,7 @@ life.shopping,try on,δοκιμάζω ρούχα
 life.shopping,fitting room,δοκιμαστήριο
 life.shopping,return,επιστροφή
 life.shopping,refund,επιστροφή χρημάτων
-life.shopping,online shopping,ηλεκτρονικό εμπόριο
+life.shopping,online shopping,διαδικτυακές αγορές
 life.shopping,delivery,παράδοση
 life.shopping,order online,παραγγέλνω διαδικτυακά
 life.shopping,shopping mall,εμπορικό κέντρο

@@ -1,0 +1,173 @@
+PART 16 of 45
+
+# Task: write vocabulary translations (CSV file)
+
+Below is a CSV. Columns: `english`, `arabic`, `topic`, then one column per language code:
+- `pa` = Punjabi (Gurmukhi script, India)
+- `te` = Telugu
+- `mr` = Marathi
+- `ta` = Tamil
+- `kn` = Kannada
+- `gu` = Gujarati
+- `ml` = Malayalam
+- `uz` = Uzbek (Latin)
+- `kk` = Kazakh (Cyrillic)
+- `ne` = Nepali
+- `hy` = Armenian (Eastern)
+- `ka` = Georgian
+- `mn` = Mongolian (Cyrillic, Khalkha)
+
+The ENGLISH text is the source of truth. In this round the `arabic` column is EMPTY: for a word with several meanings, translate its most common everyday meaning; a verb stays a verb (infinitive), an adjective an adjective. Skip (leave empty) names, brands and anything you are not sure is a real native word; never transliterate an English word just to fill a cell. The `arabic` column is only a hint; if it disagrees with the English, ignore it and translate the English. `topic` tells you the domain (e.g. study.business, phrases.shop_price).
+
+## How to translate (important)
+- Do NOT translate word by word. Give the natural, correct word or expression a native speaker would really use for that meaning in that topic. Respect each language's own grammar, idioms, politeness level, word order, and natural collocations (e.g. a phrase like "i would like a return ticket" must sound like what a native says at a ticket counter).
+- Pick the right sense using `topic` (a "bank" in study.geography is a river bank, "bat" in sports is not the animal).
+- Use the everyday, common, modern standard word. Avoid rare, literary, dialectal, or machine-sounding forms. Established loanwords are fine when that is what native speakers really say.
+- If you are not sure the word or phrase is correct and natural, LEAVE THE CELL EMPTY. Never guess and never fill a similar but different meaning. An empty cell is better than a wrong one.
+
+
+## Quality requirements for this round (read carefully, accuracy matters more than speed)
+- The target is 100% correct, natural translations. Translate the MEANING, never word by word and never by sound. Think about how a native speaker of that language would really say it in everyday speech, and respect the language's own grammar, register and politeness level.
+- If an English word has several meanings, use the most common everyday meaning (the `topic` column gives the part of speech: study.verbs_daily = verb, study.adjectives = adjective, study.adverbs = adverb, world.common_02 = noun or general word).
+- One concept = one natural word whenever the language has one. Give a short phrase (max 3 words) only when the language truly has no single word. Never write an explanation or definition in a cell.
+- LEAVE THE CELL EMPTY (do not guess) for: personal names, place names, company or brand names, abbreviations, internet slang, English-only interjections, swear words and insults, sexual content, graphic violence, religious terms, and any word you are not 100% sure about in that language. An empty cell is always better than a wrong one.
+- Do not transliterate the English word into the local script unless that transliteration is really the normal everyday word native speakers use (for example computer, radio, taxi). If a native word exists, use the native word.
+- Two different English words must not get the same translation unless they are real synonyms.
+- Each cell uses only that language's own script (Uzbek: Latin letters with the plain apostrophe ' for oʻ gʻ; Kazakh and Mongolian: Cyrillic; Armenian, Georgian, Gurmukhi, Telugu, Devanagari (mr, ne), Tamil, Kannada, Gujarati, Malayalam: their own scripts). No mixing of scripts inside one cell.
+- Kazakh: Kazakh Cyrillic letters (ә ғ қ ң ө ұ ү һ і). Mongolian: Khalkha Cyrillic (ө ү). Nepali and Marathi are different languages: do not copy one into the other. Telugu, Kannada, Tamil and Malayalam are different: do not copy between them.
+
+## Rules (strict)
+0. Never give two different English words the same translation unless they are true synonyms; if only one fits, leave the other empty. Never use a question mark of any kind (including the Armenian mark ՞). Use only each language's own script: no Hebrew, Telugu, Latin letters inside other scripts.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+
+## OUTPUT FORMAT
+Return the completed table as a downloadable **CSV file** (UTF-8) named `gemini_r8_16_of_45_completed.csv`. If you cannot attach a file, output only one CSV code block.
+
+## The CSV to complete
+english,arabic,topic,pa,te,mr,ta,kn,gu,ml,uz,kk,ne,hy,ka,mn
+theyre,,world.common_02,,,,,,,,,,,,,
+trance,,world.common_02,,,,,,,,,,,,,
+unconditional,,study.adjectives,,,,,,,,,,,,,
+unforgettable,,study.adjectives,,,,,,,,,,,,,
+volatility,,world.common_02,,,,,,,,,,,,,
+weaken,,study.verbs_daily,,,,,,,,,,,,,
+wen,,world.common_02,,,,,,,,,,,,,
+wouldnt,,world.common_02,,,,,,,,,,,,,
+abel,,world.common_02,,,,,,,,,,,,,
+accumulate,,study.verbs_daily,,,,,,,,,,,,,
+admirable,,study.adjectives,,,,,,,,,,,,,
+ama,,world.common_02,,,,,,,,,,,,,
+ammo,,world.common_02,,,,,,,,,,,,,
+anthology,,world.common_02,,,,,,,,,,,,,
+anyhow,,study.adverbs,,,,,,,,,,,,,
+ape,,world.common_02,,,,,,,,,,,,,
+ballistic,,study.adjectives,,,,,,,,,,,,,
+cameo,,world.common_02,,,,,,,,,,,,,
+chromosome,,world.common_02,,,,,,,,,,,,,
+concede,,study.verbs_daily,,,,,,,,,,,,,
+contestant,,world.common_02,,,,,,,,,,,,,
+contradictory,,world.common_02,,,,,,,,,,,,,
+converse,,world.common_02,,,,,,,,,,,,,
+corrosion,,world.common_02,,,,,,,,,,,,,
+dearly,,study.adverbs,,,,,,,,,,,,,
+defiance,,world.common_02,,,,,,,,,,,,,
+disposition,,world.common_02,,,,,,,,,,,,,
+eighteenth,,world.common_02,,,,,,,,,,,,,
+eleventh,,world.common_02,,,,,,,,,,,,,
+envoy,,world.common_02,,,,,,,,,,,,,
+expiration,,world.common_02,,,,,,,,,,,,,
+expressly,,study.adverbs,,,,,,,,,,,,,
+fabrication,,world.common_02,,,,,,,,,,,,,
+fascination,,world.common_02,,,,,,,,,,,,,
+formulation,,world.common_02,,,,,,,,,,,,,
+frontal,,world.common_02,,,,,,,,,,,,,
+goalie,,world.common_02,,,,,,,,,,,,,
+gwen,,world.common_02,,,,,,,,,,,,,
+hysterical,,study.adjectives,,,,,,,,,,,,,
+implant,,world.common_02,,,,,,,,,,,,,
+incompatible,,world.common_02,,,,,,,,,,,,,
+injunction,,world.common_02,,,,,,,,,,,,,
+innate,,study.adjectives,,,,,,,,,,,,,
+jude,,world.common_02,,,,,,,,,,,,,
+keynote,,world.common_02,,,,,,,,,,,,,
+kidnap,,study.verbs_daily,,,,,,,,,,,,,
+motivational,,study.adjectives,,,,,,,,,,,,,
+nightly,,world.common_02,,,,,,,,,,,,,
+noir,,world.common_02,,,,,,,,,,,,,
+patiently,,study.adverbs,,,,,,,,,,,,,
+paw,,world.common_02,,,,,,,,,,,,,
+placebo,,world.common_02,,,,,,,,,,,,,
+postpone,,study.verbs_daily,,,,,,,,,,,,,
+psych,,study.verbs_daily,,,,,,,,,,,,,
+punt,,world.common_02,,,,,,,,,,,,,
+repetition,,world.common_02,,,,,,,,,,,,,
+speculate,,study.verbs_daily,,,,,,,,,,,,,
+sublime,,world.common_02,,,,,,,,,,,,,
+terrestrial,,world.common_02,,,,,,,,,,,,,
+thug,,world.common_02,,,,,,,,,,,,,
+tit,,world.common_02,,,,,,,,,,,,,
+unnatural,,study.adjectives,,,,,,,,,,,,,
+unstoppable,,study.adjectives,,,,,,,,,,,,,
+virginity,,world.common_02,,,,,,,,,,,,,
+wharf,,world.common_02,,,,,,,,,,,,,
+alberto,,world.common_02,,,,,,,,,,,,,
+ambrose,,world.common_02,,,,,,,,,,,,,
+analyse,,study.verbs_daily,,,,,,,,,,,,,
+anomaly,,world.common_02,,,,,,,,,,,,,
+aperture,,world.common_02,,,,,,,,,,,,,
+apprenticeship,,world.common_02,,,,,,,,,,,,,
+aspire,,study.verbs_daily,,,,,,,,,,,,,
+breadth,,world.common_02,,,,,,,,,,,,,
+cleanse,,study.verbs_daily,,,,,,,,,,,,,
+concord,,world.common_02,,,,,,,,,,,,,
+connector,,world.common_02,,,,,,,,,,,,,
+consolidate,,study.verbs_daily,,,,,,,,,,,,,
+crave,,study.verbs_daily,,,,,,,,,,,,,
+dane,,world.common_02,,,,,,,,,,,,,
+dangerously,,study.adverbs,,,,,,,,,,,,,
+eddy,,world.common_02,,,,,,,,,,,,,
+elusive,,study.adjectives,,,,,,,,,,,,,
+espionage,,world.common_02,,,,,,,,,,,,,
+existential,,study.adjectives,,,,,,,,,,,,,
+experimentation,,world.common_02,,,,,,,,,,,,,
+fanny,,world.common_02,,,,,,,,,,,,,
+graft,,world.common_02,,,,,,,,,,,,,
+guise,,world.common_02,,,,,,,,,,,,,
+hush,,world.common_02,,,,,,,,,,,,,
+imitation,,world.common_02,,,,,,,,,,,,,
+immersion,,world.common_02,,,,,,,,,,,,,
+intrinsic,,world.common_02,,,,,,,,,,,,,
+irresistible,,world.common_02,,,,,,,,,,,,,
+landslide,,world.common_02,,,,,,,,,,,,,
+memorandum,,world.common_02,,,,,,,,,,,,,
+mermaid,,world.common_02,,,,,,,,,,,,,
+miriam,,world.common_02,,,,,,,,,,,,,
+moderation,,world.common_02,,,,,,,,,,,,,
+moroccan,,world.common_02,,,,,,,,,,,,,
+nobility,,world.common_02,,,,,,,,,,,,,
+notation,,world.common_02,,,,,,,,,,,,,
+ordeal,,world.common_02,,,,,,,,,,,,,
+paranormal,,study.adjectives,,,,,,,,,,,,,
+piston,,world.common_02,,,,,,,,,,,,,
+politely,,study.adverbs,,,,,,,,,,,,,
+puberty,,world.common_02,,,,,,,,,,,,,
+rethink,,world.common_02,,,,,,,,,,,,,
+rewrite,,world.common_02,,,,,,,,,,,,,
+rodeo,,world.common_02,,,,,,,,,,,,,
+shire,,world.common_02,,,,,,,,,,,,,
+slit,,world.common_02,,,,,,,,,,,,,
+taboo,,world.common_02,,,,,,,,,,,,,
+throttle,,world.common_02,,,,,,,,,,,,,
+turbulent,,study.adjectives,,,,,,,,,,,,,
+unbearable,,study.adjectives,,,,,,,,,,,,,
+underage,,study.adjectives,,,,,,,,,,,,,
+vaguely,,study.adverbs,,,,,,,,,,,,,
+vortex,,world.common_02,,,,,,,,,,,,,
+antibody,,world.common_02,,,,,,,,,,,,,
+apostle,,world.common_02,,,,,,,,,,,,,

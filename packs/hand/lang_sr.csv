@@ -128,12 +128,12 @@ home.cooking_tools,cutting board,даска за сечење
 home.cooking_tools,rolling pin,оклагија
 home.cooking_tools,measuring cup,мерна чаша
 home.cooking_tools,pressure cooker,експрес лонац
-home.cooking_tools,teapot,ибрик
+home.cooking_tools,teapot,чајник
 home.cooking_tools,tongs,хватаљка
 home.cooking_tools,peeler,гулилица
 home.cooking_tools,baking tray,плех за печење
 home.cooking_tools,lid,поклопац
-home.cooking_tools,mortar and pestle,аван
+home.cooking_tools,mortar and pestle,аван и тучак
 home.cooking_tools,oven mitt,рукавица за рерну
 home.cooking_tools,blender,блендер
 home.cooking_tools,strainer,сито
@@ -279,7 +279,7 @@ life.cooking_methods,bake,пећи
 life.cooking_methods,grill,роштиљати
 life.cooking_methods,steam,кувати на пари
 life.cooking_methods,roast,пећи у рерни
-life.cooking_methods,stir,мутити
+life.cooking_methods,stir,промешати
 life.cooking_methods,chop,сецкати
 life.cooking_methods,slice,сећи на кришке
 life.cooking_methods,peel,љуштити
@@ -344,7 +344,7 @@ life.personal_care,hand wash,течни сапун
 life.personal_care,bath,купање
 life.personal_care,haircut,шишање
 life.personal_care,beard,брада
-life.personal_care,clean hands,прање руку
+life.personal_care,clean hands,чисте руке
 life.personal_care,hygiene,хигијена
 life.personal_care,mirror,огледало
 life.medical,medicine,лек
@@ -447,7 +447,7 @@ life.shopping,closed,затворено
 life.hobbies,reading,читање
 life.hobbies,drawing,цртање
 life.hobbies,painting,сликање
-life.hobbies,photography,фотографија
+life.hobbies,photography,фотографисање
 life.hobbies,gardening,баштованство
 life.hobbies,cooking,кување
 life.hobbies,fishing,пецање
@@ -511,7 +511,7 @@ life.appearance,hat,шешир
 life.appearance,scarf,шал
 life.appearance,clean clothes,чиста одећа
 life.appearance,pale,блед
-life.appearance,tanned,препланулост
+life.appearance,tanned,преплануо
 life.appearance,wrinkle,бора
 life.appearance,face,лице
 life.appearance,height,висина
@@ -1597,7 +1597,7 @@ life.produce,green chili,зелена љута паприка
 life.spices_grains,oil,уље
 life.spices_grains,salt,со
 life.spices_grains,black pepper,црни бибер
-life.spices_grains,cumin,ким
+life.spices_grains,cumin,кумин
 life.spices_grains,turmeric,куркума
 life.spices_grains,cinnamon,цимет
 life.spices_grains,cardamom,кардамом
@@ -1721,7 +1721,7 @@ life.dairy_bakery,crumb,мрвице
 life.dairy_bakery,crust,кора
 life.meat_fish,rice and chicken,пиле са пиринчем
 life.meat_fish,fish curry,риба у сосу
-life.meat_fish,chicken breast,пилећи прси
+life.meat_fish,chicken breast,пилеће груди
 life.meat_fish,goat meat,козје месо
 life.meat_fish,sausage,кобасица
 life.meat_fish,fresh meat,свеже месо
@@ -1801,7 +1801,7 @@ life.hobbies,board game,друштвена игра
 life.hobbies,carrom,карам
 life.hobbies,ludo,лудо
 life.hobbies,jigsaw,пазл
-life.hobbies,embroidery,веза
+life.hobbies,embroidery,вез
 life.hobbies,pottery,грнчарство
 life.hobbies,woodwork,столарство
 life.hobbies,storytelling,причање прича

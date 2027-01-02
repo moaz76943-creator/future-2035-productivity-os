@@ -1661,7 +1661,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get themeLight => 'Lyst';
 
   @override
-  String get themeDark => 'Mørkt';
+  String get themeDark => 'Blødt';
 
   @override
   String get themeSystem => 'System';
@@ -2777,7 +2777,7 @@ class AppLocalizationsDa extends AppLocalizations {
       'Vælg sproget for hele appen. Navnene vises på deres eget sprog.';
 
   @override
-  String get settingsThemeHint => 'Lyst, mørkt eller som systemet';
+  String get settingsThemeHint => 'Vælg et tema';
 
   @override
   String settingsDecrease(String setting) {
@@ -3304,7 +3304,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get studyModeTyped => 'Skriv svaret';
 
   @override
-  String get studyModeChoice => 'Multiple choice';
+  String get studyModeChoice => 'Flere svarmuligheder';
 
   @override
   String get studyModeListening => 'Lytning';
@@ -3902,7 +3902,7 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get soundsWithFocusHint =>
-      'Dit mix starter med en fokussession og holder pause i pauserne.';
+      'Lydene starter sammen med din fokussession og stopper, mens du holder pause.';
 
   @override
   String get soundsSavedMixes => 'Gemte mix';
@@ -4307,12 +4307,6 @@ class AppLocalizationsDa extends AppLocalizations {
   @override
   String get faqSoundsA =>
       'Slå op til seks ægte optagelser til, indstil lydstyrken for hver, og gem mixet med et navn. De fortsætter i baggrunden, og en sovetimer kan stoppe dem. Der bruges ingen musik.';
-
-  @override
-  String get faqReadingQ => 'Hvordan læser jeg mine egne tekster?';
-
-  @override
-  String get faqReadingA => 'Åbn Læsestudiet, tilføj en tekst eller fil, og læs på din måde. Tryk på en sætning for at høre den og gemme den som kort. Rolige naturlyde kan spille, mens du læser.';
 
   @override
   String get faqCalendarQ => 'Kan kalenderen vise islamiske datoer?';
@@ -5513,4 +5507,11 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Standardbillede';
+
+  @override
+  String get faqReadingQ => 'Hvordan læser jeg mine egne tekster?';
+
+  @override
+  String get faqReadingA =>
+      'Åbn Læsestudiet, tilføj en tekst eller fil, og læs på din måde. Tryk på en sætning for at høre den og gemme den som kort. Rolige naturlyde kan spille, mens du læser.';
 }

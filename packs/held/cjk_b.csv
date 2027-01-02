@@ -1,0 +1,92 @@
+kind,lang,branch,en,word,reason
+word,ja,life.medical,illness,病気,word already in the language
+word,ko,life.medical,illness,질병,word already in the language
+word,zh_Hant,life.medical,illness,疾病,word already in the language
+word,ja,life.personal_care,shower gel,ボディソープ,word already in the language
+word,zh,life.personal_care,shower gel,沐浴露,word already in the language
+word,zh,life.personality,bravery,勇敢,word already in the language
+word,zh_Hant,life.personality,bravery,勇敢,word already in the language
+word,zh,life.personality,generosity,慷慨,word already in the language
+word,zh_Hant,life.personality,generosity,慷慨,word already in the language
+word,zh,life.personality,humility,谦虚,word already in the language
+word,zh_Hant,life.personality,humility,謙虛,word already in the language
+word,zh,life.personality,laziness,懒惰,word already in the language
+word,zh_Hant,life.personality,laziness,懶惰,word already in the language
+word,zh,life.personality,selfishness,自私,word already in the language
+word,zh_Hant,life.personality,selfishness,自私,word already in the language
+word,zh,life.personality,stubbornness,固执,word already in the language
+word,zh_Hant,life.personality,stubbornness,固執,word already in the language
+word,ja,life.produce,beet,ビーツ,word already in the language
+word,ko,life.produce,beet,비트,word already in the language
+word,ko,life.produce,corn on the cob,옥수수,word already in the language
+word,ja,life.restaurant,diner,食堂,word already in the language
+word,ko,life.restaurant,diner,식당,word already in the language
+word,ko,life.restaurant,portion,1인분,digits
+word,ja,life.restaurant,soup,スープ,word already in the language
+word,ko,life.restaurant,soup,수프,word already in the language
+word,zh,life.restaurant,specialty,特色菜,word already in the language
+word,zh_Hant,life.restaurant,specialty,特色菜,word already in the language
+word,zh,life.shopping,cart,购物车,word already in the language
+word,zh_Hant,life.shopping,cart,購物車,word already in the language
+word,ko,life.shopping,queue,줄,word already in the language
+word,ko,life.shopping,retail,소매,word already in the language
+word,ja,life.spices_grains,maize,とうもろこし,word already in the language
+word,ko,life.spices_grains,maize,옥수수,word already in the language
+word,zh,life.spices_grains,maize,玉米,word already in the language
+word,zh_Hant,life.spices_grains,maize,玉米,word already in the language
+word,zh,life.spices_grains,marjoram,牛至,word already in the language
+word,zh,life.spices_grains,vanilla,香草,word already in the language
+word,zh_Hant,life.spices_grains,vanilla,香草,word already in the language
+word,ja,life.sweets_snacks,icecream,アイスクリーム,word already in the language
+word,ko,life.sweets_snacks,icecream,아이스크림,word already in the language
+word,zh,life.sweets_snacks,icecream,冰淇淋,word already in the language
+word,zh_Hant,life.sweets_snacks,icecream,冰淇淋,word already in the language
+word,ja,phrases.meeting,could you repeat the question,質問をもう一度お願いします,word already in the language
+word,ko,phrases.meeting,could you repeat the question,질문을 다시 말씀해 주시겠어요,word already in the language
+word,ja,phrases.meeting,thanks everyone for joining,ご参加ありがとうございます,word already in the language
+word,ko,phrases.meeting,thanks everyone for joining,참석해 주셔서 감사합니다,word already in the language
+word,ja,study.calendar,century,世紀,word already in the language
+word,ko,study.calendar,century,세기,word already in the language
+word,ko,study.calendar,nightfall,해질녘,word already in the language
+word,zh,study.calendar,nightfall,黄昏,word already in the language
+word,zh_Hant,study.calendar,nightfall,黃昏,word already in the language
+word,ja,study.calendar,timeframe,期間,word already in the language
+word,ko,study.calendar,timeframe,기간,word already in the language
+word,ja,study.documents,id number,ID番号,not in Jpan script
+word,zh,study.exams_study,tuition,学费,word already in the language
+word,zh_Hant,study.exams_study,tuition,學費,word already in the language
+word,ja,study.grammar_links,additionally,さらに,word already in the language
+word,ko,study.grammar_links,alternatively,또는,word already in the language
+word,zh_Hant,study.grammar_links,alternatively,或者,word already in the language
+word,ja,study.grammar_links,consequently,その結果,word already in the language
+word,ko,study.grammar_links,consequently,그 결과,word already in the language
+word,ja,study.grammar_links,further,さらに,word already in the language
+word,ja,study.grammar_links,furthermore,その上,word already in the language
+word,ko,study.grammar_links,furthermore,게다가,word already in the language
+word,zh_Hant,study.grammar_links,furthermore,此外,word already in the language
+word,zh_Hant,study.grammar_links,nevertheless,儘管如此,word already in the language
+word,ja,study.grammar_links,similarly,同様に,same word as another concept in the topic
+word,ja,study.math,equals,等しい,word already in the language
+word,ko,study.math,prime number,소수,word already in the language
+word,ja,study.media_news,weather report,天気予報,word already in the language
+word,ko,study.media_news,weather report,일기예보,word already in the language
+word,zh,study.media_news,weather report,天气预报,word already in the language
+word,zh_Hant,study.media_news,weather report,天氣預報,word already in the language
+word,ja,study.numbers_time,biannual,年2回の,digits
+word,ko,study.numbers_time,biannual,연 2회의,digits
+word,ja,study.numbers_time,lag,遅延,word already in the language
+word,ko,study.numbers_time,lag,지연,word already in the language
+word,ja,study.numbers_time,sequential,連続した,word already in the language
+word,ja,study.opposites,adequate,十分な,word already in the language
+word,ko,study.opposites,adequate,충분한,word already in the language
+word,ja,study.opposites,ambiguous,あいまいな,word already in the language
+word,ko,study.opposites,ambiguous,모호한,word already in the language
+word,ja,study.opposites,authentic,本物の,word already in the language
+word,ko,study.opposites,authentic,진짜의,word already in the language
+word,ja,study.opposites,competent,有能な,word already in the language
+word,ko,study.opposites,competent,유능한,word already in the language
+word,ko,study.opposites,concise,간결한,word already in the language
+word,ko,study.polite_phrases,please let me know,알려 주세요,word already in the language
+word,ja,study.polite_phrases,thank you for your patience,お待ちいただきありがとうございます,word already in the language
+word,ko,study.polite_phrases,thank you for your patience,기다려 주셔서 감사합니다,word already in the language
+word,zh,study.polite_phrases,please find attached,请查收附件,word already in the language

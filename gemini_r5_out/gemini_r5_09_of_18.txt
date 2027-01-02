@@ -1,0 +1,170 @@
+PART 9 of 18
+
+# Task: write vocabulary translations (CSV file)
+
+Below is a CSV. Columns: `english`, `arabic`, `topic`, then one column per language code:
+- `pa` = Punjabi (Gurmukhi script, India)
+- `te` = Telugu
+- `mr` = Marathi
+- `ta` = Tamil
+- `kn` = Kannada
+- `gu` = Gujarati
+- `ml` = Malayalam
+- `uz` = Uzbek (Latin)
+- `kk` = Kazakh (Cyrillic)
+- `ne` = Nepali
+- `hy` = Armenian (Eastern)
+- `ka` = Georgian
+- `mn` = Mongolian (Cyrillic, Khalkha)
+
+The ENGLISH text is the source of truth. The `arabic` column is only a hint; if it disagrees with the English, ignore it and translate the English. `topic` tells you the domain (e.g. study.business, phrases.shop_price).
+
+## How to translate (important)
+- Do NOT translate word by word. Give the natural, correct word or expression a native speaker would really use for that meaning in that topic. Respect each language's own grammar, idioms, politeness level, word order, and natural collocations (e.g. a phrase like "i would like a return ticket" must sound like what a native says at a ticket counter).
+- Pick the right sense using `topic` (a "bank" in study.geography is a river bank, "bat" in sports is not the animal).
+- Use the everyday, common, modern standard word. Avoid rare, literary, dialectal, or machine-sounding forms. Established loanwords are fine when that is what native speakers really say.
+- If you are not sure the word or phrase is correct and natural, LEAVE THE CELL EMPTY. Never guess and never fill a similar but different meaning. An empty cell is better than a wrong one.
+
+## Rules (strict)
+0. Never give two different English words the same translation unless they are true synonyms; if only one fits, leave the other empty. Never use a question mark of any kind (including the Armenian mark ՞). Use only each language's own script: no Hebrew, Telugu, Latin letters inside other scripts.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+
+## OUTPUT FORMAT
+Return the completed table as a downloadable **CSV file** (UTF-8) named `gemini_r5_09_of_18_completed.csv`. If you cannot attach a file, output only one CSV code block.
+
+## The CSV to complete
+
+english,arabic,topic,pa,te,mr,ta,kn,gu,ml,uz,kk,ne,hy,ka,mn
+encryption,تشفير,study.computing,SKIP,,,SKIP,SKIP,SKIP,SKIP,,,SKIP,,,
+agreement,اتفاق,study.documents,SKIP,,,SKIP,SKIP,SKIP,SKIP,,,SKIP,,,
+granted,مسلم,study.grammar_links,SKIP,,,,,,,SKIP,SKIP,SKIP,SKIP,SKIP,
+hectare,هكتار,study.quantities,SKIP,,,SKIP,SKIP,SKIP,SKIP,,,SKIP,,,
+adjust,يضبط,study.verbs_daily,,,,SKIP,,,,SKIP,SKIP,SKIP,SKIP,SKIP,
+admit,اعترف,study.verbs_daily,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+adore,عشق,study.verbs_daily,SKIP,,,,SKIP,,SKIP,SKIP,,,SKIP,SKIP,
+advance,يتقدم,study.verbs_daily,SKIP,,,SKIP,,,,SKIP,SKIP,,SKIP,SKIP,
+amuse,سلّى,study.verbs_daily,SKIP,,SKIP,,SKIP,,SKIP,,,,SKIP,SKIP,
+announce,أعلن,study.verbs_daily,SKIP,,,,SKIP,,SKIP,,SKIP,,SKIP,SKIP,
+argue,يجادل,study.verbs_daily,,,,SKIP,,,,SKIP,SKIP,SKIP,SKIP,SKIP,
+arrange,يرتب,study.verbs_daily,SKIP,,,SKIP,,,,SKIP,SKIP,,SKIP,SKIP,
+attach,يرفق,study.verbs_daily,SKIP,,,,,,,SKIP,SKIP,SKIP,SKIP,SKIP,
+bathe,استحم,study.verbs_daily,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+bite,عض,study.verbs_daily,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+blame,لام,study.verbs_daily,,,,,SKIP,,SKIP,SKIP,SKIP,,SKIP,SKIP,
+bury,يدفن,study.verbs_daily,SKIP,,,SKIP,,,,SKIP,SKIP,SKIP,,SKIP,
+capture,يأسر,study.verbs_daily,SKIP,,,SKIP,,,,SKIP,SKIP,SKIP,SKIP,,
+challenge,يتحدى,study.verbs_daily,SKIP,,,SKIP,SKIP,SKIP,SKIP,,,SKIP,,,
+choke,اختنق,study.verbs_daily,,,SKIP,,SKIP,SKIP,,SKIP,,,SKIP,SKIP,
+collect,جمع,study.verbs_daily,,,,,SKIP,,SKIP,SKIP,SKIP,,SKIP,SKIP,
+command,أمر,study.verbs_daily,,,,,SKIP,,SKIP,SKIP,SKIP,,SKIP,SKIP,
+confess,يعترف,study.verbs_daily,SKIP,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,,
+control,تحكم,study.verbs_daily,,,,,SKIP,,SKIP,SKIP,SKIP,,SKIP,SKIP,
+cover,غطى,study.verbs_daily,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+crash,تحطم,study.verbs_daily,SKIP,,,,SKIP,,SKIP,SKIP,,,SKIP,SKIP,
+create,أبدع,study.verbs_daily,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+declare,أعلن,study.verbs_daily,SKIP,,,,SKIP,,SKIP,,SKIP,,SKIP,SKIP,
+defend,دافع,study.verbs_daily,SKIP,,,,SKIP,,SKIP,,SKIP,,SKIP,SKIP,
+discuss,ناقش,study.verbs_daily,SKIP,,,,SKIP,SKIP,,,SKIP,,SKIP,SKIP,
+embrace,يعانق,study.verbs_daily,,,,SKIP,,,,SKIP,SKIP,SKIP,SKIP,SKIP,
+emerge,يظهر,study.verbs_daily,,,,SKIP,,,,SKIP,SKIP,SKIP,SKIP,SKIP,
+encourage,يشجع,study.verbs_daily,,,,SKIP,,,,SKIP,SKIP,SKIP,SKIP,SKIP,
+exceed,تجاوز,study.verbs_daily,,,SKIP,,SKIP,,SKIP,SKIP,,,SKIP,SKIP,
+express,يعبر,study.verbs_daily,SKIP,,,SKIP,,,,SKIP,SKIP,,SKIP,SKIP,
+fade,يتلاشى,study.verbs_daily,,,,SKIP,,,,SKIP,SKIP,SKIP,SKIP,SKIP,
+fasten,يشدّ,study.verbs_daily,SKIP,,,SKIP,,,,SKIP,,SKIP,SKIP,SKIP,
+frighten,يخيف,study.verbs_daily,SKIP,,,SKIP,,,,SKIP,,SKIP,SKIP,SKIP,
+glow,توهج,study.verbs_daily,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+hang,علّق,study.verbs_daily,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+heal,شفي,study.verbs_daily,,,,,SKIP,SKIP,SKIP,SKIP,,,SKIP,SKIP,
+hold,أمسك,study.verbs_daily,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+hug,يعانق,study.verbs_daily,,,,SKIP,,,,SKIP,SKIP,SKIP,SKIP,SKIP,
+identify,يحدد,study.verbs_daily,SKIP,,,SKIP,,,,SKIP,SKIP,,SKIP,SKIP,
+include,يتضمن,study.verbs_daily,,,,SKIP,,,,SKIP,SKIP,SKIP,SKIP,SKIP,
+mend,يرقّع,study.verbs_daily,,,,SKIP,,,,SKIP,SKIP,SKIP,SKIP,SKIP,
+merge,اندمج,study.verbs_daily,SKIP,,,,SKIP,,SKIP,SKIP,,,SKIP,SKIP,
+mourn,حزن على,study.verbs_daily,SKIP,,,,SKIP,,SKIP,SKIP,,,SKIP,SKIP,
+observe,يلاحظ,study.verbs_daily,SKIP,,,SKIP,,,,SKIP,,SKIP,SKIP,SKIP,
+operate,يشغل,study.verbs_daily,SKIP,,,SKIP,,,,SKIP,,SKIP,SKIP,SKIP,
+pierce,يثقب,study.verbs_daily,SKIP,,,SKIP,,,,SKIP,,SKIP,SKIP,SKIP,
+pluck,نتف,study.verbs_daily,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+provide,وفّر,study.verbs_daily,,,SKIP,,SKIP,,SKIP,SKIP,,,SKIP,SKIP,
+pursue,يلاحق,study.verbs_daily,,,,SKIP,,,,SKIP,SKIP,SKIP,SKIP,SKIP,
+quit,ترك,study.verbs_daily,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+reach,يصل إلى,study.verbs_daily,SKIP,,,SKIP,,,,SKIP,,SKIP,SKIP,SKIP,
+reap,حصد,study.verbs_daily,,,,,SKIP,SKIP,SKIP,SKIP,,,SKIP,SKIP,
+recognize,يتعرف,study.verbs_daily,SKIP,,,SKIP,,,,SKIP,,SKIP,SKIP,SKIP,
+recover,يتعافى,study.verbs_daily,SKIP,,,SKIP,,,,SKIP,SKIP,SKIP,SKIP,,
+rejoice,يبتهج,study.verbs_daily,SKIP,,,SKIP,,,,SKIP,SKIP,,SKIP,SKIP,
+release,يطلق سراح,study.verbs_daily,SKIP,,,SKIP,,,,,SKIP,SKIP,SKIP,SKIP,
+remain,يبقى,study.verbs_daily,SKIP,,,SKIP,,,,SKIP,,SKIP,SKIP,SKIP,
+remove,يزيل,study.verbs_daily,SKIP,SKIP,SKIP,SKIP,SKIP,,,,,SKIP,,,
+rinse,يشطف,study.verbs_daily,SKIP,,,SKIP,,,,SKIP,,SKIP,SKIP,SKIP,
+roar,يزأر,study.verbs_daily,SKIP,,,SKIP,,,,,SKIP,SKIP,SKIP,SKIP,
+rub,يفرك,study.verbs_daily,SKIP,,,SKIP,,,,SKIP,,SKIP,SKIP,SKIP,
+rush,يندفع,study.verbs_daily,,,,SKIP,,,,SKIP,SKIP,SKIP,SKIP,SKIP,
+scare,أخاف,study.verbs_daily,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+scold,وبخ,study.verbs_daily,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+scrub,فرك,study.verbs_daily,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+shrink,يتقلص,study.verbs_daily,SKIP,,,SKIP,,,,SKIP,,SKIP,SKIP,SKIP,
+splash,رش,study.verbs_daily,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+split,يشق,study.verbs_daily,SKIP,,,SKIP,,,,SKIP,,SKIP,SKIP,SKIP,
+steal,يسرق,study.verbs_daily,,,,SKIP,,,,SKIP,SKIP,SKIP,SKIP,SKIP,
+sting,لدغ,study.verbs_daily,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+stuff,حشا,study.verbs_daily,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+surround,يحيط,study.verbs_daily,SKIP,,,SKIP,,,,SKIP,,SKIP,SKIP,SKIP,
+toss,رمى,study.verbs_daily,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+trace,تتبع,study.verbs_daily,SKIP,,,,SKIP,,SKIP,SKIP,,,SKIP,SKIP,
+transfer,نقل,study.verbs_daily,,,,,SKIP,SKIP,SKIP,SKIP,,,SKIP,SKIP,
+transform,يحول,study.verbs_daily,SKIP,,,SKIP,,,,SKIP,SKIP,,SKIP,SKIP,
+translate,يترجم,study.verbs_daily,,SKIP,,SKIP,SKIP,,,,SKIP,,SKIP,SKIP,
+tremble,يرتعش,study.verbs_daily,SKIP,,,,,,,SKIP,SKIP,SKIP,SKIP,SKIP,
+tug,جذب,study.verbs_daily,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+unlock,فتح القفل,study.verbs_daily,SKIP,,,,,,SKIP,SKIP,SKIP,,SKIP,SKIP,
+weave,ينسج,study.verbs_daily,SKIP,,,SKIP,,,,SKIP,SKIP,,SKIP,SKIP,
+wrap,يلفّ,study.verbs_daily,SKIP,,,SKIP,,,,SKIP,,SKIP,SKIP,SKIP,
+yell,صاح,study.verbs_daily,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+solve,يحل,study.verbs_mind,,,,SKIP,,,,SKIP,SKIP,SKIP,SKIP,SKIP,
+suppose,يفترض,study.verbs_mind,SKIP,,,SKIP,,,,,SKIP,SKIP,SKIP,SKIP,
+approach,اقترب,study.verbs_motion,,,,,SKIP,,SKIP,SKIP,SKIP,,SKIP,SKIP,
+dive,غطس,study.verbs_motion,,,,,SKIP,SKIP,SKIP,SKIP,,,SKIP,SKIP,
+glide,انزلق,study.verbs_motion,SKIP,,,,SKIP,SKIP,,SKIP,,,SKIP,SKIP,
+hop,قفز,study.verbs_motion,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+leap,وثب,study.verbs_motion,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+plunge,غطس,study.verbs_motion,,,,,SKIP,SKIP,SKIP,SKIP,,,SKIP,SKIP,
+shudder,ارتعد,study.verbs_motion,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+stoop,انحنى,study.verbs_motion,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+stroll,تنزه,study.verbs_motion,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+stumble,تعثر,study.verbs_motion,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+bumblebee,دبور,world.birds_insects,SKIP,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,,
+dove,يمامة,world.birds_insects,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+flea,برغوث,world.birds_insects,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+hornet,زنبور,world.birds_insects,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+lice,قمل,world.birds_insects,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+locust,جراد,world.birds_insects,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+mite,عث,world.birds_insects,,,,,,,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+quail,سمان,world.birds_insects,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+raven,غراب,world.birds_insects,SKIP,,,SKIP,,,,SKIP,SKIP,,SKIP,SKIP,
+stork,لقلق,world.birds_insects,SKIP,,,SKIP,,,,SKIP,,SKIP,SKIP,SKIP,
+tick,قرادة,world.birds_insects,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+lane,زقاق,world.city_directions,,SKIP,SKIP,SKIP,,,,,,SKIP,SKIP,SKIP,
+suburb,ضاحية,world.city_directions,SKIP,,,SKIP,,,,SKIP,,SKIP,SKIP,SKIP,
+action,فعل,world.common_01,SKIP,,,SKIP,SKIP,SKIP,SKIP,,,SKIP,,,
+food,طعام,world.common_01,SKIP,,,,,,,SKIP,SKIP,SKIP,SKIP,SKIP,
+human,بشري,world.common_01,SKIP,,,SKIP,SKIP,SKIP,SKIP,,,SKIP,,,
+medical,طبي,world.common_01,SKIP,,,SKIP,SKIP,SKIP,SKIP,,,SKIP,,,
+nickel,نيكل,world.common_01,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+rust,صدأ,world.common_01,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,
+sapphire,ياقوت أزرق,world.common_01,SKIP,,,,SKIP,SKIP,SKIP,,,,SKIP,SKIP,

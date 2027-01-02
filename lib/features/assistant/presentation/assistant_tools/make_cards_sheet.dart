@@ -143,6 +143,7 @@ class WorkloadSheet extends ConsumerWidget {
     final today = Days.startOfDay(now);
     return AsyncValueView<WorkloadOverview>(
       value: ref.watch(workloadProvider(sundayWeek)),
+      onRetry: () => ref.invalidate(workloadProvider(sundayWeek)),
       data: (w) => ToolSheetFrame(
         title: l10n.assistantWorkload,
         children: [

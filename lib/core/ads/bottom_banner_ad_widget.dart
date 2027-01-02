@@ -10,10 +10,19 @@ class BottomBannerAdWidget extends StatefulWidget {
     super.key,
     this.useProductionUnit = false,
     this.enableAds = const bool.fromEnvironment('ENABLE_ADS', defaultValue: true),
+    this.visible = true,
   });
 
   final bool useProductionUnit;
   final bool enableAds;
+
+  /// Whether the strip is on screen right now. The ad still loads while
+  /// stepped aside, but its platform view is only inserted while visible:
+  /// inserting it into a collapsed, semantics-hidden strip and later
+  /// revealing it crashes Flutter semantics geometry (Null check in
+  /// _updateSemanticsNodeGeometry, emulator runs 52106951848 and later).
+  /// Once inserted it stays inserted; hiding is collapse and clip only.
+  final bool visible;
 
   static const String _testBannerUnitId = 'ca-app-pub-3940256099942544/6300978111';
   static const String _prodBannerUnitId = 'ca-app-pub-1427592517924252/6106996237';
@@ -35,6 +44,11 @@ class BottomBannerAdWidget extends StatefulWidget {
 class _BottomBannerAdWidgetState extends State<BottomBannerAdWidget> {
   BannerAd? _bannerAd;
   bool _isLoaded = false;
+
+  /// Latched when the loaded ad's platform view first enters the tree
+  /// (only while visible); reset when that ad fails or is replaced, so a
+  /// fresh ad is again inserted only while visible.
+  bool _inserted = false;
   int _attempts = 0;
   Timer? _retry;
 
@@ -126,6 +140,7 @@ class _BottomBannerAdWidgetState extends State<BottomBannerAdWidget> {
             setState(() {
               _bannerAd = null;
               _isLoaded = false;
+              _inserted = false;
             });
             _scheduleRetry();
           }
@@ -164,6 +179,12 @@ class _BottomBannerAdWidgetState extends State<BottomBannerAdWidget> {
     if (!_canShowAds || !_isLoaded || _bannerAd == null) {
       return const SizedBox.shrink();
     }
+    if (!widget.visible && !_inserted) {
+      // Loaded while stepped aside: keep the platform view out of the
+      // tree until the strip is visible again (see [visible]).
+      return const SizedBox.shrink();
+    }
+    _inserted = true;
     return SizedBox(
       width: _bannerAd!.size.width.toDouble(),
       height: _bannerAd!.size.height.toDouble(),

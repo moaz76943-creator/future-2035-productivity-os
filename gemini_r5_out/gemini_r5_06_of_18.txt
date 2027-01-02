@@ -1,0 +1,170 @@
+PART 6 of 18
+
+# Task: write vocabulary translations (CSV file)
+
+Below is a CSV. Columns: `english`, `arabic`, `topic`, then one column per language code:
+- `pa` = Punjabi (Gurmukhi script, India)
+- `te` = Telugu
+- `mr` = Marathi
+- `ta` = Tamil
+- `kn` = Kannada
+- `gu` = Gujarati
+- `ml` = Malayalam
+- `uz` = Uzbek (Latin)
+- `kk` = Kazakh (Cyrillic)
+- `ne` = Nepali
+- `hy` = Armenian (Eastern)
+- `ka` = Georgian
+- `mn` = Mongolian (Cyrillic, Khalkha)
+
+The ENGLISH text is the source of truth. The `arabic` column is only a hint; if it disagrees with the English, ignore it and translate the English. `topic` tells you the domain (e.g. study.business, phrases.shop_price).
+
+## How to translate (important)
+- Do NOT translate word by word. Give the natural, correct word or expression a native speaker would really use for that meaning in that topic. Respect each language's own grammar, idioms, politeness level, word order, and natural collocations (e.g. a phrase like "i would like a return ticket" must sound like what a native says at a ticket counter).
+- Pick the right sense using `topic` (a "bank" in study.geography is a river bank, "bat" in sports is not the animal).
+- Use the everyday, common, modern standard word. Avoid rare, literary, dialectal, or machine-sounding forms. Established loanwords are fine when that is what native speakers really say.
+- If you are not sure the word or phrase is correct and natural, LEAVE THE CELL EMPTY. Never guess and never fill a similar but different meaning. An empty cell is better than a wrong one.
+
+## Rules (strict)
+0. Never give two different English words the same translation unless they are true synonyms; if only one fits, leave the other empty. Never use a question mark of any kind (including the Armenian mark ՞). Use only each language's own script: no Hebrew, Telugu, Latin letters inside other scripts.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+
+## OUTPUT FORMAT
+Return the completed table as a downloadable **CSV file** (UTF-8) named `gemini_r5_06_of_18_completed.csv`. If you cannot attach a file, output only one CSV code block.
+
+## The CSV to complete
+
+english,arabic,topic,pa,te,mr,ta,kn,gu,ml,uz,kk,ne,hy,ka,mn
+where is the nearest gas station,أين أقرب محطة وقود,phrases.transport,,,,,,,,,,,,,
+do not forget your umbrella,لا تنس مظلتك,phrases.weather,,,,,,,,,,,,,
+it is boiling hot today,الحر شديد اليوم,phrases.weather,,,,,,,,,,,,,
+it is pouring outside,المطر غزير في الخارج,phrases.weather,,,,,,,,,,,,,
+it is snowing heavily,الثلج يتساقط بغزارة,phrases.weather,,,,,,,,,,,,,
+it looks like it is going to rain,يبدو أنها ستمطر,phrases.weather,,,,,,,,,,,,,
+let us stay indoors today,لنبقَ في الداخل اليوم,phrases.weather,,,,,,,,,,,,,
+what is the temperature right now,ما درجة الحرارة الآن,phrases.weather,,,,,,,,,,,,,
+what is the weather like today,كيف حال الطقس اليوم,phrases.weather,,,,,,,,,,,,,
+do not give up,لا تستسلم,phrases.wishes,,,,,,,,,,,,,
+everything will be alright,كل شيء سيكون بخير,phrases.wishes,,,,,,,,,,,,,
+hard work always pays off,الاجتهاد يؤتي ثماره دائمًا,phrases.wishes,,,,,,,,,,,,,
+i am so happy for you,يسعدني كثيرا ما حدث لك,phrases.wishes,,,,,,,,,,,,,
+"keep going, you are almost there",واصل، أنت على وشك الوصول,phrases.wishes,,,,,,,,,,,,,
+keep up the good work,واصل العمل الجيد,phrases.wishes,,,,,,,,,,,,,
+stay focused on your goal,ركّز على هدفك,phrases.wishes,,,,,,,,,,,,,
+stay positive and patient,كن إيجابيًا وصبورًا,phrases.wishes,,,,,,,,,,,,,
+well done on your achievement,أحسنت على إنجازك,phrases.wishes,,,,,,,,,,,,,
+hijri calendar,التقويم الهجري,study.calendar,,,,,,,,,,,,,
+search engine,محرك بحث,study.computing,,,,,,,,,,,,,
+widget,أداة مصغرة,study.computing,,,,,,,,,,,,,
+full marks,الدرجة الكاملة,study.exams_study,,,,,,,,,,,,,
+mock test,اختبار تجريبي,study.exams_study,,,,,,,,,,,,,
+preposition word,حرف جر,study.language_learning,,,,,,,,,,,,,
+like button,إعجاب,study.media_news,,,,,,,,,,,,,
+binder,مجلد حلقي,study.office_tech,,,,,,,,,,,,,
+power strip,مشترك كهرباء,study.office_tech,,,,,,,,,,,,,
+area code,رمز المنطقة,study.phone_comm,,,,,,,,,,,,,
+dial,يطلب الرقم,study.phone_comm,,,,,,,,,,,,,
+group chat,دردشة جماعية,study.phone_comm,,,,,,,,,,,,,
+lock screen,شاشة القفل,study.phone_comm,,,,,,,,,,,,,
+mobile data,بيانات الجوال,study.phone_comm,,,,,,,,,,,,,
+mute,كتم الصوت,study.phone_comm,,,,,,,,,,,,,
+speaker phone,مكبر الصوت,study.phone_comm,,,,,,,,,,,,,
+compass box,علبة هندسة,study.school,,,,,,,,,,,,,
+environmental science,علوم البيئة,study.subjects,,,,,,,,,,,,,
+air hostess,مضيفة طيران,world.airport,,,,,,,,,,,,,
+boarding gate,بوابة الصعود,world.airport,,,,,,,,,,,,,
+business class,درجة رجال الأعمال,world.airport,,,,,,,,,,,,,
+cabin crew,طاقم الطائرة,world.airport,,,,,,,,,,,,,
+cancelled flight,رحلة ملغاة,world.airport,,,,,,,,,,,,,
+connecting flight,رحلة ترانزيت,world.airport,,,,,,,,,,,,,
+control tower,برج المراقبة,world.airport,,,,,,,,,,,,,
+direct flight,رحلة مباشرة,world.airport,,,,,,,,,,,,,
+duty free,سوق حرة,world.airport,,,,,,,,,,,,,
+economy class,الدرجة السياحية,world.airport,,,,,,,,,,,,,
+flight number,رقم الرحلة,world.airport,,,,,,,,,,,,,
+turbulence,اضطراب جوي,world.airport,,,,,,,,,,,,,
+robin,أبو الحناء,world.birds_insects,,,,,,,,,,,,,
+barber shop,صالون حلاقة,world.buildings_places,,,,,,,,,,,,,
+neem tree,شجرة النيم,world.plants_trees,,,,,,,,,,,,,
+halibut,هلبوت,world.sea_life,,,,,,,,,,,,,
+pearl oyster,محارة لؤلؤ,world.sea_life,,,,,,,,,,,,,
+milky way,درب التبانة,world.space,,,,,,,,,,,,,
+auto rickshaw,توك توك,world.vehicles,,,,,,,,,,,,,
+excavator,حفارة,world.vehicles,,,,,,,,,,,,,
+buffalo wild,جاموس بري,world.wild_animals,,,,,,,,,,,,,
+conveyor,سير ناقل,world.workplace_tools,,,,,,,,,,,,,
+stamp pad,وسادة ختم,world.workplace_tools,,,,,,,,,,,,,
+time card,بطاقة دوام,world.workplace_tools,,,,,,,,,,,,,
+notary,كاتب عدل,study.documents,,,,,,,,,,SKIP,,,
+recharge,إعادة الشحن,study.phone_comm,,,,,,,,,,SKIP,,,
+ringtone,نغمة الرنين,study.phone_comm,,,,,,,,,,SKIP,,,
+engage,يشرك,study.verbs_daily,,,,SKIP,,,,,,,,,
+juggle,لعب بالكرات,study.verbs_daily,,,,,,,,,,,,SKIP,
+neglect,يهمل,study.verbs_daily,,,,SKIP,,,,,,,,,
+trudge,مشى بتثاقل,study.verbs_motion,,,,,,,,,,,,SKIP,
+airline,شركة طيران,world.airport,,,,,,,,,,SKIP,,,
+wren,ذعرة,world.birds_insects,,,,,,,,,,,,SKIP,
+peepal,تين مقدس,world.plants_trees,,,,SKIP,,,,,,,,,
+squats,قرفصاء,world.sports_fitness,,,,,,,,,,SKIP,,,
+anteater,آكل النمل,world.wild_animals,,,,SKIP,,,,,,,,,
+armadillo,مدرع,world.wild_animals,,,,,,,,,,SKIP,,,
+moose,أيل,world.wild_animals,,,,,,,,,SKIP,,,,
+internship,تدريب عملي,world.workplace_tools,,,,SKIP,,,,,,,,,
+meanwhile,كيف تسير الأمور,phrases.reply,,,,SKIP,,,,SKIP,,,,,
+does this train stop at,هل يتوقف هذا القطار في,phrases.transport,,,,,,,,,,,SKIP,SKIP,
+which bus goes to,أي حافلة تذهب إلى,phrases.transport,,,,,,,,,,,SKIP,SKIP,
+alkali,قلوي,study.science_lab,,,,SKIP,,,,,,SKIP,,,
+belong,ينتمي,study.verbs_daily,,,,,,,SKIP,,,,SKIP,,
+starling,زرزور,world.birds_insects,,,,,,,,SKIP,,,,SKIP,
+chip,رقاقة,world.environment,,,,SKIP,,,,,,SKIP,,,
+yarrow,ألف ورقة,world.plants_trees,,,,,,,,,,,SKIP,SKIP,
+catfish,قرموط,world.sea_life,,,,SKIP,,,,,SKIP,,,,
+cod,سمك القد,world.sea_life,,,,,,,,SKIP,SKIP,,,,
+pike,سمك الرمح,world.sea_life,,,,,,,,SKIP,SKIP,,,,
+bulky,ضخم,world.shapes_sizes,,,,SKIP,,,,,,SKIP,,,
+kabaddi,كابادي,world.sports_fitness,,,,SKIP,,,,,,SKIP,,,
+clutch,دبرياج,world.vehicles,,,,SKIP,,,,,,SKIP,,,
+van,شاحنة صغيرة,world.vehicles,,,,SKIP,,,,,,SKIP,,,
+newt,سمندل,world.wild_animals,,,,,,,,,,,SKIP,SKIP,
+scaffold,سقالة,world.workplace_tools,,,,SKIP,,,,,,SKIP,,,
+soursop,جرافيولا,life.produce,,,SKIP,SKIP,,,SKIP,,,,,,
+al dente,ال دينتي,life.restaurant,,,,SKIP,,,,,,,SKIP,SKIP,
+carom seeds,بذور الكرم,life.spices_grains,,,,SKIP,,SKIP,SKIP,,,,,,
+galangal,خولنجان,life.spices_grains,,,,SKIP,,SKIP,SKIP,,,,,,
+garam masala,غارام ماسالا,life.spices_grains,,,,SKIP,,SKIP,SKIP,,,,,,
+marjoram,مردقوش,life.spices_grains,,,,SKIP,,,,SKIP,,,SKIP,,
+mung beans,فول المونج,life.spices_grains,,,,SKIP,,,SKIP,SKIP,,,,,
+trail mix,مكسرات مشكلة,life.sweets_snacks,,,,SKIP,,,,SKIP,,,SKIP,,
+glare,رمق بغضب,study.verbs_daily,SKIP,,,,SKIP,,SKIP,,,,,,
+haunt,طارد,study.verbs_daily,,,SKIP,,,,SKIP,,,,SKIP,,
+fidget,تململ,study.verbs_motion,,,,,SKIP,SKIP,,,,,,SKIP,
+skip,قفز بخفة,study.verbs_motion,,,,,,,SKIP,,,,SKIP,SKIP,
+sprawl,تمدد,study.verbs_motion,SKIP,,,,,,,,,,SKIP,SKIP,
+sprint,عدا بسرعة,study.verbs_motion,SKIP,,,,,,,SKIP,,,,SKIP,
+stride,خطوة واسعة,study.verbs_motion,SKIP,,,,SKIP,SKIP,,,,,,,
+mantis,سرعوف,world.birds_insects,,,,,,,,SKIP,,,SKIP,SKIP,
+pheasant,تدرج,world.birds_insects,,,,,,,,SKIP,,,SKIP,SKIP,
+weevil,سوسة,world.birds_insects,SKIP,,,,,SKIP,,,,,,SKIP,
+limestone,حجر جيري,world.common_01,,,,,,,SKIP,,,,SKIP,SKIP,
+shed,سقيفة,world.environment,SKIP,,,SKIP,,,,,,SKIP,,,
+duckling,فرخ بط,world.farm_animals,,,,,,,SKIP,,,,SKIP,SKIP,
+stallion,حصان فحل,world.farm_animals,,,,,,,SKIP,,,,SKIP,SKIP,
+clover,برسيم,world.plants_trees,SKIP,,,,,,,,,,SKIP,SKIP,
+nettle,قريص,world.plants_trees,,,,,,,SKIP,,,,SKIP,SKIP,
+anchovy,أنشوجة,world.sea_life,,,,SKIP,,,,,,,SKIP,SKIP,
+squid,حبار,world.sea_life,,,,SKIP,,,,SKIP,SKIP,,,,
+swordfish,سمك السيف,world.sea_life,,,,SKIP,,,,SKIP,,,,SKIP,
+baboon,بابون,world.wild_animals,,,,SKIP,,,,SKIP,SKIP,,,,

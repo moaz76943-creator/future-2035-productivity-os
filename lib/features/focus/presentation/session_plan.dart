@@ -333,26 +333,46 @@ class _PlanStepperState extends State<PlanStepper> {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final shown = widget.display(_value);
+    final value = ConstrainedBox(
+      constraints: const BoxConstraints(minWidth: 72),
+      child: Text(
+        shown,
+        textAlign: TextAlign.center,
+        style: context.text.titleMedium?.copyWith(
+          fontFeatures: const [FontFeature.tabularFigures()],
+        ),
+      ),
+    );
+    final controls = Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        _button(-1, Icons.remove_rounded, l10n.focusPlanDecrease(widget.label)),
+        Flexible(child: value),
+        _button(1, Icons.add_rounded, l10n.focusPlanIncrease(widget.label)),
+      ],
+    );
+    // At doubled text the label, the two 48px buttons and a value like
+    // "25 min" no longer share a 320px row: it overflowed by up to 42px
+    // (measured at 320px, text x2). Stack the label over the controls then;
+    // at normal text the row is unchanged.
+    final largeText = MediaQuery.textScalerOf(context).scale(1) > 1.3;
     return Semantics(
       label: widget.label,
       value: shown,
-      child: Row(
-        children: [
-          Expanded(child: Text(widget.label, style: context.text.bodyLarge, maxLines: 2)),
-          _button(-1, Icons.remove_rounded, l10n.focusPlanDecrease(widget.label)),
-          ConstrainedBox(
-            constraints: const BoxConstraints(minWidth: 72),
-            child: Text(
-              shown,
-              textAlign: TextAlign.center,
-              style: context.text.titleMedium?.copyWith(
-                fontFeatures: const [FontFeature.tabularFigures()],
-              ),
+      child: largeText
+          ? Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Text(widget.label, style: context.text.bodyLarge, maxLines: 2),
+                Align(alignment: AlignmentDirectional.centerEnd, child: controls),
+              ],
+            )
+          : Row(
+              children: [
+                Expanded(child: Text(widget.label, style: context.text.bodyLarge, maxLines: 2)),
+                controls,
+              ],
             ),
-          ),
-          _button(1, Icons.add_rounded, l10n.focusPlanIncrease(widget.label)),
-        ],
-      ),
     );
   }
 }

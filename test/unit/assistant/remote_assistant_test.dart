@@ -32,6 +32,13 @@ void main() {
         'https://',
         'https://user:pass@api.example.com',
         'javascript:alert(1)',
+        'https://example.org?api_key=private',
+        'https://example.org?access%5Ftoken=private',
+        'https://example.org?X-Amz-Signature=private',
+        'https://example.org?subscription-key=private',
+        'https://example.org?refresh_token=private',
+        'https://example.org#private',
+        'https://example.org:99999',
       ]) {
         expect(AssistantEndpoint.isValid(bad), isFalse, reason: bad);
       }
@@ -70,6 +77,85 @@ void main() {
         ],
       });
       await secrets.write(SecretKeys.assistantApiKey, 'sk-test');
+    });
+
+    test('saved credentials cannot follow another provider or port', () async {
+      final remote = build();
+      await remote.saveKey('example-key', endpoint: configured.assistantEndpoint);
+      expect(await remote.hasKey(endpoint: 'https://api.example.com:443/v1?api-version=1'), isTrue);
+      for (final endpoint in ['https://other.example.com', 'https://api.example.com:8443']) {
+        final changed = configured.copyWith(
+          assistantEndpoint: endpoint,
+          assistantRemoteConsent: true,
+        );
+        expect(await remote.isConfigured(changed), isFalse);
+        await expectLater(
+          remote.summarize(
+            text: 'private',
+            settings: changed,
+            askConsent: (_) async => ConsentDecision.once,
+          ),
+          throwsA(isA<AssistantNotConfigured>()),
+        );
+      }
+      expect(requests, isEmpty);
+      await remote.summarize(
+        text: 'note',
+        settings: configured,
+        askConsent: (_) async => ConsentDecision.once,
+      );
+      expect(requests.single.headers['Authorization'], 'Bearer example-key');
+    });
+
+    test('legacy consent requires confirming the destination before binding', () async {
+      final remote = build();
+      final restored = configured.copyWith(
+        assistantEndpoint: 'https://api.example.com:8443',
+        assistantRemoteConsent: true,
+      );
+      await remote.summarize(
+        text: 'note',
+        settings: restored,
+        askConsent: (host) async {
+          expect(host, 'api.example.com:8443');
+          return ConsentDecision.always;
+        },
+      );
+      expect(requests, hasLength(1));
+      expect(await remote.isConfigured(configured), isFalse);
+      expect(await remote.isConfigured(restored), isTrue);
+    });
+
+    test('one-time approval cannot reactivate consent from restored settings', () async {
+      final remote = build();
+      final restored = configured.copyWith(assistantRemoteConsent: true);
+      await remote.summarize(
+        text: 'note',
+        settings: restored,
+        askConsent: (_) async => ConsentDecision.once,
+      );
+      await expectLater(
+        remote.summarize(text: 'next', settings: restored, askConsent: (_) async => null),
+        throwsA(isA<AssistantConsentDeclined>()),
+      );
+      expect(requests, hasLength(1));
+    });
+
+    test('deleting the key during consent stops the request and migration', () async {
+      final remote = build();
+      await expectLater(
+        remote.summarize(
+          text: 'note',
+          settings: configured,
+          askConsent: (_) async {
+            await remote.deleteKey();
+            return ConsentDecision.once;
+          },
+        ),
+        throwsA(isA<AssistantNotConfigured>()),
+      );
+      expect(requests, isEmpty);
+      expect(await remote.hasKey(), isFalse);
     });
 
     test('declined consent sends no request', () async {
@@ -112,6 +198,7 @@ void main() {
 
     test('stored "do not ask again" skips the dialog', () async {
       final r = build();
+      await r.saveKey('sk-test', endpoint: configured.assistantEndpoint);
       var asked = false;
       await r.summarize(
         text: 'x',

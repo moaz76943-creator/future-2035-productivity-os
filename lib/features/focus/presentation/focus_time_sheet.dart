@@ -258,11 +258,13 @@ class _Slide extends StatelessWidget {
         Row(
           children: [
             Expanded(child: Text(label, style: context.text.titleSmall)),
-            Text(
-              display(v),
-              style: context.text.titleMedium?.copyWith(
-                color: ModuleHue.focus.a,
-                fontWeight: FontWeight.w700,
+            Flexible(
+              child: Text(
+                display(v),
+                style: context.text.titleMedium?.copyWith(
+                  color: ModuleHue.focus.a,
+                  fontWeight: FontWeight.w700,
+                ),
               ),
             ),
           ],

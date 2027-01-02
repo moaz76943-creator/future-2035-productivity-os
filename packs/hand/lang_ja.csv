@@ -46,7 +46,7 @@ home.house_rooms,entrance,玄関
 home.house_rooms,ceiling,天井
 home.house_rooms,floor,床
 home.house_rooms,wall,壁
-home.house_rooms,window sill,窓辺
+home.house_rooms,window sill,窓台
 home.tools_repair,hammer,ハンマー
 home.tools_repair,screwdriver,ドライバー
 home.tools_repair,wrench,レンチ
@@ -133,7 +133,7 @@ home.cooking_tools,tongs,トング
 home.cooking_tools,peeler,ピーラー
 home.cooking_tools,baking tray,天板
 home.cooking_tools,lid,ふた
-home.cooking_tools,mortar and pestle,すり鉢
+home.cooking_tools,mortar and pestle,すり鉢とすりこぎ
 home.cooking_tools,oven mitt,オーブンミット
 home.cooking_tools,blender,ミキサー
 home.cooking_tools,strainer,こし器
@@ -561,7 +561,7 @@ study.subjects,engineering,工学
 study.subjects,law,法律
 study.subjects,astronomy,天文学
 study.subjects,handwriting,手書き
-study.subjects,reading,国語の授業
+study.subjects,reading,読解
 study.subjects,spelling,つづり
 study.subjects,subject,教科
 study.math,number,数
@@ -571,7 +571,7 @@ study.math,multiplication,掛け算
 study.math,division,割り算
 study.math,fraction,分数
 study.math,decimal,小数
-study.math,percentage,パーセント
+study.math,percentage,百分率
 study.math,equation,方程式
 study.math,angle,角度
 study.math,triangle,三角形
@@ -812,7 +812,7 @@ study.media_news,news,ニュース
 study.media_news,newspaper,新聞
 study.media_news,magazine,雑誌
 study.media_news,radio,ラジオ
-study.media_news,television channel,テレビ局
+study.media_news,television channel,テレビチャンネル
 study.media_news,headline,見出し
 study.media_news,article,記事
 study.media_news,report,報道
@@ -880,7 +880,7 @@ study.exams_study,university,大学
 study.exams_study,school,学校
 study.exams_study,research,研究
 study.exams_study,knowledge,知識
-study.exams_study,concentrate,集中力
+study.exams_study,concentrate,集中する
 study.quantities,a lot,たくさん
 study.quantities,a little,少し
 study.quantities,many,多くの
@@ -1205,7 +1205,7 @@ world.hotel_tourism,guide,ガイド
 world.hotel_tourism,tour,ツアー
 world.hotel_tourism,souvenir,お土産
 world.hotel_tourism,postcard,絵はがき
-world.hotel_tourism,sightseeing,名所
+world.hotel_tourism,sightseeing,観光
 world.hotel_tourism,camera,旅行用カメラ
 world.hotel_tourism,map,市街地図
 world.hotel_tourism,vacation,休暇
@@ -1544,7 +1544,7 @@ study.verbs_daily,wake up,目を覚ます
 study.verbs_daily,wear,着る
 study.verbs_daily,open,開ける
 study.verbs_daily,close,閉める
-study.verbs_daily,buy,買い物をする
+study.verbs_daily,buy,買う
 study.verbs_daily,pay for,代金を払う
 study.verbs_daily,meet,会う
 study.verbs_daily,visit,訪ねる
@@ -1724,7 +1724,7 @@ life.meat_fish,fish curry,魚カレー
 life.meat_fish,chicken breast,鶏むね肉
 life.meat_fish,goat meat,ヤギ肉
 life.meat_fish,sausage,ソーセージ
-life.meat_fish,fresh meat,生肉
+life.meat_fish,fresh meat,新鮮な肉
 life.meat_fish,fishing net,漁網
 life.meat_fish,fishbone,魚の骨
 life.meat_fish,egg,食材の卵

@@ -1,0 +1,163 @@
+PART 1 of 2
+
+# Task: write vocabulary translations (CSV file)
+
+Below is a CSV. Columns: `english`, `arabic`, `topic`, then one column per language code:
+- `pa` = Punjabi (Gurmukhi script, India)
+- `te` = Telugu
+- `mr` = Marathi
+- `ta` = Tamil
+- `kn` = Kannada
+- `gu` = Gujarati
+- `ml` = Malayalam
+- `uz` = Uzbek (Latin)
+- `kk` = Kazakh (Cyrillic)
+- `ne` = Nepali
+- `hy` = Armenian (Eastern)
+- `ka` = Georgian
+- `mn` = Mongolian (Cyrillic, Khalkha)
+
+The ENGLISH text is the source of truth. The `arabic` column is only a hint; if it disagrees with the English, ignore it and translate the English. `topic` tells you the domain (e.g. study.business, phrases.shop_price).
+
+## How to translate (important)
+- Do NOT translate word by word. Give the natural, correct word or expression a native speaker would really use for that meaning in that topic. Respect each language's own grammar, idioms, politeness level, word order, and natural collocations (e.g. a phrase like "i would like a return ticket" must sound like what a native says at a ticket counter).
+- Pick the right sense using `topic` (a "bank" in study.geography is a river bank, "bat" in sports is not the animal).
+- Use the everyday, common, modern standard word. Avoid rare, literary, dialectal, or machine-sounding forms. Established loanwords are fine when that is what native speakers really say.
+- If you are not sure the word or phrase is correct and natural, LEAVE THE CELL EMPTY. Never guess and never fill a similar but different meaning. An empty cell is better than a wrong one.
+
+## Rules (strict)
+0. Never give two different English words the same translation unless they are true synonyms; if only one fits, leave the other empty. Never use a question mark of any kind (including the Armenian mark ՞). Use only each language's own script: no Hebrew, Telugu, Latin letters inside other scripts.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+
+## OUTPUT FORMAT
+Return the completed table as a downloadable **CSV file** (UTF-8) named `gemini_r6_01_of_02_completed.csv`. If you cannot attach a file, output only one CSV code block.
+
+## The CSV to complete
+
+english,arabic,topic,pa,te,mr,ta,kn,gu,ml,uz,kk,ne,hy,ka,mn
+auto rickshaw,توك توك,world.vehicles,,,,,,,,,,,,,
+wren,ذعرة,world.birds_insects,,,,,,,,,SKIP,,SKIP,SKIP,
+ramekin,قالب رامكين,home.kitchen,,,,SKIP,,,,SKIP,,,,SKIP,SKIP
+kale,كرنب أجعد,life.produce,,,,SKIP,,,,SKIP,,,SKIP,SKIP,
+robin,أبو الحناء,world.birds_insects,,,,,,,,SKIP,SKIP,,SKIP,SKIP,
+rapids,منحدرات مائية,world.geography,,,,,,,,,SKIP,,SKIP,SKIP,SKIP
+halibut,هلبوت,world.sea_life,,,,,,,,SKIP,SKIP,,SKIP,SKIP,
+pinafore,مريلة,life.clothing,,,,SKIP,,,SKIP,SKIP,SKIP,,,SKIP,
+meatloaf,رغيف لحم,life.meat_fish,,,,SKIP,,,,SKIP,SKIP,,SKIP,SKIP,
+soursop,جرافيولا,life.produce,,SKIP,SKIP,SKIP,,SKIP,SKIP,,,,,,
+watercress,جرجير الماء,life.produce,,,,SKIP,,,,SKIP,,SKIP,SKIP,SKIP,
+al dente,ال دينتي,life.restaurant,,,,SKIP,,,,SKIP,SKIP,,SKIP,SKIP,
+juggle,لعب بالكرات,study.verbs_daily,,,,,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+jay,قيق,world.birds_insects,,,,,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+magpie,عقعق,world.birds_insects,,,,,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+pheasant,تدرج,world.birds_insects,,,,,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+thrush,سمنة,world.birds_insects,,,,,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+boulevard,شارع عريض,world.environment,,,,,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+ivy,لبلاب,world.plants_trees,,,,,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+thistle,شوك,world.plants_trees,,,,,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+yarrow,ألف ورقة,world.plants_trees,,,,,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+cod,سمك القد,world.sea_life,,,,,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+herring,رنجة,world.sea_life,,,,,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+perch,سمك الفرخ,world.sea_life,,,,,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+pike,سمك الرمح,world.sea_life,,,,,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+trout,سمك السلمون المرقط,world.sea_life,,,,,,,,SKIP,SKIP,SKIP,SKIP,SKIP,
+ferret,نمس,world.wild_animals,,,,SKIP,,,,SKIP,SKIP,SKIP,,SKIP,
+lynx,وشق,world.wild_animals,,,,,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+moose,أيل,world.wild_animals,,,,,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+newt,سمندل,world.wild_animals,,,,,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+skunk,ظربان,world.wild_animals,,,,,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+arugula,جرجير,life.produce,,,,SKIP,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+brussels sprout,كرنب بروكسل,life.produce,,,,SKIP,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+parsnip,جزر أبيض,life.produce,,,,SKIP,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+marjoram,مردقوش,life.spices_grains,,,,SKIP,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+tarragon,طرخون,life.spices_grains,,,,SKIP,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+mite,عث,world.birds_insects,,,,,,,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+starling,زرزور,world.birds_insects,,SKIP,,,SKIP,,,SKIP,SKIP,,SKIP,SKIP,
+clover,برسيم,world.plants_trees,SKIP,,,,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+fir,شجرة التنوب,world.plants_trees,,,,,,,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+carp,شبوط,world.sea_life,,,,SKIP,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+flipper,زعنفة غوص,world.sports_fitness,,,,,,,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+badger,غرير,world.wild_animals,SKIP,,,,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+beaver,قندس,world.wild_animals,SKIP,,,,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+weasel,ابن عرس,world.wild_animals,SKIP,,,,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+thobe,ثوب,life.clothing,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,,,SKIP,,,
+leek,كراث,life.produce,,,,SKIP,,,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+a la carte,حسب الطلب,life.restaurant,,,,SKIP,,SKIP,,SKIP,SKIP,,SKIP,SKIP,SKIP
+cayenne pepper,فلفل كايين,life.spices_grains,,,,SKIP,,SKIP,,SKIP,SKIP,,SKIP,SKIP,SKIP
+galangal,خولنجان,life.spices_grains,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,,,SKIP,,,
+horseradish,فجل حار,life.spices_grains,,,,SKIP,SKIP,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+sage,مريمية,life.spices_grains,,,,SKIP,,SKIP,,SKIP,SKIP,,SKIP,SKIP,SKIP
+sichuan pepper,فلفل سيشوان,life.spices_grains,,,,SKIP,,,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+gull,نورس,world.birds_insects,,,,SKIP,,,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+seagull,نورس,world.birds_insects,,,,SKIP,,,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+slug,بزاقة,world.birds_insects,SKIP,,,,,,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+stalactite,صاعدة كهفية,world.geography,,,SKIP,SKIP,,,,SKIP,SKIP,,SKIP,SKIP,SKIP
+dandelion,هندباء,world.plants_trees,,,,SKIP,,,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+caravan,قافلة,world.vehicles,SKIP,,,,,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,
+mole,خلد,world.wild_animals,SKIP,,,,,SKIP,,SKIP,SKIP,,SKIP,SKIP,SKIP
+wall plug,رولبلوج,home.tools_repair,,,SKIP,SKIP,,,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+peacoat,معطف قصير,life.clothing,,,SKIP,SKIP,,SKIP,,SKIP,SKIP,,SKIP,SKIP,SKIP
+smock,مريول,life.clothing,,,SKIP,SKIP,,SKIP,,SKIP,SKIP,,SKIP,SKIP,SKIP
+utility jacket,سترة عملية,life.clothing,,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,,,SKIP,
+custard apple,قشطة,life.produce,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,,SKIP,,,
+ridge gourd,لوف,life.produce,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,,SKIP,,,
+zest,قشر الحمضيات المبشور,life.produce,,,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,
+carom seeds,بذور الكرم,life.spices_grains,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,,SKIP,,,
+sumac,سماق,life.spices_grains,,,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,
+barfi,فادج,life.sweets_snacks,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,,SKIP,,,
+gulab jamun,جولاب جامون,life.sweets_snacks,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,,SKIP,,,
+kheer,كير,life.sweets_snacks,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,,SKIP,,,
+mantis,سرعوف,world.birds_insects,,SKIP,,SKIP,,,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+neem tree,شجرة النيم,world.plants_trees,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,,SKIP,,,
+peepal,تين مقدس,world.plants_trees,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,,SKIP,,,
+paddle,مجداف,world.water_sea,SKIP,,,SKIP,SKIP,SKIP,SKIP,,,SKIP,SKIP,SKIP,
+burnout,إنهاك وظيفي,life.daily_routine,,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,
+carrom,كاروم,life.hobbies,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,,,
+persimmon,كاكا,life.produce,SKIP,,,SKIP,,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+plantain,موز الطبخ,life.produce,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,,,
+rhubarb,راوند,life.produce,,,,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+black gram,ماش أسود,life.spices_grains,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,,,
+jaggery,دبس السكر,life.spices_grains,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,,,
+mace,بسباسة,life.spices_grains,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,,,
+jalebi,جلابي,life.sweets_snacks,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,,,
+laddu,لادو,life.sweets_snacks,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,,,
+namkeen,وجبة خفيفة مالحة,life.sweets_snacks,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,,,
+pakora,باكورا,life.sweets_snacks,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,,,
+"speaking, how can i help you",معك، كيف يمكنني مساعدتك,phrases.call,SKIP,,SKIP,,,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+stem,جذع,world.plants_trees,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,,,SKIP,SKIP,SKIP,
+anchovy,أنشوجة,world.sea_life,,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,,SKIP,SKIP,
+toad,علجوم,world.wild_animals,,,,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+alabaster,مرمري,home.colors,SKIP,SKIP,SKIP,SKIP,,,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+springform pan,قالب كعك قابل للفك,home.kitchen,,SKIP,SKIP,SKIP,,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+ottoman,بوف مقعد,home.living,,SKIP,SKIP,SKIP,,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+putty knife,سكين معجون,home.tools_repair,,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+winch,ونش,home.tools_repair,,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+bangs,غرة,life.appearance,,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+concussion,ارتجاج,life.body_health,,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+coveralls,بدلة عمل,life.clothing,,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+kurta,كورتا,life.clothing,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,,SKIP,
+thermal top,قميص حراري,life.clothing,,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+sourdough,عجين مخمر,life.dairy_bakery,,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+filial,بار,life.family_traits,,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+wince,تقلص من الألم,life.feelings,,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+discreet,متحفظ,life.greetings_manners,,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP
+miswak,سواك,life.personal_care,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,,
+bitter gourd,قرع مر,life.produce,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,,SKIP,
+bottle gourd,قرع,life.produce,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,,SKIP,
+yam,يام,life.produce,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,,SKIP,
+chutney sauce,صلصة,life.restaurant,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,,SKIP,
+asafoetida,حلتيت,life.spices_grains,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,,SKIP,
+couscous,كسكس,life.spices_grains,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,,SKIP,SKIP,
+lemongrass,عشبة الليمون,life.spices_grains,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,,
+rye,جاودار,life.spices_grains,,SKIP,,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+clumsy,أخرق,study.adjectives,SKIP,,SKIP,SKIP,,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+cicada,زيز,world.birds_insects,,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+hummingbird,طائر طنان,world.birds_insects,SKIP,,SKIP,,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+weevil,سوسة,world.birds_insects,SKIP,,SKIP,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,
+mandoline,مقطّعة خضار,home.kitchen,,SKIP,SKIP,SKIP,,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP

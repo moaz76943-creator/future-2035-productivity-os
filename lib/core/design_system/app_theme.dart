@@ -8,14 +8,22 @@ part 'app_theme/language_fonts.g.dart';
 part 'app_theme/lux_colors.dart';
 
 abstract final class AppTheme {
-  static ThemeData build({required Brightness brightness, required Locale locale, Color? accent}) {
+  static ThemeData build({
+    required Brightness brightness,
+    required Locale locale,
+    Color? accent,
+    bool soft = false,
+  }) {
     final primary = accent ?? Palette.lagoon;
+    // Fills that carry white text, and control parts that must be seen
+    // at 3:1, take the deepened shade; `primary` stays the bright brand
+    // colour for washes, gradients and tints.
+    final primaryFill = fillForWhiteText(primary);
     // Small text and thin icons in the accent need a deeper shade than the fills.
     final primaryInk = accent == null
         ? Palette.lagoonInk
         : Color.lerp(primary, Palette.navy, 0.32)!;
-    final dark = brightness == Brightness.dark;
-    final lux = brightness == Brightness.dark ? LuxColors.dark : LuxColors.light;
+    final lux = soft || brightness != Brightness.light ? LuxColors.soft : LuxColors.light;
     final family = AppFonts.primaryFor(locale);
     final fallback = AppFonts.fallbackFor(locale);
     final lh = AppFonts.lineHeightFactor(locale);
@@ -51,25 +59,22 @@ abstract final class AppTheme {
     );
 
     final scheme = ColorScheme(
-      brightness: brightness,
-      primary: primary,
+      brightness: Brightness.light,
+      primary: primaryFill,
       onPrimary: Palette.white,
       primaryContainer: accent == null
-          ? (dark ? const Color(0xFF123B3D) : const Color(0xFFDDF3EA))
-          : Color.alphaBlend(
-              primary.withValues(alpha: dark ? 0.32 : 0.12),
-              dark ? Palette.dusk : Palette.white,
-            ),
-      onPrimaryContainer: dark
-          ? Palette.moon
-          : (accent == null ? const Color(0xFF0F5C44) : Color.lerp(primary, Palette.navy, 0.5)!),
-      secondary: Palette.seafoam,
+          ? const Color(0xFFDDF3EA)
+          : Color.alphaBlend(primary.withValues(alpha: 0.12), Palette.white),
+      onPrimaryContainer: (accent == null
+          ? const Color(0xFF0F5C44)
+          : Color.lerp(primary, Palette.navy, 0.5)!),
+      secondary: fillForWhiteText(Palette.seafoam),
       onSecondary: Palette.white,
-      secondaryContainer: dark ? const Color(0xFF123B3D) : const Color(0xFFDCEFEE),
-      onSecondaryContainer: dark ? Palette.moon : const Color(0xFF0F5C44),
-      tertiary: Palette.turquoise,
-      tertiaryContainer: dark ? const Color(0xFF0F3F40) : const Color(0xFFD5F3EF),
-      onTertiaryContainer: dark ? Palette.moon : const Color(0xFF0F5C44),
+      secondaryContainer: const Color(0xFFDCEFEE),
+      onSecondaryContainer: const Color(0xFF0F5C44),
+      tertiary: fillForWhiteText(Palette.turquoise),
+      tertiaryContainer: const Color(0xFFD5F3EF),
+      onTertiaryContainer: const Color(0xFF0F5C44),
       surfaceTint: Colors.transparent,
       inversePrimary: DeepFocusVisuals.tealBright,
       onTertiary: Palette.white,
@@ -83,7 +88,7 @@ abstract final class AppTheme {
       surfaceContainer: lux.recessed,
       surfaceContainerHigh: lux.recessed,
       surfaceContainerHighest: lux.hairline,
-      outline: lux.silverOr(brightness),
+      outline: Palette.silver,
       outlineVariant: lux.hairline,
       shadow: lux.shadow,
     );
@@ -92,7 +97,7 @@ abstract final class AppTheme {
 
     return ThemeData(
       useMaterial3: true,
-      brightness: brightness,
+      brightness: Brightness.light,
       colorScheme: scheme,
       scaffoldBackgroundColor: lux.background,
       canvasColor: lux.background,
@@ -111,9 +116,7 @@ abstract final class AppTheme {
         centerTitle: false,
         foregroundColor: lux.ink,
         titleTextStyle: textTheme.titleLarge,
-        systemOverlayStyle: brightness == Brightness.dark
-            ? SystemUiOverlayStyle.light.copyWith(statusBarColor: Colors.transparent)
-            : SystemUiOverlayStyle.dark.copyWith(statusBarColor: Colors.transparent),
+        systemOverlayStyle: SystemUiOverlayStyle.dark.copyWith(statusBarColor: Colors.transparent),
       ),
       cardTheme: CardThemeData(
         color: lux.surface,
@@ -131,7 +134,7 @@ abstract final class AppTheme {
         filled: true,
         // Light: clean white fields with a soft green rim (the glass look of the
         // Review cards); the focus ring is the brand green.
-        fillColor: lux.isDark ? lux.recessed : Palette.white,
+        fillColor: Palette.white,
         contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
         hintStyle: textTheme.bodyLarge!.copyWith(color: lux.ink3),
         labelStyle: textTheme.bodyMedium,
@@ -142,14 +145,11 @@ abstract final class AppTheme {
         ),
         enabledBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(Radii.md),
-          borderSide: BorderSide(
-            color: lux.isDark ? lux.hairline : Color.lerp(primary, Palette.white, 0.72)!,
-            width: lux.isDark ? 1 : 1.3,
-          ),
+          borderSide: BorderSide(color: Color.lerp(primary, Palette.white, 0.72)!, width: 1.3),
         ),
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(Radii.md),
-          borderSide: BorderSide(color: primary, width: 1.8),
+          borderSide: BorderSide(color: primaryFill, width: 1.8),
         ),
         errorBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(Radii.md),
@@ -162,7 +162,7 @@ abstract final class AppTheme {
           padding: const EdgeInsets.symmetric(horizontal: 22, vertical: 14),
           shape: shape,
           textStyle: textTheme.labelLarge,
-          backgroundColor: primary,
+          backgroundColor: primaryFill,
           foregroundColor: Palette.white,
         ),
       ),
@@ -194,7 +194,7 @@ abstract final class AppTheme {
         // Clear contrast in both states: a tinted pill with a visible border
         // when idle, a solid primary pill with white text when selected.
         backgroundColor: lux.ink.withValues(alpha: 0.06),
-        selectedColor: primary,
+        selectedColor: primaryFill,
         surfaceTintColor: Colors.transparent,
         checkmarkColor: Palette.white,
         side: BorderSide(color: lux.ink3.withValues(alpha: 0.55)),
@@ -208,7 +208,7 @@ abstract final class AppTheme {
         backgroundColor: lux.surface,
         surfaceTintColor: Colors.transparent,
         showDragHandle: true,
-        dragHandleColor: lux.silverOr(brightness),
+        dragHandleColor: Palette.silver,
         shape: const RoundedRectangleBorder(
           borderRadius: BorderRadius.vertical(top: Radius.circular(Radii.xl)),
         ),
@@ -223,14 +223,12 @@ abstract final class AppTheme {
       snackBarTheme: SnackBarThemeData(
         behavior: SnackBarBehavior.floating,
         // Light mode: a bright brand-green bar with white text, never a dark one.
-        backgroundColor: brightness == Brightness.dark
-            ? Palette.moon
-            : Color.lerp(primary, Palette.navy, 0.1)!,
+        backgroundColor: primaryFill,
         contentTextStyle: textTheme.bodyMedium!.copyWith(
-          color: brightness == Brightness.dark ? Palette.navy : Palette.white,
+          color: Palette.white,
           fontWeight: FontWeight.w600,
         ),
-        actionTextColor: brightness == Brightness.dark ? primary : Palette.white,
+        actionTextColor: Palette.white,
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(Radii.md)),
       ),
       switchTheme: SwitchThemeData(
@@ -238,7 +236,7 @@ abstract final class AppTheme {
           (s) => s.contains(WidgetState.selected) ? Palette.white : lux.ink3,
         ),
         trackColor: WidgetStateProperty.resolveWith(
-          (s) => s.contains(WidgetState.selected) ? primary : lux.recessed,
+          (s) => s.contains(WidgetState.selected) ? primaryFill : lux.recessed,
         ),
         trackOutlineColor: WidgetStateProperty.resolveWith(
           (s) => s.contains(WidgetState.selected) ? Colors.transparent : lux.hairline,
@@ -248,17 +246,17 @@ abstract final class AppTheme {
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(6)),
         side: BorderSide(color: lux.ink3, width: 1.6),
         fillColor: WidgetStateProperty.resolveWith(
-          (s) => s.contains(WidgetState.selected) ? primary : Colors.transparent,
+          (s) => s.contains(WidgetState.selected) ? primaryFill : Colors.transparent,
         ),
       ),
       sliderTheme: SliderThemeData(
-        activeTrackColor: primary,
+        activeTrackColor: primaryFill,
         inactiveTrackColor: lux.recessed,
-        thumbColor: primary,
+        thumbColor: primaryFill,
         overlayColor: primary.withValues(alpha: 0.12),
       ),
       progressIndicatorTheme: ProgressIndicatorThemeData(
-        color: primary,
+        color: primaryFill,
         linearTrackColor: lux.recessed,
         circularTrackColor: lux.recessed,
       ),
@@ -285,19 +283,17 @@ abstract final class AppTheme {
         ),
       ),
       floatingActionButtonTheme: FloatingActionButtonThemeData(
-        backgroundColor: primary,
+        backgroundColor: primaryFill,
         foregroundColor: Palette.white,
         elevation: 0,
         highlightElevation: 0,
       ),
       tooltipTheme: TooltipThemeData(
         decoration: BoxDecoration(
-          color: brightness == Brightness.dark ? Palette.moon : Palette.navy,
+          color: lux.recessed,
           borderRadius: BorderRadius.circular(Radii.sm),
         ),
-        textStyle: textTheme.labelMedium!.copyWith(
-          color: brightness == Brightness.dark ? Palette.navy : Palette.white,
-        ),
+        textStyle: textTheme.labelMedium!.copyWith(color: lux.ink),
       ),
       pageTransitionsTheme: const PageTransitionsTheme(
         builders: {

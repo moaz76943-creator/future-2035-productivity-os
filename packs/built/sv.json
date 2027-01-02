@@ -253,7 +253,7 @@
       "main": "home",
       "sub": "bathroom",
       "ar": "صابون",
-      "target": "en tvål"
+      "target": "tvål"
     },
     {
       "id": "sv_0023",
@@ -280,7 +280,7 @@
       "main": "home",
       "sub": "bathroom",
       "ar": "معجون أسنان",
-      "target": "en tandkräm"
+      "target": "tandkräm"
     },
     {
       "id": "sv_0026",
@@ -289,7 +289,7 @@
       "main": "home",
       "sub": "bathroom",
       "ar": "شامبو",
-      "target": "ett schampo"
+      "target": "schampo"
     },
     {
       "id": "sv_0027",
@@ -361,7 +361,7 @@
       "main": "home",
       "sub": "bathroom",
       "ar": "ورق المرحاض",
-      "target": "ett toalettpapper"
+      "target": "toalettpapper"
     },
     {
       "id": "sv_0093",
@@ -379,7 +379,7 @@
       "main": "home",
       "sub": "bathroom",
       "ar": "صابون سائل",
-      "target": "en flytande tvål"
+      "target": "flytande tvål"
     },
     {
       "id": "sv_0095",
@@ -415,7 +415,7 @@
       "main": "home",
       "sub": "bathroom",
       "ar": "بلسم الشعر",
-      "target": "ett balsam"
+      "target": "balsam"
     },
     {
       "id": "sv_0149",
@@ -424,7 +424,7 @@
       "main": "home",
       "sub": "bathroom",
       "ar": "خيط تنظيف الأسنان",
-      "target": "en tandtråd"
+      "target": "tandtråd"
     },
     {
       "id": "sv_0150",
@@ -559,7 +559,7 @@
       "main": "home",
       "sub": "bedroom",
       "ar": "نوم",
-      "target": "en sömn"
+      "target": "sömn"
     },
     {
       "id": "sv_0098",
@@ -1000,7 +1000,7 @@
       "main": "home",
       "sub": "garden_clean",
       "ar": "مسحوق غسيل",
-      "target": "ett tvättmedel"
+      "target": "tvättmedel"
     },
     {
       "id": "sv_0068",
@@ -1144,7 +1144,7 @@
       "main": "home",
       "sub": "garden_clean",
       "ar": "سماد طبيعي",
-      "target": "ett gödsel"
+      "target": "gödsel"
     },
     {
       "id": "sv_0180",
@@ -1729,7 +1729,7 @@
       "main": "life",
       "sub": "body_health",
       "ar": "شعر",
-      "target": "ett hår"
+      "target": "hår"
     },
     {
       "id": "sv_0237",
@@ -1738,7 +1738,7 @@
       "main": "life",
       "sub": "body_health",
       "ar": "صحة",
-      "target": "en hälsa"
+      "target": "hälsa"
     },
     {
       "id": "sv_0289",
@@ -1927,7 +1927,7 @@
       "main": "life",
       "sub": "clothing",
       "ar": "بنطال",
-      "target": "en byxa"
+      "target": "byxor"
     },
     {
       "id": "sv_0218",
@@ -2008,7 +2008,7 @@
       "main": "life",
       "sub": "clothing",
       "ar": "ملابس",
-      "target": "ett klädesplagg"
+      "target": "kläder"
     },
     {
       "id": "sv_0279",
@@ -2458,7 +2458,7 @@
       "main": "life",
       "sub": "food_drink",
       "ar": "ماء",
-      "target": "ett vatten"
+      "target": "vatten"
     },
     {
       "id": "sv_0195",
@@ -2467,7 +2467,7 @@
       "main": "life",
       "sub": "food_drink",
       "ar": "خبز",
-      "target": "ett bröd"
+      "target": "bröd"
     },
     {
       "id": "sv_0196",
@@ -2476,7 +2476,7 @@
       "main": "life",
       "sub": "food_drink",
       "ar": "حليب",
-      "target": "en mjölk"
+      "target": "mjölk"
     },
     {
       "id": "sv_0197",
@@ -2503,7 +2503,7 @@
       "main": "life",
       "sub": "food_drink",
       "ar": "شاي",
-      "target": "ett te"
+      "target": "te"
     },
     {
       "id": "sv_0200",
@@ -2512,7 +2512,7 @@
       "main": "life",
       "sub": "food_drink",
       "ar": "قهوة",
-      "target": "ett kaffe"
+      "target": "kaffe"
     },
     {
       "id": "sv_0201",
@@ -2521,7 +2521,7 @@
       "main": "life",
       "sub": "food_drink",
       "ar": "لحم",
-      "target": "ett kött"
+      "target": "kött"
     },
     {
       "id": "sv_0202",
@@ -2557,7 +2557,7 @@
       "main": "life",
       "sub": "food_drink",
       "ar": "زبدة",
-      "target": "ett smör"
+      "target": "smör"
     },
     {
       "id": "sv_0260",
@@ -2566,7 +2566,7 @@
       "main": "life",
       "sub": "food_drink",
       "ar": "لبن رائب",
-      "target": "en yoghurt"
+      "target": "yoghurt"
     },
     {
       "id": "sv_0261",
@@ -2575,7 +2575,7 @@
       "main": "life",
       "sub": "food_drink",
       "ar": "عسل",
-      "target": "en honung"
+      "target": "honung"
     },
     {
       "id": "sv_0262",
@@ -2584,7 +2584,7 @@
       "main": "life",
       "sub": "food_drink",
       "ar": "مربى",
-      "target": "en sylt"
+      "target": "sylt"
     },
     {
       "id": "sv_0263",
@@ -2611,7 +2611,7 @@
       "main": "life",
       "sub": "food_drink",
       "ar": "معكرونة",
-      "target": "en pasta"
+      "target": "pasta"
     },
     {
       "id": "sv_0266",
@@ -2620,7 +2620,7 @@
       "main": "life",
       "sub": "food_drink",
       "ar": "عصير فواكه",
-      "target": "en fruktjuice"
+      "target": "fruktjuice"
     },
     {
       "id": "sv_0267",
@@ -2908,7 +2908,7 @@
       "main": "life",
       "sub": "produce",
       "ar": "خس",
-      "target": "en isbergssallad"
+      "target": "sallat"
     },
     {
       "id": "sv_0309",
@@ -2998,7 +2998,7 @@
       "main": "life",
       "sub": "spices_grains",
       "ar": "ملح",
-      "target": "ett salt"
+      "target": "salt"
     },
     {
       "id": "sv_0206",
@@ -3007,7 +3007,7 @@
       "main": "life",
       "sub": "spices_grains",
       "ar": "سكر",
-      "target": "ett socker"
+      "target": "socker"
     },
     {
       "id": "sv_0207",
@@ -3016,7 +3016,7 @@
       "main": "life",
       "sub": "spices_grains",
       "ar": "أرز",
-      "target": "ett ris"
+      "target": "ris"
     },
     {
       "id": "sv_0208",
@@ -3025,7 +3025,7 @@
       "main": "life",
       "sub": "spices_grains",
       "ar": "دقيق",
-      "target": "ett mjöl"
+      "target": "mjöl"
     },
     {
       "id": "sv_0209",
@@ -3034,7 +3034,7 @@
       "main": "life",
       "sub": "spices_grains",
       "ar": "فلفل أسود",
-      "target": "en svartpeppar"
+      "target": "svartpeppar"
     },
     {
       "id": "sv_0210",
@@ -3070,7 +3070,7 @@
       "main": "life",
       "sub": "spices_grains",
       "ar": "قمح",
-      "target": "ett vete"
+      "target": "vete"
     },
     {
       "id": "sv_0214",
@@ -3079,7 +3079,7 @@
       "main": "life",
       "sub": "spices_grains",
       "ar": "ذرة",
-      "target": "en majs"
+      "target": "majs"
     },
     {
       "id": "sv_0215",
@@ -3088,7 +3088,7 @@
       "main": "life",
       "sub": "spices_grains",
       "ar": "نعناع",
-      "target": "en mynta"
+      "target": "mynta"
     },
     {
       "id": "sv_0269",
@@ -3097,7 +3097,7 @@
       "main": "life",
       "sub": "spices_grains",
       "ar": "كمون",
-      "target": "en spiskummin"
+      "target": "spiskummin"
     },
     {
       "id": "sv_0270",
@@ -3106,7 +3106,7 @@
       "main": "life",
       "sub": "spices_grains",
       "ar": "قرفة",
-      "target": "en kanel"
+      "target": "kanel"
     },
     {
       "id": "sv_0271",
@@ -3115,7 +3115,7 @@
       "main": "life",
       "sub": "spices_grains",
       "ar": "زعتر",
-      "target": "en timjan"
+      "target": "timjan"
     },
     {
       "id": "sv_0272",
@@ -3133,7 +3133,7 @@
       "main": "life",
       "sub": "spices_grains",
       "ar": "برغل",
-      "target": "en bulgur"
+      "target": "bulgur"
     },
     {
       "id": "sv_0274",
@@ -3142,7 +3142,7 @@
       "main": "life",
       "sub": "spices_grains",
       "ar": "شوفان",
-      "target": "en havre"
+      "target": "havre"
     },
     {
       "id": "sv_0275",
@@ -3151,7 +3151,7 @@
       "main": "life",
       "sub": "spices_grains",
       "ar": "زنجبيل",
-      "target": "en ingefära"
+      "target": "ingefära"
     },
     {
       "id": "sv_0276",
@@ -3160,7 +3160,7 @@
       "main": "life",
       "sub": "spices_grains",
       "ar": "كركم",
-      "target": "en gurkmeja"
+      "target": "gurkmeja"
     },
     {
       "id": "sv_0277",
@@ -3169,7 +3169,7 @@
       "main": "life",
       "sub": "spices_grains",
       "ar": "شبت",
-      "target": "en dill"
+      "target": "dill"
     },
     {
       "id": "sv_0278",
@@ -3178,7 +3178,7 @@
       "main": "life",
       "sub": "spices_grains",
       "ar": "بهارات",
-      "target": "en krydda"
+      "target": "kryddor"
     },
     {
       "id": "sv_0327",
@@ -4861,7 +4861,7 @@
       "main": "study",
       "sub": "school",
       "ar": "بحث علمي",
-      "target": "en forskning"
+      "target": "forskning"
     },
     {
       "id": "sv_0496",
@@ -5482,7 +5482,7 @@
       "main": "world",
       "sub": "jobs_sports",
       "ar": "كرة القدم",
-      "target": "en fotboll"
+      "target": "fotboll"
     },
     {
       "id": "sv_0594",
@@ -5491,7 +5491,7 @@
       "main": "world",
       "sub": "jobs_sports",
       "ar": "كرة السلة",
-      "target": "en basketboll"
+      "target": "basketboll"
     },
     {
       "id": "sv_0595",
@@ -5500,7 +5500,7 @@
       "main": "world",
       "sub": "jobs_sports",
       "ar": "سباحة",
-      "target": "en simning"
+      "target": "simning"
     },
     {
       "id": "sv_0596",
@@ -5509,7 +5509,7 @@
       "main": "world",
       "sub": "jobs_sports",
       "ar": "جري",
-      "target": "en löpning"
+      "target": "löpning"
     },
     {
       "id": "sv_0597",
@@ -5572,7 +5572,7 @@
       "main": "world",
       "sub": "jobs_sports",
       "ar": "كرة الطائرة",
-      "target": "en volleyboll"
+      "target": "volleyboll"
     },
     {
       "id": "sv_0655",
@@ -5581,7 +5581,7 @@
       "main": "world",
       "sub": "jobs_sports",
       "ar": "تنس",
-      "target": "en tennis"
+      "target": "tennis"
     },
     {
       "id": "sv_0656",
@@ -5698,7 +5698,7 @@
       "main": "world",
       "sub": "materials_shop",
       "ar": "خشب",
-      "target": "ett trä"
+      "target": "trä"
     },
     {
       "id": "sv_0599",
@@ -5707,7 +5707,7 @@
       "main": "world",
       "sub": "materials_shop",
       "ar": "زجاج",
-      "target": "ett fönsterglas"
+      "target": "fönsterglas"
     },
     {
       "id": "sv_0600",
@@ -5716,7 +5716,7 @@
       "main": "world",
       "sub": "materials_shop",
       "ar": "حديد",
-      "target": "ett järn"
+      "target": "järn"
     },
     {
       "id": "sv_0601",
@@ -5725,7 +5725,7 @@
       "main": "world",
       "sub": "materials_shop",
       "ar": "بلاستيك",
-      "target": "en plast"
+      "target": "plast"
     },
     {
       "id": "sv_0602",
@@ -5734,7 +5734,7 @@
       "main": "world",
       "sub": "materials_shop",
       "ar": "قطن",
-      "target": "en bomull"
+      "target": "bomull"
     },
     {
       "id": "sv_0603",
@@ -5797,7 +5797,7 @@
       "main": "world",
       "sub": "materials_shop",
       "ar": "صوف",
-      "target": "en ull"
+      "target": "ull"
     },
     {
       "id": "sv_0660",
@@ -5806,7 +5806,7 @@
       "main": "world",
       "sub": "materials_shop",
       "ar": "حرير",
-      "target": "ett siden"
+      "target": "siden"
     },
     {
       "id": "sv_0661",
@@ -5815,7 +5815,7 @@
       "main": "world",
       "sub": "materials_shop",
       "ar": "جلد طبيعي",
-      "target": "ett läder"
+      "target": "läder"
     },
     {
       "id": "sv_0662",
@@ -5824,7 +5824,7 @@
       "main": "world",
       "sub": "materials_shop",
       "ar": "نحاس",
-      "target": "en koppar"
+      "target": "koppar"
     },
     {
       "id": "sv_0663",
@@ -5887,7 +5887,7 @@
       "main": "world",
       "sub": "materials_shop",
       "ar": "ألمنيوم",
-      "target": "ett aluminium"
+      "target": "aluminium"
     },
     {
       "id": "sv_0715",
@@ -5896,7 +5896,7 @@
       "main": "world",
       "sub": "materials_shop",
       "ar": "فولاذ",
-      "target": "ett stål"
+      "target": "stål"
     },
     {
       "id": "sv_0716",
@@ -5905,7 +5905,7 @@
       "main": "world",
       "sub": "materials_shop",
       "ar": "خزف",
-      "target": "en keramik"
+      "target": "keramik"
     },
     {
       "id": "sv_0717",
@@ -5914,7 +5914,7 @@
       "main": "world",
       "sub": "materials_shop",
       "ar": "مطاط",
-      "target": "ett gummi"
+      "target": "gummi"
     },
     {
       "id": "sv_0718",
@@ -5950,7 +5950,7 @@
       "main": "world",
       "sub": "materials_shop",
       "ar": "جودة عالية",
-      "target": "en hög kvalitet"
+      "target": "hög kvalitet"
     },
     {
       "id": "sv_0722",
@@ -5995,7 +5995,7 @@
       "main": "world",
       "sub": "nature_weather",
       "ar": "مطر",
-      "target": "ett regn"
+      "target": "regn"
     },
     {
       "id": "sv_0547",
@@ -6004,7 +6004,7 @@
       "main": "world",
       "sub": "nature_weather",
       "ar": "ثلج",
-      "target": "en snö"
+      "target": "snö"
     },
     {
       "id": "sv_0548",
@@ -6058,7 +6058,7 @@
       "main": "world",
       "sub": "nature_weather",
       "ar": "طقس",
-      "target": "ett väder"
+      "target": "väder"
     },
     {
       "id": "sv_0609",
@@ -6112,7 +6112,7 @@
       "main": "world",
       "sub": "nature_weather",
       "ar": "ضباب",
-      "target": "en dimma"
+      "target": "dimma"
     },
     {
       "id": "sv_0615",
@@ -6202,7 +6202,7 @@
       "main": "world",
       "sub": "nature_weather",
       "ar": "رطوبة",
-      "target": "en luftfuktighet"
+      "target": "luftfuktighet"
     },
     {
       "id": "sv_0675",
@@ -6220,7 +6220,7 @@
       "main": "world",
       "sub": "nature_weather",
       "ar": "رعد",
-      "target": "en åska"
+      "target": "åska"
     },
     {
       "id": "sv_0677",
