@@ -14,7 +14,7 @@ jobs:
     - name: Sync Media Worker Script
       run: git fetch origin claude-dev --depth=1 && git checkout origin/claude-dev
         -- tool/ai/packs/vocab_media_worker.py
-    - uses: actions/setup-python@v5
+    - uses: actions/setup-python@v7
       with:
         python-version: '3.11'
     - run: pip install -q pillow
