@@ -65,6 +65,15 @@ android {
             )
         }
     }
+
+    // Ensure native libraries are stored uncompressed and properly aligned for 16 KB page sizes.
+    // Required for Google Play updates targeting API 35+ starting February 1, 2027.
+    // Works with AGP 8.5.1+ / Flutter NDK r28+ (already in use).
+    packaging {
+        jniLibs {
+            useLegacyPackaging = false
+        }
+    }
 }
 
 kotlin {
