@@ -391,7 +391,7 @@ life.personality,trustworthy,zouverlässeg
 life.personality,friendly,frëndlech
 life.personality,determined,entschloss
 life.personality,grateful,dankbar
-life.personality,stubborn,sturm
+life.personality,stubborn,stur
 life.personality,responsible,verantwortlech
 life.personality,selfish,egoistesch
 life.personality,cheerful,frou
@@ -525,7 +525,7 @@ life.senses,see,gesinn
 life.senses,hear,héieren
 life.senses,feel,fillen
 life.senses,loud noise,
-life.senses,silence,Rou
+life.senses,silence,Stëllt
 life.senses,sweet taste,séiss
 life.senses,bitter,batter
 life.senses,salty,gesalzen
@@ -533,7 +533,7 @@ life.senses,sour taste,sauer
 life.senses,soft,mëll
 life.senses,rough,rau
 life.senses,smooth,glat
-life.senses,hot,waarm
+life.senses,hot,héiss
 life.senses,cold,kal
 life.senses,fragrant,
 life.senses,bright light,
@@ -553,7 +553,7 @@ study.subjects,grammar,Grammatik
 study.subjects,art,Konscht
 study.subjects,physical education,Sport
 study.subjects,computer science,Informatik
-study.subjects,economics,Wirtschaft
+study.subjects,economics,Ekonomie
 study.subjects,philosophy,Philosophie
 study.subjects,psychology,Psychologie
 study.subjects,medicine,Medizin
@@ -720,7 +720,7 @@ study.verbs_motion,climb,klammen
 study.verbs_motion,enter,erakommen
 study.verbs_motion,leave,fortgoen
 study.verbs_motion,arrive,ukommen
-study.verbs_motion,return,zréckginn
+study.verbs_motion,return,zeréckkommen
 study.verbs_motion,turn,dréinen
 study.verbs_motion,stop,stoppen
 study.verbs_motion,follow,nogoen
@@ -739,11 +739,11 @@ study.verbs_motion,pull,zéien
 study.verbs_mind,think,denken
 study.verbs_mind,know,wëssen
 study.verbs_mind,understand,verstoen
-study.verbs_mind,remember,erënneren
+study.verbs_mind,remember,sech erënneren
 study.verbs_mind,forget,vergiessen
 study.verbs_mind,believe,gleewen
 study.verbs_mind,decide,entscheeden
-study.verbs_mind,imagine,virstellen
+study.verbs_mind,imagine,sech virstellen
 study.verbs_mind,learn,léieren
 study.verbs_mind,wonder,sech froen
 study.verbs_mind,guess,roden
@@ -761,7 +761,7 @@ study.verbs_mind,notice,bemierken
 study.verbs_mind,realize,erkennen
 study.verbs_mind,consider,
 study.business,company,Firma
-study.business,manager,Direkter
+study.business,manager,Manager
 study.business,employee,Employé
 study.business,salary,Léin
 study.business,contract,Kontrakt
@@ -1043,7 +1043,7 @@ world.plants_trees,pine,Kiefer
 world.plants_trees,bamboo,Bambus
 world.plants_trees,cactus,Kaktus
 world.plants_trees,moss,Moos
-world.plants_trees,petal,Bluttblat
+world.plants_trees,petal,Bléieblat
 world.plants_trees,fruit tree,Uebstbam
 world.plants_trees,mango tree,Mangobam
 world.plants_trees,banana tree,Bananebam
@@ -1095,7 +1095,7 @@ world.space,universe,Universum
 world.space,satellite,Satellit
 world.space,space,Weltraum
 world.space,light year,Liichtjoer
-world.space,crescent moon,Halbmound
+world.space,crescent moon,Moundséchel
 world.space,full moon,Vollmound
 world.space,night sky,Nuetshimmel
 world.environment,nature,Natur
@@ -1260,7 +1260,7 @@ world.professions,plumber,Klempner
 world.professions,electrician,Elektriker
 world.professions,mechanic,Mechaniker
 world.professions,cook,Kach
-world.professions,shopkeeper,Geschäftsmann
+world.professions,shopkeeper,Butteksbesëtzer
 world.professions,accountant,Comptabel
 world.professions,programmer,Programméierer
 world.professions,writer,Schrëftsteller
@@ -1541,7 +1541,7 @@ study.verbs_daily,eat,iessen
 study.verbs_daily,drink,drénken
 study.verbs_daily,sleep,schlofen
 study.verbs_daily,wake up,erwächen
-study.verbs_daily,wear,undoen
+study.verbs_daily,wear,droen
 study.verbs_daily,open,opmaachen
 study.verbs_daily,close,zoumaachen
 study.verbs_daily,buy,kafen
@@ -1560,7 +1560,7 @@ study.verbs_daily,count,zielen
 study.verbs_daily,draw,zeechnen
 study.verbs_daily,sweep,kierten
 study.verbs_daily,pray,bieden
-study.verbs_daily,rest,Rou
+study.verbs_daily,rest,raschten
 study.verbs_daily,born,gebuer
 study.verbs_daily,grow up,grouss ginn
 study.verbs_daily,die,stierwen
@@ -1581,7 +1581,7 @@ life.produce,papaya,Papaya
 life.produce,tomato,Tomat
 life.produce,potato,Gromper
 life.produce,eggplant,Aubergine
-life.produce,cauliflower,Blumekéis
+life.produce,cauliflower,Choufleur
 life.produce,cabbage,Kabes
 life.produce,peas,Äerbsen
 life.produce,beans,Bounen
@@ -1593,11 +1593,11 @@ life.produce,lettuce,Zalot
 life.produce,coriander,Koriander
 life.produce,parsley,Péiterséilchen
 life.produce,mint,Minz
-life.produce,green chili,gréngen Peffer
+life.produce,green chili,gréng Peperoni
 life.spices_grains,oil,Ueleg
 life.spices_grains,salt,Salz
 life.spices_grains,black pepper,schwaarze Peffer
-life.spices_grains,cumin,Kümmel
+life.spices_grains,cumin,Kreuzkümmel
 life.spices_grains,turmeric,Kurkuma
 life.spices_grains,cinnamon,Zimmt
 life.spices_grains,cardamom,Kardamom
@@ -1605,7 +1605,7 @@ life.spices_grains,clove,Nelk
 life.spices_grains,vinegar,Esseg
 life.spices_grains,lentils,Lënsen
 life.spices_grains,chickpeas,Kichererbsen
-life.spices_grains,oats,Haferflocken
+life.spices_grains,oats,Hafer
 life.spices_grains,semolina,Gréiss
 life.spices_grains,yeast,Hef
 life.spices_grains,baking powder,Backpulver
@@ -1629,7 +1629,7 @@ life.clothing,pocket,Täsch
 life.clothing,button,Knäppchen
 life.clothing,zipper,Reissverschluss
 life.clothing,sleeve,Ärmel
-life.clothing,collar,Kroon
+life.clothing,collar,Col
 life.clothing,pajamas,Pyjama
 life.clothing,traditional dress,
 life.clothing,headscarf,Kopftuch
@@ -1742,7 +1742,7 @@ life.restaurant,enjoy your meal,
 life.restaurant,I am vegetarian,
 life.restaurant,salt shaker,
 life.restaurant,tray,
-life.personal_care,shaving,Rasuer
+life.personal_care,shaving,sech raséieren
 life.personal_care,brushing teeth,Zänn botzen
 life.personal_care,washing hair,
 life.personal_care,trimming nails,
@@ -1784,7 +1784,7 @@ life.shopping,weigh,wéien
 life.shopping,scale shop,
 life.shopping,try on,unprobéieren
 life.shopping,fitting room,Ëmkleedekabin
-life.shopping,return,zréckkommen
+life.shopping,return,zréckginn
 life.shopping,refund,Réckerstattung
 life.shopping,online shopping,
 life.shopping,delivery,Liwwerung

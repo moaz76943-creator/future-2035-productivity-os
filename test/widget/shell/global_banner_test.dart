@@ -12,6 +12,7 @@ Widget _app({
   EdgeInsets padding = EdgeInsets.zero,
   EdgeInsets insets = EdgeInsets.zero,
   Widget? page,
+  String? location,
 }) => Directionality(
   textDirection: TextDirection.ltr,
   child: Align(
@@ -29,6 +30,7 @@ Widget _app({
         child: GlobalBanner(
           forceEnabled: enabled,
           ad: ad,
+          location: location,
           child: page ?? const SizedBox.expand(key: _pageKey),
         ),
       ),
@@ -137,6 +139,111 @@ void main() {
     shown.value = false;
     await tester.pumpAndSettle();
     expect(inits, 1);
+  });
+
+  _test('T27: the last action of a long page scrolls clear of banner and inset', (tester) async {
+    // The geometry above proves the page ends above the banner. This is
+    // the learner's version of the same fact: scrolling a long lesson to
+    // its end leaves the last button wholly on screen, not half under
+    // the ad. Whether a banner belongs under a lesson at all is Omran's
+    // open decision; that it cannot cover the work is not.
+    await tester.pumpWidget(
+      _app(
+        ad: const SizedBox(key: _adKey, width: 320, height: 50),
+        padding: const EdgeInsets.only(bottom: 24),
+        page: ListView(
+          children: [
+            for (var i = 0; i < 40; i++) SizedBox(height: 60, child: Text('row $i')),
+            const SizedBox(key: Key('lastAction'), height: 56, child: Text('done')),
+          ],
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    final scroll = tester.state<ScrollableState>(find.byType(Scrollable));
+    scroll.position.jumpTo(scroll.position.maxScrollExtent);
+    await tester.pumpAndSettle();
+    final last = tester.getRect(find.byKey(const Key('lastAction')));
+    final ad = tester.getRect(find.byKey(_adKey));
+    expect(last.bottom, lessThanOrEqualTo(ad.top));
+    expect(last.height, 56); // whole, not clipped to what fit
+  });
+
+  _test('the banner steps aside on focus, immersive, review and game', (tester) async {
+    const ad = SizedBox(key: _adKey, width: 320, height: 50);
+    for (final location in [
+      '/focus',
+      '/focus-immersive',
+      '/flashcards-daily',
+      '/flashcards/deck1/review',
+      '/flashcards/deck1/game',
+    ]) {
+      await tester.pumpWidget(_app(ad: ad, location: location));
+      await tester.pumpAndSettle();
+      expect(
+        tester.getSize(find.byKey(_pageKey)).height,
+        800,
+        reason: 'no banner strip under $location',
+      );
+    }
+    // And it is back on an ordinary page, ad still loaded.
+    await tester.pumpWidget(_app(ad: ad, location: '/learn/de/words'));
+    await tester.pumpAndSettle();
+    expect(tester.getSize(find.byKey(_pageKey)).height, 750);
+  });
+
+  _test('a lesson surface suppresses the banner while it is mounted', (tester) async {
+    const ad = SizedBox(key: _adKey, width: 320, height: 50);
+    await tester.pumpWidget(
+      _app(ad: ad, page: const BannerSuppressed(child: SizedBox.expand(key: _pageKey))),
+    );
+    await tester.pumpAndSettle();
+    expect(tester.getSize(find.byKey(_pageKey)).height, 800);
+    expect(bannerSuppression.value, 1);
+
+    await tester.pumpWidget(_app(ad: ad));
+    await tester.pumpAndSettle();
+    expect(bannerSuppression.value, 0);
+    expect(tester.getSize(find.byKey(_pageKey)).height, 750);
+  });
+
+  _test('the ad mounts only while visible and stays mounted stepped aside', (tester) async {
+    // Regression contract for the emulator semantics crash: the ad (a
+    // platform view) must never be mounted, nor its semantics branch
+    // excluded/unexcluded, while the strip is stepped aside. It mounts
+    // on the first visible frame, then stays mounted, collapsed,
+    // touch-ignored and semantics-hidden while stepped aside.
+    final handle = tester.ensureSemantics();
+    final ad = Semantics(
+      label: 'ad',
+      child: const SizedBox(key: _adKey, width: 320, height: 50),
+    );
+    await tester.pumpWidget(_app(ad: ad, location: '/focus'));
+    await tester.pumpAndSettle();
+    expect(find.byKey(_adKey), findsNothing, reason: 'not mounted while stepped aside');
+    expect(find.bySemanticsLabel('ad'), findsNothing);
+    expect(tester.getSize(find.byKey(_pageKey)).height, 800);
+
+    await tester.pumpWidget(_app(ad: ad, location: '/'));
+    await tester.pumpAndSettle();
+    expect(find.byKey(_adKey), findsOneWidget);
+    expect(find.bySemanticsLabel('ad'), findsOneWidget);
+    expect(
+      tester.getSemantics(find.bySemanticsLabel('ad')).flagsCollection.isHidden,
+      isFalse,
+    );
+    expect(tester.getSize(find.byKey(_pageKey)).height, 750);
+
+    await tester.pumpWidget(_app(ad: ad, location: '/focus'));
+    await tester.pumpAndSettle();
+    expect(find.byKey(_adKey), findsOneWidget, reason: 'stays mounted, no reload');
+    expect(
+      tester.getSemantics(find.bySemanticsLabel('ad')).flagsCollection.isHidden,
+      isTrue,
+      reason: 'semantics hidden, not excluded, while stepped aside',
+    );
+    expect(tester.getSize(find.byKey(_pageKey)).height, 800);
+    handle.dispose();
   });
 
   _test('where ads never run the child is returned untouched', (tester) async {

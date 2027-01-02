@@ -1661,7 +1661,7 @@ class AppLocalizationsMl extends AppLocalizations {
   String get themeLight => 'ലൈറ്റ്';
 
   @override
-  String get themeDark => 'ഡാർക്ക്';
+  String get themeDark => 'മൃദു';
 
   @override
   String get themeSystem => 'സിസ്റ്റം';
@@ -2781,7 +2781,7 @@ class AppLocalizationsMl extends AppLocalizations {
       'മുഴുവൻ ആപ്പിനുമുള്ള ഭാഷ തിരഞ്ഞെടുക്കുക. പേരുകൾ അവയുടെ സ്വന്തം ഭാഷയിൽ കാണിക്കുന്നു.';
 
   @override
-  String get settingsThemeHint => 'ലൈറ്റ്, ഡാർക്ക് അല്ലെങ്കിൽ സിസ്റ്റം പിന്തുടരുക';
+  String get settingsThemeHint => 'തീം തിരഞ്ഞെടുക്കുക';
 
   @override
   String settingsDecrease(String setting) {
@@ -4315,12 +4315,6 @@ class AppLocalizationsMl extends AppLocalizations {
       'ആറ് വരെ യഥാർത്ഥ റെക്കോർഡിംഗുകൾ ഓണാക്കി, ഓരോന്നിന്റെയും ശബ്‌ദനില സജ്ജമാക്കി, മിക്‌സ് പേരോടെ സംരക്ഷിക്കുക. അവ പശ്ചാത്തലത്തിൽ പ്ലേ ചെയ്തുകൊണ്ടിരിക്കും, സ്ലീപ്പ് ടൈമറിന് അവ നിർത്താനാകും. സംഗീതം ഉപയോഗിക്കുന്നില്ല.';
 
   @override
-  String get faqReadingQ => 'എന്റെ സ്വന്തം എഴുത്തുകൾ എങ്ങനെ വായിക്കാം?';
-
-  @override
-  String get faqReadingA => 'റീഡിംഗ് സ്റ്റുഡിയോ തുറന്ന് ഒരു എഴുത്തോ ഫയലോ ചേർത്ത് നിങ്ങളുടെ രീതിയിൽ വായിക്കുക. ഒരു വാക്യത്തിൽ ടാപ്പ് ചെയ്ത് കേൾക്കുകയും ഫ്ലാഷ്കാർഡായി സൂക്ഷിക്കുകയും ചെയ്യാം. വായിക്കുമ്പോൾ ശാന്തമായ പ്രകൃതി ശബ്ദങ്ങൾ പ്ലേ ചെയ്യാം.';
-
-  @override
   String get faqCalendarQ => 'കലണ്ടറിന് ഹിജ്റ തീയതികൾ കാണിക്കാനാകുമോ?';
 
   @override
@@ -5526,4 +5520,11 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'സ്ഥിര ചിത്രം';
+
+  @override
+  String get faqReadingQ => 'എന്റെ സ്വന്തം എഴുത്തുകൾ എങ്ങനെ വായിക്കാം?';
+
+  @override
+  String get faqReadingA =>
+      'റീഡിംഗ് സ്റ്റുഡിയോ തുറന്ന് ഒരു എഴുത്തോ ഫയലോ ചേർത്ത് നിങ്ങളുടെ രീതിയിൽ വായിക്കുക. ഒരു വാക്യത്തിൽ ടാപ്പ് ചെയ്ത് കേൾക്കുകയും ഫ്ലാഷ്കാർഡായി സൂക്ഷിക്കുകയും ചെയ്യാം. വായിക്കുമ്പോൾ ശാന്തമായ പ്രകൃതി ശബ്ദങ്ങൾ പ്ലേ ചെയ്യാം.';
 }

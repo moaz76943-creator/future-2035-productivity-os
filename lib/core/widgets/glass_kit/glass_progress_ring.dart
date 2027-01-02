@@ -2,6 +2,7 @@ import 'dart:math' as math;
 
 import 'package:material_ui/material_ui.dart';
 
+import '../../../app/localization/app_format.dart';
 import '../../theme/deep_focus_visuals.dart';
 
 /// Gradient pairs for rings (board: teal, lavender, green).
@@ -45,7 +46,7 @@ class GlassProgressRing extends StatelessWidget {
     final v = value.isNaN ? 0.0 : value.clamp(0.0, 1.0);
     return Semantics(
       label: semanticsLabel,
-      value: '${(v * 100).round()}%',
+      value: context.fmt.percent(v),
       child: RepaintBoundary(
         child: TweenAnimationBuilder<double>(
           tween: Tween<double>(end: v),

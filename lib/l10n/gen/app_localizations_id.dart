@@ -1637,7 +1637,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get themeLight => 'Terang';
 
   @override
-  String get themeDark => 'Gelap';
+  String get themeDark => 'Lembut';
 
   @override
   String get themeSystem => 'Sistem';
@@ -2719,7 +2719,7 @@ class AppLocalizationsId extends AppLocalizations {
       'Pilih bahasa untuk seluruh aplikasi. Nama ditulis dalam bahasanya sendiri.';
 
   @override
-  String get settingsThemeHint => 'Terang, gelap, atau ikuti sistem';
+  String get settingsThemeHint => 'Pilih tema';
 
   @override
   String settingsDecrease(String setting) {
@@ -3827,7 +3827,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get soundsWithFocusHint =>
-      'Campuran Anda mulai bersama sesi fokus dan berhenti saat istirahat.';
+      'Suara yang Anda pilih mulai diputar saat sesi fokus dimulai dan berhenti sementara saat istirahat.';
 
   @override
   String get soundsSavedMixes => 'Campuran tersimpan';
@@ -4223,12 +4223,6 @@ class AppLocalizationsId extends AppLocalizations {
   @override
   String get faqSoundsA =>
       'Nyalakan hingga enam rekaman asli, atur volume masing-masing, lalu simpan campurannya dengan nama. Suara terus diputar di latar belakang, dan timer tidur bisa menghentikannya. Tidak ada musik.';
-
-  @override
-  String get faqReadingQ => 'Bagaimana cara membaca teks saya sendiri?';
-
-  @override
-  String get faqReadingA => 'Buka Studio Baca, tambahkan teks atau berkas, lalu baca dengan cara Anda. Ketuk kalimat untuk mendengarnya dan menyimpannya sebagai kartu. Suara alam yang tenang dapat diputar saat Anda membaca.';
 
   @override
   String get faqCalendarQ => 'Bisakah kalender menampilkan tanggal Hijriah?';
@@ -5430,4 +5424,11 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Gambar bawaan';
+
+  @override
+  String get faqReadingQ => 'Bagaimana cara membaca teks saya sendiri?';
+
+  @override
+  String get faqReadingA =>
+      'Buka Studio Baca, tambahkan teks atau berkas, lalu baca dengan cara Anda. Ketuk kalimat untuk mendengarnya dan menyimpannya sebagai kartu. Suara alam yang tenang dapat diputar saat Anda membaca.';
 }

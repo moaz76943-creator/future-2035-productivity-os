@@ -100,6 +100,11 @@ void main() {
       await tester.pump(const Duration(milliseconds: 100));
     }
     if (find.byType(AlertDialog).evaluate().isNotEmpty) {
+      // The dialog exists before its entrance transition finishes; tapping
+      // then lands on the still-offstage route and hitTestWarningShouldBeFatal
+      // fails the test (emulator run 52372998526). Let the transition finish,
+      // exactly as waitFor does for every other tap target.
+      await wait(tester, 0.8);
       await tester.tap(
         find
             .descendant(

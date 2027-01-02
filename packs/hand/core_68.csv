@@ -9,7 +9,7 @@ life.body_health,exercise,senaman,bài tập thể dục,운동,運動,ব্য
 life.body_health,healthy diet,diet sihat,chế độ ăn lành mạnh,건강한 식단,健康的な食事,স্বাস্থ্যকর খাদ্যাভ্যাস,نظام غذائي صحي,رژیم غذایی سالم,صحت بخش غذا,健康饮食,อาหารเพื่อสุขภาพ,здрава исхрана
 life.body_health,hospital,hospital,bệnh viện,병원,病院,হাসপাতাল,مستشفى,بیمارستان,ہسپتال,医院,โรงพยาบาล,болница
 life.body_health,hygiene,kebersihan,vệ sinh,위생,衛生,স্বাস্থ্যবিধি,نظافة,بهداشت,صفائی,卫生,สุขอนามัย,хигијена
-life.body_health,immune system,sistem imun,hệ miễn dịch,면역 체계,免疫系,রোগ প্রতিরোধ ক্ষমতা,جهاز المناعة,سیستم ایمنی,مدافعتی نظام,免疫系统,ระบบภูมิคุ้มกัน,имуни систем
+life.body_health,immune system,sistem imun,hệ miễn dịch,면역 체계,免疫系,রোগ প্রতিরোধ ব্যবস্থা,جهاز المناعة,سیستم ایمنی,مدافعتی نظام,免疫系统,ระบบภูมิคุ้มกัน,имуни систем
 life.body_health,mental health,kesihatan mental,sức khỏe tâm thần,정신 건강,メンタルヘルス,মানসিক স্বাস্থ্য,الصحة النفسية,سلامت روان,ذہنی صحت,心理健康,สุขภาพจิต,ментално здравље
 life.body_health,metabolism,metabolisme,sự trao đổi chất,신진대사,代謝,বিপাক,أيض,متابولیسم,میٹابولزم,新陈代谢,การเผาผลาญ,метаболизам
 life.body_health,physiotherapy,fisioterapi,vật lý trị liệu,물리 치료,理学療法,ফিজিওথেরাপি,علاج طبيعي,فیزیوتراپی,فزیوتھراپی,物理治疗,กายภาพบำบัด,физиотерапија
@@ -28,18 +28,18 @@ life.senses,heavy,berat,nặng,무거운,重い,ভারী,ثقيل,سنگین
 life.senses,warm,hangat,ấm,따뜻한,暖かい,উষ্ণ,دافئ,گرم,گرم,温暖的,อุ่น,топао
 life.senses,cool,sejuk,mát,시원한,涼しい,শীতল,بارد منعش,خنک,ٹھنڈا,凉爽的,เย็นสบาย,хладан
 life.senses,scent,bau harum,mùi hương,향기,香り,সুবাস,عطر,بوی خوش,خوشبو,香味,กลิ่นหอม,мирис
-life.senses,stench,bau busuk,mùi hôi thối,악취,悪臭,দুর্গন্ধ,عفن,بوی بد,بدبو,恶臭,กลิ่นเหม็น,смрад
-life.senses,tasteless,tawar,nhạt nhẽo,맛없는,味気ない,বিস্বাদ,بلا طعم,بی‌مزه,بے ذائقہ,无味的,จืดชืด,бљутав
-life.senses,dull,kusam,xỉn,칙칙한,くすんだ,নিস্তেজ,باهت,کدر,پھیکا,暗淡的,หมองคล้ำ,тром
+life.senses,stench,bau busuk,mùi hôi thối,악취,悪臭,দুর্গন্ধ,رائحة كريهة,بوی بد,بدبو,恶臭,กลิ่นเหม็น,смрад
+life.senses,tasteless,tawar,nhạt nhẽo,맛없는,味のない,বিস্বাদ,بلا طعم,بی‌مزه,بے ذائقہ,无味的,จืดชืด,бљутав
+life.senses,dull,kusam,xỉn,칙칙한,くすんだ,নিস্তেজ,باهت,کدر,پھیکا,暗淡的,หมองคล้ำ,пригушен
 life.senses,shine,berkilau,tỏa sáng,빛나다,輝く,জ্বলজ্বল করা,يلمع,درخشیدن,چمکنا,发光,ส่องแสง,сијати
 life.senses,light weight,ringan,nhẹ,가벼운,軽い,হালকা,خفيف,سبک,ہلکا,轻的,เบา,лаган
-life.clothing,cape,jubah pendek,áo choàng ngắn,케이프,ケープ,কেপ,عباءة قصيرة,شنل,کیپ,披肩,เสื้อคลุมสั้น,кејп
-life.clothing,cloak,jubah,áo choàng,망토,マント,আলখাল্লা,معطف,شنل بلند,چوغا,斗篷,ผ้าคลุม,огртач
+life.clothing,cape,jubah pendek,áo choàng ngắn,케이프,ケープ,কেপ,عباءة قصيرة,شنل,کیپ,披风,เสื้อคลุมสั้น,кејп
+life.clothing,cloak,jubah,áo choàng,망토,マント,আলখাল্লা,عباءة,شنل بلند,چوغا,斗篷,ผ้าคลุม,огртач
 life.clothing,coveralls,pakaian seragam kerja,quần áo bảo hộ,작업복,つなぎ,কভারঅল,بدلة عمل,لباس کار,کام کا لباس,连体工作服,ชุดช่าง,комбинезон
-life.clothing,dungarees,baju terusan denim,quần yếm,멜빵바지,オーバーオール,ডাঙ্গারি,بنطال بصدرية,لباس سرهمی,ڈنگری,背带裤,ชุดเอี๊ยม,башта панталоне
+life.clothing,dungarees,baju terusan denim,quần yếm,멜빵바지,オーバーオール,ডাঙ্গারি,بنطال بصدرية,لباس سرهمی,ڈنگری,背带裤,ชุดเอี๊ยม,панталоне на трегере
 life.clothing,overalls,pakaian kerja,quần yếm,작업용 멜빵바지,作業着,ওভারঅল,أفرول,سرهمی,اوور آل,工装裤,ชุดเอี๊ยม,радно одело
-life.clothing,headwear,pakaian kepala,đồ đội đầu,모자류,帽子類,মাথার পোশাক,أغطية الرأس,پوشش سر,سر کا لباس,头饰,เครื่องประดับศีรษะ,покривала за главу
-life.clothing,joggers,seluar jogger,quần jogger,조거 팬츠,ジョガーパンツ,জগার প্যান্ট,بنطال جوجر,شلوار جاگر,جوگر پتلون,束脚裤,กางเกงโจ๊กเกอร์,џогер панталоне
+life.clothing,headwear,pakaian kepala,đồ đội đầu,모자류,帽子類,মাথার পোশাক,أغطية الرأس,پوشش سر,سر کا لباس,头戴用品,เครื่องสวมศีรษะ,покривала за главу
+life.clothing,joggers,seluar jogger,quần jogger,조거 팬츠,ジョガーパンツ,জগার প্যান্ট,بنطال جوجر,شلوار جاگر,جوگر پتلون,束脚裤,กางเกงวอร์มขาจั๊ม,џогер панталоне
 life.clothing,kurta,kurta,áo kurta,쿠르타,クルタ,কুর্তা,كورتا,کورتا,کرتا,库尔塔,เสื้อกุรตา,курта
 life.clothing,saree,sari,áo sari,사리,サリー,শাড়ি,ساري,ساری,ساڑھی,纱丽,ส่าหรี,сари
 life.clothing,sarong,sarung,xà rông,사롱,サロン,লুঙ্গি,سارونج,ساررونگ,سارونگ,纱笼,ผ้าซิ่น,саронг
@@ -47,9 +47,9 @@ life.clothing,knitwear,pakaian rajut,đồ len đan,니트웨어,ニットウェ
 life.clothing,outerwear,pakaian luar,áo khoác ngoài,겉옷,アウター,বাইরের পোশাক,ملابس خارجية,لباس رویی,بیرونی لباس,外套,เสื้อผ้าชั้นนอก,горња одећа
 life.clothing,peacoat,kot pendek,áo khoác dạ ngắn,피코트,ピーコート,পি কোট,معطف قصير,پیکوت,پی کوٹ,海军呢大衣,เสื้อโค้ทสั้น,кратак капут
 life.clothing,pinafore,pinafor,váy yếm,핀아포어,ピナフォア,পিনাফোর,مريلة,پیش‌بند لباس,پناپھور,围裙裙,ชุดเอี๊ยมกระโปรง,прегача хаљина
-life.clothing,smock,baju kurung longgar,áo choàng rộng,스목,スモック,ঢিলা জামা,مريول,روپوش,سمک,罩衫,เสื้อคลุมหลวม,кецеља
+life.clothing,smock,pakaian longgar,áo choàng rộng,스목,スモック,ঢিলা জামা,مريول,روپوش,سمک,罩衫,เสื้อคลุมหลวม,кецеља
 life.clothing,stole,selendang,khăn choàng,숄,ストール,স্টোল,وشاح,شال,اسٹول,披肩,ผ้าพันคอยาว,штола
-life.clothing,track pants,seluar track,quần thể thao,트레이닝 바지,ジャージのズボン,ট্র্যাক প্যান্ট,بنطال رياضي,شلوار ورزشی,ٹریک پینٹ,运动裤,กางเกงวอร์ม,тренерка
+life.clothing,track pants,seluar track,quần thể thao,트레이닝 바지,ジャージのズボン,ট্র্যাক প্যান্ট,بنطال رياضي,شلوار ورزشی,ٹریک پینٹ,运动裤,กางเกงวอร์ม,доњи део тренерке
 life.clothing,undershirt,baju dalam,áo lót,속옷 셔츠,アンダーシャツ,গেঞ্জি,فانيلة,زیرپوش,بنیان,背心,เสื้อกล้ามใน,поткошуља
 life.clothing,utility jacket,jaket utiliti,áo khoác đa năng,유틸리티 재킷,ユーティリティジャケット,ইউটিলিটি জ্যাকেট,سترة عملية,ژاکت کاربردی,یوٹیلیٹی جیکٹ,工装夹克,แจ็กเก็ตอเนกประสงค์,утилити јакна
 life.clothing,activewear,pakaian aktif,đồ thể thao,운동복,スポーツウェア,অ্যাক্টিভওয়্যার,ملابس رياضية,لباس ورزشی,ایکٹو ویئر,运动服,ชุดออกกำลังกาย,спортска одећа
@@ -62,7 +62,7 @@ study.verbs_motion,catch,menangkap,bắt,잡다,捕まえる,ধরা,يمسك,
 study.verbs_motion,chase,mengejar,đuổi theo,쫓다,追いかける,তাড়া করা,يطارد,تعقیب کردن,پیچھا کرنا,追赶,ไล่ตาม,јурити
 study.verbs_motion,crawl,merangkak,bò,기다,這う,হামাগুড়ি দেওয়া,يزحف,خزیدن,رینگنا,爬行,คลาน,пузати
 study.verbs_mind,dream,bermimpi,mơ,꿈꾸다,夢を見る,স্বপ্ন দেখা,يحلم,رویا دیدن,خواب دیکھنا,做梦,ฝัน,сањати
-study.verbs_motion,drop,menjatuhkan,làm rơi,떨어뜨리다,落とす,ফেলে দেওয়া,يُسقط,انداختن,گرانا,掉落,ทำตก,испустити
+study.verbs_motion,drop,menjatuhkan,làm rơi,떨어뜨리다,落とす,ফেলে দেওয়া,يُسقط,انداختن,گرانا,弄掉,ทำตก,испустити
 study.verbs_motion,escape,melarikan diri,trốn thoát,탈출하다,逃げる,পালানো,يهرب,فرار کردن,فرار ہونا,逃脱,หนีออกมา,побећи
 study.verbs_mind,evaluate,menilai,đánh giá,평가하다,評価する,মূল্যায়ন করা,يقيّم,ارزیابی کردن,جانچنا,评估,ประเมิน,проценити
 study.verbs_mind,expect,menjangka,mong đợi,기대하다,期待する,আশা করা,يتوقع,انتظار داشتن,توقع کرنا,期待,คาดหวัง,очекивати

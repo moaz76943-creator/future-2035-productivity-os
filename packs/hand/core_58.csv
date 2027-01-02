@@ -13,13 +13,13 @@ life.produce,avocado,أفوكادو,آووکادو,ایووکاڈو,牛油果,�
 life.produce,cassava,كسافا,کاساوا,کساوا,木薯,มันสำปะหลัง,маниока
 life.produce,coconut,جوز الهند,نارگیل,ناریل,椰子,มะพร้าว,кокос
 life.produce,rhubarb,راوند,ریواس,,大黄,,рабарбара
-life.produce,mandarin,يوسفي,نارنگی,مالٹا,橘子,ส้มเขียวหวาน,мандарина
+life.produce,mandarin,يوسفي,نارنگی,کنو,橘子,ส้มเขียวหวาน,мандарина
 life.produce,mulberry,توت,توت,شہتوت,桑葚,มัลเบอร์รี,дуд
 life.produce,mushroom,فطر,قارچ,کھمبی,蘑菇,เห็ด,гљива
 life.produce,tamarind,تمر هندي,تمر هندی,املی,罗望子,มะขาม,тамаринд
 life.produce,artichoke,خرشوف,کنگر فرنگی,ہاتھی چوک,洋蓟,อาร์ติโชก,артичока
 life.produce,asparagus,هليون,مارچوبه,ہلیون,芦笋,หน่อไม้ฝรั่ง,шпаргла
-life.produce,blueberry,توت أزرق,زغال‌اخته,بلیو بیری,蓝莓,บลูเบอร์รี,боровница
+life.produce,blueberry,توت أزرق,بلوبری,بلیو بیری,蓝莓,บลูเบอร์รี,боровница
 life.produce,cranberry,,,,,แครนเบอร์รี,црвена боровница
 life.produce,jackfruit,جاك فروت,,کٹھل,菠萝蜜,ขนุน,
 life.produce,persimmon,كاكا,خرمالو,,柿子,ลูกพลับ,хурма
@@ -67,7 +67,7 @@ life.spices_grains,paprika,بابريكا,پاپریکا,پپریکا,甜椒粉,
 life.spices_grains,sumac,سماق,سماق,سماق,,ซูแมค,сумак
 life.spices_grains,fenugreek,حلبة,شنبلیله,میتھی,葫芦巴,ลูกซัด,
 life.spices_grains,galangal,,,,,ข่า,
-life.spices_grains,aniseed,يانسون,انیسون,انیسون,,ยี่หร่า,анис
+life.spices_grains,aniseed,يانسون,انیسون,انیسون,,เทียนสัตตบุษย์,анис
 life.spices_grains,caraway,كراوية,شاهزیره,,葛缕子,,ким
 life.body_health,gum,لثة,لثه,مسوڑھا,牙龈,เหงือก,десни
 life.body_health,hip,ورك,لگن,کولہا,臀部,สะโพก,кук
@@ -169,7 +169,7 @@ home.cooking_tools,bottle opener,فتاحة زجاجات,بازکن بطری,ب�
 home.kitchen,kitchen scale,ميزان مطبخ,ترازوی آشپزخانه,کچن کی ترازو,厨房秤,ตาชั่งในครัว,кухињска вага
 home.kitchen,kitchen timer,مؤقت المطبخ,تایمر آشپزخانه,کچن ٹائمر,厨房定时器,ตัวตั้งเวลาในครัว,кухињски тајмер
 home.kitchen,kitchen shears,مقص مطبخ,قیچی آشپزخانه,کچن کی قینچی,厨房剪刀,กรรไกรในครัว,кухињске маказе
-home.kitchen,food processor,محضر الطعام,غذاساز,فوڈ پروسیسر,食品加工机,เครื่องประมวลอาหาร,кухињски робот
+home.kitchen,food processor,محضر الطعام,غذاساز,فوڈ پروسیسر,食品加工机,เครื่องบดอาหาร,кухињски робот
 home.kitchen,electric kettle,غلاية كهربائية,کتری برقی,برقی کیتلی,电热水壶,กาต้มน้ำไฟฟ้า,електрични чајник
 home.kitchen,measuring spoon,ملعقة قياس,قاشق اندازه‌گیری,ناپنے کا چمچ,量匙,ช้อนตวง,мерна кашика
 home.kitchen,parchment paper,ورق زبدة,کاغذ روغنی,پارچمنٹ پیپر,烘焙纸,กระดาษไขรองอบ,папир за пециво
@@ -212,7 +212,7 @@ life.shopping,total price,السعر الإجمالي,قیمت کل,کل قیم�
 life.shopping,shopping bag,حقيبة تسوق,کیسه خرید,شاپنگ بیگ,购物袋,ถุงช้อปปิ้ง,торба за куповину
 life.shopping,cash on delivery,الدفع عند الاستلام,پرداخت در محل,کیش آن ڈیلیوری,货到付款,เก็บเงินปลายทาง,плаћање при преузимању
 life.shopping,impulse buy,شراء اندفاعي,خرید تکانشی,جذباتی خریداری,冲动消费,ซื้อตามอารมณ์,импулсивна куповина
-life.shopping,new arrival,وصل حديثًا,تازه‌رسیده,نیا آنے والا,新品,สินค้ามาใหม่,нови артикал
+life.shopping,new arrival,وصول جديد,تازه‌رسیده,نیا اسٹاک,新品,สินค้ามาใหม่,нови артикал
 life.daily_routine,reset,إعادة ضبط,بازنشانی,ری سیٹ,重置,รีเซ็ต,ресетовање
 life.daily_routine,mundane,عادي,عادی,معمولی,平凡的,ธรรมดา,свакодневан
 life.daily_routine,punctual,دقيق في المواعيد,وقت‌شناس,وقت کا پابند,准时的,ตรงเวลา,тачан

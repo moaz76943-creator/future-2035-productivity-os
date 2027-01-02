@@ -11,6 +11,7 @@ import 'package:future_os/features/sounds/application/sound_presets.dart';
 import 'package:future_os/features/sounds/application/sounds_controller.dart';
 import 'package:future_os/features/sounds/data/soundscape_platform.dart';
 import 'package:future_os/features/sounds/domain/nature_sound.dart';
+import 'package:future_os/features/sounds/domain/sound_preset.dart';
 
 import '../../helpers.dart';
 import '../notifications/fake_notification_service.dart';
@@ -86,6 +87,51 @@ void main() {
     expect((await engine.state()).volumes.keys.toSet(), {NatureSound.rain, NatureSound.fire});
     await presets.delete(c.read(soundPresetsProvider).single);
     expect(c.read(soundPresetsProvider), isEmpty);
+    c.dispose();
+  });
+
+  test('undo puts a deleted mix back in place, duplicates and cap guarded', () async {
+    final c = await launch(focusSounds: false);
+    final sounds = c.read(soundsControllerProvider.notifier);
+    final presets = c.read(soundPresetsProvider.notifier);
+    await sounds.toggle(NatureSound.rain, const {});
+    expect(await presets.saveCurrent('Rain'), isTrue);
+    await sounds.toggle(NatureSound.fire, const {});
+    expect(await presets.saveCurrent('RainFire'), isTrue);
+    // Newest first: [RainFire, Rain].
+    final rain = c.read(soundPresetsProvider).last;
+    await presets.delete(rain);
+    expect([for (final p in c.read(soundPresetsProvider)) p.name], ['RainFire']);
+
+    await presets.restore(rain, index: 1);
+    expect([for (final p in c.read(soundPresetsProvider)) p.name], ['RainFire', 'Rain']);
+
+    // Restoring a mix that exists again changes nothing, and a stale index
+    // is clamped instead of throwing.
+    await presets.restore(rain, index: 9);
+    await presets.delete(c.read(soundPresetsProvider).first);
+    await presets.restore(const SoundPreset('RainFire', {NatureSound.fire: 0.5}), index: 9);
+    expect([for (final p in c.read(soundPresetsProvider)) p.name], ['Rain', 'RainFire']);
+    c.dispose();
+  });
+
+  test('restore past the cap is a no-op, negative index clamps to front', () async {
+    final c = await launch(focusSounds: false);
+    final presets = c.read(soundPresetsProvider.notifier);
+    for (var i = 0; i < SoundPreset.maxPresets; i++) {
+      await presets.restore(SoundPreset('Mix$i', const {NatureSound.rain: 0.5}), index: i);
+    }
+    expect(c.read(soundPresetsProvider), hasLength(SoundPreset.maxPresets));
+
+    // A ninth, brand-new name cannot be restored past the cap: it would
+    // silently vanish on the next load, so restore must refuse it.
+    await presets.restore(const SoundPreset('Ninth', {NatureSound.fire: 0.5}), index: 0);
+    expect(c.read(soundPresetsProvider), hasLength(SoundPreset.maxPresets));
+    expect(c.read(soundPresetsProvider).any((p) => p.name == 'Ninth'), isFalse);
+
+    await presets.delete(c.read(soundPresetsProvider).first);
+    await presets.restore(const SoundPreset('Ninth', {NatureSound.fire: 0.5}), index: -1);
+    expect(c.read(soundPresetsProvider).first.name, 'Ninth');
     c.dispose();
   });
 }

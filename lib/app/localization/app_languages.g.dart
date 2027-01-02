@@ -2,7 +2,7 @@
 
 part of 'app_locales.dart';
 
-const _rtlLanguages = {'ar', 'ckb', 'dv', 'fa', 'ps', 'sd', 'ug', 'ur', 'yi'};
+const _rtlDirectionKeys = {'ar', 'ckb', 'dv', 'fa', 'pa-Arab', 'ps', 'sd', 'ug', 'ur', 'yi'};
 
 /// Display order of the language picker (most used first).
 const _languages = <SupportedLanguage>[
@@ -15,13 +15,67 @@ const _languages = <SupportedLanguage>[
     script: 'Latn',
   ),
   SupportedLanguage(
+    tag: 'en-US',
+    locale: Locale.fromSubtags(languageCode: 'en', countryCode: 'US'),
+    nativeName: 'English (US)',
+    englishName: 'English (United States)',
+    intlLocale: 'en_US',
+    script: 'Latn',
+    regions: ['US'],
+  ),
+  SupportedLanguage(
     tag: 'en-GB',
     locale: Locale.fromSubtags(languageCode: 'en', countryCode: 'GB'),
     nativeName: 'English (UK)',
     englishName: 'English (UK)',
     intlLocale: 'en_GB',
     script: 'Latn',
-    regions: ['GB', 'IE', 'AU', 'NZ', 'ZA', 'MT'],
+    regions: ['GB', 'MT'],
+  ),
+  SupportedLanguage(
+    tag: 'en-CA',
+    locale: Locale.fromSubtags(languageCode: 'en', countryCode: 'CA'),
+    nativeName: 'English (Canada)',
+    englishName: 'English (Canada)',
+    intlLocale: 'en_CA',
+    script: 'Latn',
+    regions: ['CA'],
+  ),
+  SupportedLanguage(
+    tag: 'en-AU',
+    locale: Locale.fromSubtags(languageCode: 'en', countryCode: 'AU'),
+    nativeName: 'English (Australia)',
+    englishName: 'English (Australia)',
+    intlLocale: 'en_AU',
+    script: 'Latn',
+    regions: ['AU'],
+  ),
+  SupportedLanguage(
+    tag: 'en-NZ',
+    locale: Locale.fromSubtags(languageCode: 'en', countryCode: 'NZ'),
+    nativeName: 'English (New Zealand)',
+    englishName: 'English (New Zealand)',
+    intlLocale: 'en_NZ',
+    script: 'Latn',
+    regions: ['NZ'],
+  ),
+  SupportedLanguage(
+    tag: 'en-IE',
+    locale: Locale.fromSubtags(languageCode: 'en', countryCode: 'IE'),
+    nativeName: 'English (Ireland)',
+    englishName: 'English (Ireland)',
+    intlLocale: 'en_IE',
+    script: 'Latn',
+    regions: ['IE'],
+  ),
+  SupportedLanguage(
+    tag: 'en-ZA',
+    locale: Locale.fromSubtags(languageCode: 'en', countryCode: 'ZA'),
+    nativeName: 'English (South Africa)',
+    englishName: 'English (South Africa)',
+    intlLocale: 'en_ZA',
+    script: 'Latn',
+    regions: ['ZA'],
   ),
   SupportedLanguage(
     tag: 'ar',
@@ -242,6 +296,14 @@ const _languages = <SupportedLanguage>[
     script: 'Latn',
   ),
   SupportedLanguage(
+    tag: 'ceb',
+    locale: Locale.fromSubtags(languageCode: 'ceb'),
+    nativeName: 'Cebuano',
+    englishName: 'Cebuano',
+    intlLocale: 'ceb',
+    script: 'Latn',
+  ),
+  SupportedLanguage(
     tag: 'fa',
     locale: Locale.fromSubtags(languageCode: 'fa'),
     nativeName: 'فارسی',
@@ -279,6 +341,14 @@ const _languages = <SupportedLanguage>[
     nativeName: 'Norsk bokmål',
     englishName: 'Norwegian Bokmål',
     intlLocale: 'nb',
+    script: 'Latn',
+  ),
+  SupportedLanguage(
+    tag: 'nn',
+    locale: Locale.fromSubtags(languageCode: 'nn'),
+    nativeName: 'Norsk nynorsk',
+    englishName: 'Norwegian Nynorsk',
+    intlLocale: 'nn',
     script: 'Latn',
   ),
   SupportedLanguage(
@@ -458,6 +528,15 @@ const _languages = <SupportedLanguage>[
     script: 'Guru',
   ),
   SupportedLanguage(
+    tag: 'pa-Arab-PK',
+    locale: Locale.fromSubtags(languageCode: 'pa', scriptCode: 'Arab', countryCode: 'PK'),
+    nativeName: 'پنجابی (شاہ مکھی)',
+    englishName: 'Punjabi (Pakistan, Shahmukhi)',
+    intlLocale: 'pa_Arab_PK',
+    script: 'Arab',
+    regions: ['PK'],
+  ),
+  SupportedLanguage(
     tag: 'ne',
     locale: Locale.fromSubtags(languageCode: 'ne'),
     nativeName: 'नेपाली',
@@ -527,6 +606,14 @@ const _languages = <SupportedLanguage>[
     nativeName: 'Кыргызча',
     englishName: 'Kyrgyz',
     intlLocale: 'ky',
+    script: 'Cyrl',
+  ),
+  SupportedLanguage(
+    tag: 'tg-TJ',
+    locale: Locale.fromSubtags(languageCode: 'tg', countryCode: 'TJ'),
+    nativeName: 'Тоҷикӣ',
+    englishName: 'Tajik (Tajikistan)',
+    intlLocale: 'tg',
     script: 'Cyrl',
   ),
   SupportedLanguage(

@@ -173,7 +173,7 @@ class _ReportSheetState extends ConsumerState<_ReportSheet> {
                     formats: const [TransferFormat.pdf, TransferFormat.docx, TransferFormat.md],
                     build: (f) async => (
                       safeFileName('${l10n.reportTitle} ${_month.year}-${_month.month}', f),
-                      await encoder.doc(doc, f),
+                      await encoder.doc(doc, f, textColumnLabel: l10n.transferColBody),
                     ),
                   ),
                 ],

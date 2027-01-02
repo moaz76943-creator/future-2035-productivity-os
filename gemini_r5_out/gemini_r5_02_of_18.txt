@@ -1,0 +1,170 @@
+PART 2 of 18
+
+# Task: write vocabulary translations (CSV file)
+
+Below is a CSV. Columns: `english`, `arabic`, `topic`, then one column per language code:
+- `pa` = Punjabi (Gurmukhi script, India)
+- `te` = Telugu
+- `mr` = Marathi
+- `ta` = Tamil
+- `kn` = Kannada
+- `gu` = Gujarati
+- `ml` = Malayalam
+- `uz` = Uzbek (Latin)
+- `kk` = Kazakh (Cyrillic)
+- `ne` = Nepali
+- `hy` = Armenian (Eastern)
+- `ka` = Georgian
+- `mn` = Mongolian (Cyrillic, Khalkha)
+
+The ENGLISH text is the source of truth. The `arabic` column is only a hint; if it disagrees with the English, ignore it and translate the English. `topic` tells you the domain (e.g. study.business, phrases.shop_price).
+
+## How to translate (important)
+- Do NOT translate word by word. Give the natural, correct word or expression a native speaker would really use for that meaning in that topic. Respect each language's own grammar, idioms, politeness level, word order, and natural collocations (e.g. a phrase like "i would like a return ticket" must sound like what a native says at a ticket counter).
+- Pick the right sense using `topic` (a "bank" in study.geography is a river bank, "bat" in sports is not the animal).
+- Use the everyday, common, modern standard word. Avoid rare, literary, dialectal, or machine-sounding forms. Established loanwords are fine when that is what native speakers really say.
+- If you are not sure the word or phrase is correct and natural, LEAVE THE CELL EMPTY. Never guess and never fill a similar but different meaning. An empty cell is better than a wrong one.
+
+## Rules (strict)
+0. Never give two different English words the same translation unless they are true synonyms; if only one fits, leave the other empty. Never use a question mark of any kind (including the Armenian mark ՞). Use only each language's own script: no Hebrew, Telugu, Latin letters inside other scripts.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+
+## OUTPUT FORMAT
+Return the completed table as a downloadable **CSV file** (UTF-8) named `gemini_r5_02_of_18_completed.csv`. If you cannot attach a file, output only one CSV code block.
+
+## The CSV to complete
+
+english,arabic,topic,pa,te,mr,ta,kn,gu,ml,uz,kk,ne,hy,ka,mn
+my parents live in,يسكن والداي في,phrases.friends,,,,,,,,,,,,,
+please close the door,أغلق الباب من فضلك,phrases.home_talk,,,,,,,,,,,,,
+please take off your shoes,من فضلك اخلع حذاءك,phrases.home_talk,,,,,,,,,,,,,
+please turn off the light,من فضلك أطفئ الضوء,phrases.home_talk,,,,,,,,,,,,,
+please wash your hands,اغسل يديك من فضلك,phrases.home_talk,,,,,,,,,,,,,
+please wipe the table,من فضلك امسح الطاولة,phrases.home_talk,,,,,,,,,,,,,
+put the groceries in the fridge,ضع المشتريات في الثلاجة,phrases.home_talk,,,,,,,,,,,,,
+the house needs cleaning,البيت يحتاج إلى تنظيف,phrases.home_talk,,,,,,,,,,,,,
+turn off the stove,أطفئ الموقد,phrases.home_talk,,,,,,,,,,,,,
+we need to fix this,يجب أن نصلح هذا,phrases.home_talk,,,,,,,,,,,,,
+what is for dinner tonight,ما العشاء الليلة,phrases.home_talk,,,,,,,,,,,,,
+where are my keys,أين مفاتيحي,phrases.home_talk,,,,,,,,,,,,,
+where is the towel,أين المنشفة,phrases.home_talk,,,,,,,,,,,,,
+who is cooking tonight,من يطبخ الليلة,phrases.home_talk,,,,,,,,,,,,,
+can i extend my stay by one night,هل يمكنني تمديد إقامتي ليلة واحدة,phrases.hotel,,,,,,,,,,,,,
+can i get an extra key card,هل يمكنني الحصول على بطاقة مفتاح إضافية,phrases.hotel,,,,,,,,,,,,,
+can i leave my bag here,هل يمكنني ترك حقيبتي هنا,phrases.hotel,,,,,,,,,,,,,
+can i leave my luggage here,هل يمكنني ترك أمتعتي هنا,phrases.hotel,,,,,,,,,,,,,
+can i request a late check-out,هل يمكنني طلب تسجيل خروج متأخر,phrases.hotel,,,,,,,,,,,,,
+can i schedule a viewing,هل يمكنني ترتيب موعد لمعاينتها,phrases.hotel,,,,,,,,,,,,,
+can you store my luggage for a few hours,هل يمكنك حفظ أمتعتي لبضع ساعات,phrases.hotel,,,,,,,,,,,,,
+could i have a late check out,هل يمكنني المغادرة متأخرًا,phrases.hotel,,,,,,,,,,,,,
+could i have a quieter room,هل يمكنني الحصول على غرفة أهدأ,phrases.hotel,,,,,,,,,,,,,
+could i have a wake-up call,هل يمكنني الحصول على مكالمة إيقاظ,phrases.hotel,,,,,,,,,,,,,
+could i have an extra towel,هل يمكنني الحصول على منشفة إضافية,phrases.hotel,,,,,,,,,,,,,
+could i have another towel,هل يمكنني الحصول على منشفة أخرى,phrases.hotel,,,,,,,,,,,,,
+could i have extra pillows,هل يمكنني الحصول على وسائد إضافية,phrases.hotel,,,,,,,,,,,,,
+could we get fresh towels,هل يمكن أن نحصل على مناشف نظيفة,phrases.hotel,,,,,,,,,,,,,
+could you call a taxi for me,هل يمكنك طلب سيارة أجرة لي,phrases.hotel,,,,,,,,,,,,,
+"could you clean the room, please",هل يمكنك تنظيف الغرفة من فضلك,phrases.hotel,,,,,,,,,,,,,
+could you wake me up at seven,هل يمكنك إيقاظي في الساعة السابعة,phrases.hotel,,,,,,,,,,,,,
+do you have any vacant rooms,هل لديكم غرف شاغرة,phrases.hotel,,,,,,,,,,,,,
+does the building have an elevator,هل في المبنى مصعد,phrases.hotel,,,,,,,,,,,,,
+everything is within walking distance,كل شيء على مسافة مشي,phrases.hotel,,,,,,,,,,,,,
+how long is the lease,ما مدة عقد الإيجار,phrases.hotel,,,,,,,,,,,,,
+how much is a room per night,كم سعر الغرفة لليلة الواحدة,phrases.hotel,,,,,,,,,,,,,
+how much is the monthly rent,كم الإيجار الشهري,phrases.hotel,,,,,,,,,,,,,
+i booked a room online,حجزت غرفة عبر الإنترنت,phrases.hotel,,,,,,,,,,,,,
+i have a booking for tonight,لدي حجز لهذه الليلة,phrases.hotel,,,,,,,,,,,,,
+i need a quiet room,أحتاج إلى غرفة هادئة,phrases.hotel,,,,,,,,,,,,,
+i would like to check in,أريد تسجيل الوصول,phrases.hotel,,,,,,,,,,,,,
+"i would like to check in, please",أريد تسجيل الوصول من فضلك,phrases.hotel,,,,,,,,,,,,,
+is it in a quiet neighborhood,هل هو في حي هادئ,phrases.hotel,,,,,,,,,,,,,
+is the apartment furnished,هل الشقة مفروشة,phrases.hotel,,,,,,,,,,,,,
+my key card is not working,بطاقة المفتاح لا تعمل,phrases.hotel,,,,,,,,,,,,,
+the air conditioning is not working,المكيف لا يعمل,phrases.hotel,,,,,,,,,,,,,
+the heater needs repairing,المدفأة تحتاج إلى إصلاح,phrases.hotel,,,,,,,,,,,,,
+the neighborhood is very family-friendly,الحي مناسب جدًا للعائلات,phrases.hotel,,,,,,,,,,,,,
+the room is too noisy,الغرفة صاخبة جدًا,phrases.hotel,,,,,,,,,,,,,
+the sink is leaking,المغسلة تتسرب منها المياه,phrases.hotel,,,,,,,,,,,,,
+there is no hot water in the shower,لا يوجد ماء ساخن في الدش,phrases.hotel,,,,,,,,,,,,,
+what floor is the apartment on,في أي طابق تقع الشقة,phrases.hotel,,,,,,,,,,,,,
+what time is breakfast,متى يُقدَّم الإفطار,phrases.hotel,,,,,,,,,,,,,
+what time is breakfast served,متى يُقدَّم الإفطار,phrases.hotel,,,,,,,,,,,,,
+when can i move in,متى يمكنني الانتقال,phrases.hotel,,,,,,,,,,,,,
+where is the breakfast room,أين غرفة الفطور,phrases.hotel,,,,,,,,,,,,,
+where is the elevator,أين المصعد,phrases.hotel,,,,,,,,,,,,,
+where is the lift,أين المصعد,phrases.hotel,,,,,,,,,,,,,
+who do i contact for maintenance,بمن أتصل للصيانة,phrases.hotel,,,,,,,,,,,,,
+allow me to introduce my family,اسمح لي أن أقدّم لك عائلتي,phrases.intro,,,,,,,,,,,,,
+are you new here,هل هذه أول زيارة لك إلى هنا,phrases.intro,,,,,,,,,,,,,
+how long have you been here,منذ متى أنت هنا,phrases.intro,,,,,,,,,,,,,
+i am a student,أنا طالب,phrases.intro,,,,,,,,,,,,,
+i am a student here,أدرس هنا,phrases.intro,,,,,,,,,,,,,
+i am from,أنا من,phrases.intro,,,,,,,,,,,,,
+i am from a small town,أنا من بلدة صغيرة,phrases.intro,,,,,,,,,,,,,
+i am happy to be here,يسعدني أن أكون هنا,phrases.intro,,,,,,,,,,,,,
+i am here for work,أنا هنا من أجل العمل,phrases.intro,,,,,,,,,,,,,
+i am here on holiday,أنا هنا في عطلة,phrases.intro,,,,,,,,,,,,,
+i am learning english,أتعلم الإنجليزية,phrases.intro,,,,,,,,,,,,,
+i am new here,وصلت حديثًا إلى هنا,phrases.intro,,,,,,,,,,,,,
+i have been living here for a year,أعيش هنا منذ سنة,phrases.intro,,,,,,,,,,,,,
+i have two brothers,لدي أخوان,phrases.intro,,,,,,,,,,,,,
+i live in,أسكن في,phrases.intro,,,,,,,,,,,,,
+i live near the city center,أسكن قرب وسط المدينة,phrases.intro,,,,,,,,,,,,,
+i speak a little english,أتحدث الإنجليزية قليلًا,phrases.intro,,,,,,,,,,,,,
+i speak two languages,أتحدث لغتين,phrases.intro,,,,,,,,,,,,,
+i work as,أعمل بصفة,phrases.intro,,,,,,,,,,,,,
+i work as a teacher,أعمل معلما,phrases.intro,,,,,,,,,,,,,
+i would like you to meet my colleague,أود أن أعرّفك على زميلي,phrases.intro,,,,,,,,,,,,,
+i would like you to meet my friend,أود أن أعرفك على صديقي,phrases.intro,,,,,,,,,,,,,
+it was a pleasure meeting you,سعدت بلقائك,phrases.intro,,,,,,,,,,,,,
+let me introduce myself,دعني أقدّم نفسي,phrases.intro,,,,,,,,,,,,,
+nice to meet you too,سررت بلقائك أيضا,phrases.intro,,,,,,,,,,,,,
+pleased to meet you,تشرفنا,phrases.intro,,,,,,,,,,,,,
+"sorry, i did not catch your name",عذرًا، لم أسمع اسمك جيدًا,phrases.intro,,,,,,,,,,,,,
+this is my colleague,هذا زميلي في العمل,phrases.intro,,,,,,,,,,,,,
+this is my first time here,هذه أول مرة لي هنا,phrases.intro,,,,,,,,,,,,,
+we have met before,التقينا من قبل,phrases.intro,,,,,,,,,,,,,
+what do you do for a living,ما عملك,phrases.intro,,,,,,,,,,,,,
+what languages do you speak,ما اللغات التي تتحدثها,phrases.intro,,,,,,,,,,,,,
+where do you live,أين تسكن,phrases.intro,,,,,,,,,,,,,
+are you free on saturday,هل لديك وقت يوم السبت,phrases.invite,,,,,,,,,,,,,
+are you free this weekend,هل أنت متفرغ في عطلة نهاية الأسبوع,phrases.invite,,,,,,,,,,,,,
+are you free today,هل أنت متفرغ اليوم,phrases.invite,,,,,,,,,,,,,
+can i bring something,هل يمكنني إحضار شيء,phrases.invite,,,,,,,,,,,,,
+come over for coffee,ما رأيك بقهوة في بيتنا,phrases.invite,,,,,,,,,,,,,
+do you want to come,هل تريد أن تأتي,phrases.invite,,,,,,,,,,,,,
+i am afraid i already have plans,للأسف لدي خطط مسبقة,phrases.invite,,,,,,,,,,,,,
+i will be happy to come,سيسعدني الحضور,phrases.invite,,,,,,,,,,,,,
+i would like to invite you,أود أن أدعوك,phrases.invite,,,,,,,,,,,,,
+i would love to come,يسعدني أن آتي,phrases.invite,,,,,,,,,,,,,
+"i would love to, but i am busy",أود ذلك، لكن لدي ارتباط,phrases.invite,,,,,,,,,,,,,
+let us do it another time,لنفعل ذلك في وقت آخر,phrases.invite,,,,,,,,,,,,,
+let us go together,لنذهب معًا,phrases.invite,,,,,,,,,,,,,
+let us have coffee together,لنشرب القهوة معًا,phrases.invite,,,,,,,,,,,,,
+let us have dinner together,لنتناول العشاء معا,phrases.invite,,,,,,,,,,,,,
+let us meet at,لنلتقِ في,phrases.invite,,,,,,,,,,,,,
+please join us,انضم إلينا من فضلك,phrases.invite,,,,,,,,,,,,,
+shall we go for a walk,هل نذهب في نزهة,phrases.invite,,,,,,,,,,,,,
+thank you for inviting me,شكرًا على دعوتي,phrases.invite,,,,,,,,,,,,,
+thank you for the invitation,شكرًا على الدعوة,phrases.invite,,,,,,,,,,,,,
+"thank you, but i cannot make it",شكرا لكن لا أستطيع الحضور,phrases.invite,,,,,,,,,,,,,
+what time shall we meet,في أي ساعة نلتقي,phrases.invite,,,,,,,,,,,,,
+what time should i come,في أي ساعة أحضر,phrases.invite,,,,,,,,,,,,,
+would you like to come,هل تود أن تأتي,phrases.invite,,,,,,,,,,,,,
+would you like to have lunch with me,هل تود تناول الغداء معي,phrases.invite,,,,,,,,,,,,,
+would you like to join us,هل تحب أن تنضم إلينا,phrases.invite,,,,,,,,,,,,,
+would you like to join us for dinner,هل تودّ أن تنضم إلينا على العشاء,phrases.invite,,,,,,,,,,,,,
+you are welcome to join,يسعدنا انضمامك,phrases.invite,,,,,,,,,,,,,

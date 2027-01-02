@@ -25,8 +25,10 @@ def get_keys():
     return [k.strip() for k in raw.split(",") if k.strip()]
 
 def discover_image_models(api_key):
-    url = f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}"
-    with urllib.request.urlopen(url, timeout=20) as r:
+    url = "https://generativelanguage.googleapis.com/v1beta/models"
+    req = urllib.request.Request(url)
+    req.add_unredirected_header("x-goog-api-key", api_key)
+    with urllib.request.urlopen(req, timeout=20) as r:
         data = json.loads(r.read().decode("utf-8"))
     found = []
     for m in data.get("models", []):
@@ -59,23 +61,25 @@ def call_image_api(model_name, prompt, ratio, keys):
     for idx, k in enumerate(keys, 1):
         try:
             if "imagen" in model_name:
-                url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:predict?key={k}"
+                url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:predict"
                 payload = json.dumps({
                     "instances": [{"prompt": prompt}],
                     "parameters": {"sampleCount": 1, "aspectRatio": ratio},
                 }).encode("utf-8")
                 req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"}, method="POST")
+                req.add_unredirected_header("x-goog-api-key", k)
                 with urllib.request.urlopen(req, timeout=60) as r:
                     data = json.loads(r.read().decode("utf-8"))
                 b64 = data["predictions"][0]["bytesBase64Encoded"]
                 return base64.b64decode(b64), idx
             else:
-                url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={k}"
+                url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent"
                 payload = json.dumps({
                     "contents": [{"parts": [{"text": f"{prompt} Aspect ratio: {ratio}."}]}],
                     "generationConfig": {"responseModalities": ["IMAGE"]},
                 }).encode("utf-8")
                 req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"}, method="POST")
+                req.add_unredirected_header("x-goog-api-key", k)
                 with urllib.request.urlopen(req, timeout=60) as r:
                     data = json.loads(r.read().decode("utf-8"))
                 for part in data["candidates"][0]["content"]["parts"]:

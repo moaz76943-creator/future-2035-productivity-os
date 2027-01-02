@@ -1669,7 +1669,7 @@ class AppLocalizationsFi extends AppLocalizations {
   String get themeLight => 'Vaalea';
 
   @override
-  String get themeDark => 'Tumma';
+  String get themeDark => 'Pehmeä';
 
   @override
   String get themeSystem => 'Järjestelmä';
@@ -2787,7 +2787,7 @@ class AppLocalizationsFi extends AppLocalizations {
       'Valitse koko sovelluksen kieli. Nimet näytetään niiden omalla kielellä.';
 
   @override
-  String get settingsThemeHint => 'Vaalea, tumma tai järjestelmän mukaan';
+  String get settingsThemeHint => 'Valitse teema';
 
   @override
   String settingsDecrease(String setting) {
@@ -3914,7 +3914,7 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get soundsWithFocusHint =>
-      'Miksaus alkaa keskitysistunnon kanssa ja tauottuu taukojen ajaksi.';
+      'Valitsemasi äänet alkavat soida keskittymisjakson alussa ja hiljenevät taukojen ajaksi.';
 
   @override
   String get soundsSavedMixes => 'Tallennetut miksaukset';
@@ -4318,12 +4318,6 @@ class AppLocalizationsFi extends AppLocalizations {
   @override
   String get faqSoundsA =>
       'Kytke päälle enintään kuusi aitoa äänitettä, säädä jokaisen voimakkuus ja tallenna miksaus nimellä. Ne soivat taustalla, ja uniajastin voi lopettaa ne. Musiikkia ei käytetä.';
-
-  @override
-  String get faqReadingQ => 'Miten luen omia tekstejäni?';
-
-  @override
-  String get faqReadingA => 'Avaa Lukustudio, lisää teksti tai tiedosto ja lue omalla tavallasi. Napauta lausetta kuullaksesi sen ja tallentaaksesi sen kortiksi. Lukiessa voi soida rauhallisia luonnonääniä.';
 
   @override
   String get faqCalendarQ => 'Voiko kalenteri näyttää islamilaiset päivämäärät?';
@@ -5530,4 +5524,11 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Oletuskuva';
+
+  @override
+  String get faqReadingQ => 'Miten luen omia tekstejäni?';
+
+  @override
+  String get faqReadingA =>
+      'Avaa Lukustudio, lisää teksti tai tiedosto ja lue omalla tavallasi. Napauta lausetta kuullaksesi sen ja tallentaaksesi sen kortiksi. Lukiessa voi soida rauhallisia luonnonääniä.';
 }

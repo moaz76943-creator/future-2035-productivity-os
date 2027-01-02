@@ -1,0 +1,163 @@
+PART 7 of 12
+
+# Task: write vocabulary translations (CSV file)
+
+Below is a CSV. Columns: `english`, `arabic`, `topic`, then one column per language code:
+- `pa` = Punjabi (Gurmukhi script, India)
+- `te` = Telugu
+- `mr` = Marathi
+- `ta` = Tamil
+- `kn` = Kannada
+- `gu` = Gujarati
+- `ml` = Malayalam
+- `uz` = Uzbek (Latin)
+- `kk` = Kazakh (Cyrillic)
+- `ne` = Nepali
+- `hy` = Armenian (Eastern)
+- `ka` = Georgian
+- `mn` = Mongolian (Cyrillic, Khalkha)
+
+The ENGLISH text is the source of truth. The `arabic` column is only a hint; if it disagrees with the English, ignore it and translate the English. `topic` tells you the domain (e.g. study.business, phrases.shop_price).
+
+## How to translate (important)
+- Do NOT translate word by word. Give the natural, correct word or expression a native speaker would really use for that meaning in that topic. Respect each language's own grammar, idioms, politeness level, word order, and natural collocations (e.g. a phrase like "i would like a return ticket" must sound like what a native says at a ticket counter).
+- Pick the right sense using `topic` (a "bank" in study.geography is a river bank, "bat" in sports is not the animal).
+- Use the everyday, common, modern standard word. Avoid rare, literary, dialectal, or machine-sounding forms. Established loanwords are fine when that is what native speakers really say.
+- If you are not sure the word or phrase is correct and natural, LEAVE THE CELL EMPTY. Never guess and never fill a similar but different meaning. An empty cell is better than a wrong one.
+
+## Rules (strict)
+0. Never give two different English words the same translation unless they are true synonyms; if only one fits, leave the other empty. Never use a question mark of any kind (including the Armenian mark ՞). Use only each language's own script: no Hebrew, Telugu, Latin letters inside other scripts.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+
+## OUTPUT FORMAT
+Return the completed table as a downloadable **CSV file** (UTF-8) named `gemini_r4_07_of_12_completed.csv`. If you cannot attach a file, output only one CSV code block.
+
+## The CSV to complete
+
+english,arabic,topic,pa,te,mr,ta,kn,gu,ml,uz,kk,ne,hy,ka,mn
+desk calculator,آلة حاسبة,study.office_tech,,,,,,,,,,,,,
+desk lamp,مصباح مكتب,study.office_tech,,,,,,,,,,,,,
+hole punch,خرامة,study.office_tech,,,,,,,,,,,,,
+ink cartridge,خرطوشة حبر,study.office_tech,,,,,,,,,,,,,
+mouse pad,لوحة الفأرة,study.office_tech,,,,,,,,,,,,,
+paper tray,درج الورق,study.office_tech,,,,,,,,,,,,,
+projector device,جهاز عرض,study.office_tech,,,,,,,,,,,,,
+shredder,آلة تمزيق الورق,study.office_tech,,,,,,,,,,,,,
+sticky note,ورقة لاصقة,study.office_tech,,,,,,,,,,,,,
+video conference,مؤتمر فيديو,study.office_tech,,,,,,,,,,,,,
+whiteboard marker,قلم سبورة,study.office_tech,,,,,,,,,,,,,
+emergency number,رقم الطوارئ,study.phone_comm,,,,,,,,,,,,,
+low battery,بطارية ضعيفة,study.phone_comm,,,,,,,,,,,,,
+missed call,مكالمة فائتة,study.phone_comm,,,,,,,,,,,,,
+no network,لا توجد شبكة,study.phone_comm,,,,,,,,,,,,,
+phone screen,شاشة الهاتف,study.phone_comm,,,,,,,,,,,,,
+voice message,رسالة صوتية,study.phone_comm,,,,,,,,,,,,,
+at your earliest convenience,في أقرب وقت مناسب لك,study.polite_phrases,,,,,,,,,,,,,
+best regards,مع أطيب التحيات,study.polite_phrases,,,,,,,,,,,,,
+best wishes,أطيب التمنيات,study.polite_phrases,,,,,,,,,,,,,
+could you please,هل يمكنك من فضلك,study.polite_phrases,,,,,,,,,,,,,
+i am at your disposal,أنا تحت تصرفك,study.polite_phrases,,,,,,,,,,,,,
+i am at your service,أنا في خدمتك,study.polite_phrases,,,,,,,,,,,,,
+i am delighted to assist,يسعدني أن أساعد,study.polite_phrases,,,,,,,,,,,,,
+i am happy to assist,يسعدني مساعدتك,study.polite_phrases,,,,,,,,,,,,,
+i am honored,يشرفني ذلك,study.polite_phrases,,,,,,,,,,,,,
+i am obliged,أنا ممتن لك,study.polite_phrases,,,,,,,,,,,,,
+i kindly request,أرجو منكم,study.polite_phrases,,,,,,,,,,,,,
+i understand,أتفهم ذلك,study.polite_phrases,,,,,,,,,,,,,
+i value your input,أقدّر مساهمتك,study.polite_phrases,,,,,,,,,,,,,
+i would be honored to,يشرفني أن,study.polite_phrases,,,,,,,,,,,,,
+i would be most appreciative,سأكون ممتنًا جدًا,study.polite_phrases,,,,,,,,,,,,,
+i would be most grateful,سأكون في غاية الامتنان,study.polite_phrases,,,,,,,,,,,,,
+i would be most obliged,سأكون شاكرًا لكم,study.polite_phrases,,,,,,,,,,,,,
+i would be pleased to help,يسرني أن أساعد,study.polite_phrases,,,,,,,,,,,,,
+i would like to propose,أودّ أن أقترح,study.polite_phrases,,,,,,,,,,,,,
+kindly let me know,يرجى إعلامي,study.polite_phrases,,,,,,,,,,,,,
+may i have a moment,هل لي بدقيقة من وقتك,study.polite_phrases,,,,,,,,,,,,,
+may i offer my assistance,هل أستطيع مساعدتك,study.polite_phrases,,,,,,,,,,,,,
+may i suggest,هل لي أن أقترح,study.polite_phrases,,,,,,,,,,,,,
+please accept my apologies,تفضل بقبول اعتذاري,study.polite_phrases,,,,,,,,,,,,,
+please accept my gratitude,تفضل بقبول شكري,study.polite_phrases,,,,,,,,,,,,,
+please advise,يرجى إفادتنا,study.polite_phrases,,,,,,,,,,,,,
+please allow me to,اسمح لي من فضلك,study.polite_phrases,,,,,,,,,,,,,
+please allow me to clarify,اسمح لي أن أوضح,study.polite_phrases,,,,,,,,,,,,,
+please feel free to reach out,لا تتردد في التواصل معي,study.polite_phrases,,,,,,,,,,,,,
+please find attached,تجدون طيه,study.polite_phrases,,,,,,,,,,,,,
+please find enclosed,مرفق طيه,study.polite_phrases,,,,,,,,,,,,,
+please go ahead,تفضل بالمتابعة,study.polite_phrases,,,,,,,,,,,,,
+please let me know,أخبرني من فضلك,study.polite_phrases,,,,,,,,,,,,,
+respectfully,باحترام,study.polite_phrases,,,,,,,,,,,,,
+respectfully yours,وتفضلوا بقبول فائق الاحترام,study.polite_phrases,,,,,,,,,,,,,
+should you need anything,إن احتجت إلى أي شيء,study.polite_phrases,,,,,,,,,,,,,
+sorry for the inconvenience,نعتذر عن الإزعاج,study.polite_phrases,,,,,,,,,,,,,
+thank you for your cooperation,شكرًا لتعاونكم,study.polite_phrases,,,,,,,,,,,,,
+thank you for your patience,شكرًا لصبركم,study.polite_phrases,,,,,,,,,,,,,
+that sounds good,يبدو ذلك جيدًا,study.polite_phrases,,,,,,,,,,,,,
+well done,أحسنت,study.polite_phrases,,,,,,,,,,,,,
+with appreciation,مع التقدير,study.polite_phrases,,,,,,,,,,,,,
+with kind regards,وتفضلوا بقبول التحية,study.polite_phrases,,,,,,,,,,,,,
+would it be possible to,هل من الممكن أن,study.polite_phrases,,,,,,,,,,,,,
+yours sincerely,المخلص لكم,study.polite_phrases,,,,,,,,,,,,,
+according to,وفقا لـ,study.prepositions,,,,,,,,,,,,,
+as a,كـ,study.prepositions,,,,,,,,,,,,,
+because of,بسبب,study.prepositions,,,,,,,,,,,,,
+by means of,بواسطة,study.prepositions,,,,,,,,,,,,,
+instead of,بدلا من,study.prepositions,,,,,,,,,,,,,
+square meter,متر مربع,study.quantities,,,,,,,,,,,,,
+class teacher,معلم الصف,study.school,,,,,,,,,,,,,
+field trip,رحلة مدرسية,study.school,,,,,,,,,,,,,
+high school,مدرسة ثانوية,study.school,,,,,,,,,,,,,
+lunch break,استراحة الغداء,study.school,,,,,,,,,,,,,
+primary school,مدرسة ابتدائية,study.school,,,,,,,,,,,,,
+school bus,حافلة مدرسية,study.school,,,,,,,,,,,,,
+school desk,مقعد دراسي,study.school,,,,,,,,,,,,,
+school fees,رسوم مدرسية,study.school,,,,,,,,,,,,,
+sports day,يوم رياضي,study.school,,,,,,,,,,,,,
+boiling point,درجة الغليان,study.science_lab,,,,,,,,,,,,,
+data points,بيانات,study.science_lab,,,,,,,,,,,,,
+electric current,تيار كهربائي,study.science_lab,,,,,,,,,,,,,
+safety rule,قاعدة السلامة,study.science_lab,,,,,,,,,,,,,
+sound wave,موجة صوتية,study.science_lab,,,,,,,,,,,,,
+arabic language,اللغة العربية,study.subjects,,,,,,,,,,,,,
+english language,اللغة الإنجليزية,study.subjects,,,,,,,,,,,,,
+hindi language,اللغة الهندية,study.subjects,,,,,,,,,,,,,
+brush teeth,ينظف أسنانه,study.verbs_daily,,,,,,,,,,,,,
+call a friend,يتصل بصديق,study.verbs_daily,,,,,,,,,,,,,
+clean the room,ينظف الغرفة,study.verbs_daily,,,,,,,,,,,,,
+come home,يعود إلى المنزل,study.verbs_daily,,,,,,,,,,,,,
+do homework,يؤدي الواجب,study.verbs_daily,,,,,,,,,,,,,
+do laundry,يغسل الملابس,study.verbs_daily,,,,,,,,,,,,,
+fall asleep,يغفو,study.verbs_daily,,,,,,,,,,,,,
+get dressed,يلبس,study.verbs_daily,,,,,,,,,,,,,
+go shopping,يتسوق,study.verbs_daily,,,,,,,,,,,,,
+go to bed,يذهب إلى النوم,study.verbs_daily,,,,,,,,,,,,,
+go to school,يذهب إلى المدرسة,study.verbs_daily,,,,,,,,,,,,,
+go to work,يذهب إلى العمل,study.verbs_daily,,,,,,,,,,,,,
+have breakfast,يتناول الفطور,study.verbs_daily,,,,,,,,,,,,,
+make the bed,يرتب السرير,study.verbs_daily,,,,,,,,,,,,,
+read a book,يقرأ كتابا,study.verbs_daily,,,,,,,,,,,,,
+take a nap,يقيل,study.verbs_daily,,,,,,,,,,,,,
+take a shower,يستحم,study.verbs_daily,,,,,,,,,,,,,
+take a walk,يتمشى,study.verbs_daily,,,,,,,,,,,,,
+take out trash,يخرج القمامة,study.verbs_daily,,,,,,,,,,,,,
+wash dishes,يغسل الأواني,study.verbs_daily,,,,,,,,,,,,,
+watch television,يشاهد التلفاز,study.verbs_daily,,,,,,,,,,,,,
+zip,أغلق السحاب,study.verbs_daily,,,,,,,,,,,,,
+shrug,هز كتفيه,study.verbs_motion,,,,,,,,,,,,,
+wave hand,يلوح,study.verbs_motion,,,,,,,,,,,,,
+lost luggage,أمتعة مفقودة,world.airport,,,,,,,,,,,,,
+seat belt sign,إشارة الحزام,world.airport,,,,,,,,,,,,,
+seat number,رقم المقعد,world.airport,,,,,,,,,,,,,
+crane bird,كركي,world.birds_insects,,,,,,,,,,,,,
+cricket insect,صرصور الليل,world.birds_insects,,,,,,,,,,,,,
+nightingale,بلبل,world.birds_insects,,,,,,,,,,,,,
+beauty salon,صالون تجميل,world.buildings_places,,,,,,,,,,,,,
+bus stand,موقف حافلات,world.buildings_places,,,,,,,,,,,,,
+gym hall,صالة رياضية,world.buildings_places,,,,,,,,,,,,,
+petrol station,محطة وقود,world.buildings_places,,,,,,,,,,,,,
+railway station,محطة قطار,world.buildings_places,,,,,,,,,,,,,

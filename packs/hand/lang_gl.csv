@@ -125,7 +125,7 @@ home.cooking_tools,whisk,batedor
 home.cooking_tools,grater,ralador
 home.cooking_tools,colander,escorredor
 home.cooking_tools,cutting board,táboa de cortar
-home.cooking_tools,rolling pin,rodete
+home.cooking_tools,rolling pin,rolo de amasar
 home.cooking_tools,measuring cup,cunca medidora
 home.cooking_tools,pressure cooker,olla a presión
 home.cooking_tools,teapot,tetera
@@ -166,7 +166,7 @@ home.decor_light,painting,pintura
 home.decor_light,wallpaper,papel pintado
 home.decor_light,clock,reloxo
 home.decor_light,rug,alfombra pequena
-home.decor_light,flower pot,macetas
+home.decor_light,flower pot,maceta
 home.decor_light,night light,luz de noite
 home.decor_light,lantern,farol
 home.decor_light,shade,pantalla da lámpada
@@ -235,7 +235,7 @@ life.meat_fish,salmon,salmón
 life.meat_fish,minced meat,carne picada
 life.meat_fish,meatball,albóndega
 life.meat_fish,kebab,kebab
-life.meat_fish,grilled chicken,polo asado
+life.meat_fish,grilled chicken,polo á grella
 life.meat_fish,roast,asado
 life.meat_fish,steak,bistec
 life.meat_fish,liver,fígado
@@ -258,7 +258,7 @@ life.sweets_snacks,nuts,froitos secos
 life.sweets_snacks,almond,améndoa
 life.sweets_snacks,peanut,cacahuete
 life.sweets_snacks,cashew,anacardo
-life.sweets_snacks,raisin,pasas
+life.sweets_snacks,raisin,pasa
 life.sweets_snacks,dates,dátiles
 life.sweets_snacks,honey,mel
 life.sweets_snacks,jam,marmelada
@@ -271,7 +271,7 @@ life.sweets_snacks,granola,granola
 life.sweets_snacks,pancake,filloa
 life.sweets_snacks,snack,merenda
 life.sweets_snacks,sugar,azucre
-life.sweets_snacks,sweetness,doçura
+life.sweets_snacks,sweetness,dozura
 life.sweets_snacks,dessert,sobremesa
 life.cooking_methods,boil,ferver
 life.cooking_methods,fry,fritir
@@ -293,7 +293,7 @@ life.cooking_methods,heat,quentar
 life.cooking_methods,cool down,arrefriar
 life.cooking_methods,taste,probar
 life.cooking_methods,serve,servir
-life.cooking_methods,stew,guiso
+life.cooking_methods,stew,guisar
 life.cooking_methods,sprinkle,espallar
 life.cooking_methods,cut into cubes,cortar en dados
 life.cooking_methods,cooked,cocido
@@ -332,7 +332,7 @@ life.personal_care,razor,navalla
 life.personal_care,perfume,perfume
 life.personal_care,lotion,loción
 life.personal_care,sunscreen,protector solar
-life.personal_care,nail clipper,tesoiras de uñas
+life.personal_care,nail clipper,cortauñas
 life.personal_care,tissue,pano de papel
 life.personal_care,deodorant,desodorante
 life.personal_care,hair oil,aceite para o cabelo
@@ -478,7 +478,7 @@ life.kids_play,swing,bambán
 life.kids_play,playground,parque infantil
 life.kids_play,kite,cometa
 life.kids_play,balloon,globo
-life.kids_play,crayon,lapis de cores
+life.kids_play,crayon,lapis de cera
 life.kids_play,coloring book,libro para colorear
 life.kids_play,story,conto
 life.kids_play,hide and seek,agocho
@@ -561,7 +561,7 @@ study.subjects,engineering,enxeñaría
 study.subjects,law,dereito
 study.subjects,astronomy,astronomía
 study.subjects,handwriting,letra manuscrita
-study.subjects,reading,lectura en voz alta
+study.subjects,reading,lectura
 study.subjects,spelling,ortografía
 study.subjects,subject,materia
 study.math,number,número
@@ -942,7 +942,7 @@ study.calendar,second,segundo
 study.calendar,noon,mediodía
 study.calendar,midnight,medianoite
 study.calendar,calendar,calendario
-study.calendar,day of the month,data
+study.calendar,day of the month,día do mes
 study.calendar,holiday,festivo
 study.calendar,Ramadan,Ramadán
 study.calendar,Eid,Eid
@@ -1053,12 +1053,12 @@ world.plants_trees,plant,planta
 world.farm,farm,granxa
 world.farm,farmer,labrego
 world.farm,field,campo
-world.farm,crop,colleita
+world.farm,crop,cultivo
 world.farm,harvest,sega
 world.farm,plow,arar
 world.farm,tractor,tractor
-world.farm,barn,hórreo
-world.farm,irrigation,rego
+world.farm,barn,celeiro
+world.farm,irrigation,rega
 world.farm,wheat,trigo
 world.farm,rice,arroz
 world.farm,corn,millo
@@ -1095,7 +1095,7 @@ world.space,universe,universo
 world.space,satellite,satélite
 world.space,space,espazo
 world.space,light year,ano luz
-world.space,crescent moon,lúa nova
+world.space,crescent moon,lúa crecente
 world.space,full moon,lúa chea
 world.space,night sky,ceo nocturno
 world.environment,nature,natureza
@@ -1604,7 +1604,7 @@ life.spices_grains,cardamom,cardamomo
 life.spices_grains,clove,cravo
 life.spices_grains,vinegar,vinagre
 life.spices_grains,lentils,lentellas
-life.spices_grains,chickpeas,grau de bico
+life.spices_grains,chickpeas,garavanzos
 life.spices_grains,oats,avea
 life.spices_grains,semolina,sémola
 life.spices_grains,yeast,lévedo
@@ -1804,7 +1804,7 @@ life.hobbies,jigsaw,crebacabezas
 life.hobbies,embroidery,bordado
 life.hobbies,pottery,olaría
 life.hobbies,woodwork,carpintaría
-life.hobbies,storytelling,contacontos
+life.hobbies,storytelling,narración de contos
 life.hobbies,learning languages,aprender idiomas
 life.hobbies,memorizing,memorizar
 life.hobbies,exploring,explorar

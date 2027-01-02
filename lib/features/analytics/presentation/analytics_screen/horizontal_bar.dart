@@ -30,7 +30,7 @@ class _HorizontalBar extends StatelessWidget {
               ),
             ),
             const SizedBox(width: Space.xs),
-            Text(value, style: context.text.labelMedium),
+            Flexible(child: Text(value, style: context.text.labelMedium)),
           ],
         ),
         const SizedBox(height: Space.xxs),
@@ -71,7 +71,8 @@ class _ProjectProgressCard extends StatelessWidget {
         child: Text(l10n.analyticsNoProjects, style: context.text.bodyMedium),
       );
     }
-    final sorted = [...projects]..sort((a, b) => b.ratio.compareTo(a.ratio));
+    final sorted = [...projects]
+      ..sort((a, b) => (b.ratio ?? -1).compareTo(a.ratio ?? -1));
     return LuminousGlassCard(
       accentColor: ModuleHue.focus.a,
       child: Column(
@@ -95,14 +96,20 @@ class _ProjectProgressCard extends StatelessWidget {
                         ),
                       ),
                       const SizedBox(width: Space.xs),
-                      Text(
-                        p.total == 0 ? l10n.analyticsNoData : fmt.percent(p.ratio),
-                        style: context.text.labelMedium,
+                      Flexible(
+                        child: Text(
+                          p.ratio == null ? l10n.analyticsNoData : fmt.percent(p.ratio!),
+                          style: context.text.labelMedium,
+                        ),
                       ),
                     ],
                   ),
                   const SizedBox(height: Space.xxs),
-                  GlowBar(value: p.ratio, hue: ModuleHue.projects, semanticsLabel: p.project.name),
+                  GlowBar(
+                    value: p.ratio ?? 0,
+                    hue: ModuleHue.projects,
+                    semanticsLabel: p.project.name,
+                  ),
                   const SizedBox(height: 2),
                   Text(l10n.analyticsProjectTasks(p.done, p.total), style: context.text.bodySmall),
                 ],

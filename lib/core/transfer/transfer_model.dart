@@ -5,7 +5,8 @@ enum TransferFormat {
   docx('docx', 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'),
   pdf('pdf', 'application/pdf'),
   md('md', 'text/markdown'),
-  txt('txt', 'text/plain');
+  txt('txt', 'text/plain'),
+  anki('apkg', 'application/octet-stream');
 
   const TransferFormat(this.extension, this.mime);
   final String extension;

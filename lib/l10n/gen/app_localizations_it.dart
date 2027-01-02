@@ -1601,7 +1601,7 @@ class AppLocalizationsIt extends AppLocalizations {
   }
 
   @override
-  String get assistantEndpoint => 'Endpoint API (HTTPS)';
+  String get assistantEndpoint => 'Indirizzo API (HTTPS)';
 
   @override
   String get assistantModel => 'Modello';
@@ -1613,7 +1613,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get assistantApiKeyStored => 'Conservata in modo sicuro su questo dispositivo';
 
   @override
-  String get assistantHttpsOnly => 'Sono ammessi solo endpoint HTTPS';
+  String get assistantHttpsOnly => 'Usa un indirizzo HTTPS senza chiavi o password';
 
   @override
   String get assistantConsentTitle => 'Inviare questo contenuto al tuo fornitore di IA?';
@@ -1668,7 +1668,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get themeLight => 'Chiaro';
 
   @override
-  String get themeDark => 'Scuro';
+  String get themeDark => 'Tenue';
 
   @override
   String get themeSystem => 'Sistema';
@@ -2787,7 +2787,7 @@ class AppLocalizationsIt extends AppLocalizations {
       'Scegli la lingua dell\'intera app. I nomi sono scritti nella loro lingua.';
 
   @override
-  String get settingsThemeHint => 'Chiaro, scuro o come il sistema';
+  String get settingsThemeHint => 'Scegli un tema';
 
   @override
   String settingsDecrease(String setting) {
@@ -3912,11 +3912,11 @@ class AppLocalizationsIt extends AppLocalizations {
   String get errorLogClear => 'Cancella';
 
   @override
-  String get soundsWithFocus => 'Riproduci con le sessioni di focus';
+  String get soundsWithFocus => 'Riproduci durante le sessioni di concentrazione';
 
   @override
   String get soundsWithFocusHint =>
-      'Il tuo mix parte con una sessione di focus e si mette in pausa durante le pause.';
+      'I suoni scelti partono all’inizio della sessione e si interrompono durante le pause.';
 
   @override
   String get soundsSavedMixes => 'Mix salvati';
@@ -4323,12 +4323,6 @@ class AppLocalizationsIt extends AppLocalizations {
   @override
   String get faqSoundsA =>
       'Attiva fino a sei registrazioni reali, regola ogni volume e salva il mix con un nome. Continuano in background e un timer di spegnimento può fermarli. Non si usa musica.';
-
-  @override
-  String get faqReadingQ => 'Come leggo i miei testi?';
-
-  @override
-  String get faqReadingA => 'Apri lo Studio di lettura, aggiungi un testo o un file e leggi a modo tuo. Tocca una frase per ascoltarla e salvarla come scheda. Mentre leggi possono suonare dolci suoni della natura.';
 
   @override
   String get faqCalendarQ => 'Il calendario può mostrare le date dell\'Egira?';
@@ -5534,4 +5528,11 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Immagine predefinita';
+
+  @override
+  String get faqReadingQ => 'Come leggo i miei testi?';
+
+  @override
+  String get faqReadingA =>
+      'Apri lo Studio di lettura, aggiungi un testo o un file e leggi a modo tuo. Tocca una frase per ascoltarla e salvarla come scheda. Mentre leggi possono suonare dolci suoni della natura.';
 }

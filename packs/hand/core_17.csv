@@ -2,7 +2,7 @@ branch,en,fa,th,vi,id
 world.directions,ahead,پیش رو,ข้างหน้า,phía trước,di depan
 world.directions,adjacent,مجاور,ที่อยู่ติดกัน,liền kề,bersebelahan
 world.directions,diagonal,قطری,แนวทแยง,đường chéo,diagonal
-world.directions,landmark,نشانه,สถานที่สำคัญ,mốc,penanda
+world.directions,landmark,نشانهٔ شاخص,สถานที่สำคัญ,địa danh nổi bật,tengaran
 world.directions,latitude,عرض جغرافیایی,ละติจูด,vĩ độ,garis lintang
 world.directions,parallel,موازی,ขนาน,song song,sejajar
 world.directions,vertical,عمودی,แนวตั้ง,thẳng đứng,vertikal
@@ -32,14 +32,14 @@ life.family_traits,caring,دلسوز,เอาใจใส่,chu đáo,peduli
 life.family_traits,gentle,ملایم,อ่อนโยน,dịu dàng,lembut
 life.family_traits,mature,بالغ,เป็นผู้ใหญ่,trưởng thành,dewasa
 life.family_traits,modest,متواضع,ถ่อมตัว,khiêm tốn,rendah hati
-life.family_traits,sincere,صمیمی,จริงใจ,chân thành,tulus
+life.family_traits,sincere,صادق,จริงใจ,chân thành,tulus
 life.family_traits,hopeful,امیدوار,มีความหวัง,đầy hy vọng,penuh harapan
 life.family_traits,diligent,کوشا,ขยันหมั่นเพียร,siêng năng,tekun
 life.family_traits,faithful,باوفا,ซื่อตรง,thủy chung,setia pada janji
 life.family_traits,flexible,انعطاف‌پذیر,ยืดหยุ่น,linh hoạt,fleksibel
 life.family_traits,reliable,قابل اعتماد,ไว้ใจได้,đáng tin cậy,dapat diandalkan
 life.family_traits,tolerant,بردبار,อดทนอดกลั้น,khoan dung,toleran
-life.family_traits,sensible,معقول,มีเหตุผล,hợp lý,masuk akal
+life.family_traits,sensible,معقول,มีเหตุผล,hợp lý,bijaksana
 life.family_traits,committed,متعهد,ทุ่มเท,tận tụy,berkomitmen
 life.family_traits,forgiving,بخشنده,ให้อภัยง่าย,vị tha,pemaaf
 life.family_traits,resilient,مقاوم,ยืดหยุ่นทนทาน,kiên cường,tangguh
@@ -49,10 +49,10 @@ life.feelings,gloomy,دلگیر,หม่นหมอง,u ám,muram
 life.feelings,serene,آرام و باوقار,สงบเงียบ,thanh bình,tenteram
 life.feelings,uneasy,ناآرام,ไม่สบายใจ,bất an,gelisah
 life.feelings,content,قانع,พึงพอใจ,mãn nguyện,puas
-life.feelings,cynical,بدبین,เหยียดหยาม,hoài nghi,sinis
+life.feelings,cynical,بدبین,มองโลกในแง่ร้าย,hoài nghi,sinis
 life.feelings,envious,حسود,อิจฉา,ghen tị,iri
 life.feelings,pensive,متفکر,ครุ่นคิด,trầm tư,merenung
-life.feelings,hopeful,امیدبخش,มีความหวังในใจ,hy vọng,berharap
+life.feelings,hopeful,امیدوار,มีความหวังในใจ,hy vọng,berharap
 life.feelings,elated,سرخوش,ปลื้มปีติ,phấn khởi,gembira sekali
 life.feelings,agitated,آشفته,กระวนกระวาย,bồn chồn,resah
 life.feelings,blissful,سرشار از شادی,เป็นสุข,hạnh phúc ngập tràn,bahagia sekali

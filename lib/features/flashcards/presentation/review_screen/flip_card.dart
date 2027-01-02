@@ -21,6 +21,7 @@ class _FlipCard extends StatelessWidget {
     this.questionItems = const [],
     this.questionImage,
     this.answerImage,
+    this.onZoomAnswerImage,
     this.onPlayQuestionAudio,
     this.onPlayAnswerAudio,
     this.lapses = 0,
@@ -41,6 +42,7 @@ class _FlipCard extends StatelessWidget {
   final List<FieldItem> questionItems;
   final Uint8List? questionImage;
   final Uint8List? answerImage;
+  final VoidCallback? onZoomAnswerImage;
   final VoidCallback? onPlayQuestionAudio;
   final VoidCallback? onPlayAnswerAudio;
 
@@ -110,6 +112,7 @@ class _FlipCard extends StatelessWidget {
           child: Image.memory(
             bytes,
             key: Key(key),
+            semanticLabel: showBack ? back : front,
             fit: BoxFit.contain,
             gaplessPlayback: true,
             errorBuilder: (_, _, _) => Icon(Icons.broken_image_outlined, color: lux.ink3),
@@ -136,7 +139,7 @@ class _FlipCard extends StatelessWidget {
                 key: Key(key),
                 tooltip: tip,
                 onPressed: play,
-                icon: Icon(Icons.volume_up_rounded, color: _hue.a),
+                icon: const Icon(Icons.volume_up_rounded, color: Palette.lagoonInk),
               ),
             ],
           );
@@ -200,7 +203,23 @@ class _FlipCard extends StatelessWidget {
                 ),
                 if (answerImage != null) ...[
                   const SizedBox(height: Space.md),
-                  image(answerImage!, 'answerImage'),
+                  if (onZoomAnswerImage != null)
+                    // One TalkBack node naming the answer, with the
+                    // InkWell tap merged in; the picture itself is
+                    // excluded so its label is not read twice.
+                    MergeSemantics(
+                      child: Semantics(
+                        button: true,
+                        label: l10n.flashcardsAnswerA11y(back),
+                        child: InkWell(
+                          key: const Key('zoomAnswerImage'),
+                          onTap: onZoomAnswerImage,
+                          child: ExcludeSemantics(child: image(answerImage!, 'answerImage')),
+                        ),
+                      ),
+                    )
+                  else
+                    image(answerImage!, 'answerImage'),
                 ],
                 if (onPlayAnswerAudio != null) audio(onPlayAnswerAudio!, 'answerAudio'),
                 for (final (i, f) in items.indexed)
@@ -302,8 +321,19 @@ class _FlipCard extends StatelessWidget {
           : l10n.flashcardsQuestionA11y(front),
       hint: onFlip == null ? null : (flipped ? l10n.flashcardsShowQuestion : l10n.reviewTapToFlip),
       onTap: onFlip,
-      excludeSemantics: true,
-      child: GestureDetector(behavior: HitTestBehavior.opaque, onTap: onFlip, child: visual),
+      // Inner controls (speak, play audio, zoom, reveal) keep their own
+      // nodes instead of merging into the card label: excluding or
+      // merging them made core study actions unreachable by TalkBack.
+      explicitChildNodes: true,
+      child: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        // The outer Semantics node is the labelled flip button; the raw
+        // gesture would add a second, unlabelled tappable node. Inner
+        // controls keep their own semantics either way.
+        excludeFromSemantics: true,
+        onTap: onFlip,
+        child: visual,
+      ),
     );
   }
 }

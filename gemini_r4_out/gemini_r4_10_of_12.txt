@@ -1,0 +1,163 @@
+PART 10 of 12
+
+# Task: write vocabulary translations (CSV file)
+
+Below is a CSV. Columns: `english`, `arabic`, `topic`, then one column per language code:
+- `pa` = Punjabi (Gurmukhi script, India)
+- `te` = Telugu
+- `mr` = Marathi
+- `ta` = Tamil
+- `kn` = Kannada
+- `gu` = Gujarati
+- `ml` = Malayalam
+- `uz` = Uzbek (Latin)
+- `kk` = Kazakh (Cyrillic)
+- `ne` = Nepali
+- `hy` = Armenian (Eastern)
+- `ka` = Georgian
+- `mn` = Mongolian (Cyrillic, Khalkha)
+
+The ENGLISH text is the source of truth. The `arabic` column is only a hint; if it disagrees with the English, ignore it and translate the English. `topic` tells you the domain (e.g. study.business, phrases.shop_price).
+
+## How to translate (important)
+- Do NOT translate word by word. Give the natural, correct word or expression a native speaker would really use for that meaning in that topic. Respect each language's own grammar, idioms, politeness level, word order, and natural collocations (e.g. a phrase like "i would like a return ticket" must sound like what a native says at a ticket counter).
+- Pick the right sense using `topic` (a "bank" in study.geography is a river bank, "bat" in sports is not the animal).
+- Use the everyday, common, modern standard word. Avoid rare, literary, dialectal, or machine-sounding forms. Established loanwords are fine when that is what native speakers really say.
+- If you are not sure the word or phrase is correct and natural, LEAVE THE CELL EMPTY. Never guess and never fill a similar but different meaning. An empty cell is better than a wrong one.
+
+## Rules (strict)
+0. Never give two different English words the same translation unless they are true synonyms; if only one fits, leave the other empty. Never use a question mark of any kind (including the Armenian mark ՞). Use only each language's own script: no Hebrew, Telugu, Latin letters inside other scripts.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+
+## OUTPUT FORMAT
+Return the completed table as a downloadable **CSV file** (UTF-8) named `gemini_r4_10_of_12_completed.csv`. If you cannot attach a file, output only one CSV code block.
+
+## The CSV to complete
+
+english,arabic,topic,pa,te,mr,ta,kn,gu,ml,uz,kk,ne,hy,ka,mn
+gulab jamun,جولاب جامون,life.sweets_snacks,,,,SKIP,,,SKIP,,,,,,
+my flight has been delayed,تأخرت رحلتي,phrases.airport,,,,SKIP,,,,SKIP,,,,,
+my flight is delayed,رحلتي متأخرة,phrases.airport,,,,SKIP,,,,SKIP,,,,,
+my flight leaves at noon,تقلع رحلتي عند الظهر,phrases.airport,,,,SKIP,,,,SKIP,,,,,
+my flight was canceled,أُلغيت رحلتي,phrases.airport,,,,SKIP,,,,SKIP,,,,,
+my luggage is missing,أمتعتي مفقودة,phrases.airport,,,,SKIP,,,,SKIP,,,,,
+nothing to declare,لا شيء للتصريح عنه,phrases.airport,,,,SKIP,,,,SKIP,,,,,
+put your phone on airplane mode,ضع هاتفك على وضع الطيران,phrases.airport,,,,SKIP,,,,SKIP,,,,,
+what is the purpose of your visit,ما غرض زيارتك,phrases.airport,,,,SKIP,,,,SKIP,,,,,
+what time do we land,متى سنهبط,phrases.airport,,,,SKIP,,,,SKIP,,,,,
+what time does boarding start,متى يبدأ الصعود إلى الطائرة,phrases.airport,,,,SKIP,,,,SKIP,,,,,
+what time is boarding,متى موعد الصعود إلى الطائرة,phrases.airport,,,,SKIP,,,,SKIP,,,,,
+when does boarding start,متى يبدأ الصعود إلى الطائرة,phrases.airport,,,,SKIP,,,,SKIP,,,,,
+where can i find a trolley,أين أجد عربة,phrases.airport,,,,SKIP,,,,SKIP,,,,,
+where do i check in,أين أسجل الوصول,phrases.airport,,,,SKIP,,,,SKIP,,,,,
+where is passport control,أين مراقبة الجوازات,phrases.airport,,,,SKIP,,,,SKIP,,,,,
+where is the arrivals hall,أين صالة الوصول,phrases.airport,,,,SKIP,,,,SKIP,,,,,
+where is the baggage claim,أين استلام الأمتعة,phrases.airport,,,,SKIP,,,,SKIP,,,,,
+where is the check-in counter,أين مكتب تسجيل الوصول,phrases.airport,,,,SKIP,,,,SKIP,,,,,
+where is the check-in desk,أين مكتب تسجيل الوصول,phrases.airport,,,,SKIP,,,,SKIP,,,,,
+where is the departure gate,أين بوابة المغادرة,phrases.airport,,,,SKIP,,,,SKIP,,,,,
+where is the gate,أين البوابة,phrases.airport,,,,SKIP,,,,SKIP,,,,,
+where is the security check,أين نقطة التفتيش الأمني,phrases.airport,,,,SKIP,,,,SKIP,,,,,
+which gate does my flight leave from,من أي بوابة تغادر رحلتي,phrases.airport,,,,SKIP,,,,SKIP,,,,,
+can i confirm your phone number,هل يمكنني تأكيد رقم هاتفك,phrases.call,,,,SKIP,,,,SKIP,,,,,
+can i leave a message,هل يمكنني ترك رسالة,phrases.call,,,,SKIP,,,,SKIP,,,,,
+can i speak to,هل يمكنني التحدث إلى,phrases.call,,,,SKIP,,,,SKIP,,,,,
+can i speak to the manager,هل يمكنني التحدث إلى المدير,phrases.call,,,,SKIP,,,,SKIP,,,,,
+can you call me later,هل يمكنك الاتصال بي لاحقًا,phrases.call,,,,SKIP,,,,SKIP,,,,,
+can you hear me,هل تسمعني,phrases.call,,,,SKIP,,,,SKIP,,,,,
+can you speak louder,هل يمكنك التحدث بصوت أعلى,phrases.call,,,,SKIP,,,,SKIP,,,,,
+could i speak to the person in charge,هل يمكنني التحدث إلى المسؤول,phrases.call,,,,SKIP,,,,SKIP,,,,,
+not yet,ليس بعد,phrases.reply,,,,,,,,SKIP,SKIP,,,,
+wicked,شرير,study.adjectives,,,,SKIP,,,,,,SKIP,,,
+really,حقا,study.adverbs,,,,SKIP,,,,,,SKIP,,,
+boss,رئيس,study.business,,,,SKIP,,,,,,SKIP,,,
+competitor,منافس,study.business,,,,SKIP,,,,,,SKIP,,,
+expense,مصروف,study.business,,,,SKIP,,,,,,SKIP,,,
+income,دخل,study.business,,,,SKIP,,,,,,SKIP,,,
+loss,خسارة,study.business,,,,SKIP,,,,,,SKIP,,,
+negotiation,تفاوض,study.business,,,,SKIP,,,,,,SKIP,,,
+presentation,عرض تقديمي,study.business,,,,SKIP,,,,,,SKIP,,,
+resignation,استقالة,study.business,,,,SKIP,,,,,,SKIP,,,
+sales,مبيعات,study.business,,,,SKIP,,,,,,SKIP,,,
+shareholder,مساهم,study.business,,,,SKIP,,,,,,SKIP,,,
+algorithm,خوارزمية,study.computing,,,,SKIP,,,,,,SKIP,,,
+chat,دردشة,study.computing,,,,SKIP,,,,,,SKIP,,,
+login,تسجيل الدخول,study.computing,,,,SKIP,,,,,,SKIP,,,
+logout,تسجيل الخروج,study.computing,,,,SKIP,,,,,,SKIP,,,
+photocopy,نسخة مصورة,study.documents,,,,SKIP,,,,,,SKIP,,,
+seminar,ندوة,study.exams_study,,,,SKIP,,,,,,SKIP,,,
+comedy,كوميديا,study.media_news,,,,SKIP,,,,,,SKIP,,,
+reporter,مراسل,study.media_news,,,,SKIP,,,,,,SKIP,,,
+trailer,مقطع دعائي,study.media_news,,,,SKIP,,,,,,SKIP,,,
+against,ضد,study.prepositions,,,,SKIP,,,,,,SKIP,,,
+beyond,ما وراء,study.prepositions,,,,SKIP,,,,,,SKIP,,,
+except,ما عدا,study.prepositions,,,,SKIP,,,,,,SKIP,,,
+including,بما في ذلك,study.prepositions,,,,SKIP,,,,,,SKIP,,,
+into,إلى داخل,study.prepositions,,,,SKIP,,,,,,SKIP,,,
+over,فوق,study.prepositions,,,,SKIP,,,,,,SKIP,,,
+couple,اثنان,study.quantities,,,,SKIP,,,,,,SKIP,,,
+every,كل,study.quantities,,,,SKIP,,,,,,SKIP,,,
+extra,إضافي,study.quantities,,,,SKIP,,,,,,SKIP,,,
+gallon,جالون,study.quantities,,,,SKIP,,,,,,SKIP,,,
+most,معظم,study.quantities,,,,SKIP,,,,,,SKIP,,,
+part,جزء,study.quantities,,,,SKIP,,,,,,SKIP,,,
+plenty,وفرة,study.quantities,,,,SKIP,,,,,,SKIP,,,
+pound,رطل,study.quantities,,,,SKIP,,,,,,SKIP,,,
+several,عدة,study.quantities,,,,SKIP,,,,,,SKIP,,,
+whole,كامل,study.quantities,,,,SKIP,,,,,,SKIP,,,
+another,آخر,study.questions_pron,,,,SKIP,,,,,,SKIP,,,
+any,أي,study.questions_pron,,,,SKIP,,,,,,SKIP,,,
+anyone,أي شخص,study.questions_pron,,,,SKIP,,,,,,SKIP,,,
+everybody,الجميع,study.questions_pron,,,,SKIP,,,,,,SKIP,,,
+myself,نفسي,study.questions_pron,,,,SKIP,,,,,,SKIP,,,
+nobody,لا أحد,study.questions_pron,,,,SKIP,,,,SKIP,,,,,
+nothing,لا شيء,study.questions_pron,,,,SKIP,,,,SKIP,,,,,
+others,آخرون,study.questions_pron,,,,SKIP,,,,,,SKIP,,,
+ours,لنا,study.questions_pron,,,,SKIP,,,,,,SKIP,,,
+attendance,حضور,study.school,,,,SKIP,,,,,,SKIP,,,
+chemical,مادة كيميائية,study.science_lab,,,,SKIP,,,,,,SKIP,,,
+conclusion,استنتاج,study.science_lab,,,,SKIP,,,,,,SKIP,,,
+dissolve,يذوب,study.science_lab,,,,SKIP,,,,,,SKIP,,,
+evaporation,تبخر,study.science_lab,,,,SKIP,,,,,,SKIP,,,
+accounting,المحاسبة,study.subjects,,,,SKIP,,,,,,SKIP,,,
+commerce,التجارة,study.subjects,,,,SKIP,,,,,,SKIP,,,
+nursing,التمريض,study.subjects,,,,SKIP,,,,,,SKIP,,,
+trigonometry,حساب المثلثات,study.subjects,,,,SKIP,,,,,,SKIP,,,
+aim,يصوب,study.verbs_daily,,,,SKIP,,,,,,SKIP,,,
+brag,تفاخر,study.verbs_daily,,,,,,,SKIP,,,,,SKIP,
+dismiss,يصرف,study.verbs_daily,SKIP,,,SKIP,,,,,,,,,
+exhaust,يُنهك,study.verbs_daily,,,,SKIP,,,,,,SKIP,,,
+generate,يولد,study.verbs_daily,,,,SKIP,,,,,,,,SKIP,
+glance,يلقي نظرة,study.verbs_daily,,,,,,,,SKIP,,,,SKIP,
+indicate,يشير,study.verbs_daily,,,,SKIP,,,,,,SKIP,,,
+inherit,ورث,study.verbs_daily,,,,,,,,,,,SKIP,SKIP,
+occur,يحدث,study.verbs_daily,,,,SKIP,,,,,,SKIP,,,
+require,يتطلب,study.verbs_daily,,,,SKIP,,,,,,SKIP,,,
+retire,تقاعد,study.verbs_daily,,,,,,,SKIP,,,,,SKIP,
+slap,صفع,study.verbs_daily,,,,,,,,SKIP,,,SKIP,,
+upset,يزعج,study.verbs_daily,SKIP,,,SKIP,,,,,,,,,
+urge,يحث,study.verbs_daily,,,,SKIP,,,,,,SKIP,,,
+regret,يندم,study.verbs_mind,,,,SKIP,,,,,,SKIP,,,
+suspect,يشك,study.verbs_mind,,,,SKIP,,,,SKIP,,,,,
+jog,هرول,study.verbs_motion,SKIP,,,,,,,,,,,SKIP,
+skate,تزلج,study.verbs_motion,,,,,,,,,,,SKIP,SKIP,
+squat,قرفص,study.verbs_motion,,,,,,,SKIP,,,,,SKIP,
+centipede,ذات المئة,world.birds_insects,,,,SKIP,,,,,,SKIP,,,
+cicada,زيز,world.birds_insects,,,,,,,SKIP,,,,,SKIP,
+kingfisher,رفراف,world.birds_insects,,,,SKIP,,,,,,SKIP,,,
+magpie,عقعق,world.birds_insects,,,,,,,,,,,SKIP,SKIP,
+thrush,سمنة,world.birds_insects,,,,,,,,,,,SKIP,SKIP,
+roundabout,دوار,world.city_directions,,,,SKIP,,,,,,SKIP,,,
+additional,إضافي,world.common_01,,,,SKIP,,,,,,SKIP,,,
+air,هواء,world.common_01,,,,SKIP,,,,,,SKIP,,,
+best,الأفضل,world.common_01,,,,SKIP,,,,,,SKIP,,,
+cause,سبب,world.common_01,,,,SKIP,,,,,,SKIP,,,
+crazy,مجنون,world.common_01,,,,SKIP,,,,,,SKIP,,,
+difference,فرق,world.common_01,,,,SKIP,,,,,,SKIP,,,
+favorite,مفضل,world.common_01,,,,SKIP,,,,,,SKIP,,,

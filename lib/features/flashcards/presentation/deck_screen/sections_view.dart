@@ -11,11 +11,11 @@ extension _DeckSections on _DeckScreenState {
     final cards = ref.watch(deckCardsProvider(deck.id)).value;
     if (prefs.allWords || tax == null || cards == null || cards.isEmpty) return null;
     final rawEdits = ref.watch(sectionEditsProvider).value ?? const SectionEdits();
-    final edits = rawEdits.migrated(tax.migrateUid);
-    final words = ref.watch(sectionWordMapProvider(deck.frontLang)).value ?? const <String, String>{};
-    final names = ref
-        .watch(sectionNamesProvider(sectionNamesCode(Localizations.localeOf(context))))
-        .value ??
+    final edits = rawEdits.migrated(tax.migrateUid, follows: tax.editFollows);
+    final words =
+        ref.watch(sectionWordMapProvider(deck.frontLang)).value ?? const <String, String>{};
+    final names =
+        ref.watch(sectionNamesProvider(sectionNamesCode(Localizations.localeOf(context)))).value ??
         const <String, String>{};
     final now = ref.read(clockProvider).nowUtc();
     final custom = {for (final c in edits.custom) c.id};
@@ -51,9 +51,7 @@ extension _DeckSections on _DeckScreenState {
       names: names,
       views: views,
       cards: cards,
-      uidOfCard: {
-        for (final e in idOf.entries) e.key: edits.resolve(_uidOf(e.value, tax)),
-      },
+      uidOfCard: {for (final e in idOf.entries) e.key: edits.resolve(_uidOf(e.value, tax))},
       prefs: prefs,
     );
   }
@@ -89,10 +87,30 @@ extension _DeckSections on _DeckScreenState {
     final inWords = here != null && here.node.holdsWords && here.children.isEmpty;
     // A word-holding section lists its own cards (a section of mine may also have sub-sections).
     _sectionCardIds = here != null && here.node.holdsWords ? d.cardIdsDirect(here) : null;
-    final groupId = trail.isEmpty || trail.first.node.kind != SecKind.group ? '' : trail.first.node.id;
+    final groupId = trail.isEmpty || trail.first.node.kind != SecKind.group
+        ? ''
+        : trail.first.node.id;
     return [
       SliverToBoxAdapter(child: _sectionHeader(deck, d, trail)),
-      if (!inWords) _sectionGrid(deck, d, level, groupId),
+      if (!inWords) _sectionGrid(deck, d, level, groupId, phrases: trail.isEmpty ? false : null),
+      // At the top the words and the phrases show together (words first, then the phrases).
+      if (!inWords && trail.isEmpty && level.any((v) => v.node.isPhrase)) ...[
+        SliverToBoxAdapter(
+          child: Padding(
+            padding: const EdgeInsetsDirectional.fromSTEB(
+              Space.page,
+              Space.md,
+              Space.page,
+              Space.xs,
+            ),
+            child: Text(
+              l10n.sectionsPhrases,
+              style: context.text.titleMedium?.copyWith(fontWeight: FontWeight.w700),
+            ),
+          ),
+        ),
+        _sectionGrid(deck, d, level, groupId, phrases: true),
+      ],
       if (here != null && here.node.holdsWords) ..._cardSlivers(deck),
       if (!inWords && level.isEmpty)
         SliverToBoxAdapter(
@@ -107,23 +125,30 @@ extension _DeckSections on _DeckScreenState {
 
   /// The cards of one level, as a list that can be dragged into the user's own order (a long press
   /// on a card picks it up). The order is saved at once in the section edits.
-  Widget _sectionGrid(DeckRow deck, _SectionData d, List<SectionView> level, String parentGroup) {
+  Widget _sectionGrid(
+    DeckRow deck,
+    _SectionData d,
+    List<SectionView> level,
+    String parentGroup, {
+    bool? phrases,
+  }) {
     if (level.isEmpty) return const SliverToBoxAdapter(child: SizedBox.shrink());
     final atRoot = _path.isEmpty;
-    // At the top the words and the phrases are two sides of one switch.
-    final shown = atRoot
+    // At the top the words and the phrases are two lists under each other ([phrases] picks one).
+    final shown = atRoot && phrases != null
         ? [
             for (final v in level)
-              if (v.node.isPhrase == d.phrasesSide) v,
+              if (v.node.isPhrase == phrases) v,
           ]
         : level;
+    if (shown.isEmpty) return const SliverToBoxAdapter(child: SizedBox.shrink());
     String group(SectionView v) => v.node.kind == SecKind.group ? v.node.id : parentGroup;
     void open(SectionView v) => _update(() => _path.add(v.uid));
     final parentUid = atRoot ? 'root' : _trail.last.uid;
     return SliverPadding(
       padding: const EdgeInsetsDirectional.fromSTEB(Space.page, Space.xs, Space.page, 0),
       sliver: SliverReorderableList(
-        key: const Key('sectionReorderList'),
+        key: Key(phrases == true ? 'sectionReorderListPhrases' : 'sectionReorderList'),
         itemCount: shown.length,
         onReorderItem: (from, to) => _reorderSections(level, shown, from, to, parentUid),
         proxyDecorator: (child, _, animation) => AnimatedBuilder(
@@ -154,12 +179,19 @@ extension _DeckSections on _DeckScreenState {
                           if (!_expanded.remove(v.uid)) _expanded.add(v.uid);
                         })
                       : null,
-                  onOpenChild: (c) => _update(() => _path..add(v.uid)..add(c.uid)),
+                  onOpenChild: (c) => _update(
+                    () => _path
+                      ..add(v.uid)
+                      ..add(c.uid),
+                  ),
                 );
           return ReorderableDelayedDragStartListener(
             key: ValueKey('section_${v.uid}'),
             index: i,
-            child: Padding(padding: const EdgeInsets.only(bottom: Space.sm), child: tile),
+            child: Padding(
+              padding: const EdgeInsets.only(bottom: Space.sm),
+              child: tile,
+            ),
           );
         },
       ),
@@ -196,19 +228,6 @@ extension _DeckSections on _DeckScreenState {
                 ? Wrap(
                     spacing: Space.xs,
                     children: [
-                      LuminousChoiceChip(
-                        key: const Key('sectionsOn'),
-                        label: Text(l10n.sectionsBrowse),
-                        selected: !d.phrasesSide,
-                        onSelected: (_) => _setPrefs((p) => p.copyWith(phrases: false)),
-                      ),
-                      if (d.views.any((v) => v.node.isPhrase))
-                        LuminousChoiceChip(
-                          key: const Key('sectionsPhrases'),
-                          label: Text(l10n.sectionsPhrases),
-                          selected: d.phrasesSide,
-                          onSelected: (_) => _setPrefs((p) => p.copyWith(phrases: true)),
-                        ),
                       LuminousChoiceChip(
                         key: const Key('sectionsAllWords'),
                         label: Text(l10n.sectionsAll),
@@ -298,9 +317,6 @@ class _SectionData {
   /// Card id -> uid of the word-holding section it is shown in (merges applied).
   final Map<String, String> uidOfCard;
   final SectionPrefs prefs;
-
-  /// The phrase sections are showing at the top (chosen, and there are phrases to show).
-  bool get phrasesSide => prefs.phrases && views.any((v) => v.node.isPhrase);
 
   static Set<String> _holders(SectionView v) => {
     if (v.node.holdsWords) v.uid,

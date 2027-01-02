@@ -46,6 +46,7 @@ class _DeckScreenState extends ConsumerState<DeckScreen> {
     final listening = ref.watch(listenControllerProvider.select((s) => s.active));
     return AsyncValueView<DeckRow?>(
       value: deckValue,
+      onRetry: () => ref.invalidate(deckProvider(widget.deckId)),
       loading: const Scaffold(body: SizedBox.shrink()),
       data: (deck) {
         if (deck == null || deck.deletedAt != null) {

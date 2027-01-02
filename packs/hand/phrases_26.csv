@@ -27,7 +27,7 @@ phrases.shop_find,do you have this in blue,هل لديكم هذا باللون �
 phrases.shop_find,I am looking for a gift,أبحث عن هدية,Szukam prezentu,Bir hediye arıyorum,Я шукаю подарунок,Hledám dárek,Jag letar efter en present
 phrases.shop_price,how much is this,كم سعر هذا,Ile to kosztuje,Bu ne kadar,Скільки це коштує,Kolik to stojí,Hur mycket kostar det här
 phrases.shop_try,can I try this on,هل يمكنني تجربة هذا,Czy mogę to przymierzyć,Bunu deneyebilir miyim,Можна це приміряти,Mohu si to vyzkoušet,Kan jag prova det här
-phrases.shop_try,do you have it in another color,هل لديكم لون آخر,Czy macie to w innym kolorze,Başka rengi var mı,У вас є інший колір,Máte to v jiné barvě,Har ni den i en annan färg
+phrases.shop_try,do you have it in another color,هل لديكم هذا بلون آخر,Czy macie to w innym kolorze,Başka rengi var mı,У вас є інший колір,Máte to v jiné barvě,Har ni den i en annan färg
 phrases.shop_pay,I will take these two,سآخذ هذين,Wezmę te dwa,Bu ikisini alıyorum,Я візьму ці два,Vezmu si tyhle dva,Jag tar de här två
 phrases.shop_pay,do you have a bag,هل لديكم كيس,Czy macie torbę,Poşetiniz var mı,У вас є пакет,Máte tašku,Har ni en påse
 phrases.shop_pay,could you wrap it as a gift,هل يمكنكم تغليفه كهدية,Czy może Pan zapakować to na prezent,Hediye paketi yapar mısınız,Чи можете запакувати це як подарунок,Můžete to zabalit jako dárek,Kan ni slå in det som present
@@ -36,17 +36,17 @@ phrases.eat_table,could we sit by the window,هل يمكننا الجلوس قر
 phrases.eat_table,we have a reservation,لدينا حجز,Mamy rezerwację,Rezervasyonumuz var,У нас є бронь,Máme rezervaci,Vi har en bokning
 phrases.eat_order,I would like the soup,أريد الحساء,Poproszę zupę,Çorba istiyorum,"Мені суп, будь ласка",Prosím polévku,Jag vill gärna ha soppan
 phrases.eat_order,is this dish spicy,هل هذا الطبق حار,Czy to danie jest ostre,Bu yemek acı mı,Ця страва гостра,Je toto jídlo pálivé,Är den här rätten stark
-phrases.eat_order,could I have it without onions,هل يمكن بدون بصل,Czy może być bez cebuli,Soğansız olabilir mi,Чи можна без цибулі,Mohu to bez cibule,Kan jag få den utan lök
-phrases.eat_diet,I am allergic to nuts,لدي حساسية من المكسرات,Mam alergię na orzechy,Fındığa alerjim var,У мене алергія на горіхи,Mám alergii na ořechy,Jag är allergisk mot nötter
+phrases.eat_order,could I have it without onions,هل يمكن تقديمه بدون بصل,Czy może być bez cebuli,Soğansız olabilir mi,Чи можна без цибулі,Mohu to dostat bez cibule,Kan jag få den utan lök
+phrases.eat_diet,I am allergic to nuts,لدي حساسية من المكسرات,Mam alergię na orzechy,Sert kabuklu yemişlere alerjim var,У мене алергія на горіхи,Mám alergii na ořechy,Jag är allergisk mot nötter
 phrases.eat_diet,does it contain milk,هل يحتوي على حليب,Czy to zawiera mleko,İçinde süt var mı,Чи є тут молоко,Obsahuje to mléko,Innehåller det mjölk
 phrases.eat_diet,I cannot eat anything with eggs,لا أستطيع تناول أي شيء فيه بيض,Nie mogę jeść niczego z jajkami,Yumurtalı hiçbir şey yiyemem,Мені не можна нічого з яйцями,Nesmím nic s vejci,Jag får inte äta något med ägg
 phrases.eat_bill,could we pay separately,هل يمكننا الدفع بشكل منفصل,Czy możemy zapłacić osobno,Hesabı ayırabilir miyiz,Чи можна оплатити окремо,Můžeme platit zvlášť,Kan vi betala var för sig
-phrases.eat_bill,is the service included,هل الخدمة مشمولة,Czy obsługa jest wliczona,Servis dahil mi,Чи включено обслуговування,Je obsluha v ceně,Ingår serveringen
+phrases.eat_bill,is the service included,هل الخدمة مشمولة,Czy obsługa jest wliczona,Servis dahil mi,Чи включено обслуговування,Je obsluha v ceně,Ingår serveringsavgiften
 phrases.dir_ask,how far is it,كم المسافة إلى هناك,Jak to daleko,Ne kadar uzakta,Як далеко це,Jak je to daleko,Hur långt är det
 phrases.transport,"one ticket, please",تذكرة واحدة من فضلك,Poproszę jeden bilet,Bir bilet lütfen,"Один квиток, будь ласка","Jednu jízdenku, prosím","En biljett, tack"
 phrases.transport,when does the next train leave,متى يغادر القطار التالي,Kiedy odjeżdża następny pociąg,Bir sonraki tren ne zaman kalkıyor,Коли відправляється наступний потяг,Kdy odjíždí příští vlak,När går nästa tåg
 phrases.transport,which platform does it leave from,من أي رصيف يغادر,Z którego peronu odjeżdża,Hangi perondan kalkıyor,З якої платформи він відправляється,Z kterého nástupiště odjíždí,Från vilken perrong går det
-phrases.transport,how many stops is it,كم عدد المحطات,Ile to przystanków,Kaç durak,Скільки це зупинок,Kolik je to zastávek,Hur många hållplatser är det
+phrases.transport,how many stops is it,كم محطة متبقية,Ile to przystanków,Kaç durak,Скільки це зупинок,Kolik je to zastávek,Hur många hållplatser är det
 phrases.airport,where is the check-in desk,أين مكتب تسجيل الوصول,Gdzie jest stanowisko odprawy,Check-in kontuarı nerede,Де стійка реєстрації,Kde je přepážka odbavení,Var finns incheckningsdisken
 phrases.airport,I missed my connection,فاتتني رحلة الربط,Mój przesiadkowy lot odleciał,Bağlantı uçuşum kalktı,Мій стикувальний рейс відлетів,Moje navazující spojení odjelo,Min anslutning har gått
 phrases.hotel,I would like to check in,أريد تسجيل الوصول,Chcę się zameldować,Giriş yapmak istiyorum,Я хочу заселитися,Chci se ubytovat,Jag vill checka in
@@ -57,7 +57,7 @@ phrases.sights,can we take a photo here,هل يمكننا التصوير هنا,
 phrases.sights,what is the history of this place,ما تاريخ هذا المكان,Jaka jest historia tego miejsca,Bu yerin tarihi nedir,Яка історія цього місця,Jaká je historie tohoto místa,Vad har platsen för historia
 phrases.sights,where is the best view,أين أفضل إطلالة,Gdzie jest najlepszy widok,En güzel manzara nerede,Де найкращий краєвид,Kde je nejlepší výhled,Var är den bästa utsikten
 phrases.office,I will send you the report,سأرسل لك التقرير,Wyślę Panu raport,Raporu size göndereceğim,Я надішлю вам звіт,Pošlu vám zprávu,Jag skickar rapporten till er
-phrases.office,I will get back to you today,سأعود إليك اليوم,Odezwę się dziś,Bugün size dönüş yapacağım,Я зв'яжуся з вами сьогодні,Ozvu se vám dnes,Jag återkommer idag
+phrases.office,I will get back to you today,سأرد عليك اليوم,Odezwę się dziś,Bugün size dönüş yapacağım,Я зв'яжуся з вами сьогодні,Ozvu se vám dnes,Jag återkommer idag
 phrases.office,please send it by tomorrow,يرجى إرساله بحلول الغد,Proszę przysłać to do jutra,Lütfen yarına kadar gönderin,"Надішліть це, будь ласка, до завтра",Pošlete to prosím do zítřka,"Skicka det senast imorgon, tack"
 phrases.meeting,can everyone see my screen,هل يرى الجميع شاشتي,Czy wszyscy widzą mój ekran,Herkes ekranımı görüyor mu,Чи всі бачать мій екран,Vidí všichni moji obrazovku,Ser alla min skärm
 phrases.meeting,I would like to add something,أود أن أضيف شيئًا,Mam coś do dodania,Bir şey eklemek istiyorum,Я хочу дещо додати,Mám ještě jednu poznámku,Jag vill gärna lägga till något
@@ -76,7 +76,7 @@ phrases.emergency,someone is hurt,هناك شخص مصاب,Ktoś jest ranny,Biri
 phrases.call,"hello, who is this",مرحبًا، من المتحدث,"Halo, kto mówi","Alo, kimsiniz","Алло, хто це","Haló, kdo volá","Hallå, vem är det"
 phrases.call,can I speak to the manager,هل يمكنني التحدث إلى المدير,Czy mogę rozmawiać z kierownikiem,Müdürle görüşebilir miyim,Чи можна поговорити з керівником,Mohu mluvit s vedoucím,Kan jag få tala med chefen
 phrases.call,please hold on a moment,انتظر لحظة من فضلك,Proszę chwilę poczekać,Lütfen bir dakika bekleyin,"Зачекайте хвилинку, будь ласка","Chvíli počkejte, prosím","Vänta ett ögonblick, tack"
-phrases.call,could you call me back,هل يمكنك الاتصال بي لاحقًا,Czy może Pan do mnie oddzwonić,Beni geri arar mısınız,Чи можете ви мені передзвонити,Můžete mi zavolat zpátky,Kan ni ringa tillbaka
+phrases.call,could you call me back,هل يمكنك معاودة الاتصال بي,Czy może Pan do mnie oddzwonić,Beni geri arar mısınız,Чи можете ви мені передзвонити,Můžete mi zavolat zpátky,Kan ni ringa tillbaka
 phrases.message,I will call you later,سأتصل بك لاحقًا,Zadzwonię do ciebie później,Seni sonra ararım,Я зателефоную тобі пізніше,Zavolám ti později,Jag ringer dig senare
 phrases.message,thanks for your message,شكرًا على رسالتك,Dzięki za wiadomość,Mesajın için teşekkürler,Дякую за повідомлення,Díky za zprávu,Tack för ditt meddelande
 phrases.message,see you there,نلتقي هناك,Do zobaczenia tam,Orada görüşürüz,Побачимося там,Uvidíme se tam,Vi ses där

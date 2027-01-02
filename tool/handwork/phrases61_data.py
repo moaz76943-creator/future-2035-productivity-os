@@ -12,12 +12,12 @@ LANG['sr'] = """001 Где је безбедносна контрола
 006 У колико сати се служи доручак
 007 Где је лифт
 008 Да ли је стан намештен
-009 Могу ли да договорим разглед
+009 Могу ли да договорим разгледање
 010 Колико траје уговор о закупу
 011 Када могу да се уселим
 012 Судопера цури
 013 Грејање треба поправити
-014 Крај је веома породичан
+014 Комшилук је веома погодан за породице
 015 Све је на пешачкој удаљености
 016 Да ли је далеко одавде
 017 То је са твоје десне стране
@@ -52,7 +52,7 @@ LANG['sr'] = """001 Где је безбедносна контрола
 046 Догодила се несрећа
 047 Где је излаз за случај опасности
 048 Молим вас, позовите ватрогасце
-049 Требам хитну помоћ
+049 Треба ми хитна помоћ
 050 Украли су ми телефон
 051 Молимо вас, евакуишите зграду
 052 Молимо вас, држите безбедну удаљеност
@@ -61,7 +61,7 @@ LANG['sr'] = """001 Где је безбедносна контрола
 055 Молим те, дубоко удахни
 056 Пиј пуно воде
 057 Где је најближа апотека
-058 Имам напет рок
+058 Имам кратак рок
 059 Проверићу свој распоред
 060 Чујемо се касније
 061 Можеш ли да преузмеш овај задатак
@@ -73,7 +73,7 @@ LANG['sr'] = """001 Где је безбедносна контрола
 067 Како се носиш са притиском
 068 Када можеш да почнеш
 069 Хвала на прилици
-070 Испричај ми о свом животопису
+070 Испричај ми о својој биографији
 071 Који су твоји каријерни циљеви
 072 Које је твоје највеће достигнуће
 073 Пазим на детаље
@@ -97,8 +97,8 @@ LANG['sl'] = """001 Kje je varnostni pregled
 011 Kdaj se lahko vselim
 012 Umivalnik pušča
 013 Ogrevanje je treba popraviti
-014 Soseska je zelo družinska
-015 Vse je v pešpoti
+014 Soseska je zelo primerna za družine
+015 Vse je dosegljivo peš
 016 Je daleč od tu
 017 Na tvoji desni je
 018 Zavij na drugem izvozu
@@ -166,9 +166,9 @@ LANG['sl'] = """001 Kje je varnostni pregled
 080 Ostanimo pri temi"""
 LANG['nb'] = """001 Hvor er sikkerhetskontrollen
 002 Flyet mitt er kansellert
-003 Jeg rakk ikke tilkoblingsflyet
+003 Jeg rakk ikke videreflyet mitt
 004 Når lander vi
-005 Kunne vi fått rene håndklær
+005 Kunne vi få rene håndklær
 006 Når serveres frokosten
 007 Hvor er heisen
 008 Er leiligheten møblert
@@ -176,7 +176,7 @@ LANG['nb'] = """001 Hvor er sikkerhetskontrollen
 010 Hvor lang er leiekontrakten
 011 Når kan jeg flytte inn
 012 Vasken lekker
-013 Varmen må repareres
+013 Varmeovnen må repareres
 014 Nabolaget er veldig barnevennlig
 015 Alt er innen gangavstand
 016 Er det langt herfra
@@ -187,14 +187,14 @@ LANG['nb'] = """001 Hvor er sikkerhetskontrollen
 021 Hvor kan jeg parkere her
 022 Vi sitter fast i trafikken
 023 Jeg har fått punktering
-024 Bilen min har stoppet
-025 Slå på lysene
+024 Bilen min har brutt sammen
+025 Slå på frontlysene
 026 Sjekk speilene før du svinger
 027 Er parkeringen gratis her
 028 Følg GPS-instruksjonene
 029 La oss ta motorveien
 030 Det er veiarbeid foran
-031 Jeg vet ikke hvor jeg er
+031 Jeg tror jeg har gått meg vill
 032 Fra mitt synspunkt
 033 Hvis du spør meg
 034 Du har helt rett
@@ -250,30 +250,30 @@ LANG['fil'] = """001 Nasaan ang security check
 004 Anong oras tayo lalapag
 005 Maaari ba kaming humingi ng malinis na tuwalya
 006 Anong oras inihahain ang almusal
-007 Nasaan ang elevator
+007 Nasaan ang elebeytor
 008 May kasangkapan ba ang apartment
 009 Maaari ba akong mag-iskedyul ng pagtingin
 010 Gaano katagal ang kontrata ng upa
-011 Kailan ako maaaring lumipat
+011 Kailan ako maaaring lumipat dito
 012 Tumutulo ang lababo
 013 Kailangang ayusin ang heater
-014 Napaka-pamilyang kapitbahayan ito
-015 Lahat ay malapit lang lakarin
+014 Napakaangkop ng kapitbahayan para sa mga pamilya
+015 Lahat ay kayang lakarin
 016 Malayo ba ito mula rito
 017 Nasa kanan mo ito
 018 Dumaan ka sa ikalawang labasan
 019 Anong tren ang papuntang sentro
-020 Punuin po ninyo
+020 Punuin po ninyo ang tangke
 021 Saan ako maaaring pumarada rito
 022 Naipit kami sa trapiko
 023 Na-flat ang gulong ko
 024 Nasira ang kotse ko
-025 Buksan mo ang ilaw
+025 Buksan mo ang mga ilaw sa harap ng kotse
 026 Tingnan mo ang mga salamin bago lumiko
 027 Libre ba ang paradahan dito
-028 Sundin ang direksyon ng GPS
+028 Sundin ang mga tagubilin ng GPS
 029 Dumaan tayo sa highway
-030 May pagawaing-kalsada sa unahan
+030 May ginagawang kalsada sa unahan
 031 Hindi ko alam kung nasaan ako
 032 Sa tingin ko
 033 Kung tatanungin mo ako
@@ -294,14 +294,14 @@ LANG['fil'] = """001 Nasaan ang security check
 048 Pakitawagan ang bumbero
 049 Kailangan ko ng agarang tulong
 050 Ninakaw ang telepono ko
-051 Pakilisan ang gusali
+051 Lumikas po kayo mula sa gusali
 052 Pakipanatili ang ligtas na distansya
 053 Masakit ang lalamunan ko
 054 Masakit ang ngipin ko
 055 Pakihinga nang malalim
 056 Uminom ka ng maraming tubig
 057 Nasaan ang pinakamalapit na botika
-058 Masikip ang deadline ko
+058 Mahigpit ang deadline ko
 059 Titingnan ko ang iskedyul ko
 060 Mag-usap tayo mamaya
 061 Kaya mo ba ang gawaing ito
@@ -309,17 +309,17 @@ LANG['fil'] = """001 Nasaan ang security check
 063 Hatiin natin ang mga gawain
 064 Mas maaga tayo sa iskedyul
 065 Suriin nating muli ang mga detalye
-066 Ano ang pinakamalaki mong kalakasan
+066 Ano ang pinakamalalaki mong kalakasan
 067 Paano mo hinaharap ang presyon
 068 Kailan ka makakasimula
 069 Salamat sa pagkakataon
-070 Ikuwento mo ang resume mo
+070 Ipaliwanag mo ang resume mo
 071 Ano ang mga layunin mo sa karera
 072 Ano ang pinakamalaki mong nagawa
 073 Maingat ako sa mga detalye
 074 Gusto kong lutasin ang mga kumplikadong problema
 075 Magsimula na tayo
-076 Balikan natin ang agenda ngayon
+076 Suriin natin ang agenda ngayong araw
 077 Naka-mute ang mikropono mo
 078 May tanong ba ang sinuman
 079 Naririnig ba ako nang malinaw ng lahat

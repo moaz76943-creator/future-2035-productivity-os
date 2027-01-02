@@ -1,6 +1,6 @@
 {
   "settingsLanguageHint": {"text": "Choose the language for the whole app. Names are shown in their own language.", "desc": "Help text in the language picker sheet"},
-  "settingsThemeHint": {"text": "Light, dark or follow the system", "desc": "Subtitle of the theme setting"},
+  "settingsThemeHint": {"text": "Choose an app theme", "desc": "Subtitle of the theme setting"},
   "settingsDecrease": {"text": "Decrease {setting}", "desc": "Tooltip for a minus button of a numeric setting; {setting} is the setting name", "placeholders": {"setting": "String"}},
   "settingsIncrease": {"text": "Increase {setting}", "desc": "Tooltip for a plus button of a numeric setting; {setting} is the setting name", "placeholders": {"setting": "String"}},
   "settingsQuietStart": {"text": "Starts", "desc": "Label for the start time of quiet hours"},
@@ -22,5 +22,5 @@
   "backupFailed": {"text": "The backup could not be created. Your data is unchanged.", "desc": "Error when creating a backup fails"},
   "backupReadFailed": {"text": "The selected file could not be read.", "desc": "Error when the picked backup file cannot be read"},
   "backupRestoreFailed": {"text": "Restore failed. Nothing was changed.", "desc": "Generic restore error"},
-  "backupShareSubject": {"text": "Future OS encrypted backup", "desc": "Subject used when sharing the backup file"}
+  "backupShareSubject": {"text": "Deep Focus encrypted backup", "desc": "Subject used when sharing the backup file"}
 }

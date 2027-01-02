@@ -63,6 +63,41 @@ void main() {
     expect(row!.furthest, row.body.length);
   });
 
+  test('an explicit pause supersedes a pending tap to speak', () async {
+    final id = await doc('First part. Next part.');
+    final player = c.listen(readingPlayerProvider, (_, _) {});
+    final n = c.read(readingPlayerProvider.notifier);
+    await n.open(id);
+    final tap = n.seekOffset(player.read().text.indexOf('Next'));
+    await n.pause();
+    await tap;
+    expect(player.read().playing, isFalse);
+    expect(speaker.said, isEmpty);
+  });
+
+  test('finishing cancels the delayed save of the last sentence', () async {
+    final id = await doc('First part. Next part.');
+    c.listen(readingPlayerProvider, (_, _) {});
+    final n = c.read(readingPlayerProvider.notifier);
+    await n.open(id);
+    await n.play();
+    await settle();
+    await Future<void>.delayed(const Duration(milliseconds: 2100));
+    final row = await c.read(readingRepositoryProvider).get(id);
+    expect(row!.position, 0);
+    expect(row.furthest, row.body.length);
+  });
+
+  test('missing document leaves loading state and cannot start speech', () async {
+    final player = c.listen(readingPlayerProvider, (_, _) {});
+    final n = c.read(readingPlayerProvider.notifier);
+    await n.open('missing');
+    await n.play();
+    expect(player.read().loading, isFalse);
+    expect(player.read().ready, isFalse);
+    expect(speaker.said, isEmpty);
+  });
+
   test('mode switch keeps the place; tap seeks; A-B loop wraps', () async {
     final id = await doc('One two. Three four. Five six. Seven eight.');
     final n = c.read(readingPlayerProvider.notifier);
@@ -105,6 +140,25 @@ void main() {
     expect((await c.read(readingRepositoryProvider).get(id))!.position, greaterThan(0));
     await n.toggleBookmark();
     expect(c.read(readingPlayerProvider).bookmarks.length, 1);
+  });
+
+  test('deleting a bookmark by offset can be undone exactly, position untouched', () async {
+    final id = await doc('Alpha beta. Gamma delta. Epsilon zeta.');
+    c.listen(readingPlayerProvider, (_, _) {});
+    final n = c.read(readingPlayerProvider.notifier);
+    await n.open(id);
+    final at = c.read(readingPlayerProvider).text.indexOf('Gamma');
+    await n.setBookmark(at, true);
+    await n.setBookmark(at, true); // restoring twice never duplicates
+    expect(c.read(readingPlayerProvider).bookmarks, [at]);
+    final start = c.read(readingPlayerProvider).start;
+    await n.setBookmark(at, false);
+    expect(c.read(readingPlayerProvider).bookmarks, isEmpty);
+    expect(c.read(readingPlayerProvider).start, start);
+    await n.setBookmark(at, true); // the undo
+    expect(c.read(readingPlayerProvider).bookmarks, [at]);
+    final row = await c.read(readingRepositoryProvider).get(id);
+    expect(row!.bookmarks, contains('$at'));
   });
 
   test('shadowing pause waits between repeats and ducks the nature sounds only while speaking', () async {

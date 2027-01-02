@@ -1,418 +1,1737 @@
 {
-  "version": 1,
-  "flexible_policy": "هذا الملف مرجع إرشادي منظم ومرن للوكلاء: يُحدّث ويُوسّع عند الحاجة بناءً على تحقق لغوي موثق، ويمنع التوسع العشوائي أو الحشو غير المفيد أو تجاهل خصائص اللغات.",
-  "anti_inflation_principle": "مضاعفة الكلمات ليست ترجمة حرفية مكررة أو حشواً؛ بل توسع مدروس ومفحوص يحترم سلم الأولويات من الأكثر أهمية إلى الأقل أهمية، ويراعي سعة كل لغة وخصوصيتها.",
-  "priority_ladder": [
-    {
-      "tier": 1,
-      "name": "core_survival_and_daily_high_frequency",
-      "ar_label": "المستوى 1 (الأكثر أهمية): الأساسيات اليومية والضرورات المباشرة",
-      "topics": [
-        "basics.greetings",
-        "basics.courtesy",
-        "basics.questions",
-        "basics.pronouns_and_connectors",
-        "basics.numbers_and_time",
-        "home.food_and_drink",
-        "home.appliances",
-        "health.body_and_wellbeing"
-      ],
-      "target_share": 0.35
-    },
-    {
-      "tier": 2,
-      "name": "everyday_life_home_and_social",
-      "ar_label": "المستوى 2 (مهم جداً): الحياة اليومية والمنزل والتنقل والتواصل",
-      "topics": [
-        "home.colors",
-        "home.rooms_and_furniture",
-        "home.clothing",
-        "life.shopping_and_money",
-        "life.transport_and_directions",
-        "life.family_and_people",
-        "life.weather_and_nature"
-      ],
-      "target_share": 0.3
-    },
-    {
-      "tier": 3,
-      "name": "study_work_and_practical_contexts",
-      "ar_label": "المستوى 3 (متوسط/تطبيقي): الدراسة والعمل والسفر والخدمات",
-      "topics": [
-        "study.core_verbs",
-        "study.school_and_learning",
-        "work.office_and_professions",
-        "travel.hotel_and_airport",
-        "life.emotions_and_traits"
-      ],
-      "target_share": 0.2
-    },
-    {
-      "tier": 4,
-      "name": "domain_expansion_and_nuanced_vocabulary",
-      "ar_label": "المستوى 4 (الأقل أولوية / توسع تدريجي): المجالات المتخصصة والتفاصيل الدقيقة",
-      "topics": [
-        "world.countries_and_places",
-        "work.technology_and_tools",
-        "life.hobbies_and_sports",
-        "study.abstract_and_academic"
-      ],
-      "target_share": 0.15
-    }
+ "version": 3,
+ "purpose": "The ONE file of language and word rules for every agent (Claude, Gemini, opencode, api_runner). It replaces packs/LANGUAGE_RULES.md, AGENT_EXPANSION_GUIDE.md, expansion_config.json and expansion_plan.json. tool/ai/packs/levels.py reads the caps and scales from here. Update it only with facts you are sure of.",
+ "policy": {
+  "caps": "Each language has its own cap between 2,500 and 6,000 words by how reliably Claude writes it (see ability_classes). The cap is a ceiling, never a target: stop at the cap or earlier.",
+  "already_over_cap": "A language already above its cap is left exactly as it is. Nothing is deleted or reduced to meet a cap.",
+  "no_guessing": "Never guess. A word that is not certain (meaning, spelling, register, gender, script) is left out and listed in packs/held/. Never fill a cell with another language.",
+  "quality_first": "No literal inflation, filler, invented synonyms, machine-sounding or wrongly spelled words. Each language keeps its own rules (see languages).",
+  "no_phonetics": "Never write pronunciation under a translation.",
+  "single_words": "Exactly one word per cell (no spaces), in the language's own script, no digits, no repeat inside a topic.",
+  "additive_only": "Add only. Never delete or change an existing word or user data (docs/DATA_SAFETY.md).",
+  "sources": "Own knowledge of the language (packs/PROVENANCE.md). No dictionary, PanLex, Wikidata or other dataset is copied into the packs. A frequency list may only rank English concepts.",
+  "review": "No native speaker has reviewed any word except where languages.json says reviewed: true (only en). Report this honestly.",
+  "forbidden_langs": [
+   "he",
+   "iw",
+   "syr"
   ],
-  "languages": {
-    "de": {
-      "name": "German",
-      "native_name": "Deutsch",
-      "script": "Latin + Umlauts/Eszett (ä, ö, ü, ß)",
-      "expansion_capacity": "medium_high",
-      "max_recommended_expansion_factor": 2.0,
-      "rules": [
-        "كل اسم ألماني له جنس نحوي (Genus): مذكر (der)، مؤنث (die)، محايد (das)، والجمع في حالة الرفع (die).",
-        "توثيق أداة الجنس (der / die / das) بوضوح في بيانات/مرجع الكلمة الاسمية دون تلويث الكلمة المجردة إذا كانت المقارنة أو البحث يعتمد على الكلمة نفسها.",
-        "مراعاة كتابة الأسماء الألمانية بحرف أول كبير (Substantive großgeschrieben) بدقة.",
-        "مراعاة الحرف ß والـ Umlauts (ä, ö, ü) وعدم استبدالها عشوائياً إلا عند الضرورة المعجمية الموثقة.",
-        "عدم إجبار الأفعال أو الصفات أو حروف الجر على أداة جنس اسمية؛ الجنس النحوي يخص الأسماء فقط.",
-        "توثيق أداة الجنس (der / die / das) بوضوح في الحقول المخصصة للأسماء الألمانية مع الحفاظ على الكلمة واضحة ومطابقة لقواعد الكتابة الألمانية (بدء الأسماء بحرف كبير واحترام ä, ö, ü, ß).",
-        "عدم إجبار الأفعال أو الصفات أو الظروف على أداة تعريف اسمية."
-      ],
-      "gender_markers": {
-        "masculine": "der",
-        "feminine": "die",
-        "neuter": "das",
-        "plural": "die"
-      }
-    },
-    "en": {
-      "name": "English",
-      "native_name": "English",
-      "script": "Latin",
-      "expansion_capacity": "high",
-      "max_recommended_expansion_factor": 2.5,
-      "rules": [
-        "تمييز الأسماء القابلة للعد وغير القابلة للعد عند التوسع في الأمثلة أو السياقات.",
-        "توضيح الفروق بين المعاني الشائعة وتجنب الترجمات الحرفية غير الطبيعية.",
-        "توحيد الإملاء (مثل US/UK) بوضوح وعدم خلط صيغ مختصرة عامية في المستويات الأساسية."
-      ]
-    },
-    "es": {
-      "name": "Spanish",
-      "native_name": "Español",
-      "script": "Latin + diacritics (ñ, á, é, í, ó, ú, ü)",
-      "expansion_capacity": "high",
-      "max_recommended_expansion_factor": 2.2,
-      "rules": [
-        "مراعاة التذكير والتأنيث (el / la، los / las) في الأسماء والصفات المرتبطة بها.",
-        "الحفاظ على علامات التشكيل (tildes) و ñ بدقة لأنها تغيّر المعنى أو النطق.",
-        "تجنب التعابير الإقليمية الضيقة جداً في المستويات 1 و2 وتفضيل الفصيح الواضح المفهوم."
-      ]
-    },
-    "fr": {
-      "name": "French",
-      "native_name": "Français",
-      "script": "Latin + diacritics (é, è, ê, à, ç, etc.)",
-      "expansion_capacity": "medium_high",
-      "max_recommended_expansion_factor": 2.0,
-      "rules": [
-        "مراعاة الجنس النحوي للأسماء (le / la / l' / les) بدقة.",
-        "الحفاظ على علامات التشكيل والهمزات والـ cédille (ç) دون إسقاطها.",
-        "تجنب التوسع المفرط في الصيغ الأدبية النادرة قبل استكمال المستويات الأساسية."
-      ]
-    },
-    "it": {
-      "name": "Italian",
-      "native_name": "Italiano",
-      "script": "Latin",
-      "expansion_capacity": "medium_high",
-      "max_recommended_expansion_factor": 2.0,
-      "rules": [
-        "مراعاة الجنس والعدد للأسماء والصفات (il/lo/l'/la، i/gli/le).",
-        "الحفاظ على النبر الكتابي (accenti) في نهايات الكلمات عند الحاجة."
-      ]
-    },
-    "pt-BR": {
-      "name": "Portuguese (Brazil)",
-      "native_name": "Português (Brasil)",
-      "script": "Latin + diacritics (ã, õ, ç, é, ê, ó, ô, á)",
-      "expansion_capacity": "medium_high",
-      "max_recommended_expansion_factor": 2.0,
-      "rules": [
-        "اعتماد الصياغة البرازيلية الطبيعية (pt-BR) في المفردات والاستخدام اليومي.",
-        "مراعاة الجنس النحوي (o / a) وعلامات التشكيل (ç, ã, õ)."
-      ]
-    },
-    "nl": {
-      "name": "Dutch",
-      "native_name": "Nederlands",
-      "script": "Latin",
-      "expansion_capacity": "medium",
-      "max_recommended_expansion_factor": 1.8,
-      "rules": [
-        "مراعاة أداتي التعريف (de) للمذكر/المؤنث/الجمع و(het) للمحايد بدقة، لأنها من أكثر نقاط التعلم حساسية في الهولندية.",
-        "مراعاة قواعد تضاعف أو حذف أحرف العلة عند صياغة الجمع أو المشتقات."
-      ]
-    },
-    "ar": {
-      "name": "Arabic",
-      "native_name": "العربية",
-      "script": "Arabic",
-      "expansion_capacity": "high",
-      "max_recommended_expansion_factor": 2.2,
-      "rules": [
-        "استخدام صياغة عربية فصيحة واضحة ومباشرة ومفهومة عبر الدول العربية.",
-        "تجنب إقحام نطق صوتي مكتوب بحروف عربية تحت الترجمة أو الكلمات.",
-        "مراعاة التذكير والتأنيث والمفرد والجمع بدقة دون حشو لفظي."
-      ]
-    },
-    "hi": {
-      "name": "Hindi",
-      "native_name": "हिन्दी",
-      "script": "Devanagari",
-      "expansion_capacity": "high",
-      "max_recommended_expansion_factor": 2.2,
-      "rules": [
-        "اللغة الهندية لغة محورية ذات أولوية أولى في التطوير: تُعالَج أولاً في كل جولة، وتُربط بكل اللغات عبر مفاتيح المفاهيم المشتركة وعبر حقل الربط gloss.hi في حزم بقية اللغات.",
-        "الكتابة بخط الديفاناغري فقط وبترميز NFC؛ يُمنع الكتابة بالحروف اللاتينية والرومنة (ويُمنع النطق المكتوب تحت الترجمة).",
-        "الجنس النحوي مذكر ومؤنث فقط (لا محايد): الأسماء بصيغة المفرد المباشر، والصفات والأفعال تتبع جنس الاسم وعدده. لا توجد أداة تعريف في الهندية فلا تُضف أداة.",
-        "الأفعال بصيغة المصدر المنتهية بـ ना (مثل करना، जाना) ولا تُكتب مصرّفة.",
-        "النقطة (नुक़्ता) في क़ ख़ ग़ ज़ ड़ ढ़ फ़ تُكتب حين تكون الكلمة من أصل فارسي/عربي أو حين تغيّر النطق (ज़िंदगी، ख़बर، फ़ोन) ولا تُحذف عشوائياً؛ ويُميَّز ड़/ढ़ عن ड/ढ.",
-        "التمييز الصحيح بين الأنوسفارا (ं) والتشاندرابندو (ँ) وصحة الحروف المركّبة، وعدم خلط أشكال Unicode المتشابهة.",
-        "المستوى اللغوي: الهندوستانية اليومية المفهومة (بما فيها الكلمات الشائعة ذات الأصل الفارسي العربي أو الإنجليزي مثل दुकान، किताब، स्टेशन) في المستويات A1–B1؛ وتُضاف الألفاظ السنسكريتية الرسمية (तत्सम) في B2 فما فوق حيث تُستخدم فعلاً دون أن تحل محل الكلمة اليومية.",
-        "درجات المخاطبة तू / तुम / आप: في التحية والمجاملة تُستخدم صيغة आप المهذبة افتراضياً، وتُجنَّب العبارات الفجّة.",
-        "الأعداد والتواريخ تُكتب بالكلمات لا بالأرقام، ولا أرقام ديفاناغري داخل الكلمات.",
-        "تجنب الترجمة الحرفية من الإنجليزية، وراعِ حروف الجر اللاحقة (postpositions) وترتيب الجملة فاعل-مفعول-فعل.",
-        "كلمة الربط gloss.hi لأي كلمة في أي لغة: كلمة أو عبارة هندية قصيرة (حتى ثلاث كلمات) بالديفاناغري تحدد المعنى نفسه، بلا شرح ولا ترجمة حرفية."
-      ]
-    },
-    "ur": {
-      "name": "Urdu",
-      "native_name": "اردو",
-      "script": "Arabic (Nastaliq style)",
-      "expansion_capacity": "high",
-      "max_recommended_expansion_factor": 2.0,
-      "rules": [
-        "الكتابة بالخط العربي الفارسي واتجاهها من اليمين لليسار؛ استخدم الياء والكاف والهاء الأردية الصحيحة (ی ک ہ ھ ے) لا العربية (ي ك ه).",
-        "لا تنسخ التهجئة الهندية: الأردية تعتمد المفردات الفارسية والعربية، فاختر الكلمة التي يستعملها الناطق بالأردية فعلاً (مثل شکریہ لا धन्यवाद).",
-        "الجنس النحوي مذكر ومؤنث، والأفعال بصيغة المصدر المنتهية بـ نا، ويُراعى الفرق بين تو / تم / آپ في المجاملة.",
-        "الأردية والهندية لغتان متقاربتان نحواً؛ يُربطان عبر المفاتيح المشتركة وgloss.hi لا بنسخ الكلمات."
-      ]
-    },
-    "ru": {
-      "name": "Russian",
-      "native_name": "Русский",
-      "script": "Cyrillic",
-      "expansion_capacity": "high",
-      "max_recommended_expansion_factor": 2.0,
-      "rules": [
-        "ثلاثة أجناس نحوية (مذكر ومؤنث ومحايد)؛ الأسماء بصيغة المفرد المرفوع.",
-        "الأفعال لها زوج استمراري/تام: اكتب المصدر الاستمراري، وأضف التام عند الحاجة التعليمية (делать/сделать) دون حشو.",
-        "لا تُكتب علامات النبر داخل الكلمة، وتُكتب ё حيث تميّز المعنى فقط."
-      ]
-    },
-    "tr": {
-      "name": "Turkish",
-      "native_name": "Türkçe",
-      "script": "Latin + ç ğ ı İ ö ş ü",
-      "expansion_capacity": "medium_high",
-      "max_recommended_expansion_factor": 2.0,
-      "rules": [
-        "الأسماء بلا لواحق، والأفعال بصيغة المصدر المنتهية بـ -mak/-mek.",
-        "الحفاظ على الحروف ç ğ ı İ ö ş ü، وعدم الخلط بين i النقطية و ı بلا نقطة، ومراعاة قاعدة التصغير لـ I/İ.",
-        "اللغة لاصقة ومنسجمة الحركات: لا تُضِف لواحق ملكية أو جمع إلى الكلمة المعجمية."
-      ]
-    },
-    "ja": {
-      "name": "Japanese",
-      "native_name": "日本語",
-      "script": "Kanji + Hiragana + Katakana",
-      "expansion_capacity": "high",
-      "max_recommended_expansion_factor": 2.0,
-      "rules": [
-        "سلّم المستويات JLPT (N5 → N1). الكلمات المستعارة بالكاتاكانا، والكلمات التي لا تُكتب عادة بالكانجي تُكتب بالهيراغانا.",
-        "الأفعال بالصيغة المعجمية (る/う…)، بلا مسافات بين الكلمات، ويُمنع الروماجي (الرومنة).",
-        "اختر كتابة الكانجي الشائعة اليوم بلا أشكال قديمة."
-      ]
-    },
-    "zh": {
-      "name": "Chinese (Simplified)",
-      "native_name": "中文(简体)",
-      "script": "Hans",
-      "expansion_capacity": "high",
-      "max_recommended_expansion_factor": 2.0,
-      "rules": [
-        "الصينية المبسّطة هنا، والتقليدية في zh_Hant: لا تُنسخ إحداهما إلى الأخرى آلياً.",
-        "سلّم HSK؛ تُكتب الكلمات بالحروف الصينية فقط ويُمنع البينيين (الرومنة).",
-        "لا مسافات بين الكلمات، ويُراعى المصنِّف (量词) في الأسماء عند الحاجة التعليمية."
-      ]
-    },
-    "ko": {
-      "name": "Korean",
-      "native_name": "한국어",
-      "script": "Hangul",
-      "expansion_capacity": "high",
-      "max_recommended_expansion_factor": 2.0,
-      "rules": [
-        "سلّم TOPIK؛ الأفعال والصفات بالصيغة المعجمية المنتهية بـ -다، ويُمنع الرومنة.",
-        "في عبارات التحية والمجاملة تُستعمل الصيغة المهذبة (해요체/합쇼체) لا الصيغة العامية الجافة."
-      ]
-    },
-    "fa": {
-      "name": "Persian",
-      "native_name": "فارسی",
-      "script": "Arabic (Persian)",
-      "expansion_capacity": "medium_high",
-      "max_recommended_expansion_factor": 1.8,
-      "rules": [
-        "الفارسية لا العربية: ی و ک (لا ي و ك)، وفاصلة نصف المسافة (ZWNJ) في الكلمات المركبة مثل می‌خواهم و کتاب‌ها.",
-        "لا جنس نحوي في الفارسية؛ الأفعال بالمصدر المنتهي بـ -ن (مثل رفتن)، واتجاه الكتابة من اليمين لليسار."
-      ]
-    },
-    "id": {
-      "name": "Indonesian",
-      "native_name": "Bahasa Indonesia",
-      "script": "Latin",
-      "expansion_capacity": "medium_high",
-      "max_recommended_expansion_factor": 1.8,
-      "rules": [
-        "لا أجناس ولا أدوات تعريف؛ تُفضَّل الكلمة المعيارية (baku) على العامية في المستويات الأولى.",
-        "الأفعال بصيغتها الأساسية مع اللواحق عند الحاجة (membaca، makan)."
-      ]
-    },
-    "vi": {
-      "name": "Vietnamese",
-      "native_name": "Tiếng Việt",
-      "script": "Latin + tone marks",
-      "expansion_capacity": "medium_high",
-      "max_recommended_expansion_factor": 1.8,
-      "rules": [
-        "الحفاظ على كل علامات النغمة والحروف الخاصة (ă â đ ê ô ơ ư) دون إسقاطها فهي تغيّر المعنى.",
-        "لا تصريف ولا أجناس؛ الكلمة المركّبة تُكتب بمقاطعها المفصولة بمسافات."
-      ]
-    },
-    "th": {
-      "name": "Thai",
-      "native_name": "ไทย",
-      "script": "Thai",
-      "expansion_capacity": "medium_high",
-      "max_recommended_expansion_factor": 1.8,
-      "rules": [
-        "الكتابة بالخط التايلندي دون مسافات بين الكلمات، مع إبقاء علامات النغمة، ويُمنع الرومنة.",
-        "لا تصريف ولا أجناس نحوية؛ تُراعى درجات الأدب (ครับ/ค่ะ) في التحية والمجاملة."
-      ]
-    },
-    "pl": {
-      "name": "Polish",
-      "native_name": "Polski",
-      "script": "Latin + ą ć ę ł ń ó ś ź ż",
-      "expansion_capacity": "medium_high",
-      "max_recommended_expansion_factor": 1.8,
-      "rules": [
-        "الحفاظ على ą ć ę ł ń ó ś ź ż؛ ثلاثة أجناس وأسماء بصيغة المفرد المرفوع.",
-        "الأفعال لها زوج استمراري/تام: المصدر الاستمراري أولاً."
-      ]
-    },
-    "uk": {
-      "name": "Ukrainian",
-      "native_name": "Українська",
-      "script": "Cyrillic (і ї є ґ)",
-      "expansion_capacity": "medium_high",
-      "max_recommended_expansion_factor": 1.8,
-      "rules": [
-        "الأوكرانية لا الروسية: استخدم і ї є ґ والمفردات الأوكرانية لا نسخ التهجئة الروسية.",
-        "ثلاثة أجناس، والأفعال لها زوج استمراري/تام كالروسية."
-      ]
-    },
-    "sv": {
-      "name": "Swedish",
-      "native_name": "Svenska",
-      "script": "Latin + å ä ö",
-      "expansion_capacity": "medium",
-      "max_recommended_expansion_factor": 1.8,
-      "rules": [
-        "أسماء بجنسين (en/ett): يُذكر en أو ett مع الاسم عند الحاجة التعليمية كما في الألمانية.",
-        "الحفاظ على å ä ö وعدم استبدالها بـ a و o."
-      ]
-    },
-    "el": {
-      "name": "Greek",
-      "native_name": "Ελληνικά",
-      "script": "Greek (monotonic)",
-      "expansion_capacity": "medium",
-      "max_recommended_expansion_factor": 1.8,
-      "rules": [
-        "الكتابة اليونانية الحديثة أحادية النبر مع علامات النبر كاملة؛ الأسماء مع أداة التعريف (ο ή το) لإظهار الجنس.",
-        "الأفعال تُكتب بصيغة المتكلم المفرد في المضارع (الصيغة المعجمية اليونانية)."
-      ]
-    },
-    "bn": {
-      "name": "Bengali",
-      "native_name": "বাংলা",
-      "script": "Bengali",
-      "expansion_capacity": "medium_high",
-      "max_recommended_expansion_factor": 1.8,
-      "rules": [
-        "الكتابة بالخط البنغالي فقط بلا رومنة، ولا جنس نحوي في البنغالية.",
-        "الأفعال بصيغة المصدر؛ تُراعى درجات المخاطبة তুই / তুমি / আপনি واستعمل আপনি المهذبة في المجاملة."
-      ]
-    }
+  "verification": "Local check only (hunspell + wordfreq, no tokens). A, B, C, V accept 'ok' and 'none'; D accepts only 'ok'; any 'doubt' is HELD in packs/held (never deleted), except in noisy-dictionary languages (ko ne ta hi fil ur) where doubt is accepted. No translator key is used.",
+  "full_english_parity": "Owner decision 2026-12-11: for es fr de it pt nl ru pl uk sv da nb tr cs sk ca ro hr bs sr bg el (and ar, 6792 concepts) every English concept gets a one-word counterpart; going over the class cap (A 6000, B 5500) is allowed for these languages only. Add only, never delete or change a word. max_items and tests are unchanged. No native speaker has reviewed these words.",
+  "owner_accepts_unchecked": [
+   "ha",
+   "yo",
+   "ps",
+   "om",
+   "ig",
+   "ky"
+  ],
+  "owner_accepts_unchecked_note": "Owner decision 2026-12-11 (ky added 2026-12-12 after the words were reviewed): for these class-D languages words with no independent check are accepted when written by a dictionary-style source (doubt is still held). No native speaker reviewed them."
+ },
+ "ability_classes": {
+  "A": {
+   "tier": 1,
+   "max_items": 6000,
+   "per_branch": 100,
+   "max_level": 6,
+   "meaning": "Claude writes this language very naturally; spelling, grammar and everyday register are reliable."
   },
-  "default_rule_for_other_languages": {
-    "expansion_capacity": "conservative",
-    "max_recommended_expansion_factor": 1.6,
-    "rules": [
-      "التحقق من صحة الكلمة في سياقها الحقيقي قبل إضافتها، وعدم الاعتماد على ترجمة آلية خام غير مراجعة.",
-      "مراعاة خصوصية نظام الكتابة والعدد والنوع النحوي إن وُجد في اللغة.",
-      "عدم تضخيم اللغات ذات الموارد المحدودة بأعداد تفوق قدرتها الدقيقة؛ الجودة والوضوح مقدمان على الكثرة."
-    ]
+  "B": {
+   "tier": 2,
+   "max_items": 5500,
+   "per_branch": 60,
+   "max_level": 5,
+   "meaning": "Good: natural for common words; more care needed for specialised words and register."
   },
-  "updated_at_utc": "2026-12-07T03:00:00+00:00",
-  "auto_agent_mode": {
-    "enabled": true,
-    "priority_order": [
-      1,
-      2,
-      3,
-      4
-    ],
-    "no_literal_inflation": true,
-    "no_arabic_transliteration_under_translation": true,
-    "excluded_legacy_codes": [
-      "he",
-      "iw",
-      "syr"
-    ]
+  "C": {
+   "tier": 3,
+   "max_items": 5000,
+   "per_branch": 40,
+   "max_level": 4,
+   "meaning": "Medium: common words are safe, rarer words need caution; leave out anything not certain."
   },
-  "language_families": {
-    "indic": {
-      "langs": [
-        "hi",
-        "ur",
-        "bn",
-        "mr",
-        "ne",
-        "gu",
-        "pa",
-        "ta",
-        "te",
-        "kn",
-        "ml",
-        "si"
-      ],
-      "rules": [
-        "الهندية محور هذه العائلة: المراثية والنيبالية تشاركانها خط الديفاناغري لكنهما لغتان مستقلتان (المراثية ثلاثة أجناس)، فلا تُنسخ الكلمات من الهندية.",
-        "البنجابية بخط الجورموخي، والغوجاراتية بخطها الخاص، واللغات الدرافيدية (التاميلية والتيلوغوية والكانادية والمالايالامية) لاصقة وبخطوطها الخاصة: يُحافَظ على كل خط وعدم الخلط بينها.",
-        "الربط بين لغات العائلة يتم بالمفاتيح المشتركة وgloss.hi لا بالنقل الحرفي."
-      ]
-    }
+  "D": {
+   "tier": 4,
+   "max_items": 4000,
+   "per_branch": 30,
+   "max_level": 3,
+   "meaning": "Hard / limited ability: only very common, certain words; needs the most development and review."
   },
-  "pivot_policy": {
-    "gloss_languages": [
-      "en",
-      "hi",
-      "ar"
-    ],
-    "primary_hub": "hi",
-    "rule": "لكل كلمة قائمة (غير مرتبطة بمفتاح مفهوم مشترك) يُضاف حقل gloss: {en, hi, ar} بكلمات ربط قصيرة؛ العربية ليست اللغة الوحيدة للربط، والإنجليزية والهندية تُضافان معها، والهندية لها الأولوية في التطوير.",
-    "app_rule": "يعرض التطبيق معنى البطاقة بلغة التطبيق إن وُجد، ثم عبر أحد لغات الربط، ولا يعرض العربية للتطبيق غير العربي."
+  "V": {
+   "tier": 5,
+   "max_items": 2500,
+   "per_branch": 25,
+   "max_level": 2,
+   "meaning": "Regional variant of another language: only words that differ from the parent language."
   }
+ },
+ "priority_langs": [
+  "hi"
+ ],
+ "pivot_langs": [
+  "en",
+  "hi",
+  "ar"
+ ],
+ "pivot_policy": {
+  "gloss_languages": [
+   "en",
+   "hi",
+   "ar"
+  ],
+  "primary_hub": "hi",
+  "rule": "لكل كلمة قائمة (غير مرتبطة بمفتاح مفهوم مشترك) يُضاف حقل gloss: {en, hi, ar} بكلمات ربط قصيرة؛ العربية ليست اللغة الوحيدة للربط، والإنجليزية والهندية تُضافان معها، والهندية لها الأولوية في التطوير.",
+  "app_rule": "يعرض التطبيق معنى البطاقة بلغة التطبيق إن وُجد، ثم عبر أحد لغات الربط، ولا يعرض العربية للتطبيق غير العربي."
+ },
+ "scales": {
+  "ja": {
+   "name": "JLPT",
+   "labels": [
+    "N5",
+    "N4",
+    "N3",
+    "N2",
+    "N1",
+    "N1"
+   ]
+  },
+  "zh": {
+   "name": "HSK",
+   "labels": [
+    "HSK1",
+    "HSK2",
+    "HSK3",
+    "HSK4",
+    "HSK5",
+    "HSK6"
+   ]
+  },
+  "zh_Hant": {
+   "name": "HSK",
+   "labels": [
+    "HSK1",
+    "HSK2",
+    "HSK3",
+    "HSK4",
+    "HSK5",
+    "HSK6"
+   ]
+  },
+  "ko": {
+   "name": "TOPIK",
+   "labels": [
+    "TOPIK1",
+    "TOPIK2",
+    "TOPIK3",
+    "TOPIK4",
+    "TOPIK5",
+    "TOPIK6"
+   ]
+  },
+  "default": {
+   "name": "CEFR",
+   "labels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+   ]
+  }
+ },
+ "branch_tiers": {
+  "1": [
+   "study.polite_phrases",
+   "study.numbers_time",
+   "study.core_verbs",
+   "home.colors",
+   "life.food_drink",
+   "life.family_traits",
+   "life.body_health",
+   "study.grammar_links",
+   "life.greetings_manners",
+   "life.feelings",
+   "life.daily_routine",
+   "study.questions_pron",
+   "study.adjectives",
+   "study.verbs_daily",
+   "study.opposites",
+   "life.relationships",
+   "world.directions",
+   "life.shopping",
+   "life.restaurant",
+   "study.calendar"
+  ],
+  "2": [
+   "life.produce",
+   "life.clothing",
+   "life.spices_grains",
+   "home.kitchen",
+   "home.living",
+   "home.bedroom",
+   "home.bathroom",
+   "home.appliances",
+   "home.garden_clean",
+   "home.furniture",
+   "home.house_rooms",
+   "life.drinks",
+   "life.dairy_bakery",
+   "life.meat_fish",
+   "life.sweets_snacks",
+   "life.medical",
+   "life.personal_care",
+   "life.personality",
+   "study.adverbs",
+   "study.prepositions",
+   "study.verbs_motion",
+   "study.verbs_mind",
+   "study.quantities",
+   "world.geography",
+   "world.professions",
+   "world.buildings_places",
+   "world.vehicles"
+  ],
+  "3": [
+   "study.school",
+   "study.office_tech",
+   "world.transport_travel",
+   "world.city_directions",
+   "world.nature_weather",
+   "world.animals_plants",
+   "world.jobs_sports",
+   "world.materials_shop"
+  ]
+ },
+ "priority_ladder": [
+  {
+   "tier": 1,
+   "name": "core_survival_and_daily_high_frequency",
+   "ar_label": "المستوى 1 (الأكثر أهمية): الأساسيات اليومية والضرورات المباشرة",
+   "topics": [
+    "basics.greetings",
+    "basics.courtesy",
+    "basics.questions",
+    "basics.pronouns_and_connectors",
+    "basics.numbers_and_time",
+    "home.food_and_drink",
+    "home.appliances",
+    "health.body_and_wellbeing"
+   ],
+   "target_share": 0.35
+  },
+  {
+   "tier": 2,
+   "name": "everyday_life_home_and_social",
+   "ar_label": "المستوى 2 (مهم جداً): الحياة اليومية والمنزل والتنقل والتواصل",
+   "topics": [
+    "home.colors",
+    "home.rooms_and_furniture",
+    "home.clothing",
+    "life.shopping_and_money",
+    "life.transport_and_directions",
+    "life.family_and_people",
+    "life.weather_and_nature"
+   ],
+   "target_share": 0.3
+  },
+  {
+   "tier": 3,
+   "name": "study_work_and_practical_contexts",
+   "ar_label": "المستوى 3 (متوسط/تطبيقي): الدراسة والعمل والسفر والخدمات",
+   "topics": [
+    "study.core_verbs",
+    "study.school_and_learning",
+    "work.office_and_professions",
+    "travel.hotel_and_airport",
+    "life.emotions_and_traits"
+   ],
+   "target_share": 0.2
+  },
+  {
+   "tier": 4,
+   "name": "domain_expansion_and_nuanced_vocabulary",
+   "ar_label": "المستوى 4 (الأقل أولوية / توسع تدريجي): المجالات المتخصصة والتفاصيل الدقيقة",
+   "topics": [
+    "world.countries_and_places",
+    "work.technology_and_tools",
+    "life.hobbies_and_sports",
+    "study.abstract_and_academic"
+   ],
+   "target_share": 0.15
+  }
+ ],
+ "filters": {
+  "rule": "HOLD, NEVER DELETE: a filter never removes a word for good. Anything caught is saved (packs/held/*.csv on claude-dev; packs/quarantine/<lang>.json on content-packs via tool/ai/packs/purge.py) with its reason, and the owner decides later whether to delete it or release it. Clear cases are held too. Anything doubtful is held.",
+  "categories": {
+   "religion": "religions, worship, places of worship, religious people, scriptures, rites and feasts, symbols and any religious connotation (rules.py SCREEN religious + _CELL_TERMS religious).",
+   "haram": "alcohol, wine, beer, tobacco and smoking (cigarette, cigar, nicotine, vape, hookah), gambling, drugs, pork, sexual and romantic words (dating, kiss, erotic), magic, fortune telling, horoscopes, music and instruments.",
+   "doubtful": "idol-like or image words (dolls, puppets, statues, figurines), incense and ritual objects, anything with a suspicion of being forbidden.",
+   "rude": "insults, swearing, hate, violence, weapons, crime, terror, suicide.",
+   "money": "banks, interest, loans, credit, mortgage, insurance, investment, stock, taxes, tax-like fees (rules.finance_term).",
+   "politics": "politics, government, parties, elections, war, army, nationalities, countries in conflict wording.",
+   "names_brands": "brands, famous persons, proper names."
+  },
+  "where": {
+   "english concepts": "tool/ai/packs/rules.py: BANNED, SCREEN (haram, religious, rude, brand/person, doubtful), concept_problem",
+   "translated cells": "rules.py: _CELL_TERMS, cell_screen, finance_term, term_problem; quality.py: word_problems",
+   "new batches": "tool/ai/packs/freq_candidates.py and freq_build.py write every rejection to packs/held/",
+   "existing packs": "tool/ai/packs/purge.py moves matches to packs/quarantine/<lang>.json (nothing lost); python3 tool/ai/packs/purge.py report <packs_dir> <src> is a dry run"
+  }
+ },
+ "word_index": {
+  "what": "tool/ai/packs/wordindex.py (+ wordindex_rows.py, wordindex_reports.py): one SQLite file build/wordindex.sqlite (git-ignored, safe to delete) of every word in packs/hand/*.csv, packs/built/*.json, packs/seed/*.csv, packs/candidates/*.csv.",
+  "why": "Answer \"is this word already there?\" in milliseconds instead of reading 200,000 CSV lines. Saves tokens in maintenance, development and every batch.",
+  "auto_refresh": "Every command compares each source file size+mtime with the stored value and re-reads only changed files, so words added by any tool or git pull are searchable at once, with no command and no tokens.",
+  "columns": "lang, word, norm (no articles/Arabic marks), fold (also no Latin/Greek/Cyrillic accents), en, pivot (the Arabic word of the same row, so old lists without English still match), branch, src.",
+  "commands": {
+   "has <root> <lang> <word>": "exit 0 + where it is, exit 1 absent; ~ marks an accent-insensitive match",
+   "find <root> <text> [lang]": "substring search over words and English",
+   "new <root> <lang> <file>": "keeps only the words not yet in the language",
+   "plan <root> <lang> [n] [out.tsv]": "English, Arabic, branch of the concepts the language still lacks: a ready fill-in template",
+   "coverage <root> [target]": "all languages of lib/l10n/languages.json: words, concepts, remaining",
+   "stats / sample <lang> [n] [seed] / audit <lang> [limit] / dupes [lang]": "counts, random review words, project word checks on every word, same word for different concepts in one topic",
+   "held <root>": "summary of packs/held/*.csv by reason and language"
+  },
+  "limits": "It sees claude-dev sources only. The REAL pack sizes are on branch content-packs: git show origin/content-packs:packs/<lang>.json (items). The df-packs workflow merges the hand CSVs into the packs; never re-run it by hand.",
+  "batch_tools": "freq_candidates.py (rank new English concepts), freq_build.py (validate rows, write packs/hand/<name>.csv, hold rejects). Language and script come from lib/l10n/languages.json, never a hand-written list."
+ },
+ "agent_steps": [
+  "Read this file and docs/HANDOFF_WORDS.md before any change.",
+  "Fix defects before adding words (e.g. German nouns keep der/die/das, wrong script, misspelling).",
+  "Work on the languages furthest below their cap first, never above it; follow priority_ladder (tier 1 topics first).",
+  "Find gaps with wordindex.py plan; write only words you are certain of; build with freq_build.py; held words stay in packs/held/.",
+  "Run tool/check_all.sh and tool/fast_check.sh, then PR to claude-dev and squash-merge when clean. No app build unless the owner asks."
+ ],
+ "language_families": {
+  "indic": {
+   "langs": [
+    "hi",
+    "ur",
+    "bn",
+    "mr",
+    "ne",
+    "gu",
+    "pa",
+    "ta",
+    "te",
+    "kn",
+    "ml",
+    "si"
+   ],
+   "rules": [
+    "الهندية محور هذه العائلة: المراثية والنيبالية تشاركانها خط الديفاناغري لكنهما لغتان مستقلتان (المراثية ثلاثة أجناس)، فلا تُنسخ الكلمات من الهندية.",
+    "البنجابية بخط الجورموخي، والغوجاراتية بخطها الخاص، واللغات الدرافيدية (التاميلية والتيلوغوية والكانادية والمالايالامية) لاصقة وبخطوطها الخاصة: يُحافَظ على كل خط وعدم الخلط بينها.",
+    "الربط بين لغات العائلة يتم بالمفاتيح المشتركة وgloss.hi لا بالنقل الحرفي."
+   ]
+  }
+ },
+ "default_rule_for_other_languages": {
+  "ability": "D",
+  "rules": [
+   "التحقق من صحة الكلمة في سياقها الحقيقي قبل إضافتها، وعدم الاعتماد على ترجمة آلية خام غير مراجعة.",
+   "مراعاة خصوصية نظام الكتابة والعدد والنوع النحوي إن وُجد في اللغة.",
+   "عدم تضخيم اللغات ذات الموارد المحدودة بأعداد تفوق قدرتها الدقيقة؛ الجودة والوضوح مقدمان على الكثرة."
+  ]
+ },
+ "updated_at_utc": "2026-12-18",
+ "auto_agent_mode": {
+  "enabled": true,
+  "priority_order": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "no_literal_inflation": true,
+  "no_arabic_transliteration_under_translation": true,
+  "excluded_legacy_codes": [
+   "he",
+   "iw",
+   "syr"
+  ]
+ },
+ "languages": {
+  "en": {
+   "name": "English",
+   "native_name": "English",
+   "script": "Latn",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": true,
+   "rules": [
+    "تمييز الأسماء القابلة للعد وغير القابلة للعد عند التوسع في الأمثلة أو السياقات.",
+    "توضيح الفروق بين المعاني الشائعة وتجنب الترجمات الحرفية غير الطبيعية.",
+    "توحيد الإملاء (مثل US/UK) بوضوح وعدم خلط صيغ مختصرة عامية في المستويات الأساسية.",
+    "Identity unresolved, and the corpus moves between sections: graded texts are British in spelling and scene, conversations largely American in currency and setting, sentences in euros with a European world, numbers American in date order, verbs American as the base with British alternatives labelled, ARB mostly American. en is a sound structural and semantic base and not a stable dialect base, so no delta worker may assume that every difference from en is a feature of the delta. Settling the identity, and the currency of the shared bank, are pending owner decisions (DECISIONS 7, 11); do not settle them by scattered fixes. native_reviewed: true here and in languages.json has no named review report behind it in the project, which is a documentation gap and not proof of a native review."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/en_pt/REPORT.md",
+    "ops/df_verbs/profiles/en.json",
+    "ops/df_sections/DECISIONS_2026-12-18.md"
+   ]
+  },
+  "en_US": {
+   "name": "English (United States)",
+   "native_name": "English (US)",
+   "script": "Latn",
+   "ability": "V",
+   "max_items": 2500,
+   "variant_of": "en",
+   "native_reviewed": false,
+   "rules": [
+    "Variant of en, built to a documented American standard without claiming en itself is American: the identity of en is a pending owner decision (DECISIONS), so a difference from en is not by itself an American feature.",
+    "American spelling throughout: -or (color), -ize and analyze (-yze), -er (center), traveled/canceled with one l, focused; past -ed forms are the main forms (burned, dreamed, learned, spelled) with chiefly British -t forms only as labelled alternatives.",
+    "American vocabulary and facts where they genuinely differ: elevator, apartment, vacation, restroom, sidewalk, parking lot, cell phone, round-trip ticket, first floor = ground level, dollars, Fahrenheit and month-first dates. Contractions belong in informal dialogue; an uncontracted friend sounds written, not spoken.",
+    "No T-V distinction; politeness by please / May I / Could you. Do not invent a difference to look distinct: a suffix or a city name glued on by script is a defect, and every delta difference needs a named dialect reason."
+   ],
+   "sources": [
+    "lib/l10n/languages.json",
+    "ops/df_verbs/profiles/en_US.json",
+    "ops/df_sections/conversations/qa_conversations.py",
+    "ops/df_addons/full_review/en_deltas_north/REPORT.md",
+    "ops/df_addons/full_review/en_pt/REPORT.md"
+   ]
+  },
+  "en_GB": {
+   "name": "English (UK)",
+   "native_name": "English (UK)",
+   "script": "Latn",
+   "ability": "V",
+   "max_items": 2500,
+   "variant_of": "en",
+   "native_reviewed": false,
+   "rules": [
+    "Variant of en: British spelling only where it differs (colour, tyre, lorry, flat).",
+    "languages.json now scopes en_GB to GB and MT alone: Ireland, Australia, New Zealand and South Africa were shrunk out of it when they were registered separately on 2026-12-18, so an older card listing GB/IE/AU/NZ/ZA/MT is stale and none of those varieties may be written from this entry. Project convention is -ise (organise) with -ize documented as also correct British Oxford spelling, analyse with -yse as the only British spelling, doubled l in travelled, and past -t forms (learnt, dreamt, spelt, leapt, burnt) shown main with -ed also correct. Pounds, ground floor, car park, lift, holiday, hand luggage, half past. No T-V distinction; politeness by please / May I / Could you. Shared words are not leaks: schedule, program in computing, check meaning verify, fall as a verb, pants."
+   ],
+   "sources": [
+    "lib/l10n/languages.json",
+    "ops/df_verbs/profiles/en_GB.json",
+    "ops/df_sections/conversations/qa_conversations.py",
+    "ops/df_addons/full_review/en_deltas_north/REPORT.md"
+   ]
+  },
+  "en_CA": {
+   "name": "English (Canada)",
+   "native_name": "English (Canada)",
+   "script": "Latn",
+   "ability": "V",
+   "max_items": 2500,
+   "variant_of": "en",
+   "native_reviewed": false,
+   "rules": [
+    "Variant of en to a documented Canadian standard. Canadian spelling is a system of its own, not British or American: -our and -re (colour, centre, favourite), doubled l (traveller, cancelled), cheque, licence, grey, but -ize verbs (organize) and analyze with -yze preferred, with -ise/analyse documented as variants Canadians also use rather than declared wrong.",
+    "North-American vocabulary (elevator, sidewalk, apartment, vacation, parking lot, round-trip, first floor = ground level) with Canadian preferences washroom and public transit, metric kilograms and millilitres, and Canadian dollars. check stays check when it means verify; cheque is payment only. tire, program and aluminum are Canadian and are not to be 'corrected' to British.",
+    "Winter, distance and institutions are Canadian facts, not scenery swapped in: amounts are recalculated, never relabelled. No T-V distinction. Currency policy for the shared sentence bank is a pending owner decision (DECISIONS 7)."
+   ],
+   "sources": [
+    "lib/l10n/languages.json",
+    "ops/df_verbs/profiles/en_CA.json",
+    "ops/df_sections/conversations/qa_conversations.py",
+    "ops/df_addons/full_review/en_deltas_north/REPORT.md"
+   ]
+  },
+  "en_AU": {
+   "name": "English (Australia)",
+   "native_name": "English (Australia)",
+   "script": "Latn",
+   "ability": "V",
+   "max_items": 2500,
+   "variant_of": "en",
+   "native_reviewed": false,
+   "rules": [
+    "Variant of en to a documented Australian standard: -our/-re/-ise spelling (favourite, colour, centre, organise), analyse with -yse, doubled l in travelled, mum, and -ize only as a much less common documented variant. Past -t forms (learnt, dreamt, spelt) are shown main with -ed also correct; dived, not dove; get's participle is got, gotten being chiefly North American.",
+    "Australian words and phrasing: lift, holiday, car park, ground floor, public transport, half past, unit, train station, one-way/return, truck, grocery shopping, have a shower, do the shopping, empty the bin, sit an exam, make a booking, hire a car, rubber for eraser, aeroplane, per cent in government style. high school is the official name in many states, so secondary school is not automatically the local word.",
+    "The southern hemisphere is a fact, not a decoration: cold in July, heat in January, a north-facing window warm in winter, school terms from February, and amounts recalculated in Australian dollars with weekly rent, annual salary with super, and GST. A tram is real in Melbourne; do not import a northern metro or a school year that starts in October. No T-V distinction."
+   ],
+   "sources": [
+    "lib/l10n/languages.json",
+    "ops/df_verbs/profiles/en_AU.json",
+    "ops/df_sections/conversations/qa_conversations.py",
+    "ops/df_addons/full_review/en_deltas_south/REPORT.md"
+   ]
+  },
+  "en_NZ": {
+   "name": "English (New Zealand)",
+   "native_name": "English (New Zealand)",
+   "script": "Latn",
+   "ability": "V",
+   "max_items": 2500,
+   "variant_of": "en",
+   "native_reviewed": false,
+   "rules": [
+    "Variant of en to a documented New Zealand standard: spelling almost identical to British with an unambiguous preference for -ise (organise) and analyse, programme outside computing, doubled l, mum, and macrons on Maori words the content itself uses (kūmara). percent stays as the live sections write it; do not impose Australia's per cent.",
+    "New Zealand words: lift, holiday, car park, ground floor, flat, public transport, train station, one-way/return, truck, carry-on bag, reusable shopping bag, rubber, school report, tag on for a transport card. High Street is a common street name and is not a British leak.",
+    "Local reality decides the sentence, not the source bank: there is no everyday underground, so transport is train or bus and the airport link is a bus; a child starts school on turning five, so a September or February start is both wrong here; rent is weekly, a flat is cold in July, water is saved in February, and Central Otago has frost. kia ora in service greetings and the missing Matariki/ANZAC holidays are pending owner decisions (DECISIONS 2, 8), named rather than settled. No T-V distinction."
+   ],
+   "sources": [
+    "lib/l10n/languages.json",
+    "ops/df_verbs/profiles/en_NZ.json",
+    "ops/df_sections/conversations/qa_conversations.py",
+    "ops/df_addons/full_review/en_deltas_south/REPORT.md",
+    "ops/df_sections/DECISIONS_2026-12-18.md"
+   ]
+  },
+  "en_IE": {
+   "name": "English (Ireland)",
+   "native_name": "English (Ireland)",
+   "script": "Latn",
+   "ability": "V",
+   "max_items": 2500,
+   "variant_of": "en",
+   "native_reviewed": false,
+   "rules": [
+    "Variant of en: Hiberno-English in writing. Written spelling aligns with British (organise, analyse, travelled, programme, cheque, licence, kerb, tyre, grey, storey), with -ize documented as also correct Oxford spelling; the Irishness lives in vocabulary, institutions and spoken grammar, not in invented spelling.",
+    "Irish preferences: lift, holiday, car park, ground floor, public transport, half past, mobile phone, hand luggage, single/return ticket, taxi rank, train station, Main Street, apartment, Mam, grand meaning fine, do the messages, thanks a million. rent a car and truck are also used in Ireland and are not errors.",
+    "Money is euro, singular and plural alike in the project's norm, and public holidays are mostly Mondays (bank holiday is the spoken name). Distinctive spoken Irish grammar is documented in notes only, never promoted into the written paradigm. No T-V distinction."
+   ],
+   "sources": [
+    "lib/l10n/languages.json",
+    "ops/df_verbs/profiles/en_IE.json",
+    "ops/df_sections/conversations/qa_conversations.py",
+    "ops/df_addons/full_review/en_deltas_north/REPORT.md",
+    "ops/df_sections/DECISIONS_2026-12-18.md"
+   ]
+  },
+  "en_ZA": {
+   "name": "English (South Africa)",
+   "native_name": "English (South Africa)",
+   "script": "Latn",
+   "ability": "V",
+   "max_items": 2500,
+   "variant_of": "en",
+   "native_reviewed": false,
+   "rules": [
+    "Variant of en to a documented South African standard: broadly British spelling with -ise preferred (organise) and -ize also used and documented, analyse not analyze, programme, cheque, licence, kerb, tyre, grey, storey, doubled l, and the irregular -t pasts the variety tends to favour, with -ed also correct. per cent follows the GCIS style guide the numbers report cites.",
+    "South African words: robot for a traffic light, bakkie, takkies, cellphone, Mom, truck, train station, grocery shopping, plastic bag, flat, lift, car park, hand luggage, taxi rank. Informal howzit/lekker/shame/just now/now now belong in notes and informal speech, not in the standard written line; lorry and mobile phone are understood, not everyday.",
+    "Amounts are rand, recalculated and written R9 500 with a space for thousands and a decimal comma; the year has a dry sunny winter, summer rain and August wind, school starts in January, and there is no everyday underground or unified bus-and-train ticket, so transport sentences are rewritten by context. medical aid is a pending filter decision (DECISIONS 5). No T-V distinction."
+   ],
+   "sources": [
+    "lib/l10n/languages.json",
+    "ops/df_verbs/profiles/en_ZA.json",
+    "ops/df_sections/conversations/qa_conversations.py",
+    "ops/df_addons/full_review/en_deltas_south/REPORT.md",
+    "ops/df_sections/DECISIONS_2026-12-18.md"
+   ]
+  },
+  "ar": {
+   "name": "Arabic",
+   "native_name": "العربية",
+   "script": "Arab",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "استخدام صياغة عربية فصيحة واضحة ومباشرة ومفهومة عبر الدول العربية.",
+    "تجنب إقحام نطق صوتي مكتوب بحروف عربية تحت الترجمة أو الكلمات.",
+    "مراعاة التذكير والتأنيث والمفرد والجمع بدقة دون حشو لفظي.",
+    "«حضرتك» محظورة 100% في العربية، وتنوين الفتح يُكتب ألفاً ثم التنوين (اً لا ًا)، ولا نطق مكتوب ولا IPA. المخاطبة: المفرد المهذب عربية صحيحة وجمع التأدب صحيح، والمتن يستعملهما معاً لموقف الخدمة نفسه (420 جملة رسمية بعلامات مفرد وحدها مقابل 336 بجمع)؛ سياسة مخاطبة الغريب بند DECISIONS 10 المعلّق، فلا تُحسم بإصلاحات متناثرة ولا تُكتب ملاحظة register تكذب على نصها."
+   ],
+   "sources": [
+    "ops/RULES.md",
+    "ops/df_addons/full_review/ar_tr/REPORT.md",
+    "ops/df_sections/DECISIONS_2026-12-18.md"
+   ]
+  },
+  "es": {
+   "name": "Spanish",
+   "native_name": "Español",
+   "script": "Latn",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "مراعاة التذكير والتأنيث (el / la، los / las) في الأسماء والصفات المرتبطة بها.",
+    "الحفاظ على علامات التشكيل (tildes) و ñ بدقة لأنها تغيّر المعنى أو النطق.",
+    "تجنب التعابير الإقليمية الضيقة جداً في المستويات 1 و2 وتفضيل الفصيح الواضح المفهوم.",
+    "Identity unresolved between sections, and that is why a delta cannot be judged against it alone: words and stories are plainly Peninsular (ordenador, gafas, coche, nevera, patata; bachillerato, instituto, ayuntamiento), sentences say computadora and apartamento, and the 1,512 verb tables have no vosotros at all although the grammar cards teach vosotros podéis. Any settlement costs a whole section, either a vosotros column or relocalised words and stories, and it is a pending owner decision; do not settle it by scattered fixes."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/es_es419/REPORT.md",
+    "ops/df_sections/DECISIONS_2026-12-18.md"
+   ]
+  },
+  "es_419": {
+   "name": "Spanish (Latin America)",
+   "native_name": "Español (Latinoamérica)",
+   "script": "Latn",
+   "ability": "V",
+   "max_items": 2500,
+   "variant_of": "es",
+   "native_reviewed": false,
+   "rules": [
+    "Variant of es: Latin-American words only where they differ (computadora, carro, celular).",
+    "languages.json gives intl: es_MX over twenty regions, so what the content actually teaches is Mexican-leaning Spanish and the rule says so rather than claiming a continent: computadora, carro, celular, camión, tianguis, ¿Mande?, ándale, tantito, cero punto cinco, 12,345, falta un cuarto para las seis. ustedes only, never a live vosotros form, and coger appears only in the common-error record that warns against it in Mexico.",
+    "voseo is alive in Argentina, Uruguay, Paraguay and Central America and usted between friends is ordinary in parts of Colombia, so tú/ustedes describes the declared Mexican lean and not the region; a voseo delta, primer piso (street level in Mexico, Colombia and Peru, above it elsewhere), and dollars against Mexican pesos are pending owner decisions (DECISIONS 7, 10, 11). Whatever is decided, amounts are recalculated and never merely relabelled. Every delta difference needs a named dialect reason: a synonym swapped where no dialect difference exists is usually a new error."
+   ],
+   "sources": [
+    "lib/l10n/languages.json",
+    "ops/df_addons/full_review/es_es419/REPORT.md",
+    "ops/df_sections/conversations/qa_conversations.py",
+    "ops/df_sections/DECISIONS_2026-12-18.md"
+   ]
+  },
+  "pt": {
+   "name": "Portuguese (Brazil)",
+   "native_name": "Português (Brasil)",
+   "script": "Latn",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "اعتماد الصياغة البرازيلية الطبيعية (pt-BR) في المفردات والاستخدام اليومي.",
+    "مراعاة الجنس النحوي (o / a) وعلامات التشكيل (ç, ã, õ).",
+    "Brazilian in grammar and address, not only in vocabulary: você as the ordinary address with o senhor/a senhora in formal service and a gente informally, estar + gerund (estou trabalhando), clitics before the verb in speech, por que/porque/por quê/porquê as four spellings, ônibus, trem, tela, café da manhã, suco, banheiro, arquivo, bilheteria, and reais in amounts that are recalculated rather than relabelled. European forms belong in labelled dialect alternatives and in error records that teach avoiding them."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/en_pt/REPORT.md",
+    "lib/l10n/languages.json"
+   ]
+  },
+  "pt_PT": {
+   "name": "Portuguese (Portugal)",
+   "native_name": "Português (Portugal)",
+   "script": "Latn",
+   "ability": "V",
+   "max_items": 2500,
+   "variant_of": "pt",
+   "native_reviewed": false,
+   "rules": [
+    "Variant of pt: European Portuguese words only where they differ (autocarro, casa de banho, telemóvel).",
+    "European in grammar and address, not a word list: tu is alive with its own forms (podes, queres, diz-me, liga-me), no live você in conversations or sentences because você alone can sound blunt in Portugal, vocês for the plural, o senhor/a senhora or a polite verb alone in service, estar a + infinitive, European clitic placement, porque as one word for question and reason alike (porque é que), and preterite -ámos against present -amos. autocarro, casa de banho, telemóvel, equipa, ecrã, ficheiro, registo, euros. Brazilian forms stay in labelled alternatives."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/ptpt_frca/REPORT.md",
+    "ops/df_sections/conversations/qa_conversations.py",
+    "lib/l10n/languages.json"
+   ]
+  },
+  "zh": {
+   "name": "Chinese (Simplified)",
+   "native_name": "中文",
+   "script": "Hans",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "الصينية المبسّطة هنا، والتقليدية في zh_Hant: لا تُنسخ إحداهما إلى الأخرى آلياً.",
+    "سلّم HSK؛ تُكتب الكلمات بالحروف الصينية فقط ويُمنع البينيين (الرومنة).",
+    "لا مسافات بين الكلمات، ويُراعى المصنِّف (量词) في الأسماء عند الحاجة التعليمية."
+   ]
+  },
+  "zh_Hant": {
+   "name": "Chinese (Traditional)",
+   "native_name": "繁體中文",
+   "script": "Hant",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "Traditional characters only, never Simplified; Taiwan usage (e.g. 軟體, 網路); no spaces between words.",
+    "Taiwan usage is the project's norm (軟體, 網路, 星期 rather than 禮拜 by filter decision) although languages.json also lists HK and MO among the regions, where everyday vocabulary differs; widening or narrowing that scope is a pending owner decision, so do not mix Hong Kong words in silently."
+   ],
+   "sources": [
+    "lib/l10n/languages.json",
+    "ops/df_verbs/profiles/zh_Hant.json",
+    "ops/df_sections/DECISIONS_2026-12-18.md"
+   ]
+  },
+  "fr": {
+   "name": "French",
+   "native_name": "Français",
+   "script": "Latn",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "مراعاة الجنس النحوي للأسماء (le / la / l' / les) بدقة.",
+    "الحفاظ على علامات التشكيل والهمزات والـ cédille (ç) دون إسقاطها.",
+    "تجنب التوسع المفرط في الصيغ الأدبية النادرة قبل استكمال المستويات الأساسية."
+   ]
+  },
+  "fr_CA": {
+   "name": "French (Canada)",
+   "native_name": "Français (Canada)",
+   "script": "Latn",
+   "ability": "V",
+   "max_items": 2500,
+   "variant_of": "fr",
+   "native_reviewed": false,
+   "rules": [
+    "Variant of fr: Canadian French words only where they differ (courriel, char, magasiner).",
+    "Standard written Quebec French. Punctuation follows OQLF: no space before ? ! ; in running text, while the space before the colon stays; France's full space before those three marks is a leak here, and a rebuild can bring it back whole. Meals shift (déjeuner breakfast, dîner lunch, souper dinner), numbers stay soixante-dix/quatre-vingt-dix and never septante, and the vocabulary is Quebec's without caricature: dépanneur, courriel, tuque, cégep, cellulaire, souliers, divan, stationnement, magasiner, bleuet, gadoue, présentement.",
+    "Register decides the word: char is spoken and belongs in informal lines, while formal text takes voiture and neutral text auto, with gender agreement following the choice. vous in service, tu among friends, and the move to tu comes faster in Quebec than in France; a shopkeeper opening with tu is a pending address decision (DECISIONS 10). Canadian dollars, recalculated."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/ptpt_frca/REPORT.md",
+    "ops/df_sections/conversations/qa_conversations.py",
+    "OQLF (Office quebecois de la langue francaise), read by the fr_CA wave",
+    "ops/df_sections/DECISIONS_2026-12-18.md"
+   ]
+  },
+  "de": {
+   "name": "German",
+   "native_name": "Deutsch",
+   "script": "Latn",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "كل اسم ألماني له جنس نحوي (Genus): مذكر (der)، مؤنث (die)، محايد (das)، والجمع في حالة الرفع (die).",
+    "توثيق أداة الجنس (der / die / das) بوضوح في بيانات/مرجع الكلمة الاسمية دون تلويث الكلمة المجردة إذا كانت المقارنة أو البحث يعتمد على الكلمة نفسها.",
+    "مراعاة كتابة الأسماء الألمانية بحرف أول كبير (Substantive großgeschrieben) بدقة.",
+    "مراعاة الحرف ß والـ Umlauts (ä, ö, ü) وعدم استبدالها عشوائياً إلا عند الضرورة المعجمية الموثقة.",
+    "عدم إجبار الأفعال أو الصفات أو حروف الجر على أداة جنس اسمية؛ الجنس النحوي يخص الأسماء فقط."
+   ]
+  },
+  "ru": {
+   "name": "Russian",
+   "native_name": "Русский",
+   "script": "Cyrl",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "ثلاثة أجناس نحوية (مذكر ومؤنث ومحايد)؛ الأسماء بصيغة المفرد المرفوع.",
+    "الأفعال لها زوج استمراري/تام: اكتب المصدر الاستمراري، وأضف التام عند الحاجة التعليمية (делать/сделать) دون حشو.",
+    "لا تُكتب علامات النبر داخل الكلمة، وتُكتب ё حيث تميّز المعنى فقط."
+   ]
+  },
+  "ja": {
+   "name": "Japanese",
+   "native_name": "日本語",
+   "script": "Jpan",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "سلّم المستويات JLPT (N5 → N1). الكلمات المستعارة بالكاتاكانا، والكلمات التي لا تُكتب عادة بالكانجي تُكتب بالهيراغانا.",
+    "الأفعال بالصيغة المعجمية (る/う…)، بلا مسافات بين الكلمات، ويُمنع الروماجي (الرومنة).",
+    "اختر كتابة الكانجي الشائعة اليوم بلا أشكال قديمة."
+   ]
+  },
+  "ko": {
+   "name": "Korean",
+   "native_name": "한국어",
+   "script": "Kore",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "سلّم TOPIK؛ الأفعال والصفات بالصيغة المعجمية المنتهية بـ -다، ويُمنع الرومنة.",
+    "في عبارات التحية والمجاملة تُستعمل الصيغة المهذبة (해요체/합쇼체) لا الصيغة العامية الجافة."
+   ]
+  },
+  "hi": {
+   "name": "Hindi",
+   "native_name": "हिन्दी",
+   "script": "Deva",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "اللغة الهندية لغة محورية ذات أولوية أولى في التطوير: تُعالَج أولاً في كل جولة، وتُربط بكل اللغات عبر مفاتيح المفاهيم المشتركة وعبر حقل الربط gloss.hi في حزم بقية اللغات.",
+    "الكتابة بخط الديفاناغري فقط وبترميز NFC؛ يُمنع الكتابة بالحروف اللاتينية والرومنة (ويُمنع النطق المكتوب تحت الترجمة).",
+    "الجنس النحوي مذكر ومؤنث فقط (لا محايد): الأسماء بصيغة المفرد المباشر، والصفات والأفعال تتبع جنس الاسم وعدده. لا توجد أداة تعريف في الهندية فلا تُضف أداة.",
+    "الأفعال بصيغة المصدر المنتهية بـ ना (مثل करना، जाना) ولا تُكتب مصرّفة.",
+    "النقطة (नुक़्ता) في क़ ख़ ग़ ज़ ड़ ढ़ फ़ تُكتب حين تكون الكلمة من أصل فارسي/عربي أو حين تغيّر النطق (ज़िंदगी، ख़बर، फ़ोन) ولا تُحذف عشوائياً؛ ويُميَّز ड़/ढ़ عن ड/ढ.",
+    "التمييز الصحيح بين الأنوسفارا (ं) والتشاندرابندو (ँ) وصحة الحروف المركّبة، وعدم خلط أشكال Unicode المتشابهة.",
+    "المستوى اللغوي: الهندوستانية اليومية المفهومة (بما فيها الكلمات الشائعة ذات الأصل الفارسي العربي أو الإنجليزي مثل दुकान، किताब، स्टेशन) في المستويات A1–B1؛ وتُضاف الألفاظ السنسكريتية الرسمية (तत्सम) في B2 فما فوق حيث تُستخدم فعلاً دون أن تحل محل الكلمة اليومية.",
+    "درجات المخاطبة तू / तुम / आप: في التحية والمجاملة تُستخدم صيغة आप المهذبة افتراضياً، وتُجنَّب العبارات الفجّة.",
+    "الأعداد والتواريخ تُكتب بالكلمات لا بالأرقام، ولا أرقام ديفاناغري داخل الكلمات.",
+    "تجنب الترجمة الحرفية من الإنجليزية، وراعِ حروف الجر اللاحقة (postpositions) وترتيب الجملة فاعل-مفعول-فعل.",
+    "كلمة الربط gloss.hi لأي كلمة في أي لغة: كلمة أو عبارة هندية قصيرة (حتى ثلاث كلمات) بالديفاناغري تحدد المعنى نفسه، بلا شرح ولا ترجمة حرفية."
+   ]
+  },
+  "id": {
+   "name": "Indonesian",
+   "native_name": "Bahasa Indonesia",
+   "script": "Latn",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "لا أجناس ولا أدوات تعريف؛ تُفضَّل الكلمة المعيارية (baku) على العامية في المستويات الأولى.",
+    "الأفعال بصيغتها الأساسية مع اللواحق عند الحاجة (membaca، makan)."
+   ]
+  },
+  "tr": {
+   "name": "Turkish",
+   "native_name": "Türkçe",
+   "script": "Latn",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "الأسماء بلا لواحق، والأفعال بصيغة المصدر المنتهية بـ -mak/-mek.",
+    "الحفاظ على الحروف ç ğ ı İ ö ş ü، وعدم الخلط بين i النقطية و ı بلا نقطة، ومراعاة قاعدة التصغير لـ I/İ.",
+    "اللغة لاصقة ومنسجمة الحركات: لا تُضِف لواحق ملكية أو جمع إلى الكلمة المعجمية."
+   ]
+  },
+  "it": {
+   "name": "Italian",
+   "native_name": "Italiano",
+   "script": "Latn",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "مراعاة الجنس والعدد للأسماء والصفات (il/lo/l'/la، i/gli/le).",
+    "الحفاظ على النبر الكتابي (accenti) في نهايات الكلمات عند الحاجة."
+   ]
+  },
+  "nl": {
+   "name": "Dutch",
+   "native_name": "Nederlands",
+   "script": "Latn",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "مراعاة أداتي التعريف (de) للمذكر/المؤنث/الجمع و(het) للمحايد بدقة، لأنها من أكثر نقاط التعلم حساسية في الهولندية.",
+    "مراعاة قواعد تضاعف أو حذف أحرف العلة عند صياغة الجمع أو المشتقات."
+   ]
+  },
+  "pl": {
+   "name": "Polish",
+   "native_name": "Polski",
+   "script": "Latn",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "الحفاظ على ą ć ę ł ń ó ś ź ż؛ ثلاثة أجناس وأسماء بصيغة المفرد المرفوع.",
+    "الأفعال لها زوج استمراري/تام: المصدر الاستمراري أولاً.",
+    "Polish has no neutral formal pronoun: Pan/Pani take the third-person singular verb, Państwo a masculine-personal plural, the formal imperative goes through niech, and past and conditional are gendered, so removing a slash is never enough (mogłaby Pani, not mógłby Pani). A record that must be read aloud names one addressee."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/pl_cs_sk/REPORT.md",
+    "ops/df_addons/full_review/SLASH_ADDRESS_81.md"
+   ]
+  },
+  "uk": {
+   "name": "Ukrainian",
+   "native_name": "Українська",
+   "script": "Cyrl",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "الأوكرانية لا الروسية: استخدم і ї є ґ والمفردات الأوكرانية لا نسخ التهجئة الروسية.",
+    "ثلاثة أجناس، والأفعال لها زوج استمراري/تام كالروسية."
+   ]
+  },
+  "vi": {
+   "name": "Vietnamese",
+   "native_name": "Tiếng Việt",
+   "script": "Latn",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "الحفاظ على كل علامات النغمة والحروف الخاصة (ă â đ ê ô ơ ư) دون إسقاطها فهي تغيّر المعنى.",
+    "لا تصريف ولا أجناس؛ الكلمة المركّبة تُكتب بمقاطعها المفصولة بمسافات.",
+    "Address is relational and cannot be reduced to one pronoun pair: tôi is the neutral speaker, bạn the friendly or neutral listener, anh a man older or higher in standing and chị a woman likewise, in separate rows because the listener is always a specific person and a slash cannot be read aloud; whoever calls the other anh or chị usually becomes em in return. chúng tôi excludes the listener and chúng ta includes them, các bạn is the plural, họ the third plural. The verb never inflects: đang, đã, sẽ, không and hãy carry aspect, time, negation and the imperative."
+   ],
+   "sources": [
+    "ops/df_verbs/profiles/vi.json",
+    "ops/df_addons/full_review/SLASH_ADDRESS_81.md"
+   ]
+  },
+  "th": {
+   "name": "Thai",
+   "native_name": "ไทย",
+   "script": "Thai",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "الكتابة بالخط التايلندي دون مسافات بين الكلمات، مع إبقاء علامات النغمة، ويُمنع الرومنة.",
+    "لا تصريف ولا أجناس نحوية؛ تُراعى درجات الأدب (ครับ/ค่ะ) في التحية والمجاملة.",
+    "Politeness is gendered by the speaker and a corpus must let both speak: ผม with ครับ for a man, ฉัน with ค่ะ in statements and คะ in questions for a woman. Making every polite speaker male taught 240 dialogues and 1,296 formal sentences in which a learner never heard ค่ะ, and 280 sentences mixed ฉัน with ครับ in one line. Informal speech takes เรา and first names with no particle. Classifiers (ลักษณนาม) belong to counting and are not optional decoration."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/sea/REPORT.md"
+   ]
+  },
+  "ms": {
+   "name": "Malay",
+   "native_name": "Bahasa Melayu",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Latin script; no grammatical gender or articles; plural by reduplication (buku-buku) or a quantifier.",
+    "Malaysian standard: do not copy Indonesian words (e.g. kereta not mobil)."
+   ]
+  },
+  "fil": {
+   "name": "Filipino",
+   "native_name": "Filipino",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Latin script, Tagalog-based; verb affixes (mag-, -um-, -in-); plural marker mga; no grammatical gender.",
+    "Loanwords are written in Filipino spelling (kompyuter)."
+   ]
+  },
+  "ceb": {
+   "name": "Cebuano",
+   "native_name": "Cebuano",
+   "script": "Latn",
+   "ability": "D",
+   "max_items": 4000,
+   "native_reviewed": false,
+   "rules": [
+    "Cebuano is a language in its own right, not Tagalog with different words: dili, usa, palihug, unsa, kinsa, asa. Tagalog-only forms (po, opo, hindi, magandang, almusal, kuwarto) are leaks in target text, and Filipino fil is compared only to catch them.",
+    "Latin script in the project's spelling, ASCII only with no stress marks. The 2022 orthography guide is described inconsistently in the sources the verb profile read, so adopting it needs an explicit decision; until then the spelling of the existing corpus is the norm.",
+    "Verbs inflect for aspect and voice, never for person, number or gender, so one form serves every pronoun: mo- actor (mi- completed, nag- ongoing, mo- contemplated, pag- imperative), mag-, mang-, maka- ability with no imperative, ma- state, and the non-actor sets -on, -an and i-. The dictionary form is the contemplated/infinitive (pagasugdan), not an imperative.",
+    "Address: kamo/inyo is the polite singular as well as the plural, ka/ikaw is informal, and palihug carries the polite request. kami excludes the listener and kita includes them; siya covers he and she. salamat has no natural replacement and its religious-root boundary is a pending owner/Gemini decision (DECISIONS 2)."
+   ],
+   "sources": [
+    "lib/l10n/languages.json",
+    "ops/df_verbs/profiles/ceb.json",
+    "ops/df_sections/conversations/qa_conversations.py",
+    "ops/df_sections/DECISIONS_2026-12-18.md"
+   ],
+   "ability_status": "UNKNOWN: not assessed; D is the conservative default levels.py already applied, not a judgement of the language. Raise it only on measured evidence."
+  },
+  "fa": {
+   "name": "Persian",
+   "native_name": "فارسی",
+   "script": "Arab",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "الفارسية لا العربية: ی و ک (لا ي و ك)، وفاصلة نصف المسافة (ZWNJ) في الكلمات المركبة مثل می‌خواهم و کتاب‌ها.",
+    "لا جنس نحوي في الفارسية؛ الأفعال بالمصدر المنتهي بـ -ن (مثل رفتن)، واتجاه الكتابة من اليمين لليسار."
+   ]
+  },
+  "ur": {
+   "name": "Urdu",
+   "native_name": "اردو",
+   "script": "Arab",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "الكتابة بالخط العربي الفارسي واتجاهها من اليمين لليسار؛ استخدم الياء والكاف والهاء الأردية الصحيحة (ی ک ہ ھ ے) لا العربية (ي ك ه).",
+    "لا تنسخ التهجئة الهندية: الأردية تعتمد المفردات الفارسية والعربية، فاختر الكلمة التي يستعملها الناطق بالأردية فعلاً (مثل شکریہ لا धन्यवाद).",
+    "الجنس النحوي مذكر ومؤنث، والأفعال بصيغة المصدر المنتهية بـ نا، ويُراعى الفرق بين تو / تم / آپ في المجاملة.",
+    "الأردية والهندية لغتان متقاربتان نحواً؛ يُربطان عبر المفاتيح المشتركة وgloss.hi لا بنسخ الكلمات."
+   ]
+  },
+  "bn": {
+   "name": "Bengali",
+   "native_name": "বাংলা",
+   "script": "Beng",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "الكتابة بالخط البنغالي فقط بلا رومنة، ولا جنس نحوي في البنغالية.",
+    "الأفعال بصيغة المصدر؛ تُراعى درجات المخاطبة তুই / তুমি / আপনি واستعمل আপনি المهذبة في المجاملة."
+   ]
+  },
+  "sv": {
+   "name": "Swedish",
+   "native_name": "Svenska",
+   "script": "Latn",
+   "ability": "A",
+   "max_items": 6000,
+   "native_reviewed": false,
+   "rules": [
+    "أسماء بجنسين (en/ett): يُذكر en أو ett مع الاسم عند الحاجة التعليمية كما في الألمانية.",
+    "الحفاظ على å ä ö وعدم استبدالها بـ a و o.",
+    "du is the ordinary polite address to any one person, as the project's own grammar card GR-sv-G03.1 says; ni to a single person is marked old-fashioned or stilted and is kept in the verb tables for recognition and for real plurals, never taught as the ordinary formal line."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/sv_da_af/REPORT.md"
+   ]
+  },
+  "nb": {
+   "name": "Norwegian Bokmål",
+   "native_name": "Norsk bokmål",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Norwegian Bokmål only (code nb); letters æ ø å; compounds are one word; do not mix in Nynorsk.",
+    "Nouns: en/ei/et; write the bare noun.",
+    "du is the ordinary polite address in modern Norwegian, in services and at work as well, and the project's own cards say so; De is very formal and rare, kept for recognition. The corpus still teaches De in most formal sentences and dialogues, and the standard also splits inside the language by production slice (conservative boken/uken with no ei in sentences, radical ei/uka in texts and conversations), where every form is correct in itself. How much De to teach and which gender style to declare are pending decisions (DECISIONS 10); a guard may not convert thousands of records on its own."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/nb_nn/REPORT.md",
+    "ops/df_sections/DECISIONS_2026-12-18.md"
+   ]
+  },
+  "nn": {
+   "name": "Norwegian Nynorsk",
+   "native_name": "Norsk nynorsk",
+   "script": "Latn",
+   "ability": "D",
+   "max_items": 4000,
+   "native_reviewed": false,
+   "rules": [
+    "Norwegian Nynorsk: a codified written standard, not a spoken dialect and not Bokmål respelled. Its own markers decide every form: eg, ikkje, kva, korleis, skule, vatn, morgon, ho, dei, kv- questions, -leg against Bokmål -lig, and diphthongs kept (veg, heim, auge). Letters æ ø å; compounds are one word; Swedish and Danish forms are leaks.",
+    "The project chose the e-infinitive (opne, snakke), so an a-infinitive is an inconsistency here even where the standard allows it, while a-pasts stay a-pasts (Me byrja å snakke i fjor). Weak a-verbs take presens -ar with preteritum and participle -a, weak e-verbs -er/-te/-t, strong verbs keep their own stem change (gjekk, teke, skrive), deponents keep -st, and the verb never inflects for person, number or gender.",
+    "The feminine is alive here, not optional as in Bokmål: ein/ei/eit, ei skule, masculine plural -ar/-ane against feminine -er/-ene and neuter definite -a. Words are written bare by the decision that governs nb, which costs the learner the gender; no gender is invented by script.",
+    "du is the ordinary polite address to one person, also in services and at work; De (object Dykk, possessive Dykkar) is very formal and rare today and is kept for recognition, while de/dykk/dykkar is the real plural. How much De the corpus should teach, and vi against me and første/søndag against fyrste/sundag, are pending decisions (DECISIONS 10): the forms are all allowed, so the choice is declared once, not fixed sentence by sentence."
+   ],
+   "sources": [
+    "lib/l10n/languages.json",
+    "ops/df_verbs/profiles/nn.json",
+    "ops/df_addons/full_review/nb_nn/REPORT.md",
+    "ops/df_addons/full_review/nb_nn/DISTRACTORS.md",
+    "ops/df_sections/DECISIONS_2026-12-18.md"
+   ],
+   "ability_status": "UNKNOWN: not assessed; D is the conservative default levels.py already applied, not a judgement of the language. Raise it only on measured evidence."
+  },
+  "da": {
+   "name": "Danish",
+   "native_name": "Dansk",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Letters æ ø å; two genders (en/et); compounds are one word; the definite article is a suffix (-en/-et), so write the bare noun.",
+    "du is the ordinary polite address; De to a single person is rare and kept in the verb tables for recognition. De is also ambiguous with 'they', so a check on it must read the context rather than count the spelling, and reflexive sig belongs to the third person alone apart from the imperative sige."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/sv_da_af/REPORT.md"
+   ]
+  },
+  "fi": {
+   "name": "Finnish",
+   "native_name": "Suomi",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "No gender and no articles; 15 cases, so always the nominative singular; letters ä ö; compounds are one word.",
+    "sinä for one person, te formal with a plural verb and a singular participle, hän neutral for he and she, and no inflected future. Cases and consonant gradation are Finnish facts; Estonian is never justified by analogy to them."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/fi_is_et/REPORT.md",
+    "ops/df_verbs/profiles/fi.json"
+   ]
+  },
+  "cs": {
+   "name": "Czech",
+   "native_name": "Čeština",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Diacritics are mandatory (á č ď é ě í ň ó ř š ť ú ů ý ž); three genders; nominative singular; verbs in the infinitive.",
+    "Vy to one person takes a second-plural verb but a singular past participle by gender (Byl jste, Mohl byste); the plural participle with a single addressee is Slovak, correct in Slovakia and wrong here. The present of a perfective verb really is a future in Czech, unlike in hr/sr/bs."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/pl_cs_sk/REPORT.md",
+    "ops/df_addons/full_review/hr_sr_bs/REPORT.md"
+   ]
+  },
+  "sk": {
+   "name": "Slovak",
+   "native_name": "Slovenčina",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Diacritics ä ĺ ľ ŕ ô č š ž etc.; three genders; do not copy Czech words (they differ often).",
+    "Vy takes a plural past participle even to one person (Boli ste) and the past plural is -li for every gender, while the predicative adjective stays singular (Boli by ste ochotný). The rhythm law applies, and úplný and vtáčí are correct exceptions rather than defects. The present of a perfective verb really is a future in Slovak, unlike in hr/sr/bs."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/pl_cs_sk/REPORT.md",
+    "ops/df_addons/full_review/hr_sr_bs/REPORT.md"
+   ]
+  },
+  "ro": {
+   "name": "Romanian",
+   "native_name": "Română",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Comma-below ș ț (not the cedilla forms), plus ă â î; three genders; the definite article is a suffix, so write the bare noun.",
+    "Verbs are cited in the infinitive, bare by the corpus's habit and with a se where the reflexive is part of the meaning; a present person form in the word matrix (vin, mănânc, merg) is a defect, and 166 of them came from one production slice. Three genders, the neuter behaving masculine in the singular and feminine in the plural; tu and dumneavoastră."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/ro_hu/REPORT.md"
+   ]
+  },
+  "hu": {
+   "name": "Hungarian",
+   "native_name": "Magyar",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Letters ö ő ü ű (double acute is not umlaut); no gender; agglutinative; nominative singular.",
+    "Two conjugations, indefinite and definite, and the tables show the indefinite alone while sentences use the definite (tudod, mondja, olvasta), so a column must say which one it is rather than promise a full paradigm. ő covers he and she and must not be split into an invented gender column; te and Ön; word order carries focus."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/ro_hu/REPORT.md"
+   ]
+  },
+  "el": {
+   "name": "Greek",
+   "native_name": "Ελληνικά",
+   "script": "Grek",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "الكتابة اليونانية الحديثة أحادية النبر مع علامات النبر كاملة؛ الأسماء مع أداة التعريف (ο ή το) لإظهار الجنس.",
+    "الأفعال تُكتب بصيغة المتكلم المفرد في المضارع (الصيغة المعجمية اليونانية).",
+    "The question mark is ; and ? is a leak. Stress never falls further back than the third syllable from the end, so adding -αμε/-ατε moves the tonos (μιλήσατε, not μίλησατε), while the second tonos in οικογένειά μου is correct clitic stress. Modern Greek has no infinitive: verbs are cited in the first singular present, and να with μην carries what other languages do with an infinitive."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/el_sq/REPORT.md",
+    "ops/df_verbs/profiles/el.json"
+   ]
+  },
+  "bg": {
+   "name": "Bulgarian",
+   "native_name": "Български",
+   "script": "Cyrl",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Cyrillic; three genders, no cases; the definite article is a suffix, so write the bare noun; do not use Russian forms.",
+    "Bulgarian has no infinitive and cites the verb in the first singular present imperfective, with the perfective partner recorded as a variant. That habit is correct here and is exactly what leaked into Macedonian, whose citation form is the third singular, so neither language may be written by analogy to the other. Letters ъ щ ю я and ѝ for the pronoun; the definite article is a suffix and the masculine -ът/-а depends on the noun's role in the sentence. Two simple pasts and the renarrative belong to the language. Bulgaria adopted the euro on 2026-01-01 and it has been the only legal currency since 2026-02-01, while the dialogues are still in leva; converting at 1.95583 with realistic rounding is a pending owner decision (DECISIONS 7)."
+   ],
+   "sources": [
+    "ops/df_verbs/profiles/bg.json",
+    "ops/df_addons/full_review/mk_sl_bg/REPORT.md",
+    "European Commission and ECB, cited in the mk_sl_bg wave",
+    "ops/df_sections/DECISIONS_2026-12-18.md"
+   ]
+  },
+  "hr": {
+   "name": "Croatian",
+   "native_name": "Hrvatski",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Latin with č ć đ š ž; Croatian lexicon only (tisuća, mlijeko), do not copy Serbian or Bosnian words.",
+    "Standard ijekavian: tko, što, gdje, lijepo, kruh, vlak, tisuća, Slavic month names, Vi formal, future pisat ću, and the infinitive after a modal rather than da + present. The present of a perfective verb is not a future here, whatever Russian, Czech and Slovak do: it stands in subordinate clauses after kad, ako and da, and a note claiming otherwise taught 990 records a foreign rule."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/hr_sr_bs/REPORT.md"
+   ]
+  },
+  "sr": {
+   "name": "Serbian",
+   "native_name": "Српски",
+   "script": "Cyrl",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Cyrillic is the app script (languages.json); Latin Serbian is valid but is held for review, not mixed in.",
+    "Standard ekavian forms (млеко); three genders; do not copy Croatian or Bosnian.",
+    "Cyrillic and ekavian together define this entry (млеко, време, где, недеља), Ви formal, da li questions and da + present after a modal, and the fused future писаћу. The present of a perfective verb is not a future here; it stands in subordinate clauses. Croatian and Bosnian lexicon (sedmica, datoteka for a computer file) is a leak even when the script is right."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/hr_sr_bs/REPORT.md"
+   ]
+  },
+  "sl": {
+   "name": "Slovenian",
+   "native_name": "Slovenščina",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Letters č š ž; has a dual number; three genders; stress marks are not written; nominative singular.",
+    "The dual is alive in pronoun, verb, adjective and ICU plural alike, and its pronouns are medve/vedve in the standard the grammar cards teach, not midve/vidve. Six cases, ti and Vi, infinitive in -ti/-či with aspect pairs, and č š ž only: ć and đ appear solely in a record that teaches them as errors."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/mk_sl_bg/REPORT.md",
+    "ops/df_verbs/profiles/sl.json"
+   ]
+  },
+  "lt": {
+   "name": "Lithuanian",
+   "native_name": "Lietuvių",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Letters ą č ę ė į š ų ū ž; stress and tone marks are not written; nominative singular; no articles."
+   ]
+  },
+  "lv": {
+   "name": "Latvian",
+   "native_name": "Latviešu",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Letters ā č ē ģ ī ķ ļ ņ š ū ž; two genders; nominative singular; no articles."
+   ]
+  },
+  "et": {
+   "name": "Estonian",
+   "native_name": "Eesti",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Letters ä ö õ ü š ž; no gender, no articles; cases, so always the nominative singular.",
+    "sina and Teie, tema neutral, no vowel harmony and no grammatical gender. Estonian is not Finnish with endings trimmed: a doubtful form is settled from an Estonian source, never by analogy to fi, which is how the documented leaks arrived."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/fi_is_et/REPORT.md",
+    "ops/df_verbs/profiles/et.json"
+   ]
+  },
+  "ca": {
+   "name": "Catalan",
+   "native_name": "Català",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Catalan, not Spanish: keep l·l (col·legi), ç, accents à è é í ò ó ú, ny; articles el/la; two genders."
+   ]
+  },
+  "ta": {
+   "name": "Tamil",
+   "native_name": "தமிழ்",
+   "script": "Taml",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Tamil script; keep ழ ள ல and ன ந ண distinct; standard written Tamil, not colloquial; verbs are suffixed."
+   ]
+  },
+  "te": {
+   "name": "Telugu",
+   "native_name": "తెలుగు",
+   "script": "Telu",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Telugu script; standard written Telugu; words end in vowels; three genders (masculine, feminine-neuter shifts)."
+   ]
+  },
+  "mr": {
+   "name": "Marathi",
+   "native_name": "मराठी",
+   "script": "Deva",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Devanagari with ळ; three genders; do not copy Hindi words; nominative singular."
+   ]
+  },
+  "gu": {
+   "name": "Gujarati",
+   "native_name": "ગુજરાતી",
+   "script": "Gujr",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Gujarati script (no top line); three genders; do not copy Hindi words.",
+    "Three genders are alive in the grammar and not only on a card: the infinitive itself agrees with its object (પ્રશંસા કરવી feminine, જવાબ આપવો masculine), a transitive past is ergative and agrees with the object, an intransitive with the subject in all three genders. તમે addresses adult friends too, with closeness carried by tone and particles, while તું is intimate and can sound blunt; the sentences teaching તું by the hundred against dialogues that avoid it is a pending address decision (DECISIONS 10)."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/gu_pa_si/REPORT.md",
+    "ops/df_sections/DECISIONS_2026-12-18.md"
+   ]
+  },
+  "kn": {
+   "name": "Kannada",
+   "native_name": "ಕನ್ನಡ",
+   "script": "Knda",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Kannada script; three genders; standard written Kannada; do not use obsolete ಱ ೞ."
+   ]
+  },
+  "ml": {
+   "name": "Malayalam",
+   "native_name": "മലയാളം",
+   "script": "Mlym",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Malayalam script with the atomic chillu letters (ൻ ർ ൽ ൾ ൺ); standard written Malayalam; no gender on verbs."
+   ]
+  },
+  "pa": {
+   "name": "Punjabi",
+   "native_name": "ਪੰਜਾਬੀ",
+   "script": "Guru",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Gurmukhi script (India) only, never Shahmukhi; tonal language; do not copy Hindi.",
+    "This entry is Gurmukhi pa alone. Shahmukhi Punjabi is the registered pa_Arab, with its own entry and its own orthography, so 'never Shahmukhi' here governs this code and must never be read as a project-wide ban."
+   ],
+   "sources": [
+    "lib/l10n/languages.json",
+    "ops/df_verbs/profiles/pa-Arab-PK.json"
+   ]
+  },
+  "pa_Arab": {
+   "name": "Punjabi (Pakistan, Shahmukhi)",
+   "native_name": "پنجابی (شاہ مکھی)",
+   "script": "Arab",
+   "ability": "D",
+   "max_items": 4000,
+   "native_reviewed": false,
+   "rules": [
+    "Punjabi of Pakistan in Shahmukhi, Perso-Arabic and right to left: ی ک ہ ھ ے, retroflex ٹ ڈ ڑ, nasalization ں, aspirates بھ پھ تھ ٹھ چھ جھ دھ ڈھ ڑھ کھ گھ, short vowels usually unwritten, no tone marks. No single orthographic standard exists and the disagreement is live, so never unify it retroactively: ݨ against plain ن for the retroflex nasal splits the project itself, with ݨ in 1,490 word values, 13 times in 5,000 sentences, never in the verbs. Follow your section and say which. Gurmukhi pa is the same language in another script, never mixed in; its 'never Shahmukhi' governs pa alone.",
+    "Pakistani Perso-Arabic replacements stand where the Gurmukhi value is Sanskritic and unused here. Urdu morphology is the leak to watch, since the script hides it: the tables give جاوے/ہووے/رہوے/آوے and ویکھنا, so جائے گا and دیکھ- are Urdu, while بجائے stays legal. Address is تسیں, never Urdu آپ (reflexive اپنے آپ aside). Bare توں is also the ablative postposition (توں پہلاں, سب توں وڈا); banning it forced کولوں into hundreds of slots.",
+    "Two genders, governing adjective, possessive and verb. The dictionary form is the infinitive in -نا (-ݨا where the section uses ݨ). A transitive past is ergative, but نے appears for the third person only and the verb agrees with the object, so one lemma can honestly carry two pasts when only one sense takes an object; an intransitive agrees with its subject. The future keeps گا/گی/گے separate. تسیں is formal singular and plural alike, توں informal."
+   ],
+   "sources": [
+    "lib/l10n/languages.json",
+    "ops/df_verbs/profiles/pa-Arab-PK.json",
+    "ops/df_sections/conversations/qa_conversations.py",
+    "ops/df_addons/full_review/PA_ARAB_RULES.md (orthography counts, external witnesses)"
+   ],
+   "ability_status": "UNKNOWN: not assessed; D is the conservative default levels.py already applied, not a judgement of the language. Raise it only on measured evidence."
+  },
+  "ne": {
+   "name": "Nepali",
+   "native_name": "नेपाली",
+   "script": "Deva",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Devanagari; own vocabulary and honorific levels, do not copy Hindi; verbs agree in gender and honorific."
+   ]
+  },
+  "si": {
+   "name": "Sinhala",
+   "native_name": "සිංහල",
+   "script": "Sinh",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Sinhala script; write the standard written (not spoken) form; nouns in the base form.",
+    "Sharp diglossia: the written standard inflects the verb for person and number and the spoken language does not, and the corpus chose the written standard and says so in its notes. The one certainly wrong option is the hybrid, spoken ඔයා with written endings, which nobody writes and nobody says; whether the app teaches the written standard and labels it, or builds a real spoken layer for dialogues (මං යනවා, not මම යමි), is a pending owner decision. No general grammatical gender; animate against inanimate governs the indefinite, the object and the plural, and only the past separates ඔහු කළේය from ඇය කළාය. ZWJ in ග්‍ය and its sisters is correct and must not be stripped. Verbs are cited as the tables cite them, never as a spoken -නවා present."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/gu_pa_si/REPORT.md",
+    "ops/df_sections/DECISIONS_2026-12-18.md"
+   ]
+  },
+  "az": {
+   "name": "Azerbaijani",
+   "native_name": "Azərbaycan",
+   "script": "Latn",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Latin with ə ç ğ ı ö ş ü; dotted İ/i and dotless I/ı are different letters; no gender; vowel harmony.",
+    "Azerbaijani is not Turkish with a schwa: əlli/səksən against Turkish elli/seksen, its own ablative rather than Turkish -tən, and final b d c in kitab/dərd/ağac are Azerbaijani spelling and are not to be devoiced. ə is a letter of the alphabet and never IPA, whatever a script check counts. sən and siz are both real, and a guard must respect register rather than ban the intimate pronoun outright."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/az_kk_uz_ky/REPORT.md"
+   ]
+  },
+  "kk": {
+   "name": "Kazakh",
+   "native_name": "Қазақ тілі",
+   "script": "Cyrl",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Cyrillic with ә ғ қ ң ө ұ ү һ і; vowel harmony; no gender.",
+    "Standard Cyrillic Kazakh, agglutinative with vowel harmony and no grammatical gender; the dictionary form is the infinitive in -у, and the present first singular is жазамын where Kyrgyz has жазам, so the two are never written by analogy. рахмет and қайырлы таң are the only standard thank-you and morning greeting in practice and their religious-root boundary is a pending owner/Gemini decision (DECISIONS 2)."
+   ],
+   "sources": [
+    "ops/df_verbs/profiles/kk.json",
+    "ops/df_sections/DECISIONS_2026-12-18.md"
+   ]
+  },
+  "uz": {
+   "name": "Uzbek",
+   "native_name": "Oʻzbek",
+   "script": "Latn",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Official Latin script (oʻ, gʻ, sh, ch), not Cyrillic; no gender; vowel harmony not obligatory.",
+    "Official Latin orthography with oʻ and gʻ written with U+02BB consistently, never an ASCII apostrophe or a curly quote, since the three look alike and split every search and duplicate check. The dictionary form is the infinitive in -moq and compound verbs conjugate the final verb only."
+   ],
+   "sources": [
+    "ops/df_verbs/profiles/uz.json"
+   ]
+  },
+  "ka": {
+   "name": "Georgian",
+   "native_name": "ქართული",
+   "script": "Geor",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Georgian Mkhedruli script (no capital letters); nouns in the nominative; verbs are complex, give the masdar form.",
+    "Mkhedruli alone, with no capitals in ordinary use; Mtavruli, Asomtavruli and Nuskhuri are not the script of this content. Partly ergative: the subject of a transitive verb takes the ergative in the aorist series and the picture inverts in the perfect. Verbs run in screeves rather than European tenses, directional preverbs (და-, გა-, მი-, მო-) carry meaning so a doubled preverb is an error, and one masdar often covers two real constructions, which must not be unified. შენ and თქვენ; no grammatical gender."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/ka_hy/REPORT.md"
+   ]
+  },
+  "hy": {
+   "name": "Armenian",
+   "native_name": "Հայերեն",
+   "script": "Armn",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Armenian script, Eastern Armenian standard (not Western); nouns in the nominative singular.",
+    "Armenian punctuation is not Latin punctuation: ։ ends the sentence, ՞ is the question mark and sits on the stressed vowel inside the questioned word, . is an internal միջակետ between two short clauses and is legitimate there, the ordinary comma is standard, and ՝ does a different job, so no blanket conversion is allowed. A ? belongs only in a common-error record that teaches it as the mistake. No grammatical gender and նա for everyone, so no gender column may be invented; դու for closeness, Դուք formal and plural, and a guard must respect register rather than ban դու."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/ka_hy/REPORT.md"
+   ]
+  },
+  "mn": {
+   "name": "Mongolian",
+   "native_name": "Монгол",
+   "script": "Cyrl",
+   "ability": "D",
+   "max_items": 4000,
+   "native_reviewed": false,
+   "rules": [
+    "Cyrillic (Khalkha) with ө ү; vowel harmony; no gender; hard language: only common certain words.",
+    "Khalkha Cyrillic with ө ү and no ң. Vowel harmony is governed by the first vowel and и is neutral; there is no person inflection apart from the imperative, so a generated question about a person form is a generator limit rather than a missing cell. The dictionary form is the infinitive in -х. The unstable vowel drops before some suffixes and not before others, and a scan that found 471 forms keeping a stem vowel found many correct ones, so the rule is never applied as a blanket deletion. Сайн уу against formal Сайн байна уу; pronouns are dropped in natural dialogue, so a guard may not ban чи outright."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/tg_mn/REPORT.md",
+    "ops/df_verbs/profiles/mn.json"
+   ]
+  },
+  "ky": {
+   "name": "Kyrgyz",
+   "native_name": "Кыргызча",
+   "script": "Cyrl",
+   "ability": "D",
+   "max_items": 4000,
+   "native_reviewed": false,
+   "rules": [
+    "Cyrillic with ң ө ү; vowel harmony; no gender; hard language: only common certain words.",
+    "Standard literary Kyrgyz and not Kazakh: present first singular жазам rather than Kazakh жазамын, long vowels written аа ээ оо өө уу үү, and the dictionary form is the verbal noun in -уу/-үү/-оо/-өө. Cyrillic with ң ө ү, vowel harmony, no grammatical gender."
+   ],
+   "sources": [
+    "ops/df_verbs/profiles/ky.json"
+   ]
+  },
+  "tg": {
+   "name": "Tajik (Tajikistan)",
+   "native_name": "Тоҷикӣ",
+   "script": "Cyrl",
+   "ability": "D",
+   "max_items": 4000,
+   "native_reviewed": false,
+   "rules": [
+    "Tajik of Tajikistan, the state standard in Cyrillic since 1939, with ғ қ ҳ ҷ ӣ ӯ and ъ, and clean of ц щ ы ь: Russian loans are adapted to Tajik spelling (ноутбук, сумка) and belong to the language rather than counting as leaks.",
+    "Persian in origin and not Iranian Persian transliterated. It has its own lexicon (ҷурғот, хурмо for persimmon, шиноснома for a passport) and its own morphology: the place of ме- with a verbal prefix is lexical, not one rule, so мебароям and мебардорад stand beside бармегардад and no script may generalise either way. Compound verbs conjugate the light verb only.",
+    "No grammatical gender, so вай covers he and she in one row. The dictionary form is the infinitive in -ан; the ме- form is present-future and the definite future is the хоҳ- construction with the past stem. Шумо with a capital is formal singular, шумо plural, ту informal, and pronouns are usually dropped in natural speech because the ending carries the person, so a guard may not ban ту outright."
+   ],
+   "sources": [
+    "lib/l10n/languages.json",
+    "ops/df_verbs/profiles/tg-TJ.json",
+    "ops/df_addons/full_review/tg_mn/REPORT.md",
+    "ops/df_sections/conversations/qa_conversations.py"
+   ],
+   "ability_status": "UNKNOWN: not assessed; D is the conservative default levels.py already applied, not a judgement of the language. Raise it only on measured evidence."
+  },
+  "sq": {
+   "name": "Albanian",
+   "native_name": "Shqip",
+   "script": "Latn",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Latin with ë ç; Standard (Tosk) Albanian only; the definite article is a suffix, so write the bare noun.",
+    "Verbs are cited in the first singular present indicative (punoj), middle-voice verbs in their -em form, with për të + participle given where it helps; there is no true infinitive to cite. Standard Tosk only and no Gheg forms; adjectives in the matrix stand masculine (i zi, i kuq), and the admirative (qenka) is real Albanian rather than a typo."
+   ],
+   "sources": [
+    "ops/df_verbs/profiles/sq.json",
+    "ops/df_addons/full_review/el_sq/REPORT.md"
+   ]
+  },
+  "bs": {
+   "name": "Bosnian",
+   "native_name": "Bosanski",
+   "script": "Latn",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Latin; Bosnian lexicon (sedmica, historija, hljeb); do not copy Croatian or Serbian forms.",
+    "Latin and Bosnian ijekavian together define this entry (sedmica, historija, hljeb, lahko, kahva, vrijeme–vremena, the Bosnian h, šta beside što), Vi formal, future pisat ću. The present of a perfective verb is not a future here; it stands in subordinate clauses. Both da li and the infinitive construction are Bosnian, so their split between sentences and dialogues is an internal consistency debt rather than an error to fix by script."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/hr_sr_bs/REPORT.md"
+   ]
+  },
+  "mk": {
+   "name": "Macedonian",
+   "native_name": "Македонски",
+   "script": "Cyrl",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Cyrillic Macedonian letters ѓ ќ ѕ љ њ џ; three genders; the definite article is a suffix; do not copy Bulgarian or Serbian forms.",
+    "Macedonian has no infinitive and cites the verb in the third singular present imperfective, with the perfective partner as a variant. A first-person citation is the Bulgarian habit, and 1,129 of them reached the word matrix that way while the verb tables were right. The definite article has three distance series (neutral -от/-та, near -ов/-ва, far -он/-на), ѐ and ѝ are Cyrillic U+0450/U+045D and never the Latin è that once stood in 231 places, future with ќе, се before the verb, ти and Вие."
+   ],
+   "sources": [
+    "ops/df_verbs/profiles/mk.json",
+    "ops/df_addons/full_review/mk_sl_bg/REPORT.md"
+   ]
+  },
+  "be": {
+   "name": "Belarusian",
+   "native_name": "Беларуская",
+   "script": "Cyrl",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Cyrillic Belarusian with ў and і (not Russian и); official orthography; do not copy Russian words."
+   ]
+  },
+  "is": {
+   "name": "Icelandic",
+   "native_name": "Íslenska",
+   "script": "Latn",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Letters þ ð æ ö and accents á é í ó ú ý; three genders; nominative singular.",
+    "No living T-V distinction: þú addresses everyone and þér is obsolete, so do not import a formal pronoun from a neighbouring language or from the shared inventory."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/fi_is_et/REPORT.md",
+    "ops/df_verbs/profiles/is.json"
+   ]
+  },
+  "eu": {
+   "name": "Basque",
+   "native_name": "Euskara",
+   "script": "Latn",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Basque (Batua standard); no grammatical gender; ergative language, nouns in the absolutive.",
+    "The Euskaltzaindia alphabet is the 26 Latin letters plus ñ, with dd ll rr ts tt tx tz as digraphs. ç is officially a variant of c for loanwords and ü belongs to the Zuberoan dialect and to place names from it, so neither is a Batua letter to write ordinary words with, whatever the earlier line in this file said. c q v w y appear in foreign names and loans.",
+    "zu is the address of the dialogues and the interface, while the sentence bank teaches hi (hika) with the masculine toka assumed, including allocutive forms in sentences the listener takes no part in. Converting hika to zuka by script would introduce as many errors as it removed, so whether zu is the default everywhere or hi is a documented advanced section with both genders is a pending owner decision; the corpus as it stands is not consistent and must not be described as consistent."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/ca_gl_eu/REPORT.md",
+    "Euskaltzaindia alphabet (17. araua) as listed in two independent free references read 2026-12-18: the Basque alphabet article and Wikibooks Basque/Alphabet, which agree that ç is a variant of c and ü is Zuberoan and not Batua"
+   ]
+  },
+  "gl": {
+   "name": "Galician",
+   "native_name": "Galego",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Galician (not Spanish or Portuguese): ñ, nh is not used; articles o/a; official RAG spelling."
+   ]
+  },
+  "sw": {
+   "name": "Swahili",
+   "native_name": "Kiswahili",
+   "script": "Latn",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "Latin; noun classes (m-/wa-, ki-/vi-); write the singular noun; verbs in the infinitive with ku-.",
+    "Noun classes govern the subject and object prefix, adjective, possessive, demonstrative and relative, so a thing or an event may never take yeye and the person prefix: mkutano unafanyika, maji yanatiririka, ua linachanua, with a note that the prefix follows the class of the example subject. The infinitive keeps ku- (kwenda, not kuenda), the copula ni is not the inchoative -kuwa, and the Swahili clock is offset by six hours, so saa sita mchana is noon and a literal translation of the number is an error. languages.json names no region while the standard and the prices are Tanzanian, some dialogues price in Kenyan scale and the voice is sw-KE; settling the region is a pending owner decision."
+   ],
+   "sources": [
+    "ops/df_addons/full_review/sw/REPORT.md",
+    "lib/l10n/languages.json"
+   ]
+  },
+  "af": {
+   "name": "Afrikaans",
+   "native_name": "Afrikaans",
+   "script": "Latn",
+   "ability": "B",
+   "max_items": 5500,
+   "native_reviewed": false,
+   "rules": [
+    "Afrikaans; no grammatical gender; article die; accented letters ê ë é è ô û ï are mandatory where spelled."
+   ]
+  },
+  "ha": {
+   "name": "Hausa",
+   "native_name": "Hausa",
+   "script": "Latn",
+   "ability": "D",
+   "max_items": 4000,
+   "native_reviewed": false,
+   "rules": [
+    "التحقق من صحة الكلمة في سياقها الحقيقي قبل إضافتها، وعدم الاعتماد على ترجمة آلية خام غير مراجعة.",
+    "مراعاة خصوصية نظام الكتابة والعدد والنوع النحوي إن وُجد في اللغة.",
+    "عدم تضخيم اللغات ذات الموارد المحدودة بأعداد تفوق قدرتها الدقيقة؛ الجودة والوضوح مقدمان على الكثرة."
+   ]
+  },
+  "jv": {
+   "name": "Javanese",
+   "native_name": "Basa Jawa",
+   "script": "Latn",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "التحقق من صحة الكلمة في سياقها الحقيقي قبل إضافتها، وعدم الاعتماد على ترجمة آلية خام غير مراجعة.",
+    "مراعاة خصوصية نظام الكتابة والعدد والنوع النحوي إن وُجد في اللغة.",
+    "عدم تضخيم اللغات ذات الموارد المحدودة بأعداد تفوق قدرتها الدقيقة؛ الجودة والوضوح مقدمان على الكثرة."
+   ]
+  },
+  "am": {
+   "name": "Amharic",
+   "native_name": "አማርኛ",
+   "script": "Ethi",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "التحقق من صحة الكلمة في سياقها الحقيقي قبل إضافتها، وعدم الاعتماد على ترجمة آلية خام غير مراجعة.",
+    "مراعاة خصوصية نظام الكتابة والعدد والنوع النحوي إن وُجد في اللغة.",
+    "عدم تضخيم اللغات ذات الموارد المحدودة بأعداد تفوق قدرتها الدقيقة؛ الجودة والوضوح مقدمان على الكثرة."
+   ]
+  },
+  "my": {
+   "name": "Burmese",
+   "native_name": "မြန်မာ",
+   "script": "Mymr",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "التحقق من صحة الكلمة في سياقها الحقيقي قبل إضافتها، وعدم الاعتماد على ترجمة آلية خام غير مراجعة.",
+    "مراعاة خصوصية نظام الكتابة والعدد والنوع النحوي إن وُجد في اللغة.",
+    "عدم تضخيم اللغات ذات الموارد المحدودة بأعداد تفوق قدرتها الدقيقة؛ الجودة والوضوح مقدمان على الكثرة."
+   ]
+  },
+  "yo": {
+   "name": "Yoruba",
+   "native_name": "Yorùbá",
+   "script": "Latn",
+   "ability": "D",
+   "max_items": 4000,
+   "native_reviewed": false,
+   "rules": [
+    "التحقق من صحة الكلمة في سياقها الحقيقي قبل إضافتها، وعدم الاعتماد على ترجمة آلية خام غير مراجعة.",
+    "مراعاة خصوصية نظام الكتابة والعدد والنوع النحوي إن وُجد في اللغة.",
+    "عدم تضخيم اللغات ذات الموارد المحدودة بأعداد تفوق قدرتها الدقيقة؛ الجودة والوضوح مقدمان على الكثرة."
+   ]
+  },
+  "ps": {
+   "name": "Pashto",
+   "native_name": "پښتو",
+   "script": "Arab",
+   "ability": "D",
+   "max_items": 4000,
+   "native_reviewed": false,
+   "rules": [
+    "التحقق من صحة الكلمة في سياقها الحقيقي قبل إضافتها، وعدم الاعتماد على ترجمة آلية خام غير مراجعة.",
+    "مراعاة خصوصية نظام الكتابة والعدد والنوع النحوي إن وُجد في اللغة.",
+    "عدم تضخيم اللغات ذات الموارد المحدودة بأعداد تفوق قدرتها الدقيقة؛ الجودة والوضوح مقدمان على الكثرة."
+   ]
+  },
+  "ig": {
+   "name": "Igbo",
+   "native_name": "Igbo",
+   "script": "Latn",
+   "ability": "D",
+   "max_items": 4000,
+   "native_reviewed": false,
+   "rules": [
+    "التحقق من صحة الكلمة في سياقها الحقيقي قبل إضافتها، وعدم الاعتماد على ترجمة آلية خام غير مراجعة.",
+    "مراعاة خصوصية نظام الكتابة والعدد والنوع النحوي إن وُجد في اللغة.",
+    "عدم تضخيم اللغات ذات الموارد المحدودة بأعداد تفوق قدرتها الدقيقة؛ الجودة والوضوح مقدمان على الكثرة."
+   ]
+  },
+  "om": {
+   "name": "Oromo",
+   "native_name": "Afaan Oromoo",
+   "script": "Latn",
+   "ability": "D",
+   "max_items": 4000,
+   "native_reviewed": false,
+   "rules": [
+    "التحقق من صحة الكلمة في سياقها الحقيقي قبل إضافتها، وعدم الاعتماد على ترجمة آلية خام غير مراجعة.",
+    "مراعاة خصوصية نظام الكتابة والعدد والنوع النحوي إن وُجد في اللغة.",
+    "عدم تضخيم اللغات ذات الموارد المحدودة بأعداد تفوق قدرتها الدقيقة؛ الجودة والوضوح مقدمان على الكثرة."
+   ]
+  },
+  "km": {
+   "name": "Khmer",
+   "native_name": "ខ្មែរ",
+   "script": "Khmr",
+   "ability": "C",
+   "max_items": 5000,
+   "native_reviewed": false,
+   "rules": [
+    "التحقق من صحة الكلمة في سياقها الحقيقي قبل إضافتها، وعدم الاعتماد على ترجمة آلية خام غير مراجعة.",
+    "مراعاة خصوصية نظام الكتابة والعدد والنوع النحوي إن وُجد في اللغة.",
+    "عدم تضخيم اللغات ذات الموارد المحدودة بأعداد تفوق قدرتها الدقيقة؛ الجودة والوضوح مقدمان على الكثرة."
+   ]
+  }
+ },
+ "simple_mode": {
+  "owner_decision_2026-12-10": "Keep it simple. Write only words Claude knows for each language, up to its cap, single words only, in the language's own script.",
+  "per_batch": "Bigger batches (400-600 words), written for many languages at once, then ONE merge. Filter the concept list with wordindex.py plan first. Rejected or doubtful cells go to packs/held, never deleted.",
+  "checks": "A data-only batch runs only check_data_safety. Full tests run only when code/tools change.",
+  "never": "No app build, no APK CI, no workflow_dispatch. Never touch main, release/play-store or android-release.yml. Merge every finished batch into claude-dev.",
+  "per_language": "Reject a word whose script is not the language's own. Hold untranslated English loan spellings in Indic languages for review. Languages without a local dictionary rely on these rules."
+ },
+ "growth_goal": "See packs/language_goals.json (owner goal 2026-12-12): important weak languages are raised to ~7,300 of 7,357 concepts; the class caps are ceilings for agent packs only for those languages.",
+ "languages_note": "Every code in lib/l10n/languages.json has its own entry here, and tool/ai/packs/test_rules_caps.py asserts it. The ten languages registered on 2026-12-18 (en_US en_CA en_AU en_NZ en_IE en_ZA ceb nn pa_Arab tg) had no entry until this revision, which levels.py hid: _entry() falls back to the base code, so pa_Arab was handed the Gurmukhi script and 'never Shahmukhi', the six English deltas were handed en at class A, and ceb/nn/tg were handed nothing at all. Entries added or completed in this revision carry a sources field; a rule without a source was not written. ha jv am my yo ps ig om km are not registered languages and still share one identical generic rule set, so registering any of them requires writing its real rules first. Pending owner/Gemini decisions are named inside the entries they govern and are not settled here."
 }

@@ -24,6 +24,11 @@ import time
 import urllib.error
 import urllib.request
 
+if __package__:
+    from .provider_http import open_provider
+else:
+    from provider_http import open_provider
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.environ.get('AI_STATE', os.path.join(HERE, '..', '..', 'ai', 'state', 'health.json'))
 RETRY = {408, 409, 425, 429, 500, 502, 503, 504}
@@ -41,7 +46,7 @@ def _post(url, headers, body, timeout):
     # Groq sits behind Cloudflare, which answers 403 "error code: 1010" to Python's default User-Agent.
     headers = {'User-Agent': 'df-packs/1.0', **headers}
     req = urllib.request.Request(url, data=json.dumps(body).encode(), headers=headers, method='POST')
-    with urllib.request.urlopen(req, timeout=timeout) as r:
+    with open_provider(req, timeout=timeout) as r:
         return json.loads(r.read().decode())
 
 
@@ -171,7 +176,7 @@ class Router:
                 req = urllib.request.Request(
                     'https://generativelanguage.googleapis.com/v1beta/models?pageSize=200',
                     headers={'x-goog-api-key': key})
-                with urllib.request.urlopen(req, timeout=20) as r:
+                with open_provider(req, timeout=20) as r:
                     data = json.loads(r.read().decode())
             except Exception:  # noqa: BLE001 - discovery is optional
                 continue
@@ -287,7 +292,7 @@ class Router:
                         continue
                     detail = ''
                     try:
-                        detail = e.read().decode(errors='ignore')[:2000]
+                        detail = e.read(8192).decode(errors='ignore').replace(os.environ[key], '')[:2000]
                     except Exception:  # noqa: BLE001
                         pass
                     ra = e.headers.get('Retry-After') if e.headers else None
@@ -296,12 +301,9 @@ class Router:
                     # share one Google project (same quota hit on every key) or are really separate.
                     qid = re.search(r'(?:quotaId|quotaMetric)\W+([A-Za-z0-9_.\-/]+)', detail)
                     proj = re.search(r'project(?:s|_number)?\W{1,4}(\d{6,})', detail)
-                    why = ''
-                    if e.code in (401, 403, 404, 400):   # the cause of a non-quota error, first words of the answer
-                        why = ' ' + re.sub(r'\s+', ' ', re.sub(r'[A-Za-z0-9_\-]{32,}', '…', detail))[:140]
                     self.log(f'  {label} [{key}{", " + qid.group(1)[:60] if qid else ""}'
                              f'{", project " + str(abs(hash(proj.group(1))) % 10000) if proj else ""}]: '
-                             f'HTTP {e.code}{" (daily quota)" if daily else ""}{why}, next')
+                             f'HTTP {e.code}{" (daily quota)" if daily else ""}, next')
                     if daily and proj:
                         # Google counts quota per PROJECT, not per key: keys of one project share it, so
                         # asking the next key of that project is a wasted call.

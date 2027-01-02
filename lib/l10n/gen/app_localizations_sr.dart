@@ -1696,7 +1696,7 @@ class AppLocalizationsSr extends AppLocalizations {
   String get themeLight => 'Светла';
 
   @override
-  String get themeDark => 'Тамна';
+  String get themeDark => 'Блага';
 
   @override
   String get themeSystem => 'Према систему';
@@ -2828,7 +2828,7 @@ class AppLocalizationsSr extends AppLocalizations {
       'Изаберите језик целе апликације. Називи су приказани на сопственом језику.';
 
   @override
-  String get settingsThemeHint => 'Светла, тамна или према систему';
+  String get settingsThemeHint => 'Изаберите тему';
 
   @override
   String settingsDecrease(String setting) {
@@ -3963,7 +3963,8 @@ class AppLocalizationsSr extends AppLocalizations {
   String get soundsWithFocus => 'Пуштај током сесија фокуса';
 
   @override
-  String get soundsWithFocusHint => 'Ваш микс почиње са сесијом фокуса и паузира се током пауза.';
+  String get soundsWithFocusHint =>
+      'Изабрани звуци се укључују на почетку сесије и утихну током пауза.';
 
   @override
   String get soundsSavedMixes => 'Сачувани миксеви';
@@ -4372,12 +4373,6 @@ class AppLocalizationsSr extends AppLocalizations {
   @override
   String get faqSoundsA =>
       'Укључите до шест правих снимака, сваком подесите јачину и сачувајте микс под називом. Свирају у позадини, а тајмер за спавање може да их заустави. Музика се не користи.';
-
-  @override
-  String get faqReadingQ => 'Како да читам своје текстове?';
-
-  @override
-  String get faqReadingA => 'Отворите Студио за читање, додајте текст или датотеку и читајте на свој начин. Додирните реченицу да је чујете и сачувате као картицу. Док читате могу да свирају тихи звуци природе.';
 
   @override
   String get faqCalendarQ => 'Може ли календар да приказује датуме по Хиџри?';
@@ -5584,4 +5579,11 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Подразумевана слика';
+
+  @override
+  String get faqReadingQ => 'Како да читам своје текстове?';
+
+  @override
+  String get faqReadingA =>
+      'Отворите Студио за читање, додајте текст или датотеку и читајте на свој начин. Додирните реченицу да је чујете и сачувате као картицу. Док читате могу да свирају тихи звуци природе.';
 }

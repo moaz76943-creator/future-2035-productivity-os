@@ -2,8 +2,8 @@ branch,en,ru,pl,tr,uk,cs,sv
 life.family_traits,fair,справедливый,sprawiedliwy,adil,справедливий,spravedlivý,rättvis
 life.family_traits,loyal,верный,lojalny,sadık,вірний,loajální,lojal
 life.family_traits,candid,откровенный,szczery,açık sözlü,відвертий,upřímný,uppriktig
-life.family_traits,caring,заботливый,troskliwy,şefkatli,турботливий,pečlivý,omtänksam
-life.family_traits,filial,сыновний,synowski,evlada yakışır,синівський,synovský,barnslig
+life.family_traits,caring,заботливый,troskliwy,şefkatli,турботливий,starostlivý,omtänksam
+life.family_traits,filial,сыновний,synowski,evlada yakışır,синівський,synovský,sonlig
 life.family_traits,gentle,мягкий,łagodny,nazik,лагідний,jemný,mild
 life.family_traits,mature,зрелый,dojrzały,olgun,зрілий,zralý,mogen
 life.family_traits,modest,скромный,skromny,alçakgönüllü,скромний,skromný,blygsam
@@ -25,8 +25,8 @@ life.family_traits,ambitious,амбициозный,ambitny,hırslı,амбіт�
 life.family_traits,attentive,внимательный,uważny,dikkatli,уважний,pozorný,uppmärksam
 life.family_traits,committed,преданный делу,zaangażowany,kendini adamış,відданий справі,zapálený,engagerad
 life.family_traits,courteous,вежливый,uprzejmy,kibar,ввічливий,zdvořilý,artig
-life.family_traits,equitable,беспристрастный,bezstronny,hakkaniyetli,неупереджений,spravedlivý,rättvis
-life.family_traits,forgiving,великодушный,wyrozumiały,affedici,великодушний,shovívavý,förlåtande
+life.family_traits,equitable,справедливый,sprawiedliwy,hakkaniyetli,справедливий,spravedlivý,rättvis
+life.family_traits,forgiving,прощающий,wyrozumiały,affedici,всепрощаючий,shovívavý,förlåtande
 life.family_traits,impartial,беспристрастный,bezstronny,tarafsız,неупереджений,nestranný,opartisk
 life.family_traits,nurturing,заботливый,opiekuńczy,besleyici,дбайливий,pečující,omvårdande
 life.family_traits,resilient,стойкий,odporny,dirençli,стійкий,odolný,motståndskraftig
@@ -65,11 +65,11 @@ world.directions,flank,фланг,flanka,yan,фланг,bok,flank
 world.directions,nadir,надир,nadir,nadir,надир,nadir,nadir
 world.directions,bisect,делить пополам,przepołowić,ikiye bölmek,ділити навпіл,půlit,halvera
 world.directions,linear,линейный,liniowy,doğrusal,лінійний,lineární,linjär
-world.directions,margin,поле,margines,kenar boşluğu,поле,okraj,marginal
+world.directions,margin,край,margines,kenar boşluğu,край,okraj,marginal
 world.directions,midway,на полпути,w połowie drogi,yarı yolda,на півдорозі,v polovině cesty,halvvägs
 world.directions,offset,смещённый,przesunięty,kaydırılmış,зміщений,posunutý,förskjuten
 world.directions,vector,вектор,wektor,vektör,вектор,vektor,vektor
-world.directions,zenith,зенит,zenit,zirve,зеніт,zenit,zenit
+world.directions,zenith,зенит,zenit,zenit,зеніт,zenit,zenit
 world.directions,aligned,выровненный,wyrównany,hizalanmış,вирівняний,zarovnaný,inriktad
 world.directions,bearing,азимут,namiar,kerteriz,азимут,azimut,bäring
 world.directions,heading,курс,kurs,rota,курс,kurz,kurs
@@ -83,11 +83,11 @@ world.directions,landmark,ориентир,punkt orientacyjny,yer işareti,ор�
 world.directions,latitude,широта,szerokość geograficzna,enlem,широта,zeměpisná šířka,latitud
 world.directions,parallel,параллельный,równoległy,paralel,паралельний,rovnoběžný,parallell
 world.directions,vertical,вертикальный,pionowy,dikey,вертикальний,svislý,vertikal
-world.directions,vicinity,окрестности,okolica,çevre,околиця,okolí,närhet
+world.directions,vicinity,окрестности,okolica,çevre,околиця,okolí,omgivning
 world.directions,waypoint,путевая точка,punkt trasy,ara nokta,шляхова точка,bod trasy,vägpunkt
 world.directions,adjoining,примыкающий,sąsiedni,bitişen,прилеглий,sousední,angränsande
 world.directions,bordering,граничащий,graniczący,komşu,межуючий,hraničící,gränsande
-world.directions,innermost,самый внутренний,najgłębszy,en içteki,найвнутрішніший,nejvnitřnější,innersta
+world.directions,innermost,самый внутренний,najbardziej wewnętrzny,en içteki,найвнутрішніший,nejvnitřnější,innersta
 world.directions,longitude,долгота,długość geograficzna,boylam,довгота,zeměpisná délka,longitud
 world.directions,northeast,северо-восток,północny wschód,kuzeydoğu,північний схід,severovýchod,nordost
 world.directions,outermost,крайний,najbardziej zewnętrzny,en dıştaki,крайній,nejzazší,yttersta
@@ -100,7 +100,7 @@ world.directions,contiguous,смежный,przyległy,bitişik,суміжний,
 world.directions,foreground,передний план,pierwszy plan,ön plan,передній план,popředí,förgrund
 world.directions,horizontal,горизонтальный,poziomy,yatay,горизонтальний,vodorovný,horisontell
 world.directions,transverse,поперечный,poprzeczny,enine,поперечний,příčný,tvärgående
-world.directions,convergence,сближение,zbieżność,yakınsama,зближення,sbližování,konvergens
+world.directions,convergence,конвергенция,zbieżność,yakınsama,конвергенція,konvergence,konvergens
 world.directions,coordinates,координаты,współrzędne,koordinatlar,координати,souřadnice,koordinater
 world.directions,equidistant,равноудалённый,równoodległy,eşit uzaklıkta,рівновіддалений,stejně vzdálený,på lika avstånd
 world.directions,orientation,ориентация,orientacja,yönelim,орієнтація,orientace,orientering
@@ -118,13 +118,13 @@ world.directions,on the left,слева,po lewej,solda,ліворуч,vlevo,till
 world.directions,on the right,справа,po prawej,sağda,праворуч,vpravo,till höger
 world.directions,at the corner,на углу,na rogu,köşede,на розі,na rohu,på hörnet
 world.directions,follow the road,следуйте по дороге,jedź wzdłuż drogi,yolu takip et,рухайтеся дорогою,jděte po silnici,följ vägen
-life.clothing,cape,накидка,peleryna,pelerin,накидка,plášť,cape
+life.clothing,cape,накидка,peleryna,pelerin,накидка,pelerína,cape
 life.clothing,vest,жилет,kamizelka,yelek,жилет,vesta,väst
 life.clothing,cloak,плащ,płaszcz,pelerin,плащ,plášť,mantel
 life.clothing,jeans,джинсы,dżinsy,kot pantolon,джинси,džíny,jeans
 life.clothing,shawl,шаль,szal,şal,шаль,šál,sjal
 life.clothing,smock,халат,kitel,iş önlüğü,халат,plášť,arbetsskjorta
-life.clothing,stole,палантин,stułat,etol,палантин,štóla,stola
+life.clothing,stole,палантин,etola,etol,палантин,štóla,stola
 life.clothing,tunic,туника,tunika,tunik,туніка,tunika,tunika
 life.clothing,anorak,анорак,anorak,anorak,анорак,anorak,anorak
 life.clothing,blazer,пиджак,marynarka,blazer ceket,піджак,sako,kavaj
@@ -157,4 +157,4 @@ life.clothing,bow tie,галстук-бабочка,muszka,papyon,краватк
 life.clothing,flip flops,вьетнамки,japonki,parmak arası terlik,в'єтнамки,žabky,flip-flops
 life.clothing,trench coat,тренчкот,prochowiec,trençkot,тренчкот,trenčkot,trenchcoat
 life.clothing,fleece jacket,флисовая куртка,polar,polar ceket,флісова куртка,fleecová bunda,fleecejacka
-life.clothing,thermal top,термобельё,bielizna termiczna,termal üst,термобілизна,termoprádlo,underställströja
+life.clothing,thermal top,термокофта,koszulka termiczna,termal üst,термокофта,termotričko,underställströja

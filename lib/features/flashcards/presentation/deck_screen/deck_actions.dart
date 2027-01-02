@@ -77,11 +77,16 @@ extension _DeckActions on _DeckScreenState {
       };
       if (r == null || !mounted) return;
       if (!mounted) return;
+      final result = r.duplicates == 0 && r.invalid == 0
+          ? l10n.importCardsResult(r.added)
+          : l10n.importCardsResultDetail(r.added, r.duplicates, r.invalid);
       showMessage(
         context,
-        r.duplicates == 0 && r.invalid == 0
-            ? l10n.importCardsResult(r.added)
-            : l10n.importCardsResultDetail(r.added, r.duplicates, r.invalid),
+        // Kept, and said out loud: these cards resemble ones the deck holds
+        // (qol beside qoʻl, a second sense of one front) and an import used
+        // to delete them instead. The existing possible-duplicate wording
+        // carries the count until a sentence of its own is translated.
+        r.similar == 0 ? result : '$result · ${l10n.flashcardsDuplicateTitle}: ${r.similar}',
       );
     } catch (_) {
       if (mounted) showMessage(context, l10n.importFailed);
@@ -141,12 +146,18 @@ extension _DeckActions on _DeckScreenState {
     }
   }
 
-  /// The deck as Excel, CSV, Word or PDF (the same columns the import reads).
-  Future<void> _exportFormats(DeckRow deck) {
+  /// The deck as Excel, CSV, Word or PDF (the same columns the import
+  /// reads), and — once something was actually studied — the learned
+  /// cards alone as a printable PDF workbook and an Anki package with
+  /// their schedule.
+  Future<void> _exportFormats(DeckRow deck) async {
     final l10n = context.l10n;
     final rtl = Directionality.of(context) == TextDirection.rtl;
     final encoder = ref.read(transferEncoderProvider);
-    final transfer = CardsTransfer(ref.read(databaseProvider));
+    final db = ref.read(databaseProvider);
+    final transfer = CardsTransfer(db);
+    final learned = await LearnedCardsExport(db).load(deck.id);
+    if (!mounted) return;
     return showTransferSheet(
       context,
       exports: [
@@ -162,6 +173,43 @@ extension _DeckActions on _DeckScreenState {
             await encoder.table(await transfer.table(deck.id, deck.name, l10n, rtl: rtl), f),
           ),
         ),
+        if (learned.cards.isNotEmpty)
+          ExportGroup(
+            label: l10n.exportLearnedCards,
+            formats: const [TransferFormat.pdf, TransferFormat.anki],
+            build: (f) async => (
+              safeFileName(deck.name, f, fallback: 'deck'),
+              switch (f) {
+                TransferFormat.anki => await buildAnkiPackage(
+                  deckName: deck.name,
+                  cards: learned.cards,
+                  fieldNames: [
+                    l10n.cardFront,
+                    l10n.cardBack,
+                    for (final field in CardField.values) cardFieldLabel(l10n, field),
+                  ],
+                  temp: await getTemporaryDirectory(),
+                ),
+                _ => await encoder.doc(
+                  learnedWorkbookDoc(
+                    deckName: deck.name,
+                    cards: learned.cards,
+                    rtl: rtl,
+                    labels: WorkbookLabels(
+                      summary: l10n.exportLearnedSummary(learned.cards.length, learned.total),
+                      practice: l10n.studyMorePractice,
+                      answers: l10n.exportWorkbookAnswers,
+                      example: cardFieldLabel(l10n, CardField.example),
+                      explanation: cardFieldLabel(l10n, CardField.explanation),
+                      notes: cardFieldLabel(l10n, CardField.notes),
+                    ),
+                  ),
+                  f,
+                  textColumnLabel: deck.name,
+                ),
+              },
+            ),
+          ),
       ],
     );
   }
@@ -260,7 +308,24 @@ extension _DeckActions on _DeckScreenState {
           hint: l10n.flashcardsTagHint,
         );
         if (tag == null || tag.trim().isEmpty) return;
+        // Snapshot who already carried the (normalised) tag before adding it,
+        // so undo removes it only from cards this tap actually tagged.
+        final normalized = repo.normalizeTag(tag);
+        final already = <String>{
+          for (final c in all)
+            if (_selected.contains(c.id) &&
+                c.tags.split(RegExp(r'[,\s]+')).contains(normalized))
+              c.id,
+        };
         await repo.addTag(ids, tag);
+        if (mounted) {
+          final added = ids.where((id) => !already.contains(id)).toList();
+          showUndoSnack(
+            context,
+            l10n.flashcardsTagAdded(added.length, normalized),
+            onUndo: added.isEmpty ? null : () => repo.removeTag(added, tag),
+          );
+        }
       case 'move':
         final to = await _pickDeck(widget.deckId);
         if (to == null) return;
@@ -275,8 +340,26 @@ extension _DeckActions on _DeckScreenState {
       case 'section':
         final uid = await _pickSection();
         if (uid == null) return;
+        // Snapshot each card's previous section (null = none) before the move,
+        // so one wrong tap on a large selection can be undone exactly.
+        final prior = <String, String?>{
+          for (final c in all)
+            if (_selected.contains(c.id)) c.id: sectionTagOf(c.tags),
+        };
         await repo.setSection(ids, uid.substring(2));
-        if (mounted) showUndoSnack(context, l10n.flashcardsMoved(ids.length));
+        if (mounted) {
+          showUndoSnack(
+            context,
+            l10n.flashcardsMoved(ids.length),
+            onUndo: () {
+              final bySection = <String?, List<String>>{};
+              prior.forEach((id, section) => bySection.putIfAbsent(section, () => []).add(id));
+              for (final entry in bySection.entries) {
+                repo.setSection(entry.value, entry.key);
+              }
+            },
+          );
+        }
       case 'delete':
         await repo.deleteCards(ids);
         if (mounted) {

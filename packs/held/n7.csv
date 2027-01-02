@@ -1,0 +1,331 @@
+kind,lang,branch,en,word,reason
+word,lt,world.materials_shop,cash counter,kasa,word already in the language
+word,lv,world.materials_shop,cash counter,kase,word already in the language
+word,et,world.materials_shop,cash counter,kassa,word already in the language
+word,sl,world.materials_shop,cash counter,blagajna,word already in the language
+word,gl,world.materials_shop,cash counter,caixa,word already in the language
+word,sq,world.materials_shop,cash counter,arkë,word already in the language
+word,mk,world.materials_shop,cash counter,каса,word already in the language
+word,be,world.materials_shop,cash counter,каса,word already in the language
+word,fil,world.materials_shop,cash counter,kahera,word already in the language
+word,et,world.materials_shop,shop owner,poeomanik,word already in the language
+word,sq,world.materials_shop,wholesaler,shitës me shumicë,blocked by content rules
+word,lv,world.materials_shop,bargaining,kaulēšanās,word already in the language
+word,sl,world.materials_shop,bargaining,barantanje,word already in the language
+word,gl,world.materials_shop,bargaining,regateo,word already in the language
+word,af,world.materials_shop,bargaining,afding,word already in the language
+word,sq,world.materials_shop,bargaining,pazarllëk,word already in the language
+word,mk,world.materials_shop,bargaining,пазарење,word already in the language
+word,fil,life.senses,blunt,mapurol,word already in the language
+word,lt,life.senses,cool,vėsus,word already in the language
+word,lv,life.senses,cool,vēss,word already in the language
+word,et,life.senses,cool,jahe,word already in the language
+word,sl,life.senses,cool,hladen,word already in the language
+word,gl,life.senses,cool,fresco,word already in the language
+word,af,life.senses,cool,koel,word already in the language
+word,sq,life.senses,cool,i freskët,word already in the language
+word,mk,life.senses,cool,свеж,word already in the language
+word,fil,life.senses,cool,malamig,word already in the language
+word,mk,life.senses,dry,сув,word already in the language
+word,sq,life.senses,heavy,i rëndë,word already in the language
+word,mk,life.senses,heavy,тежок,word already in the language
+word,be,life.senses,heavy,цяжкі,word already in the language
+word,sl,life.senses,scent,vonj,word already in the language
+word,sq,life.senses,scent,aromë,word already in the language
+word,mk,life.senses,scent,мирис,word already in the language
+word,fil,life.senses,scent,bango,word already in the language
+word,sq,life.senses,sharp,i mprehtë,word already in the language
+word,be,life.senses,sharp,вострый,word already in the language
+word,lt,life.senses,shine,spindėti,word already in the language
+word,gl,life.senses,shine,brillar,word already in the language
+word,sq,life.senses,sticky,ngjitës,word already in the language
+word,lv,life.senses,tasteless,bezgaršīgs,word already in the language
+word,et,life.senses,tasteless,maitsetu,word already in the language
+word,sl,life.senses,tasteless,brez okusa,word already in the language
+word,gl,life.senses,tasteless,insípido,word already in the language
+word,sq,life.senses,tasteless,pa shije,word already in the language
+word,mk,home.appliances,air fryer,air fryer,not in Cyrl script
+word,lt,home.appliances,extension board,ilgintuvas,word already in the language
+word,lv,home.appliances,extension board,pagarinātājs,word already in the language
+word,et,home.appliances,extension board,pikendusjuhe,word already in the language
+word,sl,home.appliances,extension board,podaljšek,word already in the language
+word,af,home.appliances,extension board,verlengkoord,word already in the language
+word,sq,home.appliances,extension board,zgjatues,word already in the language
+word,mk,home.appliances,extension board,продолжен кабел,word already in the language
+word,be,home.appliances,extension board,падаўжальнік,word already in the language
+word,fil,home.appliances,extension board,extension cord,word already in the language
+word,lt,world.transport_travel,cargo,krovinys,word already in the language
+word,lv,world.transport_travel,cargo,krava,word already in the language
+word,et,world.transport_travel,cargo,last,word already in the language
+word,sl,world.transport_travel,cargo,tovor,word already in the language
+word,gl,world.transport_travel,cargo,carga,word already in the language
+word,af,world.transport_travel,cargo,vrag,word already in the language
+word,sq,world.transport_travel,cargo,ngarkesë,word already in the language
+word,mk,world.transport_travel,cargo,товар,word already in the language
+word,be,world.transport_travel,cargo,груз,word already in the language
+word,lv,world.transport_travel,destination point,galamērķis,word already in the language
+word,et,world.transport_travel,destination point,sihtkoht,word already in the language
+word,gl,world.transport_travel,destination point,destino,word already in the language
+word,af,world.transport_travel,destination point,bestemming,word already in the language
+word,sq,world.transport_travel,destination point,destinacion,word already in the language
+word,mk,world.transport_travel,destination point,дестинација,word already in the language
+word,be,world.transport_travel,destination point,пункт прызначэння,word already in the language
+word,lt,world.transport_travel,driver's license,vairuotojo pažymėjimas,word already in the language
+word,lv,world.transport_travel,driver's license,autovadītāja apliecība,word already in the language
+word,et,world.transport_travel,driver's license,juhiluba,word already in the language
+word,sl,world.transport_travel,driver's license,vozniško dovoljenje,word already in the language
+word,gl,world.transport_travel,driver's license,carné de conducir,word already in the language
+word,sq,world.transport_travel,driver's license,patentë shoferi,word already in the language
+word,mk,world.transport_travel,driver's license,возачка дозвола,word already in the language
+word,fil,world.transport_travel,driver's license,lisensya sa pagmamaneho,word already in the language
+word,lt,world.transport_travel,journey,kelionė,word already in the language
+word,lv,world.transport_travel,journey,ceļojums,word already in the language
+word,sl,world.transport_travel,journey,potovanje,word already in the language
+word,gl,world.transport_travel,journey,viaxe,word already in the language
+word,af,world.transport_travel,journey,reis,word already in the language
+word,sq,world.transport_travel,journey,udhëtim,word already in the language
+word,mk,world.transport_travel,journey,патување,word already in the language
+word,be,world.transport_travel,journey,падарожжа,word already in the language
+word,lt,world.transport_travel,petrol pump,degalinė,word already in the language
+word,sl,world.transport_travel,petrol pump,bencinska črpalka,word already in the language
+word,fil,world.transport_travel,petrol pump,gasolinahan,word already in the language
+word,lt,world.transport_travel,toll,kelio mokestis,"money matter (tax, bank, interest, insurance, loan)"
+word,lt,world.transport_travel,traffic jam,kamštis,word already in the language
+word,sl,study.office_tech,binder,mapa,word already in the language
+word,af,study.office_tech,binder,lêer,word already in the language
+word,sq,study.office_tech,binder,dosje,word already in the language
+word,be,study.office_tech,binder,папка,word already in the language
+word,fil,study.office_tech,briefcase,maleta,word already in the language
+word,be,study.office_tech,clipboard,планшэт,word already in the language
+word,et,study.office_tech,desk lamp,laualamp,word already in the language
+word,be,study.office_tech,desk lamp,настольная лямпа,word already in the language
+word,mk,study.office_tech,hole punch,дупчалка,word already in the language
+word,fil,study.office_tech,ink cartridge,tinta,word already in the language
+word,sl,life.clothing,coveralls,delovna obleka,word already in the language
+word,gl,life.clothing,coveralls,mono,word already in the language
+word,af,life.clothing,coveralls,oorpak,word already in the language
+word,lt,life.clothing,dungarees,kombinezonas,word already in the language
+word,et,life.clothing,earmuffs,kõrvaklapid,word already in the language
+word,be,life.clothing,earmuffs,навушнікі,word already in the language
+word,gl,life.clothing,handbag,bolso,word already in the language
+word,be,life.clothing,handbag,сумка,word already in the language
+word,sl,life.clothing,joggers,trenirka,word already in the language
+word,lt,life.clothing,pinafore,prijuostė,word already in the language
+word,lv,life.clothing,pinafore,priekšauts,word already in the language
+word,et,life.clothing,pinafore,põll,word already in the language
+word,sl,life.clothing,pinafore,predpasnik,word already in the language
+word,gl,life.clothing,pinafore,mandil,word already in the language
+word,af,life.clothing,pinafore,voorskoot,word already in the language
+word,sq,life.clothing,pinafore,përparëse,word already in the language
+word,mk,life.clothing,pinafore,престилка,word already in the language
+word,be,life.clothing,pinafore,фартух,word already in the language
+word,mk,life.clothing,school uniform,училишна униформа,word already in the language
+word,be,life.clothing,school uniform,школьная форма,word already in the language
+word,lv,life.clothing,slipper,čības,word already in the language
+word,et,life.clothing,slipper,toasussid,word already in the language
+word,fil,life.clothing,slipper,tsinelas,word already in the language
+word,fil,life.clothing,undershirt,kamiseta,word already in the language
+word,sl,common.qualities,alive,živ,word already in the language
+word,sq,common.qualities,alive,i gjallë,word already in the language
+word,af,common.qualities,crisp,bros,word already in the language
+word,mk,common.qualities,cruel,суров,word already in the language
+word,be,common.qualities,cruel,жорсткі,word already in the language
+word,lt,common.qualities,glossy,blizgus,word already in the language
+word,lv,common.qualities,glossy,spīdīgs,word already in the language
+word,et,common.qualities,glossy,läikiv,word already in the language
+word,gl,common.qualities,glossy,brillante,word already in the language
+word,af,common.qualities,glossy,blink,word already in the language
+word,sq,common.qualities,glossy,i shndritshëm,word already in the language
+word,be,common.qualities,glossy,бліскучы,word already in the language
+word,fil,common.qualities,glossy,makintab,word already in the language
+word,lt,common.qualities,ordinary,įprastas,word already in the language
+word,lv,common.qualities,ordinary,parasts,word already in the language
+word,sq,common.qualities,ordinary,i zakonshëm,word already in the language
+word,be,common.qualities,ordinary,звычайны,word already in the language
+word,lt,common.qualities,scarce,retas,word already in the language
+word,sl,common.qualities,scarce,redek,word already in the language
+word,af,common.qualities,scarce,skaars,word already in the language
+word,sq,common.qualities,scarce,i rrallë,word already in the language
+word,mk,common.qualities,scarce,редок,word already in the language
+word,be,common.qualities,scarce,рэдкі,word already in the language
+word,fil,common.qualities,scarce,bihira,word already in the language
+word,lv,common.qualities,sloppy,nolaidīgs,word already in the language
+word,sl,common.qualities,sloppy,površen,word already in the language
+word,gl,common.qualities,sloppy,descoidado,word already in the language
+word,be,common.qualities,sloppy,нядбайны,word already in the language
+word,fil,common.qualities,sloppy,pabaya,word already in the language
+word,et,study.media_news,film,film,word already in the language
+word,gl,study.media_news,film,filme,word already in the language
+word,sq,study.media_news,film,film,word already in the language
+word,mk,study.media_news,film,филм,word already in the language
+word,be,study.media_news,film,фільм,word already in the language
+word,mk,study.media_news,reporter,новинар,word already in the language
+word,af,study.media_news,series,reeks,word already in the language
+word,et,study.media_news,share,jagama,word already in the language
+word,sl,study.media_news,share,deliti,word already in the language
+word,sq,study.media_news,share,ndaj,word already in the language
+word,lt,study.media_news,weather report,orų prognozė,word already in the language
+word,et,study.media_news,weather report,ilmateade,word already in the language
+word,sl,study.media_news,weather report,vremenska napoved,word already in the language
+word,mk,study.media_news,weather report,временска прогноза,word already in the language
+word,be,study.media_news,weather report,прагноз надвор'я,word already in the language
+word,lt,study.questions_pron,another,kitas,word already in the language
+word,lv,study.questions_pron,another,cits,word already in the language
+word,et,study.questions_pron,another,teine,word already in the language
+word,sl,study.questions_pron,another,drug,blocked by content rules
+word,gl,study.questions_pron,another,outro,word already in the language
+word,mk,study.questions_pron,another,друг,word already in the language
+word,be,study.questions_pron,another,іншы,word already in the language
+word,lt,study.questions_pron,anyone,bet kas,blocked by content rules
+word,et,study.questions_pron,anyone,igaüks,word already in the language
+word,lt,study.questions_pron,everybody,visi,word already in the language
+word,lv,study.questions_pron,everybody,visi,word already in the language
+word,et,study.questions_pron,everybody,kõik,word already in the language
+word,gl,study.questions_pron,everybody,todos,word already in the language
+word,af,study.questions_pron,everybody,almal,word already in the language
+word,sq,study.questions_pron,everybody,të gjithë,word already in the language
+word,mk,study.questions_pron,everybody,сите,word already in the language
+word,be,study.questions_pron,everybody,усе,word already in the language
+word,fil,study.questions_pron,everybody,lahat,word already in the language
+word,sl,study.questions_pron,myself,sam,word already in the language
+word,fil,study.questions_pron,nothing,wala,word already in the language
+word,fil,study.questions_pron,nowhere,saanman,word already in the language
+word,lt,study.questions_pron,somebody,kažkas,word already in the language
+word,lv,study.questions_pron,somebody,kāds,word already in the language
+word,et,study.questions_pron,somebody,keegi,word already in the language
+word,gl,study.questions_pron,somebody,alguén,word already in the language
+word,af,study.questions_pron,somebody,iemand,word already in the language
+word,sq,study.questions_pron,somebody,dikush,word already in the language
+word,mk,study.questions_pron,somebody,некој,word already in the language
+word,sl,study.questions_pron,yourself,sam,word already in the language
+word,et,study.adverbs,downstairs,all,word already in the language
+word,gl,study.adverbs,downstairs,abaixo,word already in the language
+word,af,study.adverbs,downstairs,onder,word already in the language
+word,sq,study.adverbs,downstairs,poshtë,word already in the language
+word,mk,study.adverbs,downstairs,долу,word already in the language
+word,lt,study.adverbs,far away,toli,word already in the language
+word,lv,study.adverbs,far away,tālu,word already in the language
+word,et,study.adverbs,far away,kaugel,word already in the language
+word,sl,study.adverbs,far away,daleč,word already in the language
+word,gl,study.adverbs,far away,lonxe,word already in the language
+word,sq,study.adverbs,far away,larg,word already in the language
+word,mk,study.adverbs,far away,далеку,word already in the language
+word,be,study.adverbs,far away,далёка,word already in the language
+word,fil,study.adverbs,far away,malayo,word already in the language
+word,et,study.adverbs,nearby,lähedal,word already in the language
+word,gl,study.adverbs,nearby,preto,word already in the language
+word,af,study.adverbs,nearby,naby,word already in the language
+word,sq,study.adverbs,nearby,afër,word already in the language
+word,sq,study.adverbs,nowadays,sot,word already in the language
+word,mk,study.adverbs,nowadays,денес,word already in the language
+word,be,study.adverbs,nowadays,сёння,word already in the language
+word,sq,study.adverbs,probably,ndoshta,same word as another concept in the topic
+word,mk,study.adverbs,really,навистина,word already in the language
+word,be,study.adverbs,really,сапраўды,word already in the language
+word,af,study.adverbs,suddenly,skielik,word already in the language
+word,sq,study.adverbs,suddenly,papritur,word already in the language
+word,gl,study.adverbs,upstairs,arriba,word already in the language
+word,af,study.adverbs,upstairs,bo,word already in the language
+word,sq,study.adverbs,upstairs,lart,word already in the language
+word,mk,study.adverbs,upstairs,горе,word already in the language
+word,fil,study.grammar_links,furthermore,bukod dito,word already in the language
+word,fil,study.grammar_links,likewise,gayundin,word already in the language
+word,fil,study.numbers_time,period,panahon,word already in the language
+word,fil,study.numbers_time,tentative,pansamantala,word already in the language
+word,lt,world.city_directions,lane,juosta,word already in the language
+word,sl,world.city_directions,lane,pas,word already in the language
+word,gl,world.city_directions,lane,carril,word already in the language
+word,mk,world.city_directions,lane,лента,word already in the language
+word,be,world.city_directions,lane,паласа,word already in the language
+word,af,world.city_directions,roundabout,sirkel,word already in the language
+word,af,world.city_directions,side street,systraat,word already in the language
+word,et,world.city_directions,signboard,silt,word already in the language
+word,sq,world.city_directions,suburb,periferi,word already in the language
+word,lv,world.city_directions,town,pilsēta,word already in the language
+word,et,world.city_directions,town,linn,word already in the language
+word,sl,world.city_directions,town,mesto,word already in the language
+word,af,world.city_directions,town,dorp,word already in the language
+word,sq,world.city_directions,town,qytet,word already in the language
+word,mk,world.city_directions,town,град,word already in the language
+word,be,world.city_directions,town,горад,word already in the language
+word,et,world.city_directions,underpass,tunnel,word already in the language
+word,gl,study.verbs_daily,command,ordenar,word already in the language
+word,lt,study.verbs_daily,fetch,atnešti,word already in the language
+word,lv,study.verbs_daily,fetch,atnest,word already in the language
+word,et,study.verbs_daily,fetch,tooma,word already in the language
+word,sl,study.verbs_daily,fetch,prinesti,word already in the language
+word,gl,study.verbs_daily,fetch,traer,word already in the language
+word,sq,study.verbs_daily,fetch,sjell,word already in the language
+word,sl,study.verbs_daily,glare,zreti,word already in the language
+word,sl,study.verbs_daily,trace,slediti,word already in the language
+word,mk,study.verbs_daily,trace,следам,word already in the language
+word,lv,study.verbs_daily,transfer,pārsūtīt,word already in the language
+word,mk,study.adjectives,rigid,круг,word already in the language
+word,fil,study.adjectives,rigid,matigas,word already in the language
+word,lt,study.adjectives,tricky,sudėtingas,word already in the language
+word,lv,study.adjectives,tricky,sarežģīts,word already in the language
+word,sl,study.adjectives,tricky,zapleten,word already in the language
+word,sq,study.adjectives,tricky,i ndërlikuar,word already in the language
+word,mk,study.adjectives,tricky,сложен,word already in the language
+word,be,study.adjectives,tricky,складаны,word already in the language
+word,fil,study.adjectives,tricky,masalimuot,word already in the language
+word,sq,study.adjectives,vast,i gjerë,word already in the language
+word,mk,study.adjectives,vast,огромен,word already in the language
+word,fil,study.adjectives,vast,malawak,word already in the language
+word,lv,life.family_traits,dutiful,saprātīgs,word already in the language
+word,af,world.space,gravity pull,swaartekrag,word already in the language
+word,mk,world.space,gravity pull,гравитација,word already in the language
+word,fil,world.space,gravity pull,grabidad,word already in the language
+word,lv,world.space,new moon,jauns mēness,word already in the language
+word,et,world.space,new moon,noorkuu,word already in the language
+word,sl,world.space,new moon,mlaj,word already in the language
+word,gl,world.space,new moon,lúa nova,word already in the language
+word,af,world.space,new moon,nuwemaan,word already in the language
+word,be,world.space,new moon,маладзік,word already in the language
+word,gl,home.living,throw blanket,manta,word already in the language
+word,mk,home.living,throw blanket,ќебе,word already in the language
+word,fil,home.living,throw blanket,kumot,word already in the language
+word,et,life.feelings,scowl,kulmu kortsutama,word already in the language
+word,af,life.feelings,scowl,frons,word already in the language
+word,be,life.feelings,scowl,хмурыцца,word already in the language
+word,fil,life.feelings,scowl,sumimangot,word already in the language
+word,lt,life.feelings,temper,būdas,word already in the language
+word,fil,life.relationships,engagement,pagtatanim,word already in the language
+word,lt,life.relationships,lineage,kilmė,word already in the language
+word,lv,life.relationships,lineage,izcelsme,word already in the language
+word,et,life.relationships,lineage,päritolu,word already in the language
+word,mk,life.relationships,lineage,потекло,word already in the language
+word,lt,home.appliances,air fryer,karšto oro gruzdintuvė,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,home.appliances,juicer,sulčiaspaudė,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.office_tech,conference call,konferencinis skambutis,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.office_tech,hole punch,skylamušis,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.verbs_motion,sprawl,išsidrėbti,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,home.appliances,exhaust fan,nosūcējventilators,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.clothing,dungarees,dārzniekbikses,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.media_news,hashtag,hešmarķējums,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.city_directions,flyover,vijadukts,spelling doubt: unknown to the dictionary and the frequency list
+word,et,home.appliances,air fryer,õhufritüür,spelling doubt: unknown to the dictionary and the frequency list
+word,et,study.office_tech,scanner,skänner,spelling doubt: unknown to the dictionary and the frequency list
+word,et,study.media_news,series,seriaal,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,home.appliances,exhaust fan,odsesovalni ventilator,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,home.appliances,water dispenser,dozirnik vode,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.office_tech,shredder,uničevalnik dokumentov,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.media_news,hashtag,ključnik,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,world.materials_shop,wholesaler,maiorista,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,home.appliances,air fryer,freidora de aire,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,home.appliances,extension board,alargador,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,home.appliances,juicer,exprimidor,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,home.appliances,rice cooker,arrocera,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,world.transport_travel,flat tire,pinchazo,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,world.transport_travel,platform,andén,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,study.office_tech,mouse pad,alfombriña do rato,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,study.office_tech,video conference,videoconferencia,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,study.media_news,hashtag,hashtag,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,world.space,gravity pull,forza gravitatoria,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,world.space,moon landing,alunizaxe,spelling doubt: unknown to the dictionary and the frequency list
+word,mk,home.appliances,juicer,сокоцедка,spelling doubt: unknown to the dictionary and the frequency list
+word,mk,home.appliances,water dispenser,диспензер за вода,spelling doubt: unknown to the dictionary and the frequency list
+word,mk,study.office_tech,desk lamp,бирошка ламба,spelling doubt: unknown to the dictionary and the frequency list
+word,mk,life.clothing,dungarees,ританки,spelling doubt: unknown to the dictionary and the frequency list
+word,mk,study.verbs_motion,lurk,демнам,spelling doubt: unknown to the dictionary and the frequency list
+word,mk,study.verbs_motion,sprawl,се излегнувам,spelling doubt: unknown to the dictionary and the frequency list

@@ -1674,7 +1674,7 @@ class AppLocalizationsIs extends AppLocalizations {
   String get themeLight => 'Ljóst';
 
   @override
-  String get themeDark => 'Dökkt';
+  String get themeDark => 'Mjúkt';
 
   @override
   String get themeSystem => 'Kerfi';
@@ -2788,7 +2788,7 @@ class AppLocalizationsIs extends AppLocalizations {
       'Veldu tungumál fyrir allt forritið. Heitin eru sýnd á eigin tungumáli.';
 
   @override
-  String get settingsThemeHint => 'Ljóst, dökkt eða eftir kerfinu';
+  String get settingsThemeHint => 'Veldu þema';
 
   @override
   String settingsDecrease(String setting) {
@@ -3913,7 +3913,8 @@ class AppLocalizationsIs extends AppLocalizations {
   String get soundsWithFocus => 'Spila í einbeitingarlotum';
 
   @override
-  String get soundsWithFocusHint => 'Blandan þín byrjar með einbeitingarlotu og gerir hlé í hléum.';
+  String get soundsWithFocusHint =>
+      'Hljóðin sem þú valdir fara í gang þegar lotan hefst og þagna í hléum.';
 
   @override
   String get soundsSavedMixes => 'Vistaðar blöndur';
@@ -4317,12 +4318,6 @@ class AppLocalizationsIs extends AppLocalizations {
   @override
   String get faqSoundsA =>
       'Kveiktu á allt að sex raunverulegum upptökum, stilltu hljóðstyrk hverrar og vistaðu blönduna með heiti. Þær spilast áfram í bakgrunni og svefntímastillir getur stöðvað þær. Engin tónlist er notuð.';
-
-  @override
-  String get faqReadingQ => 'Hvernig les ég mína eigin texta?';
-
-  @override
-  String get faqReadingA => 'Opnaðu Lestrarstofuna, bættu við texta eða skrá og lestu á þinn hátt. Pikkaðu á setningu til að heyra hana og vista sem spjald. Hljóðlát náttúruhljóð geta spilað á meðan þú lest.';
 
   @override
   String get faqCalendarQ => 'Getur dagatalið sýnt Hijri-dagsetningar?';
@@ -5525,4 +5520,11 @@ class AppLocalizationsIs extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Sjálfgefin mynd';
+
+  @override
+  String get faqReadingQ => 'Hvernig les ég mína eigin texta?';
+
+  @override
+  String get faqReadingA =>
+      'Opnaðu Lestrarstofuna, bættu við texta eða skrá og lestu á þinn hátt. Pikkaðu á setningu til að heyra hana og vista sem spjald. Hljóðlát náttúruhljóð geta spilað á meðan þú lest.';
 }

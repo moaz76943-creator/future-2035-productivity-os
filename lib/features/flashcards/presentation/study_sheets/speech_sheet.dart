@@ -38,7 +38,7 @@ class _SpeechSheetState extends ConsumerState<_SpeechSheet> {
     if (!mounted) return;
     setState(
       () => _testError = switch (r) {
-        TtsResult.ok || TtsResult.empty => null,
+        TtsResult.ok || TtsResult.stopped || TtsResult.empty => null,
         TtsResult.languageUnavailable => l10n.flashcardsTtsLanguageUnavailable,
         TtsResult.unavailable => l10n.flashcardsTtsUnavailable,
       },
@@ -250,9 +250,14 @@ class _SliderRow extends StatelessWidget {
           Row(
             children: [
               Expanded(child: Text(label, style: context.text.titleSmall)),
-              Text(
-                display(v),
-                style: context.text.titleMedium?.copyWith(color: hue, fontWeight: FontWeight.w700),
+              Flexible(
+                child: Text(
+                  display(v),
+                  style: context.text.titleMedium?.copyWith(
+                    color: hue,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
               ),
             ],
           ),

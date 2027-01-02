@@ -1670,7 +1670,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get assistantApiKeyStored => 'Надёжно хранится на этом устройстве';
 
   @override
-  String get assistantHttpsOnly => 'Допускаются только адреса HTTPS';
+  String get assistantHttpsOnly => 'Укажите адрес HTTPS без ключей и паролей';
 
   @override
   String get assistantConsentTitle => 'Отправить это ИИ-провайдеру?';
@@ -1724,7 +1724,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get themeLight => 'Светлая';
 
   @override
-  String get themeDark => 'Тёмная';
+  String get themeDark => 'Мягкая';
 
   @override
   String get themeSystem => 'Системная';
@@ -2873,7 +2873,7 @@ class AppLocalizationsRu extends AppLocalizations {
       'Выберите язык всего приложения. Названия показаны на своих языках.';
 
   @override
-  String get settingsThemeHint => 'Светлая, тёмная или как в системе';
+  String get settingsThemeHint => 'Выберите тему';
 
   @override
   String settingsDecrease(String setting) {
@@ -3293,7 +3293,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get focusPlanAutoBreaks => 'Начинать перерывы автоматически';
 
   @override
-  String get focusPlanAutoFocus => 'Начинать фокус после перерыва';
+  String get focusPlanAutoFocus => 'Автоматически начинать сеанс после перерыва';
 
   @override
   String get focusPlanSave => 'Сохранить план';
@@ -4012,10 +4012,11 @@ class AppLocalizationsRu extends AppLocalizations {
   String get errorLogClear => 'Очистить';
 
   @override
-  String get soundsWithFocus => 'Включать во время фокус-сессий';
+  String get soundsWithFocus => 'Включать звуки во время сеанса';
 
   @override
-  String get soundsWithFocusHint => 'Микс запускается с сессией и замолкает на перерывах.';
+  String get soundsWithFocusHint =>
+      'Выбранные звуки включаются в начале сеанса и затихают на время перерывов.';
 
   @override
   String get soundsSavedMixes => 'Сохранённые миксы';
@@ -4425,12 +4426,6 @@ class AppLocalizationsRu extends AppLocalizations {
   @override
   String get faqSoundsA =>
       'Включите до шести настоящих записей, настройте громкость каждой и сохраните микс под именем. Они играют в фоне, а таймер сна может их остановить. Музыки нет.';
-
-  @override
-  String get faqReadingQ => 'Как читать свои тексты?';
-
-  @override
-  String get faqReadingA => 'Откройте студию чтения, добавьте текст или файл и читайте по-своему. Нажмите на предложение, чтобы послушать его и сохранить как карточку. Во время чтения могут звучать тихие звуки природы.';
 
   @override
   String get faqCalendarQ => 'Показывает ли календарь даты по хиджре?';
@@ -5643,4 +5638,11 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Картинка по умолчанию';
+
+  @override
+  String get faqReadingQ => 'Как читать свои тексты?';
+
+  @override
+  String get faqReadingA =>
+      'Откройте студию чтения, добавьте текст или файл и читайте по-своему. Нажмите на предложение, чтобы послушать его и сохранить как карточку. Во время чтения могут звучать тихие звуки природы.';
 }

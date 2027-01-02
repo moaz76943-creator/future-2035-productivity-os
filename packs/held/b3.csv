@@ -1,0 +1,495 @@
+kind,lang,branch,en,word,reason
+word,ca,world.birds_insects,cockroach,escarabat,same word as another concept in the topic
+concept,-,world.buildings_places,court,court,screen: content rules
+word,nb,world.buildings_places,palace,slott,same word as another concept in the topic
+word,lv,world.buildings_places,palace,pils,same word as another concept in the topic
+concept,-,world.buildings_places,prison,prison,screen: content rules
+concept,-,world.buildings_places,warehouse,warehouse,screen: content rules
+word,fil,world.geography,jungle,gubat,same word as another concept in the topic
+word,nb,world.plants_trees,shrub,busk,same word as another concept in the topic
+word,ca,world.plants_trees,shrub,arbust,same word as another concept in the topic
+word,sk,world.plants_trees,shrub,krík,same word as another concept in the topic
+word,da,world.plants_trees,shrub,busk,same word as another concept in the topic
+word,lv,world.plants_trees,shrub,krūms,same word as another concept in the topic
+word,sl,world.plants_trees,shrub,grm,same word as another concept in the topic
+word,lt,world.plants_trees,shrub,krūmas,same word as another concept in the topic
+word,fil,world.plants_trees,shrub,palumpong,same word as another concept in the topic
+word,sk,world.hotel_tourism,tour guide,sprievodca,same word as another concept in the topic
+word,lv,world.hotel_tourism,tour guide,gids,same word as another concept in the topic
+word,lt,world.hotel_tourism,tour guide,gidas,same word as another concept in the topic
+word,fil,study.verbs_daily,go shopping,mamili,same word as another concept in the topic
+word,ca,study.verbs_mind,remind,recordar,same word as another concept in the topic
+word,ca,study.verbs_mind,expect,esperar,same word as another concept in the topic
+word,lt,study.verbs_mind,expect,tikėtis,same word as another concept in the topic
+word,fil,study.verbs_mind,expect,umasa,same word as another concept in the topic
+word,da,study.verbs_motion,bounce,hoppe,same word as another concept in the topic
+word,ca,study.verbs_motion,spin,girar,same word as another concept in the topic
+word,da,study.verbs_motion,spin,dreje,same word as another concept in the topic
+word,fil,study.science_lab,electric current,kuryente,same word as another concept in the topic
+word,ca,study.science_lab,lens,lent,blocked by content rules
+word,sl,world.common_01,different,drugačen,blocked by content rules
+word,fil,world.directions,vertical,patayo,same word as another concept in the topic
+word,sl,world.farm_pets,cowshed,hlev,same word as another concept in the topic
+word,nb,study.adjectives,tedious,kjedelig,same word as another concept in the topic
+word,ca,study.adjectives,tedious,avorrit,same word as another concept in the topic
+word,sk,study.adjectives,tedious,nudný,same word as another concept in the topic
+word,da,study.adjectives,tedious,kedelig,same word as another concept in the topic
+word,lv,study.adjectives,tedious,garlaicīgs,same word as another concept in the topic
+word,sl,study.adjectives,tedious,dolgočasen,same word as another concept in the topic
+word,lt,study.adjectives,tedious,nuobodus,same word as another concept in the topic
+word,fil,study.adjectives,tedious,nakakabagot,same word as another concept in the topic
+word,ca,study.numbers_time,chronology,cronologia,same word as another concept in the topic
+word,fil,study.opposites,careless,pabaya,same word as another concept in the topic
+word,sk,study.opposites,thorough,dôkladný,same word as another concept in the topic
+word,sl,study.phone_comm,emergency number,številka za klic v sili,not a short term
+word,nb,study.prepositions,beyond,utenfor,same word as another concept in the topic
+word,sk,study.prepositions,beyond,za,same word as another concept in the topic
+word,lv,study.prepositions,beyond,aiz,same word as another concept in the topic
+word,lt,study.prepositions,beyond,už,same word as another concept in the topic
+word,nb,study.prepositions,over,over,same word as another concept in the topic
+word,ca,study.prepositions,over,sobre,same word as another concept in the topic
+word,sk,study.prepositions,over,nad,same word as another concept in the topic
+word,da,study.prepositions,over,over,same word as another concept in the topic
+word,lv,study.prepositions,over,virs,same word as another concept in the topic
+word,sl,study.prepositions,over,nad,same word as another concept in the topic
+word,lt,study.prepositions,over,virš,same word as another concept in the topic
+word,fil,study.prepositions,over,sa ibabaw ng,same word as another concept in the topic
+word,nb,study.questions_pron,anyone,noen,same word as another concept in the topic
+word,da,study.questions_pron,anyone,nogen,same word as another concept in the topic
+word,lt,study.questions_pron,anyone,bet kas,blocked by content rules
+word,sl,study.questions_pron,others,drugi,blocked by content rules
+word,nb,study.questions_pron,ours,vår,same word as another concept in the topic
+word,ca,study.questions_pron,ours,nostre,same word as another concept in the topic
+word,sk,study.questions_pron,ours,náš,same word as another concept in the topic
+word,da,study.questions_pron,ours,vores,same word as another concept in the topic
+word,lv,study.questions_pron,ours,mūsu,same word as another concept in the topic
+word,sl,study.questions_pron,ours,naš,same word as another concept in the topic
+word,lt,study.questions_pron,ours,mūsų,same word as another concept in the topic
+word,nb,study.questions_pron,theirs,deres,same word as another concept in the topic
+word,ca,study.questions_pron,theirs,seu,same word as another concept in the topic
+word,sk,study.questions_pron,theirs,ich,same word as another concept in the topic
+word,da,study.questions_pron,theirs,deres,same word as another concept in the topic
+word,lv,study.questions_pron,theirs,viņu,same word as another concept in the topic
+word,sl,study.questions_pron,theirs,njihov,same word as another concept in the topic
+word,lt,study.questions_pron,theirs,jų,same word as another concept in the topic
+word,nb,study.grammar_links,furthermore,dessuten,same word as another concept in the topic
+word,ca,study.grammar_links,furthermore,a més a més,not a short term
+word,da,study.grammar_links,furthermore,endvidere,same word as another concept in the topic
+word,sl,study.grammar_links,furthermore,nadalje,same word as another concept in the topic
+word,lt,study.grammar_links,firstly,pirma,same word as another concept in the topic
+concept,-,world.jobs_sports,soldier,soldier,screen: politics
+word,nb,world.plants_trees,sapling,ungtre,spelling doubt: unknown to the dictionary and the frequency list
+word,nb,world.airport,connecting flight,forbindelsesfly,spelling doubt: unknown to the dictionary and the frequency list
+word,nb,world.airport,flight number,flynummer,spelling doubt: unknown to the dictionary and the frequency list
+word,nb,world.environment,landfill,søppelfyllinge,spelling doubt: unknown to the dictionary and the frequency list
+word,nb,study.computing,logout,utlogging,spelling doubt: unknown to the dictionary and the frequency list
+word,nb,study.exams_study,exam hall,eksamensrom,spelling doubt: unknown to the dictionary and the frequency list
+word,nb,study.phone_comm,lock screen,låseskjerm,spelling doubt: unknown to the dictionary and the frequency list
+word,nb,study.phone_comm,phone screen,telefonskjerm,spelling doubt: unknown to the dictionary and the frequency list
+word,ca,world.materials,polyester,poliéster,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.birds_insects,cuckoo,kukučka,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.birds_insects,firefly,svätojánska muška,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.birds_insects,flamingo,plameniak,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.birds_insects,hummingbird,kolibrík,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.birds_insects,kingfisher,rybárik,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.birds_insects,termite,termit,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.birds_insects,woodpecker,ďateľ,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.buildings_places,petrol station,benzínová pumpa,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.city_directions,roundabout,kruhový objazd,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.geography,equator,rovník,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.geography,latitude,zemepisná šírka,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.geography,longitude,zemepisná dĺžka,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.geography,hemisphere,pologuľa,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.nature_weather,cloudy,oblačný,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.nature_weather,drizzle,mrholenie,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.nature_weather,hail,krupobitie,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.nature_weather,heatwave,vlna horúčav,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.nature_weather,cyclone,cyklón,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.plants_trees,sapling,sadenica,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.plants_trees,jasmine,jazmín,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.materials,brass,mosadz,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.materials,granite,granit,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.materials,nylon,nylon,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.materials,polyester,polyester,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.materials_shop,jeweler,klenotník,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.materials_shop,wholesaler,veľkoobchodník,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.airport,connecting flight,prestupný let,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.airport,hand luggage,príručná batožina,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.airport,turbulence,turbulencia,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.verbs_mind,suspect,podozrievať,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.verbs_motion,crawl,plaziť sa,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.verbs_motion,kneel,kľaknúť,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.verbs_motion,roll,kotúľať,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.science_lab,chemical,chemikália,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.science_lab,evaporation,vyparovanie,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.science_lab,melting,topenie,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.subjects,algebra,algebra,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.subjects,archaeology,archeológia,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.subjects,botany,botanika,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.subjects,geology,geológia,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.subjects,journalism,žurnalistika,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.subjects,trigonometry,trigonometria,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.subjects,zoology,zoológia,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.directions,horizontal,vodorovný,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.environment,compost,kompost,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.environment,greenhouse effect,skleníkový efekt,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.environment,ozone layer,ozónová vrstva,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.environment,renewable energy,obnoviteľná energia,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.environment,noise pollution,hlukové znečistenie,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.environment,deforestation,odlesňovanie,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.farm,sickle,kosák,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.farm,sugarcane,cukrová trstina,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.farm,pesticide,pesticíd,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.farm_pets,stable,stajňa,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.farm_pets,cowshed,kravín,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.adjectives,messy,neporiadny,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.adjectives,stressful,stresujúci,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.computing,logout,odhlásenie,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.computing,cyber security,kybernetická bezpečnosť,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.exams_study,entrance exam,prijímacia skúška,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.exams_study,study group,študijná skupina,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.numbers_time,chronology,chronológia,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.numbers_time,sporadic,sporadický,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.office_tech,binder,zakladač,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.office_tech,conference call,telefonická konferencia,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.office_tech,mouse pad,podložka pod myš,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.office_tech,power strip,rozvodka,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.opposites,ambiguous,nejednoznačný,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.opposites,careless,neopatrný,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.opposites,conventional,konvenčný,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.opposites,superficial,povrchný,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.opposites,destructive,ničivý,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.phone_comm,emergency number,tiesňové číslo,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.phone_comm,lock screen,zamknutá obrazovka,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,study.media_news,hashtag,hashtag,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.jobs_sports,cleaner,upratovač,spelling doubt: unknown to the dictionary and the frequency list
+word,sk,world.jobs_sports,security guard,ochranka,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.birds_insects,cockroach,kakerlak,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.birds_insects,firefly,ildflue,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.birds_insects,hummingbird,kolibri,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.birds_insects,kingfisher,isfugl,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.birds_insects,nightingale,nattergal,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.birds_insects,scorpion,skorpion,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.birds_insects,seagull,måge,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.birds_insects,termite,termit,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.birds_insects,wasp,hveps,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.birds_insects,woodpecker,spætte,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.buildings_places,skyscraper,skyskraber,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.city_directions,bus stop,busstoppested,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.city_directions,pedestrian,fodgænger,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.geography,glacier,gletsjer,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.geography,longitude,længdegrad,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.nature_weather,cloudy,skyet,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.nature_weather,drizzle,støvregn,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.nature_weather,windy,blæsende,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.nature_weather,sandstorm,sandstorm,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.nature_weather,heatwave,hedebølge,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.nature_weather,cyclone,cyklon,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.plants_trees,sunflower,solsikke,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.plants_trees,tulip,tulipan,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.plants_trees,orchid,orkidé,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.plants_trees,vine,vinranke,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.materials_shop,packing,pakning,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.materials_shop,shop owner,butiksejer,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.materials_shop,wholesaler,grossist,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.airport,cabin crew,kabinepersonale,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.airport,connecting flight,forbindelsesfly,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.airport,economy class,økonomiklasse,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.airport,business class,businessklasse,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.airport,flight number,flynummer,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.airport,hand luggage,håndbagage,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.airport,seat number,sædenummer,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.airport,control tower,kontroltårn,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.hotel_tourism,tour guide,rejseleder,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.hotel_tourism,room service,roomservice,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.hotel_tourism,hotel manager,hoteldirektør,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.verbs_mind,suspect,mistænke,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.verbs_motion,kneel,knæle,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.school,recess,frikvarter,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.school,school bus,skolebus,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.school,sports day,idrætsdag,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.science_lab,evaporation,fordampning,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.science_lab,melting,smeltning,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.science_lab,prism,prisme,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.science_lab,sound wave,lydbølge,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.subjects,algebra,algebra,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.subjects,botany,botanik,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.subjects,trigonometry,trigonometri,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.subjects,zoology,zoologi,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.directions,vector,vektor,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.environment,compost,kompost,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.environment,greenhouse effect,drivhuseffekt,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.environment,landfill,lossepladss,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.environment,ozone layer,ozonlag,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.environment,water pollution,vandforurening,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.environment,noise pollution,støjforurening,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.environment,deforestation,skovrydning,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.farm,sugarcane,sukkerrør,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.farm,pesticide,pesticid,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.farm_pets,cowshed,kostald,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.computing,search engine,søgemaskine,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.computing,mobile app,mobilapp,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.computing,cyber security,cybersikkerhed,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.exams_study,exam hall,eksamenslokale,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.exams_study,study group,studiegruppe,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.exams_study,study plan,studieplan,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.numbers_time,chronology,kronologi,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.numbers_time,punctuality,punktlighed,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.office_tech,binder,ringbind,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.office_tech,conference call,telefonmøde,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.office_tech,mouse pad,musemåtte,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.office_tech,power strip,stikdåse,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.opposites,ambiguous,tvetydig,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.opposites,careless,skødesløs,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.phone_comm,emergency number,nødnummer,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.phone_comm,group chat,gruppechat,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.phone_comm,lock screen,låseskærm,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.phone_comm,phone screen,telefonskærm,spelling doubt: unknown to the dictionary and the frequency list
+word,da,study.media_news,hashtag,hashtag,spelling doubt: unknown to the dictionary and the frequency list
+word,da,world.jobs_sports,cleaner,rengøringsassistent,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.birds_insects,cockroach,tarakāns,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.birds_insects,firefly,jāņtārpiņš,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.birds_insects,flamingo,flamings,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.birds_insects,kingfisher,zivju dzenītis,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.birds_insects,termite,termīts,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.birds_insects,wasp,lapsene,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.buildings_places,fort,forts,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.buildings_places,skyscraper,debesskrāpis,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.city_directions,highway,automaģistrāle,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.geography,equator,ekvators,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.plants_trees,sapling,stādiņš,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.plants_trees,sunflower,saulespuķe,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.plants_trees,tulip,tulpe,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.plants_trees,orchid,orhideja,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.plants_trees,vine,vīnogulājs,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.plants_trees,jasmine,jasmīns,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.materials,brass,misiņš,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.materials,nylon,neilons,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.materials,polyester,poliesters,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.materials_shop,bracelet,aproce,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.materials_shop,jeweler,juvelieris,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.materials_shop,packing,iepakošana,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.materials_shop,wholesaler,vairumtirgotājs,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.airport,connecting flight,pārsēšanās reiss,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.airport,turbulence,turbulence,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.verbs_daily,get dressed,apģērbties,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.verbs_daily,have breakfast,brokastot,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.verbs_motion,bend,saliekt,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.verbs_motion,bounce,atlēkt,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.verbs_motion,kneel,nometies ceļos,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.verbs_motion,roll,ripot,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.verbs_motion,shake,kratīt,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.school,recess,starpbrīdis,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.science_lab,chemical,ķīmiska viela,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.science_lab,evaporation,iztvaikošana,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.science_lab,melting,kušana,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.subjects,algebra,algebra,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.subjects,botany,botānika,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.subjects,geology,ģeoloģija,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.subjects,trigonometry,trigonometrija,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.subjects,zoology,zooloģija,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.common_01,human,cilvēcisks,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.common_01,local,vietējs,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.directions,horizontal,horizontāls,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.directions,vertical,vertikāls,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.directions,linear,lineārs,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.directions,northeast,ziemeļaustrumi,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.directions,southwest,dienvidrietumi,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.environment,compost,komposts,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.environment,greenhouse effect,siltumnīcefekts,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.environment,renewable energy,atjaunojamā enerģija,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.environment,deforestation,mežu izciršana,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.farm,plough,arkls,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.farm,sickle,sirpis,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.farm,sugarcane,cukurniedre,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.farm,pesticide,pesticīds,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.adjectives,messy,nekārtīgs,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.adjectives,stressful,stresains,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.computing,logout,izrakstīšanās,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.computing,username,lietotājvārds,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.computing,search engine,meklētājprogramma,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.computing,cyber security,kiberdrošība,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.computing,paste,ielīmēt,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.exams_study,entrance exam,iestājeksāmens,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.numbers_time,chronology,hronoloģija,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.numbers_time,sporadic,sporādisks,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.numbers_time,punctuality,punktualitāte,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.office_tech,conference call,telefonkonference,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.office_tech,mouse pad,peles paliktnis,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.office_tech,power strip,pagarinātājs,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.opposites,ambiguous,neviennozīmīgs,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.opposites,careless,neuzmanīgs,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.opposites,concise,kodolīgs,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.opposites,conventional,konvencionāls,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.opposites,innovative,inovatīvs,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.opposites,theoretical,teorētisks,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.opposites,superficial,virspusējs,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.opposites,destructive,postošs,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.phone_comm,group chat,grupas tērzēšana,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.phone_comm,lock screen,bloķēšanas ekrāns,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.media_news,hashtag,haštegs,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,study.media_news,share,kopīgot,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.birds_insects,cockroach,ščurek,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.birds_insects,cuckoo,kukavica,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.birds_insects,firefly,kresnica,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.birds_insects,flamingo,plamenec,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.birds_insects,hummingbird,kolibri,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.birds_insects,kingfisher,vodomec,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.birds_insects,termite,termit,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.birds_insects,woodpecker,žolna,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.geography,cliff,pečina,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.geography,jungle,džungla,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.geography,equator,ekvator,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.geography,hemisphere,polobla,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.nature_weather,drizzle,pršenje,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.nature_weather,windy,vetroven,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.nature_weather,cyclone,ciklon,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.plants_trees,sapling,sadika,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.plants_trees,lily,lilija,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.plants_trees,orchid,orhideja,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.materials,brass,medenina,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.materials,gravel,gramoz,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.materials,nylon,najlon,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.materials,polyester,poliester,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.materials_shop,jeweler,draguljar,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.materials_shop,wholesaler,veletrgovec,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.airport,cabin crew,kabinsko osebje,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.airport,turbulence,turbulenca,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.hotel_tourism,room service,sobna strežba,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.verbs_daily,brush teeth,ščetkati zobe,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.verbs_daily,have breakfast,zajtrkovati,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.verbs_daily,wash dishes,pomivati posodo,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.verbs_mind,regret,obžalovati,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.verbs_motion,bend,upogniti,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.verbs_motion,bounce,odskočiti,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.verbs_motion,crawl,plaziti,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.verbs_motion,kick,brcniti,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.verbs_motion,kneel,pokleknuti,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.verbs_motion,roll,kotaliti,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.verbs_motion,shake,tresti,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.verbs_motion,wander,tavati,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.science_lab,chemical,kemikalija,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.science_lab,evaporation,izparevanje,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.subjects,algebra,algebra,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.subjects,geology,geologija,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.subjects,trigonometry,trigonometrija,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.common_01,local,lokalen,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.common_01,public,javen,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.common_01,social,socialen,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.directions,horizontal,vodoraven,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.directions,vertical,navpičen,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.directions,linear,linearen,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.environment,compost,kompost,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.environment,ozone layer,ozonski plašč,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.environment,renewable energy,obnovljiva energija,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.environment,noise pollution,hrupno onesnaženje,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.farm,sickle,srp,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.farm,pesticide,pesticid,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.adjectives,stressful,stresen,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.computing,logout,odjava,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.computing,cyber security,kibernetska varnost,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.computing,paste,prilepiti,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.exams_study,exam hall,izpitna dvorana,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.numbers_time,chronology,kronologija,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.numbers_time,sporadic,sporadičen,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.office_tech,mouse pad,podloga za miško,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.office_tech,power strip,razdelilnik,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.opposites,ambiguous,dvoumen,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.opposites,concise,jedrnat,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.opposites,conventional,konvencionalen,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.opposites,theoretical,teoretičen,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.opposites,superficial,površen,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,study.media_news,hashtag,heštag,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.birds_insects,cockroach,tarakonas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.birds_insects,firefly,jonvabalis,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.birds_insects,flamingo,flamingas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.birds_insects,termite,termitas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.birds_insects,wasp,vapsva,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.city_directions,suburb,priemiestis,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.city_directions,pedestrian,pėstysis,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.geography,cliff,skardis,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.geography,equator,pusiaujas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.nature_weather,cloudy,debesuotas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.nature_weather,drizzle,dulksna,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.nature_weather,windy,vėjuotas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.plants_trees,sapling,sodinukas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.plants_trees,sunflower,saulėgrąža,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.plants_trees,orchid,orchidėja,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.plants_trees,vine,vynmedis,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.plants_trees,jasmine,jazminas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.materials,nylon,nailonas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.materials,polyester,poliesteris,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.materials_shop,packing,pakavimas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.materials_shop,wholesaler,didmenininkas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.airport,turbulence,turbulencija,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.verbs_motion,bounce,atšokti,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.verbs_motion,crawl,šliaužti,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.verbs_motion,kick,spirti,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.verbs_motion,kneel,klaupti,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.verbs_motion,roll,ridenti,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.verbs_motion,shake,purtyti,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.science_lab,evaporation,garavimas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.science_lab,prism,prizmė,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.subjects,botany,botanika,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.subjects,geology,geologija,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.subjects,trigonometry,trigonometrija,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.subjects,zoology,zoologija,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.directions,southwest,pietvakariai,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.environment,compost,kompostas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.environment,renewable energy,atsinaujinanti energija,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.farm,sickle,pjautuvas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.farm,sugarcane,cukranendrė,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.farm,pesticide,pesticidas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.farm_pets,stable,arklidė,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.farm_pets,cowshed,karvidė,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.adjectives,stressful,stresingas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.adjectives,demanding,reiklus,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.computing,logout,atsijungimas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.computing,cyber security,kibernetinis saugumas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.computing,paste,įklijuoti,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.exams_study,entrance exam,stojamasis egzaminas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.numbers_time,sporadic,sporadiškas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.numbers_time,punctuality,punktualumas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.office_tech,conference call,telefoninė konferencija,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.office_tech,mouse pad,pelės kilimėlis,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.office_tech,power strip,ilgintuvas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.opposites,ambiguous,dviprasmiškas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.opposites,concise,glaustas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.opposites,superficial,paviršutiniškas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.opposites,destructive,destruktyvus,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.phone_comm,lock screen,užrakinimo ekranas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,study.media_news,hashtag,hashtag,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.jobs_sports,cleaner,valytojas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.jobs_sports,security guard,apsaugininkas,spelling doubt: unknown to the dictionary and the frequency list
+word,fil,world.birds_insects,flamingo,flamingo,unverified: no independent check available for this language yet
+word,fil,world.birds_insects,wasp,putakti,unverified: no independent check available for this language yet
+word,fil,world.city_directions,highway,haywey,unverified: no independent check available for this language yet
+word,fil,world.geography,glacier,glasyer,unverified: no independent check available for this language yet
+word,fil,world.geography,oasis,oasis,unverified: no independent check available for this language yet
+word,fil,world.geography,swamp,latian,unverified: no independent check available for this language yet
+word,fil,world.nature_weather,hail,graniso,unverified: no independent check available for this language yet
+word,fil,world.plants_trees,lily,liryo,unverified: no independent check available for this language yet
+word,fil,world.plants_trees,orchid,orkidyas,unverified: no independent check available for this language yet
+word,fil,world.materials,granite,granito,unverified: no independent check available for this language yet
+word,fil,world.materials,gravel,graba,unverified: no independent check available for this language yet
+word,fil,world.materials,zinc,sinc,unverified: no independent check available for this language yet
+word,fil,world.materials,polyester,polyester,unverified: no independent check available for this language yet
+word,fil,world.materials_shop,jeweler,alahero,unverified: no independent check available for this language yet
+word,fil,world.materials_shop,packing,pagbabalot,unverified: no independent check available for this language yet
+word,fil,study.verbs_daily,brush teeth,magsipilyo,unverified: no independent check available for this language yet
+word,fil,study.verbs_mind,surprise,gulatin,unverified: no independent check available for this language yet
+word,fil,study.verbs_motion,bounce,tumalbog,unverified: no independent check available for this language yet
+word,fil,study.science_lab,prism,prisma,unverified: no independent check available for this language yet
+word,fil,study.subjects,algebra,aldyebra,unverified: no independent check available for this language yet
+word,fil,study.subjects,botany,botanika,unverified: no independent check available for this language yet
+word,fil,study.subjects,geometry,heometriya,unverified: no independent check available for this language yet
+word,fil,study.subjects,journalism,peryodismo,unverified: no independent check available for this language yet
+word,fil,study.subjects,trigonometry,trigonometriya,unverified: no independent check available for this language yet
+word,fil,study.subjects,zoology,soolohiya,unverified: no independent check available for this language yet
+word,fil,world.environment,ecosystem,ekosistema,unverified: no independent check available for this language yet
+word,fil,world.farm,pesticide,pestisidyo,unverified: no independent check available for this language yet
+word,fil,study.adjectives,stressful,nakakastress,unverified: no independent check available for this language yet
+word,fil,study.numbers_time,chronology,kronolohiya,unverified: no independent check available for this language yet
+word,fil,study.opposites,thorough,masinsin,unverified: no independent check available for this language yet
+word,fil,world.jobs_sports,cleaner,tagalinis,unverified: no independent check available for this language yet
+word,fil,world.jobs_sports,photographer,litratista,unverified: no independent check available for this language yet

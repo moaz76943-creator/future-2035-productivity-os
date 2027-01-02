@@ -175,6 +175,16 @@ class ListenController extends Notifier<ListenState> {
           state = state.copyWith(playing: false, problem: r);
           return;
         }
+        if (r == TtsResult.stopped) {
+          // Cut short by something outside this loop (another screen's
+          // speech, the engine interrupted): the card was not heard to
+          // the end, so advancing would silently skip what remains of
+          // it. Pause on this card; resume re-reads it whole. Our own
+          // pause/next/stop bump the run first and never reach here.
+          _run++;
+          state = state.copyWith(playing: false);
+          return;
+        }
         await Future<void>.delayed(gap);
         if (stale()) return;
       }
