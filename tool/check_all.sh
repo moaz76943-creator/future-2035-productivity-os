@@ -67,4 +67,8 @@ if [ -f "tool/check_exercise_grading.py" ]; then
   python3 tool/check_exercise_grading.py
 fi
 
+if [ -f "tool/check_release_build_flags.py" ]; then
+  python3 tool/check_release_build_flags.py
+fi
+
 echo "ALL_GUARDRAILS_PASSED"
