@@ -1,0 +1,2164 @@
+{
+  "agent": "muse-agent4",
+  "count": 30,
+  "lang_pair": "ar-en",
+  "native_reviewed": false,
+  "overlap_note": "Overlap with batch GT002+GT021-GT050 is checked automatically in QA (titles, tags, text similarity = 0 exact title/tag overlap). Original graded_texts (GT001, GT003-GT020) are not present in claude-dev; overlap with that original batch cannot be verified and is declared UNKNOWN pending Amal's review.",
+  "overlap_with_batch1": "CHECKED_ZERO_TITLE_TAG_OVERLAP",
+  "overlap_with_original": "UNKNOWN",
+  "proprietary_safe": true,
+  "range": "GT051-GT080",
+  "records": [
+    {
+      "id": "GT051",
+      "lang_pair": "ar-en",
+      "level": "A1",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "في بيتنا.",
+          "answer_en": "In our house.",
+          "question_ar": "أين القطة؟",
+          "question_en": "Where is the cat?"
+        },
+        {
+          "answer_ar": "بيضاء ورمادية.",
+          "answer_en": "White and grey.",
+          "question_ar": "ما لون القطة؟",
+          "question_en": "What colour is the cat?"
+        },
+        {
+          "answer_ar": "بكرة حمراء.",
+          "answer_en": "A red ball.",
+          "question_ar": "بماذا تلعب القطة؟",
+          "question_en": "What does the cat play with?"
+        },
+        {
+          "answer_ar": "في صندوق دافئ.",
+          "answer_en": "In a warm box.",
+          "question_ar": "أين تنام القطة في الليل؟",
+          "question_en": "Where does the cat sleep at night?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "pet_cat",
+        "home_life",
+        "animals_at_home"
+      ],
+      "text_ar": "توجد قطة صغيرة في بيتنا. القطة بيضاء ورمادية. تنام على كرسي ناعم قرب النافذة. في الصباح تشرب الماء وتأكل طعامها. ثم تلعب بكرة حمراء في الحديقة. أختي تحب القطة كثيراً. في الليل تنام القطة في صندوق دافئ.",
+      "text_en": "There is a small cat in our house. The cat is white and grey. It sleeps on a soft chair near the window. In the morning, it drinks water and eats its food. Then it plays with a red ball in the garden. My sister likes the cat very much. At night, the cat sleeps in a warm box.",
+      "title_ar": "قطة في البيت",
+      "title_en": "A Cat in the House",
+      "vocabulary": [
+        {
+          "ar": "قطة",
+          "en": "cat"
+        },
+        {
+          "ar": "بيت",
+          "en": "house"
+        },
+        {
+          "ar": "كرسي",
+          "en": "chair"
+        },
+        {
+          "ar": "نافذة",
+          "en": "window"
+        },
+        {
+          "ar": "حديقة",
+          "en": "garden"
+        },
+        {
+          "ar": "صندوق",
+          "en": "box"
+        }
+      ],
+      "word_count_en": 59
+    },
+    {
+      "id": "GT052",
+      "lang_pair": "ar-en",
+      "level": "A1",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "على الحائط في الصف.",
+          "answer_en": "On the wall in the classroom.",
+          "question_ar": "أين الساعة؟",
+          "question_en": "Where is the clock?"
+        },
+        {
+          "answer_ar": "مستديرة.",
+          "answer_en": "Round.",
+          "question_ar": "ما شكل الساعة؟",
+          "question_en": "What shape is the clock?"
+        },
+        {
+          "answer_ar": "في الساعة التاسعة.",
+          "answer_en": "At nine o'clock.",
+          "question_ar": "متى يبدأ الدرس؟",
+          "question_en": "When does the lesson start?"
+        },
+        {
+          "answer_ar": "في الساعة العاشرة.",
+          "answer_en": "At ten o'clock.",
+          "question_ar": "متى لديهم استراحة؟",
+          "question_en": "When do they have a break?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "classroom_clock",
+        "school_time",
+        "telling_time"
+      ],
+      "text_ar": "توجد ساعة كبيرة على الحائط في صفنا. الساعة مستديرة وبيضاء. أرقامها سوداء وواضحة. يبدأ درسنا في الساعة التاسعة. ننظر إلى الساعة خلال الدرس. في الساعة العاشرة لدينا استراحة قصيرة. يقول المعلم إن الساعة تساعدنا على استخدام وقتنا جيداً.",
+      "text_en": "There is a big clock on the wall in our classroom. The clock is round and white. Its numbers are black and clear. Our lesson starts at nine o'clock. We look at the clock during the lesson. At ten o'clock, we have a short break. The teacher says the clock helps us use our time well.",
+      "title_ar": "ساعة الصف",
+      "title_en": "The Classroom Clock",
+      "vocabulary": [
+        {
+          "ar": "ساعة",
+          "en": "clock"
+        },
+        {
+          "ar": "حائط",
+          "en": "wall"
+        },
+        {
+          "ar": "صف",
+          "en": "classroom"
+        },
+        {
+          "ar": "أرقام",
+          "en": "numbers"
+        },
+        {
+          "ar": "درس",
+          "en": "lesson"
+        },
+        {
+          "ar": "استراحة",
+          "en": "break"
+        }
+      ],
+      "word_count_en": 56
+    },
+    {
+      "id": "GT053",
+      "lang_pair": "ar-en",
+      "level": "A1",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "كل صباح.",
+          "answer_en": "Every morning.",
+          "question_ar": "متى يشرب الكاتب الحليب؟",
+          "question_en": "When does the writer drink milk?"
+        },
+        {
+          "answer_ar": "الأم.",
+          "answer_en": "The mother.",
+          "question_ar": "من يضع الكوب على الطاولة؟",
+          "question_en": "Who puts the glass on the table?"
+        },
+        {
+          "answer_ar": "الخبز والجبن.",
+          "answer_en": "Bread and cheese.",
+          "question_ar": "ماذا يأكل الكاتب مع الحليب؟",
+          "question_en": "What does the writer eat with the milk?"
+        },
+        {
+          "answer_ar": "في المطبخ.",
+          "answer_en": "In the kitchen.",
+          "question_ar": "أين يغسل الكاتب الكوب؟",
+          "question_en": "Where does the writer wash the glass?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "healthy_breakfast",
+        "glass_of_milk",
+        "morning_food"
+      ],
+      "text_ar": "كل صباح أشرب كوباً من الحليب. الحليب طازج وأبيض. تضع أمي الكوب على الطاولة. آكل الخبز والجبن مع الحليب. يساعد الحليب أسناني وعظامي على البقاء قوية. بعد الفطور أغسل الكوب في المطبخ. ثم آخذ حقيبتي وأذهب إلى المدرسة بسعادة.",
+      "text_en": "Every morning, I drink a glass of milk. The milk is fresh and white. My mother puts the glass on the table. I eat bread and cheese with the milk. Milk helps my teeth and bones stay strong. After breakfast, I wash the glass in the kitchen. Then I take my bag and go to school happily.",
+      "title_ar": "كوب من الحليب",
+      "title_en": "A Glass of Milk",
+      "vocabulary": [
+        {
+          "ar": "كوب",
+          "en": "glass"
+        },
+        {
+          "ar": "حليب",
+          "en": "milk"
+        },
+        {
+          "ar": "طاولة",
+          "en": "table"
+        },
+        {
+          "ar": "خبز",
+          "en": "bread"
+        },
+        {
+          "ar": "جبن",
+          "en": "cheese"
+        },
+        {
+          "ar": "مطبخ",
+          "en": "kitchen"
+        }
+      ],
+      "word_count_en": 57
+    },
+    {
+      "id": "GT054",
+      "lang_pair": "ar-en",
+      "level": "A1",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "أزرق.",
+          "answer_en": "Blue.",
+          "question_ar": "ما لون الباب؟",
+          "question_en": "What colour is the door?"
+        },
+        {
+          "answer_ar": "الأب.",
+          "answer_en": "The father.",
+          "question_ar": "من يفتح الباب كل مساء؟",
+          "question_en": "Who opens the door every evening?"
+        },
+        {
+          "answer_ar": "قرب الباب.",
+          "answer_en": "Near the door.",
+          "question_ar": "أين يضعون أحذيتهم؟",
+          "question_en": "Where do they put their shoes?"
+        },
+        {
+          "answer_ar": "يطرقون الباب.",
+          "answer_en": "They knock on the door.",
+          "question_ar": "ماذا يفعل الضيوف؟",
+          "question_en": "What do the guests do?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "blue_door",
+        "house_entrance",
+        "colours_at_home"
+      ],
+      "text_ar": "لبيتنا باب أزرق في الأمام. الباب طويل ونظيف. توجد نافذة صغيرة في الباب. يفتح أبي الباب بمفتاح كل مساء. نضع أحذيتنا قرب الباب. يطرق الضيوف الباب ونرحب بهم بحرارة. أحب اللون الأزرق كثيراً.",
+      "text_en": "Our house has a blue door at the front. The door is tall and clean. There is a small window in the door. My father opens the door with a key every evening. We put our shoes near the door. Guests knock on the door and we welcome them warmly. I like the blue colour very much.",
+      "title_ar": "الباب الأزرق",
+      "title_en": "The Blue Door",
+      "vocabulary": [
+        {
+          "ar": "باب",
+          "en": "door"
+        },
+        {
+          "ar": "أزرق",
+          "en": "blue"
+        },
+        {
+          "ar": "نافذة",
+          "en": "window"
+        },
+        {
+          "ar": "مفتاح",
+          "en": "key"
+        },
+        {
+          "ar": "أحذية",
+          "en": "shoes"
+        },
+        {
+          "ar": "ضيوف",
+          "en": "guests"
+        }
+      ],
+      "word_count_en": 57
+    },
+    {
+      "id": "GT055",
+      "lang_pair": "ar-en",
+      "level": "A1",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "إلى سارة.",
+          "answer_en": "To Sara.",
+          "question_ar": "لمن الرسالة؟",
+          "question_en": "Who is the letter to?"
+        },
+        {
+          "answer_ar": "في بلدة صغيرة قرب البحر.",
+          "answer_en": "In a small town near the sea.",
+          "question_ar": "أين تعيش سارة؟",
+          "question_en": "Where does Sara live?"
+        },
+        {
+          "answer_ar": "بيتها الجديد.",
+          "answer_en": "Her new house.",
+          "question_ar": "عن ماذا يسأل الكاتب سارة؟",
+          "question_en": "What does the writer ask Sara about?"
+        },
+        {
+          "answer_ar": "إلى مكتب البريد.",
+          "answer_en": "To the post office.",
+          "question_ar": "إلى أين سيأخذ الكاتب الرسالة غداً؟",
+          "question_en": "Where will the writer take the letter tomorrow?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "writing_letters",
+        "friend_letter",
+        "post_office"
+      ],
+      "text_ar": "اليوم أكتب رسالة إلى صديقتي سارة. تعيش في بلدة صغيرة قرب البحر. في رسالتي أخبرها عن مدرستي وعائلتي. أسألها عن بيتها الجديد. ثم أضع الرسالة في ظرف أبيض. غداً سآخذها إلى مكتب البريد في الصباح.",
+      "text_en": "Today I write a letter to my friend Sara. She lives in a small town near the sea. In my letter, I tell her about my school and my family. I ask her about her new house. Then I put the letter in a white envelope. Tomorrow I will take it to the post office in the morning.",
+      "title_ar": "رسالة إلى صديقة",
+      "title_en": "A Letter to a Friend",
+      "vocabulary": [
+        {
+          "ar": "رسالة",
+          "en": "letter"
+        },
+        {
+          "ar": "صديقة",
+          "en": "friend"
+        },
+        {
+          "ar": "بلدة",
+          "en": "town"
+        },
+        {
+          "ar": "بحر",
+          "en": "sea"
+        },
+        {
+          "ar": "ظرف",
+          "en": "envelope"
+        },
+        {
+          "ar": "مكتب البريد",
+          "en": "post office"
+        }
+      ],
+      "word_count_en": 58
+    },
+    {
+      "id": "GT056",
+      "lang_pair": "ar-en",
+      "level": "A1",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "الأم.",
+          "answer_en": "The mother.",
+          "question_ar": "من اشترى الحذاء الجديد؟",
+          "question_en": "Who bought the new shoes?"
+        },
+        {
+          "answer_ar": "أسود.",
+          "answer_en": "Black.",
+          "question_ar": "ما لون الحذاء؟",
+          "question_en": "What colour are the shoes?"
+        },
+        {
+          "answer_ar": "إلى المدرسة.",
+          "answer_en": "To school.",
+          "question_ar": "إلى أين يذهب الكاتب بالحذاء كل يوم؟",
+          "question_en": "Where does the writer wear the shoes every day?"
+        },
+        {
+          "answer_ar": "تحت السرير.",
+          "answer_en": "Under the bed.",
+          "question_ar": "أين يضع الكاتب الحذاء في الليل؟",
+          "question_en": "Where does the writer put the shoes at night?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "new_shoes",
+        "clothes_and_shoes",
+        "daily_wear"
+      ],
+      "text_ar": "أمس اشترت أمي الحذاء الجديد لي. الحذاء أسود ومريح. أرتديه عند الذهاب إلى المدرسة كل يوم. يناسب قدميّ جيداً. في المساء أنظفه بقطعة قماش ناعمة. أضعه تحت سريري في الليل. أمشي وأركض به بسعادة مع أصدقائي في الحديقة.",
+      "text_en": "Yesterday my mother bought new shoes for me. The shoes are black and comfortable. I wear them to school every day. They fit my feet very well. In the evening, I clean them with a soft cloth. I put them under my bed at night. I walk and run in them happily with my friends in the park.",
+      "title_ar": "حذائي الجديد",
+      "title_en": "My New Shoes",
+      "vocabulary": [
+        {
+          "ar": "حذاء",
+          "en": "shoes"
+        },
+        {
+          "ar": "أم",
+          "en": "mother"
+        },
+        {
+          "ar": "مدرسة",
+          "en": "school"
+        },
+        {
+          "ar": "قدمان",
+          "en": "feet"
+        },
+        {
+          "ar": "قماش",
+          "en": "cloth"
+        },
+        {
+          "ar": "سرير",
+          "en": "bed"
+        }
+      ],
+      "word_count_en": 58
+    },
+    {
+      "id": "GT057",
+      "lang_pair": "ar-en",
+      "level": "A1",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "هذا الصباح.",
+          "answer_en": "This morning.",
+          "question_ar": "متى سقط الثلج؟",
+          "question_en": "When did the snow fall?"
+        },
+        {
+          "answer_ar": "بيضاء.",
+          "answer_en": "White.",
+          "question_ar": "ما لون الشوارع والأشجار؟",
+          "question_en": "What colour were the streets and trees?"
+        },
+        {
+          "answer_ar": "رجل ثلج صغيراً.",
+          "answer_en": "A small snowman.",
+          "question_ar": "ماذا صنعوا في الحديقة؟",
+          "question_en": "What did they make in the garden?"
+        },
+        {
+          "answer_ar": "شاياً ساخناً.",
+          "answer_en": "Hot tea.",
+          "question_ar": "ماذا شربوا لاحقاً؟",
+          "question_en": "What did they drink later?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "snow_morning",
+        "winter_weather",
+        "snowman_fun"
+      ],
+      "text_ar": "هذا الصباح سقط الثلج على بلدتنا. كانت الشوارع والأشجار بيضاء. ارتديت معطفي الدافئ وقفازيّ. صنعت أنا وأخي رجل ثلج صغيراً في الحديقة. استخدمنا الحجارة لعينيه. لاحقاً شربنا شاياً ساخناً في البيت. بدا الثلج جميلاً جداً في ضوء الصباح الناعم اليوم.",
+      "text_en": "This morning, snow fell on our town. The streets and trees were white. I put on my warm coat and gloves. My brother and I made a small snowman in the garden. We used stones for its eyes. Later, we drank hot tea at home. The snow looked very beautiful in the soft morning light today.",
+      "title_ar": "ثلج في الصباح",
+      "title_en": "Snow in the Morning",
+      "vocabulary": [
+        {
+          "ar": "ثلج",
+          "en": "snow"
+        },
+        {
+          "ar": "بلدة",
+          "en": "town"
+        },
+        {
+          "ar": "معطف",
+          "en": "coat"
+        },
+        {
+          "ar": "قفازان",
+          "en": "gloves"
+        },
+        {
+          "ar": "رجل ثلج",
+          "en": "snowman"
+        },
+        {
+          "ar": "شاي",
+          "en": "tea"
+        }
+      ],
+      "word_count_en": 56
+    },
+    {
+      "id": "GT058",
+      "lang_pair": "ar-en",
+      "level": "A1",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "في غرفة الكاتب.",
+          "answer_en": "In the writer's room.",
+          "question_ar": "أين صندوق الألعاب؟",
+          "question_en": "Where is the toy box?"
+        },
+        {
+          "answer_ar": "كرات وسيارات ودمى.",
+          "answer_en": "Balls, cars, and dolls.",
+          "question_ar": "ماذا يوجد داخل الصندوق؟",
+          "question_en": "What is inside the box?"
+        },
+        {
+          "answer_ar": "بسيارة صفراء.",
+          "answer_en": "A yellow car.",
+          "question_ar": "بماذا يلعب الأخ الصغير؟",
+          "question_en": "What does the little brother play with?"
+        },
+        {
+          "answer_ar": "في الصندوق من جديد.",
+          "answer_en": "Back in the box.",
+          "question_ar": "أين يضعون الألعاب بعد اللعب؟",
+          "question_en": "Where do they put the toys after playing?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "toy_box",
+        "childrens_room",
+        "tidy_room"
+      ],
+      "text_ar": "يوجد صندوق ألعاب كبير في غرفتي. داخل الصندوق توجد كرات وسيارات ودمى. كل مساء ألعب بألعابي على الأرض. أخي الصغير يلعب بسيارة صفراء. بعد اللعب نعيد كل الألعاب إلى الصندوق. تبقى غرفتنا نظيفة جداً ومرتبة كل يوم.",
+      "text_en": "There is a big toy box in my room. Inside the box, there are balls, cars, and dolls. Every evening, I play with my toys on the floor. My little brother plays with a yellow car. After playing, we put all the toys back in the box. Our room stays very clean and tidy every day.",
+      "title_ar": "صندوق الألعاب",
+      "title_en": "The Toy Box",
+      "vocabulary": [
+        {
+          "ar": "صندوق ألعاب",
+          "en": "toy box"
+        },
+        {
+          "ar": "غرفة",
+          "en": "room"
+        },
+        {
+          "ar": "كرات",
+          "en": "balls"
+        },
+        {
+          "ar": "سيارات",
+          "en": "cars"
+        },
+        {
+          "ar": "دمى",
+          "en": "dolls"
+        },
+        {
+          "ar": "أرض",
+          "en": "floor"
+        }
+      ],
+      "word_count_en": 56
+    },
+    {
+      "id": "GT059",
+      "lang_pair": "ar-en",
+      "level": "A2",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "يوم الجمعة الماضي.",
+          "answer_en": "Last Friday.",
+          "question_ar": "متى فقد عمر مفتاحه؟",
+          "question_en": "When did Omar lose his key?"
+        },
+        {
+          "answer_ar": "في حقيبته وفي جيوبه.",
+          "answer_en": "In his bag and in his pockets.",
+          "question_ar": "أين بحث عمر أولاً؟",
+          "question_en": "Where did Omar look first?"
+        },
+        {
+          "answer_ar": "لأنه لعب كرة القدم هناك.",
+          "answer_en": "Because he had played football there.",
+          "question_ar": "لماذا عاد عمر إلى الحديقة؟",
+          "question_en": "Why did Omar go back to the park?"
+        },
+        {
+          "answer_ar": "على العشب قرب مقعد.",
+          "answer_en": "On the grass near a bench.",
+          "question_ar": "أين وجد عمر المفتاح؟",
+          "question_en": "Where did Omar find the key?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "lost_key",
+        "finding_things",
+        "park_story"
+      ],
+      "text_ar": "يوم الجمعة الماضي فقد عمر مفتاح بيته. بحث عنه في حقيبته وفي جيوبه، لكنه لم يستطع العثور عليه. ثم عاد ماشياً إلى الحديقة لأنه لعب كرة القدم هناك مع أصدقائه. قرب مقعد رأى شيئاً صغيراً لامعاً على العشب. كان ذلك مفتاحه. ابتسم عمر والتقطه ووضعه بأمان في جيبه.",
+      "text_en": "Last Friday, Omar lost the key to his house. He looked for it in his bag and in his pockets, but he could not find it. Then he walked back to the park because he had played football there with his friends. Near a bench, he saw something small and shiny on the grass. It was his key. Omar smiled, picked it up, and put it safely in his pocket.",
+      "title_ar": "المفتاح الضائع",
+      "title_en": "The Lost Key",
+      "vocabulary": [
+        {
+          "ar": "مفتاح",
+          "en": "key"
+        },
+        {
+          "ar": "حقيبة",
+          "en": "bag"
+        },
+        {
+          "ar": "جيوب",
+          "en": "pockets"
+        },
+        {
+          "ar": "حديقة",
+          "en": "park"
+        },
+        {
+          "ar": "مقعد",
+          "en": "bench"
+        },
+        {
+          "ar": "عشب",
+          "en": "grass"
+        }
+      ],
+      "word_count_en": 70
+    },
+    {
+      "id": "GT060",
+      "lang_pair": "ar-en",
+      "level": "A2",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "يوم السبت.",
+          "answer_en": "On Saturday.",
+          "question_ar": "متى زار الصف حديقة الحيوان؟",
+          "question_en": "When did the class visit the zoo?"
+        },
+        {
+          "answer_ar": "أوراق الأشجار.",
+          "answer_en": "Leaves from the trees.",
+          "question_ar": "ماذا كانت الزرافات تأكل؟",
+          "question_en": "What were the giraffes eating?"
+        },
+        {
+          "answer_ar": "تقفز وتلعب قرب الماء.",
+          "answer_en": "Jumping and playing near the water.",
+          "question_ar": "ماذا كانت القردة تفعل؟",
+          "question_en": "What were the monkeys doing?"
+        },
+        {
+          "answer_ar": "تحت شجرة.",
+          "answer_en": "Under a tree.",
+          "question_ar": "أين تناولوا غداءهم؟",
+          "question_en": "Where did they eat their lunch?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "zoo_visit",
+        "wild_animals",
+        "class_trip"
+      ],
+      "text_ar": "يوم السبت زار صفنا حديقة الحيوان مع المعلم. أولاً رأينا زرافات طويلة تأكل أوراق الأشجار. ثم شاهدنا قردة تقفز وتلعب قرب الماء. كانت الفيلة كبيرة وبطيئة لكنها لطيفة جداً. تناولنا غداءنا تحت شجرة وتحدثنا عن حيواناتنا المفضلة. قبل أن نغادر التقطنا صوراً للأسود من مكان آمن قرب البوابة الواسعة.",
+      "text_en": "On Saturday, our class visited the zoo with our teacher. First, we saw tall giraffes eating leaves from the trees. Then we watched monkeys jumping and playing near the water. The elephants were big and slow, but very gentle. We ate our lunch under a tree and talked about our favourite animals. Before we left, we took photos of the lions from a safe place near the wide gate.",
+      "title_ar": "رحلة إلى حديقة الحيوان",
+      "title_en": "A Trip to the Zoo",
+      "vocabulary": [
+        {
+          "ar": "حديقة الحيوان",
+          "en": "zoo"
+        },
+        {
+          "ar": "زرافات",
+          "en": "giraffes"
+        },
+        {
+          "ar": "قردة",
+          "en": "monkeys"
+        },
+        {
+          "ar": "فيلة",
+          "en": "elephants"
+        },
+        {
+          "ar": "غداء",
+          "en": "lunch"
+        },
+        {
+          "ar": "أسود",
+          "en": "lions"
+        }
+      ],
+      "word_count_en": 69
+    },
+    {
+      "id": "GT061",
+      "lang_pair": "ar-en",
+      "level": "A2",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "تريد طماطم طازجة هذا الصيف.",
+          "answer_en": "She wants fresh tomatoes this summer.",
+          "question_ar": "لماذا تزرع سارة البذور؟",
+          "question_en": "Why does Sara plant seeds?"
+        },
+        {
+          "answer_ar": "على شرفتها.",
+          "answer_en": "On her balcony.",
+          "question_ar": "أين تزرع البذور؟",
+          "question_en": "Where does she plant the seeds?"
+        },
+        {
+          "answer_ar": "كل صباح.",
+          "answer_en": "Every morning.",
+          "question_ar": "متى تسقيها الماء؟",
+          "question_en": "When does she give them water?"
+        },
+        {
+          "answer_ar": "بعد عشرة أيام.",
+          "answer_en": "After ten days.",
+          "question_ar": "بعد كم يوم تظهر الأوراق الخضراء الصغيرة؟",
+          "question_en": "After how many days do small green leaves appear?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "planting_seeds",
+        "balcony_garden",
+        "growing_tomatoes"
+      ],
+      "text_ar": "تريد سارة طماطم طازجة هذا الصيف، لذلك تزرع البذور في أوان صغيرة على شرفتها. تملأ كل وعاء بتربة ناعمة وتصنع حفرة صغيرة بإصبعها. ثم تضع بذرتين في كل حفرة وتغطيهما بلطف. تسقيها بقليل من الماء كل صباح. بعد عشرة أيام، تظهر أوراق خضراء صغيرة. تبتسم سارة وتنقل الأواني إلى مكان مشمس. وستنمو النباتات قريباً طويلة وقوية.",
+      "text_en": "Sara wants fresh tomatoes this summer, so she plants seeds in small pots on her balcony. She fills each pot with soft soil and makes a tiny hole with her finger. Then she drops two seeds in each hole and covers them gently. She gives them a little water every morning. After ten days, small green leaves appear. Sara smiles and moves the pots to a sunny place. Soon the plants will grow tall and strong.",
+      "title_ar": "زراعة بذور الطماطم",
+      "title_en": "Planting Tomato Seeds",
+      "vocabulary": [
+        {
+          "ar": "بذور",
+          "en": "seeds"
+        },
+        {
+          "ar": "تربة",
+          "en": "soil"
+        },
+        {
+          "ar": "شرفة",
+          "en": "balcony"
+        },
+        {
+          "ar": "ماء",
+          "en": "water"
+        },
+        {
+          "ar": "أوراق",
+          "en": "leaves"
+        },
+        {
+          "ar": "مشمس",
+          "en": "sunny"
+        }
+      ],
+      "word_count_en": 76
+    },
+    {
+      "id": "GT062",
+      "lang_pair": "ar-en",
+      "level": "A2",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "بعد الظهر.",
+          "answer_en": "In the afternoon.",
+          "question_ar": "متى سيبدأ المطر؟",
+          "question_en": "When will the rain start?"
+        },
+        {
+          "answer_ar": "مظلة.",
+          "answer_en": "An umbrella.",
+          "question_ar": "ماذا ينبغي للناس أن يحملوا؟",
+          "question_en": "What should people carry?"
+        },
+        {
+          "answer_ar": "سيكون مشمساً.",
+          "answer_en": "It will be sunny.",
+          "question_ar": "كيف سيكون صباح الغد؟",
+          "question_en": "How will tomorrow morning be?"
+        },
+        {
+          "answer_ar": "لأن حقولهم تحتاج إلى الماء.",
+          "answer_en": "Because their fields need water.",
+          "question_ar": "لماذا المزارعون سعداء؟",
+          "question_en": "Why are the farmers happy?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "weather_forecast",
+        "rainy_day",
+        "weekly_weather"
+      ],
+      "text_ar": "السماء رمادية والرياح باردة اليوم في بلدتنا. تقول نشرة الطقس إن المطر سيبدأ بعد الظهر وسيستمر حتى الليل. ينبغي للناس حمل مظلة وارتداء معاطف دافئة. سيكون صباح الغد مشمساً، لكن درجة الحرارة ستبقى منخفضة. يوم الجمعة، ستعود الغيوم، وقد يكون هناك مطر غزير مرة أخرى. المزارعون سعداء لأن حقولهم تحتاج إلى الماء. يأمل الأطفال أن تكون عطلة نهاية الأسبوع جافة للعب في الخارج.",
+      "text_en": "Today the sky is grey and the wind is cold in our town. The weather report says rain will start in the afternoon and continue until night. People should carry an umbrella and wear warm coats. Tomorrow morning will be sunny, but the temperature will stay low. On Friday, clouds will return, and there may be heavy rain again. Farmers are happy because their fields need water. Children hope the weekend will be dry for playing outside.",
+      "title_ar": "نشرة الطقس",
+      "title_en": "The Weather Report",
+      "vocabulary": [
+        {
+          "ar": "طقس",
+          "en": "weather"
+        },
+        {
+          "ar": "مطر",
+          "en": "rain"
+        },
+        {
+          "ar": "مظلة",
+          "en": "umbrella"
+        },
+        {
+          "ar": "درجة الحرارة",
+          "en": "temperature"
+        },
+        {
+          "ar": "غيوم",
+          "en": "clouds"
+        },
+        {
+          "ar": "مزارعون",
+          "en": "farmers"
+        }
+      ],
+      "word_count_en": 77
+    },
+    {
+      "id": "GT063",
+      "lang_pair": "ar-en",
+      "level": "A2",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "في الثامنة.",
+          "answer_en": "At eight.",
+          "question_ar": "في أي وقت يصل عمر إلى المكتب؟",
+          "question_en": "What time does Omar arrive at the office?"
+        },
+        {
+          "answer_ar": "في العاشرة.",
+          "answer_en": "At ten.",
+          "question_ar": "متى يقابل فريقه؟",
+          "question_en": "When does he meet his team?"
+        },
+        {
+          "answer_ar": "يتصل بعميلة.",
+          "answer_en": "He calls a client.",
+          "question_ar": "بمن يتصل بعد الغداء؟",
+          "question_en": "Who does he call after lunch?"
+        },
+        {
+          "answer_ar": "يرسل تقريراً.",
+          "answer_en": "He sends a report.",
+          "question_ar": "ماذا يرسل إلى مديره؟",
+          "question_en": "What does he send to his manager?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "office_work",
+        "daily_tasks",
+        "team_meeting"
+      ],
+      "text_ar": "يصل عمر إلى المكتب في الثامنة ويشغل حاسوبه. يقرأ رسائله الإلكترونية ويكتب قائمة بمهام اليوم. في العاشرة، يقابل فريقه للحديث عن مشروع جديد. يتبادلون الأفكار ويختارون أفضل خطة معاً. بعد الغداء، يتصل عمر بعميلة ويجيب عن أسئلتها بأدب. بعد الظهر، ينهي تقريراً ويرسله إلى مديره. يغادر في الخامسة، متعباً لكنه سعيد بعمله.",
+      "text_en": "Omar arrives at the office at eight and turns on his computer. He reads his emails and writes a list of tasks for the day. At ten, he meets his team to talk about a new project. They share ideas and choose the best plan together. After lunch, Omar calls a client and answers her questions politely. In the afternoon, he finishes a report and sends it to his manager. He leaves at five, tired but pleased with his work.",
+      "title_ar": "يوم في المكتب",
+      "title_en": "A Day at the Office",
+      "vocabulary": [
+        {
+          "ar": "مكتب",
+          "en": "office"
+        },
+        {
+          "ar": "حاسوب",
+          "en": "computer"
+        },
+        {
+          "ar": "مهام",
+          "en": "tasks"
+        },
+        {
+          "ar": "مشروع",
+          "en": "project"
+        },
+        {
+          "ar": "عميلة",
+          "en": "client"
+        },
+        {
+          "ar": "تقرير",
+          "en": "report"
+        }
+      ],
+      "word_count_en": 80
+    },
+    {
+      "id": "GT064",
+      "lang_pair": "ar-en",
+      "level": "A2",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "هي زرقاء.",
+          "answer_en": "It is blue.",
+          "question_ar": "ما لون مظلة لينا؟",
+          "question_en": "What colour is Lina's umbrella?"
+        },
+        {
+          "answer_ar": "ينكسر وينعكس إلى الخارج.",
+          "answer_en": "It breaks and turns inside out.",
+          "question_ar": "ماذا يحدث لجانب من المظلة؟",
+          "question_en": "What happens to one side of the umbrella?"
+        },
+        {
+          "answer_ar": "إلى متجر صغير.",
+          "answer_en": "To a small shop.",
+          "question_ar": "إلى أين تركض لينا؟",
+          "question_en": "Where does Lina run?"
+        },
+        {
+          "answer_ar": "مظلة أقوى.",
+          "answer_en": "A stronger umbrella.",
+          "question_ar": "ماذا تقرر أن تشتري؟",
+          "question_en": "What does she decide to buy?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "broken_umbrella",
+        "rainy_morning",
+        "small_shop"
+      ],
+      "text_ar": "في صباح الاثنين، تمشي لينا إلى موقف الحافلة تحت مظلتها الزرقاء. المطر غزير، والرياح تدفعها بقوة. فجأة، ينكسر جانب من المظلة وينقلب باطنه إلى الخارج. تركض لينا إلى متجر صغير لتبقى جافة. يبتسم صاحب المتجر ويعطيها كيساً بلاستيكياً لكتبها. عندما يتوقف المطر، تمشي لينا إلى البيت ببطء. تقرر شراء مظلة أقوى قبل يوم المطر التالي.",
+      "text_en": "On Monday morning, Lina walks to the bus stop under her blue umbrella. The rain is heavy, and the wind pushes hard against her. Suddenly, one side of the umbrella breaks and turns inside out. Lina runs to a small shop to stay dry. The shopkeeper smiles and gives her a plastic bag for her books. When the rain stops, Lina walks home slowly. She decides to buy a stronger umbrella before the next rainy day.",
+      "title_ar": "المظلة المكسورة",
+      "title_en": "The Broken Umbrella",
+      "vocabulary": [
+        {
+          "ar": "مظلة",
+          "en": "umbrella"
+        },
+        {
+          "ar": "مطر",
+          "en": "rain"
+        },
+        {
+          "ar": "رياح",
+          "en": "wind"
+        },
+        {
+          "ar": "متجر",
+          "en": "shop"
+        },
+        {
+          "ar": "بلاستيكي",
+          "en": "plastic"
+        },
+        {
+          "ar": "أقوى",
+          "en": "stronger"
+        }
+      ],
+      "word_count_en": 76
+    },
+    {
+      "id": "GT065",
+      "lang_pair": "ar-en",
+      "level": "A2",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "عمره تسع سنوات.",
+          "answer_en": "He is nine years old.",
+          "question_ar": "كم عمر آدم؟",
+          "question_en": "How old is Adam?"
+        },
+        {
+          "answer_ar": "كل سبت.",
+          "answer_en": "Every Saturday.",
+          "question_ar": "متى يذهب إلى المسبح؟",
+          "question_en": "When does he go to the pool?"
+        },
+        {
+          "answer_ar": "لأنه يخاف من الماء العميق.",
+          "answer_en": "Because he is afraid of deep water.",
+          "question_ar": "لماذا يبقى قرب الحافة في البداية؟",
+          "question_en": "Why does he stay near the edge at first?"
+        },
+        {
+          "answer_ar": "يستطيع السباحة عبر المسبح الصغير وحده.",
+          "answer_en": "He can swim across the small pool alone.",
+          "question_ar": "ماذا يستطيع أن يفعل بعد بضعة أسابيع؟",
+          "question_en": "What can he do after a few weeks?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "learning_swimming",
+        "swimming_pool",
+        "father_and_son"
+      ],
+      "text_ar": "عمر آدم تسع سنوات ويريد تعلم السباحة. كل سبت، يذهب إلى المسبح مع والده. يعلمه معلمه كيف يحرك ذراعيه ويتنفس ببطء. في البداية، يخاف آدم من الماء العميق، لذلك يبقى قرب الحافة. بعد بضعة أسابيع، يستطيع السباحة عبر المسبح الصغير وحده. يصفق والده ويلتقط صورة. يشعر آدم بالفخر ويطلب درساً آخر في الأسبوع التالي.",
+      "text_en": "Adam is nine years old and wants to learn to swim. Every Saturday, he goes to the pool with his father. His teacher shows him how to move his arms and breathe slowly. At first, Adam is afraid of deep water, so he stays near the edge. After a few weeks, he can swim across the small pool alone. His father claps and takes a photo. Adam feels proud and asks for another lesson next week.",
+      "title_ar": "تعلم السباحة",
+      "title_en": "Learning to Swim",
+      "vocabulary": [
+        {
+          "ar": "مسبح",
+          "en": "pool"
+        },
+        {
+          "ar": "والد",
+          "en": "father"
+        },
+        {
+          "ar": "معلم",
+          "en": "teacher"
+        },
+        {
+          "ar": "ماء",
+          "en": "water"
+        },
+        {
+          "ar": "حافة",
+          "en": "edge"
+        },
+        {
+          "ar": "درس",
+          "en": "lesson"
+        }
+      ],
+      "word_count_en": 76
+    },
+    {
+      "id": "GT066",
+      "lang_pair": "ar-en",
+      "level": "A2",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "كل ربيع.",
+          "answer_en": "Every spring.",
+          "question_ar": "متى تقيم القرية معرضاً؟",
+          "question_en": "When does the village hold a fair?"
+        },
+        {
+          "answer_ar": "الجبن والعسل والخضروات الطازجة.",
+          "answer_en": "Cheese, honey, and fresh vegetables.",
+          "question_ar": "ماذا يبيع المزارعون؟",
+          "question_en": "What do the farmers sell?"
+        },
+        {
+          "answer_ar": "يصنع ألعاباً خشبية.",
+          "answer_en": "He makes wooden toys.",
+          "question_ar": "ماذا يصنع الرجل المسن؟",
+          "question_en": "What does the old man make?"
+        },
+        {
+          "answer_ar": "عند غروب الشمس.",
+          "answer_en": "At sunset.",
+          "question_ar": "متى ينتهي المعرض؟",
+          "question_en": "When does the fair end?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "village_fair",
+        "spring_market",
+        "local_farmers"
+      ],
+      "text_ar": "كل ربيع، تقيم قريتنا معرضاً في الساحة الرئيسية. يبيع المزارعون الجبن والعسل والخضروات الطازجة في أكشاك ملونة. يلعب الأطفال ألعاباً بسيطة ويربحون جوائز صغيرة مثل أقلام الرصاص والبالونات. يصنع رجل مسن ألعاباً خشبية بينما يشاهده الناس وهو يعمل. بعد الظهر، يقدم الخبازون خبزاً دافئاً وكعكاً حلواً للزوار. يتحدث الجميع ويضحكون ويقابلون أصدقاء قدامى. ينتهي المعرض عند غروب الشمس، وتصبح الساحة هادئة مرة أخرى.",
+      "text_en": "Every spring, our village holds a fair in the main square. Farmers sell cheese, honey, and fresh vegetables at colourful stalls. Children play simple games and win small prizes like pencils and balloons. An old man makes wooden toys while people watch him work. In the afternoon, bakers offer warm bread and sweet cakes to visitors. Everyone talks, laughs, and meets old friends. The fair ends at sunset, and the square becomes quiet again.",
+      "title_ar": "معرض القرية",
+      "title_en": "The Village Fair",
+      "vocabulary": [
+        {
+          "ar": "قرية",
+          "en": "village"
+        },
+        {
+          "ar": "معرض",
+          "en": "fair"
+        },
+        {
+          "ar": "مزارعون",
+          "en": "farmers"
+        },
+        {
+          "ar": "عسل",
+          "en": "honey"
+        },
+        {
+          "ar": "خشبي",
+          "en": "wooden"
+        },
+        {
+          "ar": "غروب الشمس",
+          "en": "sunset"
+        }
+      ],
+      "word_count_en": 74
+    },
+    {
+      "id": "GT067",
+      "lang_pair": "ar-en",
+      "level": "B1",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "كل مساء.",
+          "answer_en": "Every evening.",
+          "question_ar": "متى تكتب مايا في مذكراتها؟",
+          "question_en": "When does Maya write in her diary?"
+        },
+        {
+          "answer_ar": "ما حدث خلال اليوم وكيف شعرت.",
+          "answer_en": "What happened during the day and how she felt.",
+          "question_ar": "عمّا تكتب؟",
+          "question_en": "What does she write about?"
+        },
+        {
+          "answer_ar": "عشر دقائق فقط.",
+          "answer_en": "Only ten minutes.",
+          "question_ar": "كم تستغرق الكتابة؟",
+          "question_en": "How long does the writing take?"
+        },
+        {
+          "answer_ar": "أي شخص يريد التعلم من الحياة اليومية.",
+          "answer_en": "Anyone who wants to learn from daily life.",
+          "question_ar": "لمن تنصح مايا بالاحتفاظ بمذكرات؟",
+          "question_en": "Who does Maya recommend a diary to?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "keeping_diary",
+        "daily_habits",
+        "personal_goals"
+      ],
+      "text_ar": "ساعد الاحتفاظ بمذكرات يومية مايا على فهم عاداتها بشكل أفضل. كل مساء، تكتب بضعة أسطر عما حدث خلال اليوم وكيف شعرت. ولأنها تسجل خططها أيضاً، تستطيع أن ترى الأهداف التي حققتها وتلك التي نسيتها. عندما تقرأ صفحات قديمة، تلاحظ أن الجهود الصغيرة أدت غالباً إلى تقدم حقيقي. ورغم أن الكتابة تستغرق عشر دقائق فقط، فإنها تجعلها أهدأ وأكثر تنظيماً. ولهذا السبب، تنصح مايا أي شخص يريد التعلم من الحياة اليومية بالاحتفاظ بمذكرات.",
+      "text_en": "Keeping a diary has helped Maya understand her own habits better. Every evening, she writes a few lines about what happened during the day and how she felt. Because she records her plans as well, she can see which goals she reached and which ones she forgot. When she reads old pages, she notices that small efforts often led to real progress. Although writing takes only ten minutes, it makes her calmer and more organised. For this reason, Maya recommends a diary to anyone who wants to learn from daily life.",
+      "title_ar": "الاحتفاظ بمذكرات يومية",
+      "title_en": "Keeping a Diary",
+      "vocabulary": [
+        {
+          "ar": "مذكرات يومية",
+          "en": "diary"
+        },
+        {
+          "ar": "عادات",
+          "en": "habits"
+        },
+        {
+          "ar": "أهداف",
+          "en": "goals"
+        },
+        {
+          "ar": "تقدم",
+          "en": "progress"
+        },
+        {
+          "ar": "منظم",
+          "en": "organised"
+        },
+        {
+          "ar": "يومي",
+          "en": "daily"
+        }
+      ],
+      "word_count_en": 91
+    },
+    {
+      "id": "GT068",
+      "lang_pair": "ar-en",
+      "level": "B1",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "أخوه.",
+          "answer_en": "His brother.",
+          "question_ar": "من صعد الجبل مع كريم؟",
+          "question_en": "Who climbed the mountain with Karim?"
+        },
+        {
+          "answer_ar": "لأن الغيوم غطت القمة.",
+          "answer_en": "Because clouds covered the top.",
+          "question_ar": "لماذا لم يستطيعا رؤية الوادي؟",
+          "question_en": "Why could they not see the valley?"
+        },
+        {
+          "answer_ar": "بيتاً حجرياً قديماً.",
+          "answer_en": "An old stone house.",
+          "question_ar": "ماذا وجدا في منتصف الطريق إلى الأعلى؟",
+          "question_en": "What did they find halfway up?"
+        },
+        {
+          "answer_ar": "قبل الظلام.",
+          "answer_en": "Before dark.",
+          "question_ar": "متى وصلا إلى البيت؟",
+          "question_en": "When did they reach home?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "mountain_path",
+        "autumn_climb",
+        "village_valley"
+      ],
+      "text_ar": "في الخريف الماضي، تبع كريم وأخوه الدرب الضيق الصاعد إلى الجبل خلف قريتهما. ورغم أن الصعود كان شديد الانحدار، مشيا ببطء وتوقفا كثيراً لشرب الماء. ولأن الغيوم غطت القمة، لم يستطيعا رؤية الوادي أسفلهما. في منتصف الطريق إلى الأعلى، وجدا بيتاً حجرياً قديماً كان الرعاة يستريحون فيه في الشتاء. عندما ظهرت الشمس أخيراً، لمع الوادي كله، وفهما لماذا أحب الناس هذا المكان. وصلا إلى البيت قبل الظلام، متعبين لكنهما مليئان بفخر هادئ.",
+      "text_en": "Last autumn, Karim and his brother followed a narrow path up the mountain behind their village. Although the climb was steep, they walked slowly and stopped often to drink water. Because clouds covered the top, they could not see the valley below them. Halfway up, they found an old stone house where shepherds rested in winter. When the sun finally appeared, the whole valley shone, and they understood why people loved this place. They reached home before dark, tired but full of quiet pride.",
+      "title_ar": "درب الجبل",
+      "title_en": "The Mountain Path",
+      "vocabulary": [
+        {
+          "ar": "درب",
+          "en": "path"
+        },
+        {
+          "ar": "جبل",
+          "en": "mountain"
+        },
+        {
+          "ar": "شديد الانحدار",
+          "en": "steep"
+        },
+        {
+          "ar": "وادي",
+          "en": "valley"
+        },
+        {
+          "ar": "غيوم",
+          "en": "clouds"
+        },
+        {
+          "ar": "رعاة",
+          "en": "shepherds"
+        }
+      ],
+      "word_count_en": 84
+    },
+    {
+      "id": "GT069",
+      "lang_pair": "ar-en",
+      "level": "B1",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "وفق نقاط قوة كل شخص.",
+          "answer_en": "According to each person's strengths.",
+          "question_ar": "كيف قسم الفريق العمل؟",
+          "question_en": "How did the team divide the work?"
+        },
+        {
+          "answer_ar": "فحصت الأرقام.",
+          "answer_en": "She checked the numbers.",
+          "question_ar": "ماذا فحصت نور؟",
+          "question_en": "What did Nour check?"
+        },
+        {
+          "answer_ar": "لأننا تحدثنا بصراحة عن المشكلات.",
+          "answer_en": "Because we talked openly about problems.",
+          "question_ar": "لماذا حللنا الأخطاء الصغيرة مبكراً؟",
+          "question_en": "Why did we solve small mistakes early?"
+        },
+        {
+          "answer_ar": "أن الثقة والتواصل الواضح مهمان بقدر السرعة.",
+          "answer_en": "That trust and clear communication matter as much as speed.",
+          "question_ar": "ماذا علمتنا هذه التجربة؟",
+          "question_en": "What did this experience teach us?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "team_work",
+        "shared_goal",
+        "clear_communication"
+      ],
+      "text_ar": "عندما تلقى فريقنا الصغير طلباً صعباً، قسمنا العمل وفق نقاط قوة كل شخص. فحصت نور الأرقام بعناية، بينما جهز سامي الصناديق والملصقات. ولأننا تحدثنا بصراحة عن المشكلات، حللنا الأخطاء الصغيرة قبل أن تصبح خطيرة. ورغم أن اليوم كان طويلاً، لم يشتك أحد، لأن الجميع فهم الهدف المشترك. وبحلول المساء، كان الطلب جاهزاً، وشكرنا مديرنا على صبرنا. علمتنا هذه التجربة أن الثقة والتواصل الواضح مهمان بقدر السرعة.",
+      "text_en": "When our small team received a difficult order, we divided the work according to each person's strengths. Nour checked the numbers carefully, while Sami prepared the boxes and labels. Because we talked openly about problems, we solved small mistakes before they became serious. Although the day was long, nobody complained, since everyone understood the shared goal. By the evening, the order was ready, and our manager thanked us for our patience. This experience taught us that trust and clear communication matter as much as speed.",
+      "title_ar": "فريق في العمل",
+      "title_en": "A Team at Work",
+      "vocabulary": [
+        {
+          "ar": "فريق",
+          "en": "team"
+        },
+        {
+          "ar": "طلب",
+          "en": "order"
+        },
+        {
+          "ar": "نقاط قوة",
+          "en": "strengths"
+        },
+        {
+          "ar": "أخطاء",
+          "en": "mistakes"
+        },
+        {
+          "ar": "ثقة",
+          "en": "trust"
+        },
+        {
+          "ar": "تواصل",
+          "en": "communication"
+        }
+      ],
+      "word_count_en": 85
+    },
+    {
+      "id": "GT070",
+      "lang_pair": "ar-en",
+      "level": "B1",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "منذ أكثر من مئة عام.",
+          "answer_en": "For more than a hundred years.",
+          "question_ar": "منذ متى تقف المنارة فوق الميناء؟",
+          "question_en": "How long has the lighthouse stood above the harbour?"
+        },
+        {
+          "answer_ar": "البحارة.",
+          "answer_en": "Sailors.",
+          "question_ar": "من ما زال يحترم تاريخها الطويل؟",
+          "question_en": "Who still respects its long history?"
+        },
+        {
+          "answer_ar": "كان يصعد الدرج لتنظيف المصباح وفحص الزيت.",
+          "answer_en": "He climbed the stairs to clean the lamp and check the oil.",
+          "question_ar": "ماذا كان الحارس يفعل يومياً في الماضي؟",
+          "question_en": "What did the keeper do daily in the past?"
+        },
+        {
+          "answer_ar": "للاستمتاع بمنظر البحر الواسع.",
+          "answer_en": "To enjoy the wide view of the sea.",
+          "question_ar": "لماذا يصعد الزوار اليوم؟",
+          "question_en": "Why do visitors climb today?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "old_lighthouse",
+        "sea_harbour",
+        "coastal_history"
+      ],
+      "text_ar": "منذ أكثر من مئة عام، تقف المنارة القديمة على صخور فوق الميناء. ورغم أن ضوءها لم يعد ضرورياً كل ليلة، ما زال البحارة يحترمون تاريخها الطويل. في الماضي، كان الحارس يصعد الدرج يومياً لتنظيف المصباح وفحص الزيت. ولأن العواصف كثيراً ما أضرت بالقوارب الصغيرة، أنقذ عمله الدقيق أرواحاً كثيرة. اليوم، يصعد الزوار إلى الأعلى للاستمتاع بمنظر البحر الواسع. تذكر المنارة البلدة بأن الصبر والواجب يستطيعان إرشاد الناس عبر الخطر.",
+      "text_en": "For more than a hundred years, the old lighthouse has stood on rocks above the harbour. Although its light is no longer needed every night, sailors still respect its long history. In the past, the keeper climbed the stairs daily to clean the lamp and check the oil. Because storms often damaged small boats, his careful work saved many lives. Today, visitors climb the tower to enjoy the wide view of the sea. The lighthouse reminds the town that patience and duty can guide people through danger.",
+      "title_ar": "المنارة القديمة",
+      "title_en": "The Old Lighthouse",
+      "vocabulary": [
+        {
+          "ar": "منارة",
+          "en": "lighthouse"
+        },
+        {
+          "ar": "ميناء",
+          "en": "harbour"
+        },
+        {
+          "ar": "بحارة",
+          "en": "sailors"
+        },
+        {
+          "ar": "حارس",
+          "en": "keeper"
+        },
+        {
+          "ar": "عواصف",
+          "en": "storms"
+        },
+        {
+          "ar": "خطر",
+          "en": "danger"
+        }
+      ],
+      "word_count_en": 87
+    },
+    {
+      "id": "GT071",
+      "lang_pair": "ar-en",
+      "level": "B1",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "على حافة نافذة مطبخها الصغيرة.",
+          "answer_en": "On her small kitchen windowsill.",
+          "question_ar": "أين تزرع منى الأعشاب؟",
+          "question_en": "Where does Mona grow herbs?"
+        },
+        {
+          "answer_ar": "النعناع والبقدونس والريحان.",
+          "answer_en": "Mint, parsley, and basil.",
+          "question_ar": "ماذا تزرع؟",
+          "question_en": "What does she plant?"
+        },
+        {
+          "answer_ar": "عندما تشعر أن التربة جافة.",
+          "answer_en": "When the soil feels dry.",
+          "question_ar": "متى تضيف الماء؟",
+          "question_en": "When does she add water?"
+        },
+        {
+          "answer_ar": "لتبقى النباتات صحية.",
+          "answer_en": "So the plants stay healthy.",
+          "question_ar": "لماذا تقطع أوراقاً قليلة فقط؟",
+          "question_en": "Why does she cut only a few leaves?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "home_gardening",
+        "kitchen_herbs",
+        "plant_care"
+      ],
+      "text_ar": "تزرع منى الأعشاب الطازجة على حافة نافذة مطبخها الصغيرة. تزرع النعناع والبقدونس والريحان في ثلاثة أوانٍ فخارية. في كل صباح، تتحقق من التربة بإصبعها. إذا شعرت أنها جافة، تضيف قليلاً من الماء. تحتاج الأواني إلى ضوء الشمس، لذلك تنقلها خلال النهار. بعد أسبوعين، تظهر أوراق خضراء صغيرة. تقطع منى أوراقاً قليلة فقط للطهي، لتبقى النباتات صحية. زراعة الأعشاب توفر المال وتجعل الوجبات البسيطة ألذ. كما تستمتع بمشاهدة شيء ينمو ببطء في البيت.",
+      "text_en": "Mona grows fresh herbs on her small kitchen windowsill. She plants mint, parsley, and basil in three clay pots. Every morning, she checks the soil with her finger. If it feels dry, she adds a little water. The pots need sunlight, so she moves them during the day. After two weeks, small green leaves appear. Mona cuts only a few leaves for cooking, so the plants stay healthy. Growing herbs saves money and makes simple meals taste better. She also enjoys watching something grow slowly at home.",
+      "title_ar": "زراعة الأعشاب في البيت",
+      "title_en": "Growing Herbs at Home",
+      "vocabulary": [
+        {
+          "ar": "أعشاب",
+          "en": "herbs"
+        },
+        {
+          "ar": "فخاري",
+          "en": "clay"
+        },
+        {
+          "ar": "تربة",
+          "en": "soil"
+        },
+        {
+          "ar": "ضوء الشمس",
+          "en": "sunlight"
+        },
+        {
+          "ar": "أوراق",
+          "en": "leaves"
+        },
+        {
+          "ar": "صحي",
+          "en": "healthy"
+        }
+      ],
+      "word_count_en": 87
+    },
+    {
+      "id": "GT072",
+      "lang_pair": "ar-en",
+      "level": "B1",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "كيف ينظف مرشح بسيط الماء المتسخ.",
+          "answer_en": "How a simple filter cleans dirty water.",
+          "question_ar": "ماذا أوضح المشروع؟",
+          "question_en": "What did the project show?"
+        },
+        {
+          "answer_ar": "رملاً وحجارة صغيرة وقطناً.",
+          "answer_en": "Sand, small stones, and cotton.",
+          "question_ar": "ماذا وضعوا في الزجاجة؟",
+          "question_en": "What did they put in the bottle?"
+        },
+        {
+          "answer_ar": "بدا أكثر صفاء.",
+          "answer_en": "It looked much clearer.",
+          "question_ar": "كيف بدا الماء بعد خروجه؟",
+          "question_en": "How did the water look after it came out?"
+        },
+        {
+          "answer_ar": "التجربة الجيدة تحتاج إلى الصبر والملاحظات الواضحة.",
+          "answer_en": "A good experiment needs patience and clear notes.",
+          "question_ar": "ماذا تعلم عمر؟",
+          "question_en": "What did Omar learn?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "school_science",
+        "water_filter",
+        "teamwork_project"
+      ],
+      "text_ar": "أعد عمر وفصله مشروعاً لمعرض العلوم في المدرسة. أرادوا أن يوضحوا كيف ينظف مرشح بسيط الماء المتسخ. أولاً، وضعوا رملاً وحجارة صغيرة وقطناً في زجاجة بلاستيكية. ثم صبوا الماء البني عبر الزجاجة ببطء. بدا الماء الذي خرج أكثر صفاء. طرح الزوار أسئلة كثيرة، وشرح عمر كل خطوة بهدوء. أثنى معلمه على المجموعة لعملها معاً واختبار فكرتها مرتين. شعر عمر بالفخر، لكنه تعلم أيضاً أن التجربة الجيدة تحتاج إلى الصبر والملاحظات الواضحة.",
+      "text_en": "Omar and his class prepared a project for the school science fair. They wanted to show how a simple filter cleans dirty water. First, they put sand, small stones, and cotton in a plastic bottle. Then they poured brown water through the bottle slowly. The water that came out looked much clearer. Visitors asked many questions, and Omar explained each step calmly. His teacher praised the group for working together and testing their idea twice. Omar felt proud, but he also learned that a good experiment needs patience and clear notes.",
+      "title_ar": "معرض العلوم",
+      "title_en": "The Science Fair",
+      "vocabulary": [
+        {
+          "ar": "معرض",
+          "en": "fair"
+        },
+        {
+          "ar": "مرشح",
+          "en": "filter"
+        },
+        {
+          "ar": "رمل",
+          "en": "sand"
+        },
+        {
+          "ar": "قطن",
+          "en": "cotton"
+        },
+        {
+          "ar": "زوار",
+          "en": "visitors"
+        },
+        {
+          "ar": "تجربة",
+          "en": "experiment"
+        }
+      ],
+      "word_count_en": 91
+    },
+    {
+      "id": "GT073",
+      "lang_pair": "ar-en",
+      "level": "B1",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "كانت السيارات تسير بسرعة كبيرة قرب بوابة المدرسة.",
+          "answer_en": "Cars drove too fast near the school gate.",
+          "question_ar": "لماذا أراد الناس شارعاً أكثر أماناً؟",
+          "question_en": "Why did people want a safer street?"
+        },
+        {
+          "answer_ar": "رسم معبر واضح وإضافة مطبات للسرعة.",
+          "answer_en": "Paint a clear crossing and add speed bumps.",
+          "question_ar": "ماذا طلب الأهالي من المدينة؟",
+          "question_en": "What did parents ask the city to do?"
+        },
+        {
+          "answer_ar": "حارس معبر.",
+          "answer_en": "A crossing guard.",
+          "question_ar": "من يساعد الأطفال الآن؟",
+          "question_en": "Who helps children now?"
+        },
+        {
+          "answer_ar": "اللافتات لامعة وسهلة الرؤية.",
+          "answer_en": "The signs are bright and easy to see.",
+          "question_ar": "لماذا يبطئ السائقون؟",
+          "question_en": "Why do drivers slow down?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "road_safety",
+        "school_crossing",
+        "neighbourhood_change"
+      ],
+      "text_ar": "أراد الناس في حينا شارعاً أكثر أماناً للأطفال. كانت السيارات تسير بسرعة كبيرة قرب بوابة المدرسة كل صباح. طلب الأهالي من المدينة رسم معبر واضح وإضافة مطبات للسرعة. كما أصلح العمال الأضواء المعطلة على طول الرصيف. يساعد حارس معبر الآن الأطفال في الصباح وبعد الظهر. يبطئ السائقون لأن اللافتات لامعة وسهلة الرؤية. يبدو الشارع أكثر هدوءاً، وتمشي عائلات أكثر إلى المدرسة معاً. يمكن للتغييرات الصغيرة أن تحمي الجميع عندما يعمل الجيران معاً.",
+      "text_en": "People in our neighbourhood wanted a safer street for children. Cars drove too fast near the school gate every morning. Parents asked the city to paint a clear crossing and add speed bumps. Workers also fixed the broken lights along the pavement. A crossing guard now helps children in the morning and afternoon. Drivers slow down because the signs are bright and easy to see. The street feels calmer, and more families walk to school together. Small changes can protect everyone when neighbours work together.",
+      "title_ar": "شارع أكثر أماناً",
+      "title_en": "A Safer Street",
+      "vocabulary": [
+        {
+          "ar": "حي",
+          "en": "neighbourhood"
+        },
+        {
+          "ar": "معبر",
+          "en": "crossing"
+        },
+        {
+          "ar": "مطبات السرعة",
+          "en": "speed bumps"
+        },
+        {
+          "ar": "رصيف",
+          "en": "pavement"
+        },
+        {
+          "ar": "حارس",
+          "en": "guard"
+        },
+        {
+          "ar": "سائقون",
+          "en": "drivers"
+        }
+      ],
+      "word_count_en": 85
+    },
+    {
+      "id": "GT074",
+      "lang_pair": "ar-en",
+      "level": "B1",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "في مستودع كبير.",
+          "answer_en": "At a large warehouse.",
+          "question_ar": "أين يعمل كريم؟",
+          "question_en": "Where does Karim work?"
+        },
+        {
+          "answer_ar": "في التاسعة مساء.",
+          "answer_en": "At nine in the evening.",
+          "question_ar": "متى يصل؟",
+          "question_en": "When does he arrive?"
+        },
+        {
+          "answer_ar": "يكتب الوقت في دفتر صغير.",
+          "answer_en": "He writes the time in a small notebook.",
+          "question_ar": "ماذا يفعل في كل ساعة؟",
+          "question_en": "What does he do every hour?"
+        },
+        {
+          "answer_ar": "يتوقف ويصغي بعناية.",
+          "answer_en": "He stops and listens carefully.",
+          "question_ar": "ماذا يفعل إذا سمع صوتاً غريباً؟",
+          "question_en": "What does he do if he hears a strange sound?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "night_watchman",
+        "warehouse_security",
+        "work_routine"
+      ],
+      "text_ar": "يعمل كريم حارساً ليلياً في مستودع كبير. يصل في التاسعة مساء ويتحقق من كل باب. يمشي حول المبنى بهدوء ومصباح يدوي في يده. في كل ساعة، يكتب الوقت في دفتر صغير. إذا سمع صوتاً غريباً، يتوقف ويصغي بعناية. معظم الليالي هادئة، لكن كريم يبقى مستيقظاً ومنتبهاً. في الصباح، يعطي ملاحظاته للمدير. عمله الدقيق يحفظ المستودع آمناً بينما تنام المدينة.",
+      "text_en": "Karim works as a night watchman at a large warehouse. He arrives at nine in the evening and checks every door. With a torch in his hand, he walks around the building quietly. Every hour, he writes the time in a small notebook. If he hears a strange sound, he stops and listens carefully. Most nights are calm, but Karim stays awake and alert. In the morning, he gives his notes to the manager. His careful work keeps the warehouse safe while the city sleeps.",
+      "title_ar": "حارس الليل",
+      "title_en": "The Night Watchman",
+      "vocabulary": [
+        {
+          "ar": "حارس ليلي",
+          "en": "watchman"
+        },
+        {
+          "ar": "مستودع",
+          "en": "warehouse"
+        },
+        {
+          "ar": "مصباح يدوي",
+          "en": "torch"
+        },
+        {
+          "ar": "دفتر",
+          "en": "notebook"
+        },
+        {
+          "ar": "منتبه",
+          "en": "alert"
+        },
+        {
+          "ar": "مدير",
+          "en": "manager"
+        }
+      ],
+      "word_count_en": 85
+    },
+    {
+      "id": "GT075",
+      "lang_pair": "ar-en",
+      "level": "B2",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "المياه والطاقة والجهد المستخدم في إنتاجه.",
+          "answer_en": "The water, energy, and labour used to produce it.",
+          "question_ar": "ما الذي يُهدر إلى جانب الطعام نفسه؟",
+          "question_en": "What is wasted besides the food itself?"
+        },
+        {
+          "answer_ar": "بسبب سوء التخطيط.",
+          "answer_en": "Because of poor planning.",
+          "question_ar": "لماذا تبدأ المشكلة غالباً؟",
+          "question_en": "Why does the problem often begin?"
+        },
+        {
+          "answer_ar": "قائمة بسيطة وحصص أصغر وفحص منتظم للثلاجة.",
+          "answer_en": "A simple list, smaller portions, and regular checks of the fridge.",
+          "question_ar": "ما الأفعال البسيطة التي تقلل الهدر؟",
+          "question_en": "Which simple actions can reduce waste?"
+        },
+        {
+          "answer_ar": "ميزانيات الأسر والموارد المشتركة.",
+          "answer_en": "Household budgets and shared resources.",
+          "question_ar": "ما الذي تحميه العادات الدقيقة؟",
+          "question_en": "What do careful habits protect?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "food_waste",
+        "household_budget",
+        "sustainable_habits"
+      ],
+      "text_ar": "يبدو رمي الطعام خياراً خاصاً صغيراً، لكن آثاره تتجاوز مطبخاً واحداً بكثير. عندما يُهدر طعام صالح للأكل، تُهدر أيضاً المياه والطاقة والجهد المستخدم في إنتاجه. كما تخسر المتاجر والعائلات مالاً كان يمكن أن يشتري شيئاً مفيداً. تبدأ المشكلة غالباً من سوء التخطيط: يشتري الناس أكثر مما يحتاجون، أو ينسون ما لديهم أصلاً، أو يخزنون الطعام بطريقة سيئة. يمكن لقائمة بسيطة وحصص أصغر وفحص منتظم للثلاجة أن تقلل الهدر دون أن تجعل الوجبات أقل متعة. بهذه الطريقة، تحمي العادات الدقيقة ميزانيات الأسر والموارد المشتركة معاً.",
+      "text_en": "Throwing away food seems like a small private choice, yet its effects reach far beyond one kitchen. When edible food is wasted, the water, energy, and labour used to produce it are wasted as well. Shops and families also lose money that could have bought something useful. The problem often begins with poor planning: people buy more than they need, forget what they already have, or store food badly. A simple list, smaller portions, and regular checks of the fridge can reduce waste without making meals less enjoyable. In this way, careful habits protect both household budgets and shared resources.",
+      "title_ar": "كلفة الطعام المهدر",
+      "title_en": "The Cost of Wasted Food",
+      "vocabulary": [
+        {
+          "ar": "صالح للأكل",
+          "en": "edible"
+        },
+        {
+          "ar": "جهد",
+          "en": "labour"
+        },
+        {
+          "ar": "تخطيط",
+          "en": "planning"
+        },
+        {
+          "ar": "حصص",
+          "en": "portions"
+        },
+        {
+          "ar": "هدر",
+          "en": "waste"
+        },
+        {
+          "ar": "موارد",
+          "en": "resources"
+        }
+      ],
+      "word_count_en": 100
+    },
+    {
+      "id": "GT076",
+      "lang_pair": "ar-en",
+      "level": "B2",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "كبار السن والأطفال.",
+          "answer_en": "Older people and children.",
+          "question_ar": "من يستفيد خصوصاً من الظل أثناء المشي؟",
+          "question_en": "Who especially benefits from shade while walking?"
+        },
+        {
+          "answer_ar": "يبرد الأرصفة والجدران، فقد تحتاج المباني إلى طاقة أقل للتبريد.",
+          "answer_en": "It cools pavements and walls, so buildings may need less energy for cooling.",
+          "question_ar": "كيف يمكن أن يساعد الظل المباني القريبة؟",
+          "question_en": "How can shade help nearby buildings?"
+        },
+        {
+          "answer_ar": "يجب على المدن اختيار أنواع مناسبة وسقيها وترك مساحة للجذور.",
+          "answer_en": "Cities must choose suitable species, water them, and leave space for roots.",
+          "question_ar": "لماذا لا تكفي زراعة الأشجار وحدها؟",
+          "question_en": "Why is planting trees not enough by itself?"
+        },
+        {
+          "answer_ar": "تصبح الشوارع أكثر صحة وهدوءاً وجاذبية.",
+          "answer_en": "Streets become healthier, calmer, and more inviting.",
+          "question_ar": "ماذا يحدث عندما يُدمج الظل في التصميم العام؟",
+          "question_en": "What happens when shade is planned in public design?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "urban_shade",
+        "city_trees",
+        "public_design"
+      ],
+      "text_ar": "في ظهيرة حارة، يمكن أن يبدو الشارع المظلل مدينة مختلفة. تحمي الأشجار والممرات المغطاة الناس من ضوء الشمس المباشر وتجعل المشي أكثر راحة، خصوصاً لكبار السن والأطفال. يبرد الظل أيضاً الأرصفة والجدران، فقد تحتاج المباني القريبة إلى طاقة أقل للتبريد. هذه الفائدة مهمة خصوصاً حيث تحد حرارة الصيف من الحياة اليومية لكثير من السكان. لكن زراعة الأشجار وحدها لا تكفي. يجب على المدن اختيار أنواع مناسبة، وسقيها في فترات الجفاف، وترك مساحة للجذور لتنمو. عندما يُدمج الظل في التصميم العام، تصبح الشوارع أكثر صحة وهدوءاً وجاذبية للجميع.",
+      "text_en": "On a hot afternoon, a shaded street can feel like a different city. Trees and covered walkways protect people from direct sunlight and make walking more comfortable, especially for older people and children. Shade also cools pavements and walls, so nearby buildings may need less energy for cooling. This benefit matters most where summer heat limits daily life for many residents. However, planting trees is not enough by itself. Cities must choose suitable species, water them during dry periods, and leave space for roots to grow. When shade is planned as part of public design, streets become healthier, calmer, and more inviting for everyone.",
+      "title_ar": "لماذا تحتاج المدن إلى الظل",
+      "title_en": "Why Cities Need Shade",
+      "vocabulary": [
+        {
+          "ar": "مظلل",
+          "en": "shaded"
+        },
+        {
+          "ar": "ممرات",
+          "en": "walkways"
+        },
+        {
+          "ar": "ضوء الشمس",
+          "en": "sunlight"
+        },
+        {
+          "ar": "تبريد",
+          "en": "cooling"
+        },
+        {
+          "ar": "أنواع",
+          "en": "species"
+        },
+        {
+          "ar": "جذور",
+          "en": "roots"
+        }
+      ],
+      "word_count_en": 104
+    },
+    {
+      "id": "GT077",
+      "lang_pair": "ar-en",
+      "level": "B2",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "أفعال صغيرة تتكرر حتى تبدو طبيعية.",
+          "answer_en": "Small actions repeated until they feel natural.",
+          "question_ar": "من أين تنمو التغييرات الكبيرة عادة؟",
+          "question_en": "Where do big changes usually grow from?"
+        },
+        {
+          "answer_ar": "القراءة عشر دقائق، والمشي بعد العشاء، وتجهيز الملابس في الليلة السابقة.",
+          "answer_en": "Reading for ten minutes, walking after dinner, and preparing clothes the night before.",
+          "question_ar": "ما أمثلة الأفعال الصغيرة المذكورة؟",
+          "question_en": "Which examples of small actions are given?"
+        },
+        {
+          "answer_ar": "يقلل الجهد اللازم للبدء ويقدم دليلاً على أن التقدم ممكن.",
+          "answer_en": "It reduces the effort needed to begin and gives evidence that progress is possible.",
+          "question_ar": "لماذا يساعد التكرار؟",
+          "question_en": "Why does repetition help?"
+        },
+        {
+          "answer_ar": "أي فعل صغير يستحق أن يتكرر غداً؟",
+          "answer_en": "Which small action deserves to be repeated tomorrow?",
+          "question_ar": "ما السؤال الأكثر فائدة؟",
+          "question_en": "What is the most useful question?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "habit_building",
+        "small_actions",
+        "personal_progress"
+      ],
+      "text_ar": "نادراً ما تعتمد التغييرات الكبيرة على قرار واحد مثير. غالباً ما تنمو من أفعال صغيرة تتكرر حتى تبدو طبيعية. قد تبدو القراءة عشر دقائق، أو المشي بعد العشاء، أو تجهيز الملابس في الليلة السابقة، أموراً أبسط من أن تهم. لكن التكرار يقلل الجهد اللازم للبدء، وكل فعل مكتمل يقدم دليلاً هادئاً على أن التقدم ممكن. الخطر أن العادات الضارة تعمل بالطريقة نفسها، فتشكل الخيارات ببطء دون انتباه كبير. لهذا السبب، السؤال الأكثر فائدة ليس كيف نغير كل شيء دفعة واحدة، بل أي فعل صغير يستحق أن يتكرر غداً.",
+      "text_en": "Big changes rarely depend on one dramatic decision. More often, they grow from small actions repeated until they feel natural. Reading for ten minutes, walking after dinner, or preparing clothes the night before may seem too simple to matter. Yet repetition reduces the effort needed to begin, and each completed action gives quiet evidence that progress is possible. The danger is that harmful habits work in the same way, slowly shaping choices without much attention. For this reason, the most useful question is not how to change everything at once, but which small action deserves to be repeated tomorrow.",
+      "title_ar": "القوة الهادئة للعادات",
+      "title_en": "The Quiet Power of Habits",
+      "vocabulary": [
+        {
+          "ar": "مثير",
+          "en": "dramatic"
+        },
+        {
+          "ar": "متكرر",
+          "en": "repeated"
+        },
+        {
+          "ar": "تكرار",
+          "en": "repetition"
+        },
+        {
+          "ar": "دليل",
+          "en": "evidence"
+        },
+        {
+          "ar": "ضار",
+          "en": "harmful"
+        },
+        {
+          "ar": "تقدم",
+          "en": "progress"
+        }
+      ],
+      "word_count_en": 99
+    },
+    {
+      "id": "GT078",
+      "lang_pair": "ar-en",
+      "level": "B2",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "قد يبدو الحل الأسرع.",
+          "answer_en": "It can feel like the fastest solution.",
+          "question_ar": "لماذا قد يبدو الاستبدال جذاباً؟",
+          "question_en": "Why can replacing feel attractive?"
+        },
+        {
+          "answer_ar": "غالباً يكلف أقل ويبقي المواد المفيدة قيد الاستعمال مدة أطول.",
+          "answer_en": "It often costs less and keeps useful materials in use for longer.",
+          "question_ar": "ما فوائد الإصلاح؟",
+          "question_en": "What benefits does repair offer?"
+        },
+        {
+          "answer_ar": "عندما تكون المنتجات غير آمنة أو متضررة جداً أو لا يمكن الوصول إلى أجزائها.",
+          "answer_en": "When products are unsafe, too damaged, or their parts cannot be reached.",
+          "question_ar": "متى لا يكون الإصلاح معقولاً؟",
+          "question_en": "When is repair not sensible?"
+        },
+        {
+          "answer_ar": "هل يمكن إصلاح الشيء بأمان وبسعر عادل.",
+          "answer_en": "Whether an item can be fixed safely and at a fair price.",
+          "question_ar": "ماذا يجب أن نسأل أولاً؟",
+          "question_en": "What should we ask first?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "repair_culture",
+        "reducing_waste",
+        "practical_skills"
+      ],
+      "text_ar": "عندما ينكسر كرسي أو تضعف بطارية هاتف، قد يبدو استبدال الشيء كله الحل الأسرع. لكن الإصلاح غالباً يكلف أقل ويبقي المواد المفيدة قيد الاستعمال مدة أطول. كما يعلم مهارات عملية ويخلق عملاً محلياً لأناس يفهمون كيف تُصنع الأشياء. بالطبع، لا يكون الإصلاح معقولاً دائماً: فبعض المنتجات غير آمنة، أو متضررة جداً، أو مصممة بحيث لا يمكن الوصول إلى أجزائها. الأسلوب الأحكم هو أن نسأل أولاً هل يمكن إصلاح الشيء بأمان وبسعر عادل. هذا السؤال الواحد يمكن أن يقلل الهدر ويغير علاقتنا بالأشياء اليومية.",
+      "text_en": "When a chair breaks or a phone battery weakens, replacing the whole object can feel like the fastest solution. Yet repair often costs less and keeps useful materials in use for longer. It also teaches practical skills and creates local work for people who understand how things are made. Of course, repair is not always sensible: some products are unsafe, too damaged, or designed so that parts cannot be reached. The wiser approach is to ask first whether an item can be fixed safely and at a fair price. That single question can reduce waste and change our relationship with everyday objects.",
+      "title_ar": "الإصلاح بدل الاستبدال",
+      "title_en": "Repairing Instead of Replacing",
+      "vocabulary": [
+        {
+          "ar": "استبدال",
+          "en": "replacing"
+        },
+        {
+          "ar": "إصلاح",
+          "en": "repair"
+        },
+        {
+          "ar": "مواد",
+          "en": "materials"
+        },
+        {
+          "ar": "عملية",
+          "en": "practical"
+        },
+        {
+          "ar": "متضرر",
+          "en": "damaged"
+        },
+        {
+          "ar": "عادل",
+          "en": "fair"
+        }
+      ],
+      "word_count_en": 102
+    },
+    {
+      "id": "GT079",
+      "lang_pair": "ar-en",
+      "level": "B2",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "بالملاحظات، لا بالتخمين.",
+          "answer_en": "Observations, not guesses.",
+          "question_ar": "بماذا تبدأ توقعات الطقس؟",
+          "question_en": "What does a weather forecast begin with?"
+        },
+        {
+          "answer_ar": "الحرارة والرياح والضغط والمطر.",
+          "answer_en": "Temperature, wind, pressure, and rain.",
+          "question_ar": "ماذا تقيس الأدوات؟",
+          "question_en": "What do instruments measure?"
+        },
+        {
+          "answer_ar": "لأن الغلاف الجوي معقد.",
+          "answer_en": "Because the atmosphere is complex.",
+          "question_ar": "لماذا يقارن خبراء الطقس نماذج عدة؟",
+          "question_en": "Why do forecasters compare several models?"
+        },
+        {
+          "answer_ar": "البيانات والحساب وحكم الإنسان.",
+          "answer_en": "Data, calculation, and human judgement.",
+          "question_ar": "ما الذي تجمعه التوقعات الجيدة؟",
+          "question_en": "What does a good forecast combine?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "weather_forecasting",
+        "atmosphere_science",
+        "data_models"
+      ],
+      "text_ar": "تبدأ توقعات الطقس بالملاحظات، لا بالتخمين. تقيس الأدوات على الأرض وفي البحر وفي السماء الحرارة والرياح والضغط والمطر. تضيف المركبات المدارية صوراً للغيوم وهي تتحرك عبر مناطق واسعة. ثم تستخدم الحواسيب هذه القياسات في نماذج رياضية تحاكي سلوك الغلاف الجوي. لأن الغلاف الجوي معقد، يقارن خبراء الطقس نماذج عدة بدل الوثوق بنتيجة واحدة فقط. كما يستخدمون المعرفة المحلية، لأن التلال والسواحل والمدن يمكن أن تغير الظروف في مناطق صغيرة. لذلك تجمع التوقعات الجيدة بين البيانات والحساب وحكم الإنسان، مع الاعتراف بأن طقس الغد يمكن أن يفاجئنا أحياناً.",
+      "text_en": "A weather forecast begins with observations, not guesses. Instruments on land, at sea, and in the sky measure temperature, wind, pressure, and rain. Satellites add pictures of clouds moving across large areas. Computers then use these measurements in mathematical models that imitate how the atmosphere behaves. Because the atmosphere is complex, forecasters compare several models instead of trusting only one result. They also use local knowledge, since hills, coasts, and cities can change conditions in small areas. A good forecast therefore combines data, calculation, and human judgement, while still admitting that tomorrow's weather can sometimes surprise us.",
+      "title_ar": "كيف تُعد توقعات الطقس",
+      "title_en": "How Weather Forecasts Are Made",
+      "vocabulary": [
+        {
+          "ar": "توقعات",
+          "en": "forecast"
+        },
+        {
+          "ar": "ملاحظات",
+          "en": "observations"
+        },
+        {
+          "ar": "ضغط",
+          "en": "pressure"
+        },
+        {
+          "ar": "مركبات مدارية",
+          "en": "satellites"
+        },
+        {
+          "ar": "غلاف جوي",
+          "en": "atmosphere"
+        },
+        {
+          "ar": "نماذج",
+          "en": "models"
+        }
+      ],
+      "word_count_en": 97
+    },
+    {
+      "id": "GT080",
+      "lang_pair": "ar-en",
+      "level": "B2",
+      "native_reviewed": false,
+      "proprietary_safe": true,
+      "questions": [
+        {
+          "answer_ar": "المتاجر الكبيرة والتسوق عبر الإنترنت.",
+          "answer_en": "Large stores and online shopping.",
+          "question_ar": "ما المنافسة التي تواجهها المتاجر المحلية؟",
+          "question_en": "What competition do local shops face?"
+        },
+        {
+          "answer_ar": "خدمة شخصية ونصيحة سريعة ومنتجات مختارة للزبائن القريبين.",
+          "answer_en": "Personal service, quick advice, and products chosen for nearby customers.",
+          "question_ar": "ماذا يمكن أن يقدم متجر الحي؟",
+          "question_en": "What can a neighbourhood shop offer?"
+        },
+        {
+          "answer_ar": "بأسعار واضحة وساعات عمل موثوقة وطلب بسيط عبر الإنترنت.",
+          "answer_en": "With clear prices, reliable opening hours, and simple online ordering.",
+          "question_ar": "كيف يجب أن تتكيف المتاجر الصغيرة؟",
+          "question_en": "How must small shops adapt?"
+        },
+        {
+          "answer_ar": "المشتريات الصغيرة المنتظمة قد تهم أكثر من الثناء العابر.",
+          "answer_en": "Regular small purchases may matter more than occasional praise.",
+          "question_ar": "ما دور الزبائن؟",
+          "question_en": "What role do customers have?"
+        }
+      ],
+      "register": "neutral",
+      "section": "graded_texts",
+      "tags": [
+        "local_shops",
+        "neighbourhood_economy",
+        "small_business"
+      ],
+      "text_ar": "تواجه المتاجر المحلية منافسة قوية من المتاجر الكبيرة والتسوق عبر الإنترنت، لكن مستقبلها ليس مظلماً بالضرورة. يمكن لمتجر الحي أن يقدم خدمة شخصية ونصيحة سريعة ومنتجات مختارة للزبائن القريبين. كما يبقي الشوارع نشطة، لأن الناس يلتقون أثناء شراء حاجاتهم اليومية. لكن للبقاء، يجب على المتاجر الصغيرة أن تتكيف: فالأسعار الواضحة وساعات العمل الموثوقة والطلب البسيط عبر الإنترنت يمكن أن تساعد دون إزالة طابعها الإنساني. للزبائن أيضاً دور، لأن المشتريات الصغيرة المنتظمة قد تهم أكثر من الثناء العابر. أقوى المتاجر المحلية ستجمع غالباً بين الراحة والثقة، لتصبح جزءاً من الحي لا مجرد أماكن للدفع.",
+      "text_en": "Local shops face strong competition from large stores and online shopping, but their future is not necessarily dark. A neighbourhood shop can offer personal service, quick advice, and products chosen for nearby customers. It also keeps streets active, because people meet while buying daily needs. To survive, however, small shops must adapt: clear prices, reliable opening hours, and simple online ordering can help without removing their human character. Customers also have a role, since regular small purchases may matter more than occasional praise. The strongest local shops will probably combine convenience with trust, becoming part of the neighbourhood rather than merely places to pay.",
+      "title_ar": "مستقبل المتاجر المحلية",
+      "title_en": "The Future of Local Shops",
+      "vocabulary": [
+        {
+          "ar": "منافسة",
+          "en": "competition"
+        },
+        {
+          "ar": "حي",
+          "en": "neighbourhood"
+        },
+        {
+          "ar": "نصيحة",
+          "en": "advice"
+        },
+        {
+          "ar": "زبائن",
+          "en": "customers"
+        },
+        {
+          "ar": "يتكيف",
+          "en": "adapt"
+        },
+        {
+          "ar": "ثقة",
+          "en": "trust"
+        }
+      ],
+      "word_count_en": 104
+    }
+  ],
+  "schema_status": "proposed_v1_pending_aml_approval",
+  "schema_version": "graded_texts_v1_proposed",
+  "section": "graded_texts",
+  "word_ranges_en": {
+    "A1": [
+      50,
+      75
+    ],
+    "A2": [
+      60,
+      90
+    ],
+    "B1": [
+      80,
+      100
+    ],
+    "B2": [
+      90,
+      120
+    ]
+  }
+}

@@ -1,0 +1,652 @@
+[
+  {
+    "id": "GT051",
+    "level": "A1",
+    "title_en": "A Cat in the House",
+    "title_ar": "قطة في البيت",
+    "text_en": "There is a small cat in our house. The cat is white and grey. It sleeps on a soft chair near the window. In the morning, it drinks water and eats its food. Then it plays with a red ball in the garden. My sister likes the cat very much. At night, the cat sleeps in a warm box.",
+    "text_ar": "توجد قطة صغيرة في بيتنا. القطة بيضاء ورمادية. تنام على كرسي ناعم قرب النافذة. في الصباح تشرب الماء وتأكل طعامها. ثم تلعب بكرة حمراء في الحديقة. أختي تحب القطة كثيراً. في الليل تنام القطة في صندوق دافئ.",
+    "vocabulary": [
+      [
+        "cat",
+        "قطة"
+      ],
+      [
+        "house",
+        "بيت"
+      ],
+      [
+        "chair",
+        "كرسي"
+      ],
+      [
+        "window",
+        "نافذة"
+      ],
+      [
+        "garden",
+        "حديقة"
+      ],
+      [
+        "box",
+        "صندوق"
+      ]
+    ],
+    "questions": [
+      [
+        "Where is the cat?",
+        "أين القطة؟",
+        "In our house.",
+        "في بيتنا."
+      ],
+      [
+        "What colour is the cat?",
+        "ما لون القطة؟",
+        "White and grey.",
+        "بيضاء ورمادية."
+      ],
+      [
+        "What does the cat play with?",
+        "بماذا تلعب القطة؟",
+        "A red ball.",
+        "بكرة حمراء."
+      ],
+      [
+        "Where does the cat sleep at night?",
+        "أين تنام القطة في الليل؟",
+        "In a warm box.",
+        "في صندوق دافئ."
+      ]
+    ],
+    "tags": [
+      "pet_cat",
+      "home_life",
+      "animals_at_home"
+    ]
+  },
+  {
+    "id": "GT052",
+    "level": "A1",
+    "title_en": "The Classroom Clock",
+    "title_ar": "ساعة الصف",
+    "text_en": "There is a big clock on the wall in our classroom. The clock is round and white. Its numbers are black and clear. Our lesson starts at nine o'clock. We look at the clock during the lesson. At ten o'clock, we have a short break. The teacher says the clock helps us use our time well.",
+    "text_ar": "توجد ساعة كبيرة على الحائط في صفنا. الساعة مستديرة وبيضاء. أرقامها سوداء وواضحة. يبدأ درسنا في الساعة التاسعة. ننظر إلى الساعة خلال الدرس. في الساعة العاشرة لدينا استراحة قصيرة. يقول المعلم إن الساعة تساعدنا على استخدام وقتنا جيداً.",
+    "vocabulary": [
+      [
+        "clock",
+        "ساعة"
+      ],
+      [
+        "wall",
+        "حائط"
+      ],
+      [
+        "classroom",
+        "صف"
+      ],
+      [
+        "numbers",
+        "أرقام"
+      ],
+      [
+        "lesson",
+        "درس"
+      ],
+      [
+        "break",
+        "استراحة"
+      ]
+    ],
+    "questions": [
+      [
+        "Where is the clock?",
+        "أين الساعة؟",
+        "On the wall in the classroom.",
+        "على الحائط في الصف."
+      ],
+      [
+        "What shape is the clock?",
+        "ما شكل الساعة؟",
+        "Round.",
+        "مستديرة."
+      ],
+      [
+        "When does the lesson start?",
+        "متى يبدأ الدرس؟",
+        "At nine o'clock.",
+        "في الساعة التاسعة."
+      ],
+      [
+        "When do they have a break?",
+        "متى لديهم استراحة؟",
+        "At ten o'clock.",
+        "في الساعة العاشرة."
+      ]
+    ],
+    "tags": [
+      "classroom_clock",
+      "school_time",
+      "telling_time"
+    ]
+  },
+  {
+    "id": "GT053",
+    "level": "A1",
+    "title_en": "A Glass of Milk",
+    "title_ar": "كوب من الحليب",
+    "text_en": "Every morning, I drink a glass of milk. The milk is fresh and white. My mother puts the glass on the table. I eat bread and cheese with the milk. Milk helps my teeth and bones stay strong. After breakfast, I wash the glass in the kitchen. Then I take my bag and go to school happily.",
+    "text_ar": "كل صباح أشرب كوباً من الحليب. الحليب طازج وأبيض. تضع أمي الكوب على الطاولة. آكل الخبز والجبن مع الحليب. يساعد الحليب أسناني وعظامي على البقاء قوية. بعد الفطور أغسل الكوب في المطبخ. ثم آخذ حقيبتي وأذهب إلى المدرسة بسعادة.",
+    "vocabulary": [
+      [
+        "glass",
+        "كوب"
+      ],
+      [
+        "milk",
+        "حليب"
+      ],
+      [
+        "table",
+        "طاولة"
+      ],
+      [
+        "bread",
+        "خبز"
+      ],
+      [
+        "cheese",
+        "جبن"
+      ],
+      [
+        "kitchen",
+        "مطبخ"
+      ]
+    ],
+    "questions": [
+      [
+        "When does the writer drink milk?",
+        "متى يشرب الكاتب الحليب؟",
+        "Every morning.",
+        "كل صباح."
+      ],
+      [
+        "Who puts the glass on the table?",
+        "من يضع الكوب على الطاولة؟",
+        "The mother.",
+        "الأم."
+      ],
+      [
+        "What does the writer eat with the milk?",
+        "ماذا يأكل الكاتب مع الحليب؟",
+        "Bread and cheese.",
+        "الخبز والجبن."
+      ],
+      [
+        "Where does the writer wash the glass?",
+        "أين يغسل الكاتب الكوب؟",
+        "In the kitchen.",
+        "في المطبخ."
+      ]
+    ],
+    "tags": [
+      "healthy_breakfast",
+      "glass_of_milk",
+      "morning_food"
+    ]
+  },
+  {
+    "id": "GT054",
+    "level": "A1",
+    "title_en": "The Blue Door",
+    "title_ar": "الباب الأزرق",
+    "text_en": "Our house has a blue door at the front. The door is tall and clean. There is a small window in the door. My father opens the door with a key every evening. We put our shoes near the door. Guests knock on the door and we welcome them warmly. I like the blue colour very much.",
+    "text_ar": "لبيتنا باب أزرق في الأمام. الباب طويل ونظيف. توجد نافذة صغيرة في الباب. يفتح أبي الباب بمفتاح كل مساء. نضع أحذيتنا قرب الباب. يطرق الضيوف الباب ونرحب بهم بحرارة. أحب اللون الأزرق كثيراً.",
+    "vocabulary": [
+      [
+        "door",
+        "باب"
+      ],
+      [
+        "blue",
+        "أزرق"
+      ],
+      [
+        "window",
+        "نافذة"
+      ],
+      [
+        "key",
+        "مفتاح"
+      ],
+      [
+        "shoes",
+        "أحذية"
+      ],
+      [
+        "guests",
+        "ضيوف"
+      ]
+    ],
+    "questions": [
+      [
+        "What colour is the door?",
+        "ما لون الباب؟",
+        "Blue.",
+        "أزرق."
+      ],
+      [
+        "Who opens the door every evening?",
+        "من يفتح الباب كل مساء؟",
+        "The father.",
+        "الأب."
+      ],
+      [
+        "Where do they put their shoes?",
+        "أين يضعون أحذيتهم؟",
+        "Near the door.",
+        "قرب الباب."
+      ],
+      [
+        "What do the guests do?",
+        "ماذا يفعل الضيوف؟",
+        "They knock on the door.",
+        "يطرقون الباب."
+      ]
+    ],
+    "tags": [
+      "blue_door",
+      "house_entrance",
+      "colours_at_home"
+    ]
+  },
+  {
+    "id": "GT055",
+    "level": "A1",
+    "title_en": "A Letter to a Friend",
+    "title_ar": "رسالة إلى صديقة",
+    "text_en": "Today I write a letter to my friend Sara. She lives in a small town near the sea. In my letter, I tell her about my school and my family. I ask her about her new house. Then I put the letter in a white envelope. Tomorrow I will take it to the post office in the morning.",
+    "text_ar": "اليوم أكتب رسالة إلى صديقتي سارة. تعيش في بلدة صغيرة قرب البحر. في رسالتي أخبرها عن مدرستي وعائلتي. أسألها عن بيتها الجديد. ثم أضع الرسالة في ظرف أبيض. غداً سآخذها إلى مكتب البريد في الصباح.",
+    "vocabulary": [
+      [
+        "letter",
+        "رسالة"
+      ],
+      [
+        "friend",
+        "صديقة"
+      ],
+      [
+        "town",
+        "بلدة"
+      ],
+      [
+        "sea",
+        "بحر"
+      ],
+      [
+        "envelope",
+        "ظرف"
+      ],
+      [
+        "post office",
+        "مكتب البريد"
+      ]
+    ],
+    "questions": [
+      [
+        "Who is the letter to?",
+        "لمن الرسالة؟",
+        "To Sara.",
+        "إلى سارة."
+      ],
+      [
+        "Where does Sara live?",
+        "أين تعيش سارة؟",
+        "In a small town near the sea.",
+        "في بلدة صغيرة قرب البحر."
+      ],
+      [
+        "What does the writer ask Sara about?",
+        "عن ماذا يسأل الكاتب سارة؟",
+        "Her new house.",
+        "بيتها الجديد."
+      ],
+      [
+        "Where will the writer take the letter tomorrow?",
+        "إلى أين سيأخذ الكاتب الرسالة غداً؟",
+        "To the post office.",
+        "إلى مكتب البريد."
+      ]
+    ],
+    "tags": [
+      "writing_letters",
+      "friend_letter",
+      "post_office"
+    ]
+  },
+  {
+    "id": "GT056",
+    "level": "A1",
+    "title_en": "My New Shoes",
+    "title_ar": "حذائي الجديد",
+    "text_en": "Yesterday my mother bought new shoes for me. The shoes are black and comfortable. I wear them to school every day. They fit my feet very well. In the evening, I clean them with a soft cloth. I put them under my bed at night. I walk and run in them happily with my friends in the park.",
+    "text_ar": "أمس اشترت أمي الحذاء الجديد لي. الحذاء أسود ومريح. أرتديه عند الذهاب إلى المدرسة كل يوم. يناسب قدميّ جيداً. في المساء أنظفه بقطعة قماش ناعمة. أضعه تحت سريري في الليل. أمشي وأركض به بسعادة مع أصدقائي في الحديقة.",
+    "vocabulary": [
+      [
+        "shoes",
+        "حذاء"
+      ],
+      [
+        "mother",
+        "أم"
+      ],
+      [
+        "school",
+        "مدرسة"
+      ],
+      [
+        "feet",
+        "قدمان"
+      ],
+      [
+        "cloth",
+        "قماش"
+      ],
+      [
+        "bed",
+        "سرير"
+      ]
+    ],
+    "questions": [
+      [
+        "Who bought the new shoes?",
+        "من اشترى الحذاء الجديد؟",
+        "The mother.",
+        "الأم."
+      ],
+      [
+        "What colour are the shoes?",
+        "ما لون الحذاء؟",
+        "Black.",
+        "أسود."
+      ],
+      [
+        "Where does the writer wear the shoes every day?",
+        "إلى أين يذهب الكاتب بالحذاء كل يوم؟",
+        "To school.",
+        "إلى المدرسة."
+      ],
+      [
+        "Where does the writer put the shoes at night?",
+        "أين يضع الكاتب الحذاء في الليل؟",
+        "Under the bed.",
+        "تحت السرير."
+      ]
+    ],
+    "tags": [
+      "new_shoes",
+      "clothes_and_shoes",
+      "daily_wear"
+    ]
+  },
+  {
+    "id": "GT057",
+    "level": "A1",
+    "title_en": "Snow in the Morning",
+    "title_ar": "ثلج في الصباح",
+    "text_en": "This morning, snow fell on our town. The streets and trees were white. I put on my warm coat and gloves. My brother and I made a small snowman in the garden. We used stones for its eyes. Later, we drank hot tea at home. The snow looked very beautiful in the soft morning light today.",
+    "text_ar": "هذا الصباح سقط الثلج على بلدتنا. كانت الشوارع والأشجار بيضاء. ارتديت معطفي الدافئ وقفازيّ. صنعت أنا وأخي رجل ثلج صغيراً في الحديقة. استخدمنا الحجارة لعينيه. لاحقاً شربنا شاياً ساخناً في البيت. بدا الثلج جميلاً جداً في ضوء الصباح الناعم اليوم.",
+    "vocabulary": [
+      [
+        "snow",
+        "ثلج"
+      ],
+      [
+        "town",
+        "بلدة"
+      ],
+      [
+        "coat",
+        "معطف"
+      ],
+      [
+        "gloves",
+        "قفازان"
+      ],
+      [
+        "snowman",
+        "رجل ثلج"
+      ],
+      [
+        "tea",
+        "شاي"
+      ]
+    ],
+    "questions": [
+      [
+        "When did the snow fall?",
+        "متى سقط الثلج؟",
+        "This morning.",
+        "هذا الصباح."
+      ],
+      [
+        "What colour were the streets and trees?",
+        "ما لون الشوارع والأشجار؟",
+        "White.",
+        "بيضاء."
+      ],
+      [
+        "What did they make in the garden?",
+        "ماذا صنعوا في الحديقة؟",
+        "A small snowman.",
+        "رجل ثلج صغيراً."
+      ],
+      [
+        "What did they drink later?",
+        "ماذا شربوا لاحقاً؟",
+        "Hot tea.",
+        "شاياً ساخناً."
+      ]
+    ],
+    "tags": [
+      "snow_morning",
+      "winter_weather",
+      "snowman_fun"
+    ]
+  },
+  {
+    "id": "GT058",
+    "level": "A1",
+    "title_en": "The Toy Box",
+    "title_ar": "صندوق الألعاب",
+    "text_en": "There is a big toy box in my room. Inside the box, there are balls, cars, and dolls. Every evening, I play with my toys on the floor. My little brother plays with a yellow car. After playing, we put all the toys back in the box. Our room stays very clean and tidy every day.",
+    "text_ar": "يوجد صندوق ألعاب كبير في غرفتي. داخل الصندوق توجد كرات وسيارات ودمى. كل مساء ألعب بألعابي على الأرض. أخي الصغير يلعب بسيارة صفراء. بعد اللعب نعيد كل الألعاب إلى الصندوق. تبقى غرفتنا نظيفة جداً ومرتبة كل يوم.",
+    "vocabulary": [
+      [
+        "toy box",
+        "صندوق ألعاب"
+      ],
+      [
+        "room",
+        "غرفة"
+      ],
+      [
+        "balls",
+        "كرات"
+      ],
+      [
+        "cars",
+        "سيارات"
+      ],
+      [
+        "dolls",
+        "دمى"
+      ],
+      [
+        "floor",
+        "أرض"
+      ]
+    ],
+    "questions": [
+      [
+        "Where is the toy box?",
+        "أين صندوق الألعاب؟",
+        "In the writer's room.",
+        "في غرفة الكاتب."
+      ],
+      [
+        "What is inside the box?",
+        "ماذا يوجد داخل الصندوق؟",
+        "Balls, cars, and dolls.",
+        "كرات وسيارات ودمى."
+      ],
+      [
+        "What does the little brother play with?",
+        "بماذا يلعب الأخ الصغير؟",
+        "A yellow car.",
+        "بسيارة صفراء."
+      ],
+      [
+        "Where do they put the toys after playing?",
+        "أين يضعون الألعاب بعد اللعب؟",
+        "Back in the box.",
+        "في الصندوق من جديد."
+      ]
+    ],
+    "tags": [
+      "toy_box",
+      "childrens_room",
+      "tidy_room"
+    ]
+  },
+  {
+    "id": "GT059",
+    "level": "A2",
+    "title_en": "The Lost Key",
+    "title_ar": "المفتاح الضائع",
+    "text_en": "Last Friday, Omar lost the key to his house. He looked for it in his bag and in his pockets, but he could not find it. Then he walked back to the park because he had played football there with his friends. Near a bench, he saw something small and shiny on the grass. It was his key. Omar smiled, picked it up, and put it safely in his pocket.",
+    "text_ar": "يوم الجمعة الماضي فقد عمر مفتاح بيته. بحث عنه في حقيبته وفي جيوبه، لكنه لم يستطع العثور عليه. ثم عاد ماشياً إلى الحديقة لأنه لعب كرة القدم هناك مع أصدقائه. قرب مقعد رأى شيئاً صغيراً لامعاً على العشب. كان ذلك مفتاحه. ابتسم عمر والتقطه ووضعه بأمان في جيبه.",
+    "vocabulary": [
+      [
+        "key",
+        "مفتاح"
+      ],
+      [
+        "bag",
+        "حقيبة"
+      ],
+      [
+        "pockets",
+        "جيوب"
+      ],
+      [
+        "park",
+        "حديقة"
+      ],
+      [
+        "bench",
+        "مقعد"
+      ],
+      [
+        "grass",
+        "عشب"
+      ]
+    ],
+    "questions": [
+      [
+        "When did Omar lose his key?",
+        "متى فقد عمر مفتاحه؟",
+        "Last Friday.",
+        "يوم الجمعة الماضي."
+      ],
+      [
+        "Where did Omar look first?",
+        "أين بحث عمر أولاً؟",
+        "In his bag and in his pockets.",
+        "في حقيبته وفي جيوبه."
+      ],
+      [
+        "Why did Omar go back to the park?",
+        "لماذا عاد عمر إلى الحديقة؟",
+        "Because he had played football there.",
+        "لأنه لعب كرة القدم هناك."
+      ],
+      [
+        "Where did Omar find the key?",
+        "أين وجد عمر المفتاح؟",
+        "On the grass near a bench.",
+        "على العشب قرب مقعد."
+      ]
+    ],
+    "tags": [
+      "lost_key",
+      "finding_things",
+      "park_story"
+    ]
+  },
+  {
+    "id": "GT060",
+    "level": "A2",
+    "title_en": "A Trip to the Zoo",
+    "title_ar": "رحلة إلى حديقة الحيوان",
+    "text_en": "On Saturday, our class visited the zoo with our teacher. First, we saw tall giraffes eating leaves from the trees. Then we watched monkeys jumping and playing near the water. The elephants were big and slow, but very gentle. We ate our lunch under a tree and talked about our favourite animals. Before we left, we took photos of the lions from a safe place near the wide gate.",
+    "text_ar": "يوم السبت زار صفنا حديقة الحيوان مع المعلم. أولاً رأينا زرافات طويلة تأكل أوراق الأشجار. ثم شاهدنا قردة تقفز وتلعب قرب الماء. كانت الفيلة كبيرة وبطيئة لكنها لطيفة جداً. تناولنا غداءنا تحت شجرة وتحدثنا عن حيواناتنا المفضلة. قبل أن نغادر التقطنا صوراً للأسود من مكان آمن قرب البوابة الواسعة.",
+    "vocabulary": [
+      [
+        "zoo",
+        "حديقة الحيوان"
+      ],
+      [
+        "giraffes",
+        "زرافات"
+      ],
+      [
+        "monkeys",
+        "قردة"
+      ],
+      [
+        "elephants",
+        "فيلة"
+      ],
+      [
+        "lunch",
+        "غداء"
+      ],
+      [
+        "lions",
+        "أسود"
+      ]
+    ],
+    "questions": [
+      [
+        "When did the class visit the zoo?",
+        "متى زار الصف حديقة الحيوان؟",
+        "On Saturday.",
+        "يوم السبت."
+      ],
+      [
+        "What were the giraffes eating?",
+        "ماذا كانت الزرافات تأكل؟",
+        "Leaves from the trees.",
+        "أوراق الأشجار."
+      ],
+      [
+        "What were the monkeys doing?",
+        "ماذا كانت القردة تفعل؟",
+        "Jumping and playing near the water.",
+        "تقفز وتلعب قرب الماء."
+      ],
+      [
+        "Where did they eat their lunch?",
+        "أين تناولوا غداءهم؟",
+        "Under a tree.",
+        "تحت شجرة."
+      ]
+    ],
+    "tags": [
+      "zoo_visit",
+      "wild_animals",
+      "class_trip"
+    ]
+  }
+]

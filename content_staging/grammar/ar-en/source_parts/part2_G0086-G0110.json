@@ -1,0 +1,983 @@
+[
+  {
+    "id": "G0086",
+    "axis_ar": "الأفعال الناقصة",
+    "axis_en": "Modal verbs",
+    "subaxis_ar": "القدرة في الحاضر",
+    "subaxis_en": "Present ability",
+    "title_ar": "القدرة في الحاضر",
+    "title_en": "Can for ability",
+    "rule_ar": "نستخدم هذا الفعل للتعبير عن القدرة أو الإمكان في الحاضر. يأتي بعده الفعل الأساسي دون أي إضافة، ولا يتغير شكله مع اختلاف الفاعل.",
+    "pattern_en": "Subject + can + base verb",
+    "examples": [
+      {
+        "en": "Sara can swim very well.",
+        "ar": "تستطيع سارة السباحة جيداً."
+      },
+      {
+        "en": "We can finish the report today.",
+        "ar": "نستطيع إنهاء التقرير اليوم."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "He can to drive a car.",
+      "correct_en": "He can drive a car.",
+      "note_ar": "لا نضع أداة المصدر قبل الفعل الذي يأتي بعد فعل القدرة."
+    },
+    "exercise": {
+      "prompt_en": "My brother ____ speak three languages.",
+      "answer_en": "can",
+      "prompt_ar": "أكمل الجملة بفعل يدل على القدرة في الحاضر."
+    },
+    "level": "A1",
+    "register": "neutral",
+    "tags": [
+      "modals",
+      "can",
+      "ability"
+    ]
+  },
+  {
+    "id": "G0087",
+    "axis_ar": "الأفعال الناقصة",
+    "axis_en": "Modal verbs",
+    "subaxis_ar": "القدرة الماضية والطلب المهذب",
+    "subaxis_en": "Past ability and polite requests",
+    "title_ar": "القدرة في الماضي والطلب المهذب",
+    "title_en": "Could for past ability and polite requests",
+    "rule_ar": "نستخدم هذا الفعل للتعبير عن قدرة كانت موجودة في الماضي. ونستخدمه أيضاً لطلب شيء بأسلوب مهذب، ويأتي بعده الفعل الأساسي دون إضافة.",
+    "pattern_en": "Subject + could + base verb / Could you + base verb + ?",
+    "examples": [
+      {
+        "en": "When I was ten, I could ride a bicycle.",
+        "ar": "عندما كنت في العاشرة، كنت أستطيع ركوب الدراجة."
+      },
+      {
+        "en": "Could you open the window, please?",
+        "ar": "هل يمكنك فتح النافذة من فضلك؟"
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "Could you to help me, please?",
+      "correct_en": "Could you help me, please?",
+      "note_ar": "يأتي الفعل الأساسي مباشرةً بعد فعل الطلب المهذب دون أداة مصدر."
+    },
+    "exercise": {
+      "prompt_en": "____ you pass me the salt, please?",
+      "answer_en": "Could",
+      "prompt_ar": "أكمل السؤال بصيغة طلب مهذبة.",
+      "accepted_answers": [
+        "Could",
+        "Can"
+      ]
+    },
+    "level": "A2",
+    "register": "neutral",
+    "tags": [
+      "modals",
+      "could",
+      "past ability",
+      "polite requests"
+    ]
+  },
+  {
+    "id": "G0088",
+    "axis_ar": "الأفعال الناقصة",
+    "axis_en": "Modal verbs",
+    "subaxis_ar": "الاحتمال",
+    "subaxis_en": "Possibility",
+    "title_ar": "الاحتمال في الحاضر والمستقبل",
+    "title_en": "May and might for possibility",
+    "rule_ar": "نستخدم هذين الفعلين عندما يكون حدوث الشيء ممكناً لكنه غير مؤكد. الثاني يدل غالباً على احتمال أضعف من الأول، ويأتي بعدهما الفعل الأساسي.",
+    "pattern_en": "Subject + may/might + base verb",
+    "examples": [
+      {
+        "en": "It may rain this evening.",
+        "ar": "قد تمطر هذا المساء."
+      },
+      {
+        "en": "They might arrive late because of the traffic.",
+        "ar": "قد يصلون متأخرين بسبب حركة المرور."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "She might comes tomorrow.",
+      "correct_en": "She might come tomorrow.",
+      "note_ar": "لا نضيف حرفاً إلى نهاية الفعل الذي يأتي بعد فعل الاحتمال."
+    },
+    "exercise": {
+      "prompt_en": "Take an umbrella. It ____ rain later.",
+      "answer_en": "may",
+      "prompt_ar": "أكمل الجملة بفعل يدل على احتمال غير مؤكد.",
+      "accepted_answers": [
+        "may",
+        "might"
+      ]
+    },
+    "level": "A2",
+    "register": "neutral",
+    "tags": [
+      "modals",
+      "may",
+      "might",
+      "possibility"
+    ]
+  },
+  {
+    "id": "G0089",
+    "axis_ar": "الأفعال الناقصة",
+    "axis_en": "Modal verbs",
+    "subaxis_ar": "الإلزام",
+    "subaxis_en": "Obligation",
+    "title_ar": "الإلزام القوي",
+    "title_en": "Must for obligation",
+    "rule_ar": "نستخدم هذا الفعل عندما يكون الشيء ضرورياً أو إلزامياً بقوة. يأتي بعده الفعل الأساسي دون إضافة، ولا يتغير شكله مع الفاعل.",
+    "pattern_en": "Subject + must + base verb",
+    "examples": [
+      {
+        "en": "You must wear a helmet on this site.",
+        "ar": "يجب عليك ارتداء خوذة في هذا الموقع."
+      },
+      {
+        "en": "Students must bring their identity cards.",
+        "ar": "يجب على الطلاب إحضار بطاقات الهوية."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "You must to stop at the red light.",
+      "correct_en": "You must stop at the red light.",
+      "note_ar": "لا نضع أداة المصدر بين فعل الإلزام والفعل الأساسي."
+    },
+    "exercise": {
+      "prompt_en": "Drivers ____ stop when the light is red.",
+      "answer_en": "must",
+      "prompt_ar": "أكمل الجملة بفعل يدل على إلزام قوي.",
+      "accepted_answers": [
+        "must",
+        "have to"
+      ]
+    },
+    "level": "A2",
+    "register": "neutral",
+    "tags": [
+      "modals",
+      "must",
+      "obligation"
+    ]
+  },
+  {
+    "id": "G0090",
+    "axis_ar": "الأفعال الناقصة",
+    "axis_en": "Modal verbs",
+    "subaxis_ar": "المقارنة بين صيغتي الإلزام",
+    "subaxis_en": "Have to versus must",
+    "title_ar": "الفرق بين صيغتي الإلزام",
+    "title_en": "Have to vs must",
+    "rule_ar": "الصيغة الأولى تدل غالباً على إلزام تفرضه الظروف أو قواعد خارجية، وتتغير بحسب الفاعل والزمن. أما الثانية فتعبر غالباً عن إلزام يشعر به المتكلم بقوة.",
+    "pattern_en": "Subject + have/has to + base verb / Subject + must + base verb",
+    "examples": [
+      {
+        "en": "I have to leave early because my train is at six.",
+        "ar": "يجب أن أغادر مبكراً لأن قطاري في الساعة السادسة."
+      },
+      {
+        "en": "You must try this soup; it is delicious.",
+        "ar": "يجب أن تجرب هذا الحساء، فهو لذيذ جداً."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "She have to work on Saturday.",
+      "correct_en": "She has to work on Saturday.",
+      "note_ar": "تتغير صيغة الإلزام الخارجية مع الفاعل المفرد الغائب."
+    },
+    "exercise": {
+      "prompt_en": "He ____ to wear a uniform at his job.",
+      "answer_en": "has",
+      "prompt_ar": "أكمل الجملة بالصيغة المناسبة للفاعل المفرد."
+    },
+    "level": "A2",
+    "register": "neutral",
+    "tags": [
+      "modals",
+      "have to",
+      "must",
+      "obligation"
+    ]
+  },
+  {
+    "id": "G0091",
+    "axis_ar": "الأفعال الناقصة",
+    "axis_en": "Modal verbs",
+    "subaxis_ar": "المنع وعدم الضرورة",
+    "subaxis_en": "Prohibition versus no necessity",
+    "title_ar": "المنع مقابل عدم الضرورة",
+    "title_en": "Mustn't vs don't have to",
+    "rule_ar": "الصيغة الأولى تعني أن الشيء ممنوع ولا يجوز فعله. أما الثانية فتعني أن الشيء غير ضروري، لكن فعله مسموح إن رغب الشخص في ذلك.",
+    "pattern_en": "Subject + mustn't + base verb / Subject + don't/doesn't have to + base verb",
+    "examples": [
+      {
+        "en": "You mustn't use your phone during the exam.",
+        "ar": "يمنع استخدام الهاتف أثناء الامتحان."
+      },
+      {
+        "en": "You don't have to come early; the meeting starts at ten.",
+        "ar": "لا يلزمك الحضور مبكراً، فالاجتماع يبدأ في العاشرة."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "You mustn't pay today; it is free.",
+      "correct_en": "You don't have to pay today; it is free.",
+      "note_ar": "عدم الضرورة لا يعني المنع، لذلك نختار الصيغة الثانية هنا."
+    },
+    "exercise": {
+      "prompt_en": "You ____ park here. It is forbidden.",
+      "answer_en": "mustn't",
+      "prompt_ar": "أكمل الجملة بصيغة تدل على المنع.",
+      "accepted_answers": [
+        "mustn't",
+        "can't"
+      ]
+    },
+    "level": "A2",
+    "register": "neutral",
+    "tags": [
+      "modals",
+      "mustn't",
+      "don't have to",
+      "prohibition"
+    ]
+  },
+  {
+    "id": "G0092",
+    "axis_ar": "الأفعال الناقصة",
+    "axis_en": "Modal verbs",
+    "subaxis_ar": "النصيحة",
+    "subaxis_en": "Advice",
+    "title_ar": "تقديم النصيحة",
+    "title_en": "Should for advice",
+    "rule_ar": "نستخدم هذا الفعل لتقديم نصيحة أو اقتراح ما هو صواب ومناسب. يأتي بعده الفعل الأساسي دون إضافة، ونفيه يدل على نصيحة بعدم الفعل.",
+    "pattern_en": "Subject + should/shouldn't + base verb",
+    "examples": [
+      {
+        "en": "You should rest if you feel tired.",
+        "ar": "ينبغي أن ترتاح إذا شعرت بالتعب."
+      },
+      {
+        "en": "We shouldn't waste water.",
+        "ar": "ينبغي ألا نهدر الماء."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "You should to sleep early.",
+      "correct_en": "You should sleep early.",
+      "note_ar": "لا نضع أداة المصدر بعد فعل النصيحة."
+    },
+    "exercise": {
+      "prompt_en": "You look ill. You ____ see a doctor.",
+      "answer_en": "should",
+      "prompt_ar": "أكمل الجملة بفعل يقدم نصيحة.",
+      "accepted_answers": [
+        "should",
+        "ought to"
+      ]
+    },
+    "level": "A2",
+    "register": "neutral",
+    "tags": [
+      "modals",
+      "should",
+      "advice"
+    ]
+  },
+  {
+    "id": "G0093",
+    "axis_ar": "الأفعال الناقصة",
+    "axis_en": "Modal verbs",
+    "subaxis_ar": "النصيحة القوية والتحذير",
+    "subaxis_en": "Strong advice and warnings",
+    "title_ar": "النصيحة القوية والتحذير من نتيجة سيئة",
+    "title_en": "Ought to and had better",
+    "rule_ar": "الصيغة الأولى قريبة في المعنى من فعل النصيحة وتدل على ما ينبغي فعله. أما الثانية فتقدم نصيحة قوية مع تحذير ضمني من نتيجة غير جيدة عند عدم اتباعها.",
+    "pattern_en": "Subject + ought to + base verb / Subject + had better + base verb",
+    "examples": [
+      {
+        "en": "You ought to apologize for being late.",
+        "ar": "ينبغي أن تعتذر عن التأخر."
+      },
+      {
+        "en": "We had better leave now, or we will miss the bus.",
+        "ar": "من الأفضل أن نغادر الآن، وإلا فاتنا الحافلة."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "You had better to hurry.",
+      "correct_en": "You had better hurry.",
+      "note_ar": "يأتي الفعل الأساسي مباشرةً بعد صيغة النصيحة القوية دون أداة مصدر."
+    },
+    "exercise": {
+      "prompt_en": "It is getting dark. We had better ____ home.",
+      "answer_en": "go",
+      "prompt_ar": "أكمل الجملة بالفعل الأساسي المناسب بعد صيغة التحذير."
+    },
+    "level": "B1",
+    "register": "neutral",
+    "tags": [
+      "modals",
+      "ought to",
+      "had better",
+      "advice"
+    ]
+  },
+  {
+    "id": "G0094",
+    "axis_ar": "الأفعال الناقصة",
+    "axis_en": "Modal verbs",
+    "subaxis_ar": "العروض والرغبات",
+    "subaxis_en": "Offers and wishes",
+    "title_ar": "العروض المهذبة والتعبير عن الرغبة",
+    "title_en": "Would like for offers and wishes",
+    "rule_ar": "نستخدم هذه الصيغة لطلب شيء أو التعبير عن رغبة بأسلوب مهذب. يأتي بعدها مصدر مسبوق بحرف جر، أو اسم يدل على الشيء المطلوب.",
+    "pattern_en": "Subject + would like + to + base verb / noun",
+    "examples": [
+      {
+        "en": "I would like a cup of tea, please.",
+        "ar": "أود كوباً من الشاي من فضلك."
+      },
+      {
+        "en": "Would you like to join us for lunch?",
+        "ar": "هل تود الانضمام إلينا لتناول الغداء؟"
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "I would like go home now.",
+      "correct_en": "I would like to go home now.",
+      "note_ar": "نحتاج إلى حرف الجر قبل الفعل بعد صيغة الرغبة المهذبة."
+    },
+    "exercise": {
+      "prompt_en": "She would like ____ visit the museum tomorrow.",
+      "answer_en": "to",
+      "prompt_ar": "أكمل الجملة بالحرف المناسب قبل الفعل."
+    },
+    "level": "A2",
+    "register": "neutral",
+    "tags": [
+      "modals",
+      "would like",
+      "offers",
+      "wishes"
+    ]
+  },
+  {
+    "id": "G0095",
+    "axis_ar": "الجمل الشرطية",
+    "axis_en": "Conditionals",
+    "subaxis_ar": "الحقائق العامة",
+    "subaxis_en": "General truths",
+    "title_ar": "الشرط الصفري للحقائق العامة",
+    "title_en": "Zero conditional",
+    "rule_ar": "نستخدم هذا النوع للتعبير عن حقائق عامة ونتائج تحدث دائماً عند تحقق الشرط. يكون فعل الشرط وفعل النتيجة في زمن الحاضر البسيط.",
+    "pattern_en": "If + present simple, present simple",
+    "examples": [
+      {
+        "en": "If you heat ice, it melts.",
+        "ar": "إذا سخنت الجليد، فإنه يذوب."
+      },
+      {
+        "en": "Plants grow faster if they get enough sunlight.",
+        "ar": "تنمو النباتات أسرع إذا حصلت على ضوء شمس كافٍ."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "If water boils, it will turns into steam.",
+      "correct_en": "If water boils, it turns into steam.",
+      "note_ar": "نستخدم الحاضر البسيط في النتيجة عند الحديث عن حقيقة عامة."
+    },
+    "exercise": {
+      "prompt_en": "If you mix blue and yellow, you ____ green.",
+      "answer_en": "get",
+      "prompt_ar": "أكمل الجملة بفعل في الحاضر البسيط يدل على نتيجة دائمة."
+    },
+    "level": "A2",
+    "register": "neutral",
+    "tags": [
+      "conditionals",
+      "zero conditional",
+      "general truths"
+    ]
+  },
+  {
+    "id": "G0096",
+    "axis_ar": "الجمل الشرطية",
+    "axis_en": "Conditionals",
+    "subaxis_ar": "احتمال مستقبلي حقيقي",
+    "subaxis_en": "Real future possibility",
+    "title_ar": "الشرط الأول لاحتمال حقيقي",
+    "title_en": "First conditional",
+    "rule_ar": "نستخدم هذا النوع لشرط ممكن في المستقبل ونتيجته المحتملة. يكون فعل الشرط في الحاضر البسيط، وتكون النتيجة بصيغة المستقبل.",
+    "pattern_en": "If + present simple, will + base verb",
+    "examples": [
+      {
+        "en": "If it rains tomorrow, we will stay at home.",
+        "ar": "إذا أمطرت غداً، فسنبقى في المنزل."
+      },
+      {
+        "en": "She will pass the exam if she studies hard.",
+        "ar": "ستنجح في الامتحان إذا درست بجد."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "If I will see him, I will tell him.",
+      "correct_en": "If I see him, I will tell him.",
+      "note_ar": "لا نستخدم صيغة المستقبل داخل جملة الشرط في هذا النوع."
+    },
+    "exercise": {
+      "prompt_en": "If you hurry, you ____ catch the train.",
+      "answer_en": "will",
+      "prompt_ar": "أكمل جملة النتيجة بصيغة المستقبل المناسبة."
+    },
+    "level": "A2",
+    "register": "neutral",
+    "tags": [
+      "conditionals",
+      "first conditional",
+      "future"
+    ]
+  },
+  {
+    "id": "G0097",
+    "axis_ar": "الجمل الشرطية",
+    "axis_en": "Conditionals",
+    "subaxis_ar": "حالة افتراضية في الحاضر",
+    "subaxis_en": "Unreal present situations",
+    "title_ar": "الشرط الثاني لحالة افتراضية",
+    "title_en": "Second conditional",
+    "rule_ar": "نستخدم هذا النوع لتخيل حالة غير حقيقية في الحاضر أو احتمال ضعيف في المستقبل. يكون فعل الشرط في الماضي البسيط، وتكون النتيجة بصيغة افتراضية.",
+    "pattern_en": "If + past simple, would + base verb",
+    "examples": [
+      {
+        "en": "If I had more time, I would learn photography.",
+        "ar": "لو كان لدي وقت أكثر، لتعلمت التصوير."
+      },
+      {
+        "en": "She would travel more if she lived near the airport.",
+        "ar": "لسافرت أكثر لو كانت تعيش قرب المطار."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "If I would have money, I would buy a house.",
+      "correct_en": "If I had money, I would buy a house.",
+      "note_ar": "نستخدم الماضي البسيط في جملة الشرط، لا الصيغة الافتراضية."
+    },
+    "exercise": {
+      "prompt_en": "If I ____ rich, I would help many people.",
+      "answer_en": "were",
+      "prompt_ar": "أكمل جملة الشرط الافتراضية بالصيغة المناسبة."
+    },
+    "level": "B1",
+    "register": "neutral",
+    "tags": [
+      "conditionals",
+      "second conditional",
+      "unreal present"
+    ]
+  },
+  {
+    "id": "G0098",
+    "axis_ar": "الجمل الشرطية",
+    "axis_en": "Conditionals",
+    "subaxis_ar": "حالة افتراضية في الماضي",
+    "subaxis_en": "Unreal past situations",
+    "title_ar": "الشرط الثالث لندم أو تخيل ماضٍ مختلف",
+    "title_en": "Third conditional",
+    "rule_ar": "نستخدم هذا النوع لتخيل نتيجة مختلفة لحدث وقع فعلاً في الماضي. يكون الشرط بالماضي التام، وتكون النتيجة بصيغة افتراضية تامة فيها فعل مساعد ثم اسم المفعول.",
+    "pattern_en": "If + had + past participle, would have + past participle",
+    "examples": [
+      {
+        "en": "If we had left earlier, we would have arrived on time.",
+        "ar": "لو غادرنا أبكر، لوصلنا في الوقت المحدد."
+      },
+      {
+        "en": "She would have passed if she had revised more.",
+        "ar": "لنجحت لو راجعت دروسها أكثر."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "If I had known, I would tell you.",
+      "correct_en": "If I had known, I would have told you.",
+      "note_ar": "تحتاج نتيجة الشرط الماضي إلى صيغة تامة تدل على الماضي."
+    },
+    "exercise": {
+      "prompt_en": "If you had studied, you would ____ passed.",
+      "answer_en": "have",
+      "prompt_ar": "أكمل صيغة النتيجة الافتراضية في الماضي."
+    },
+    "level": "B2",
+    "register": "neutral",
+    "tags": [
+      "conditionals",
+      "third conditional",
+      "unreal past"
+    ]
+  },
+  {
+    "id": "G0099",
+    "axis_ar": "الجمل الشرطية",
+    "axis_en": "Conditionals",
+    "subaxis_ar": "أدوات شرط بديلة",
+    "subaxis_en": "Alternative conditional linkers",
+    "title_ar": "أدوات شرط بديلة",
+    "title_en": "Unless, provided that and in case",
+    "rule_ar": "الأداة الأولى تعني ما لم يحدث الشرط، والثانية تعني بشرط أن يتحقق الأمر. أما الثالثة فتعني تحسباً لاحتمال حدوث شيء، ونفعل الأمر احتياطاً قبل حدوثه.",
+    "pattern_en": "Unless + clause / provided that + clause / in case + clause",
+    "examples": [
+      {
+        "en": "We will go to the park unless it rains.",
+        "ar": "سنذهب إلى الحديقة ما لم تمطر."
+      },
+      {
+        "en": "Take a map in case you get lost.",
+        "ar": "خذ خريطة تحسباً لأن تضل الطريق."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "Unless you don't hurry, you will be late.",
+      "correct_en": "Unless you hurry, you will be late.",
+      "note_ar": "تحمل الأداة الأولى معنى النفي بنفسها، فلا نضيف نفياً آخر بعدها عادةً."
+    },
+    "exercise": {
+      "prompt_en": "You can borrow my car ____ that you return it tonight.",
+      "answer_en": "provided",
+      "prompt_ar": "أكمل الجملة بأداة تعني بشرط أن."
+    },
+    "level": "B1",
+    "register": "neutral",
+    "tags": [
+      "conditionals",
+      "unless",
+      "provided that",
+      "in case"
+    ]
+  },
+  {
+    "id": "G0100",
+    "axis_ar": "التمني والندم",
+    "axis_en": "Wishes and regrets",
+    "subaxis_ar": "أمنية مخالفة للحاضر",
+    "subaxis_en": "Present wishes",
+    "title_ar": "التمني في الحاضر",
+    "title_en": "Wish for present situations",
+    "rule_ar": "نستخدم صيغة التمني مع فعل في الماضي البسيط للتعبير عن رغبة في تغيير وضع حاضر غير مرضٍ. المعنى يدل على الحاضر رغم صيغة الماضي.",
+    "pattern_en": "Subject + wish + subject + past simple",
+    "examples": [
+      {
+        "en": "I wish I lived closer to my family.",
+        "ar": "أتمنى لو كنت أعيش أقرب إلى عائلتي."
+      },
+      {
+        "en": "She wishes she had a quieter office.",
+        "ar": "تتمنى لو كان مكتبها أكثر هدوءاً."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "I wish I live in a bigger house.",
+      "correct_en": "I wish I lived in a bigger house.",
+      "note_ar": "نستخدم الماضي البسيط بعد التمني عند الحديث عن وضع حاضر."
+    },
+    "exercise": {
+      "prompt_en": "I wish I ____ speak French fluently.",
+      "answer_en": "could",
+      "prompt_ar": "أكمل جملة التمني بصيغة تدل على قدرة غير موجودة الآن."
+    },
+    "level": "B1",
+    "register": "neutral",
+    "tags": [
+      "wish",
+      "present wish",
+      "unreal present"
+    ]
+  },
+  {
+    "id": "G0101",
+    "axis_ar": "التمني والندم",
+    "axis_en": "Wishes and regrets",
+    "subaxis_ar": "الندم على الماضي",
+    "subaxis_en": "Past regrets",
+    "title_ar": "التمني والندم على الماضي",
+    "title_en": "Wish for past regrets",
+    "rule_ar": "نستخدم صيغة التمني مع الماضي التام للتعبير عن الندم على شيء حدث أو لم يحدث في الماضي. تدل الجملة على رغبة في أن الماضي كان مختلفاً.",
+    "pattern_en": "Subject + wish + subject + had + past participle",
+    "examples": [
+      {
+        "en": "I wish I had taken the earlier train.",
+        "ar": "أتمنى لو كنت ركبت القطار الأبكر."
+      },
+      {
+        "en": "He wishes he hadn't forgotten his keys.",
+        "ar": "يتمنى لو لم ينس مفاتيحه."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "I wish I have studied harder last year.",
+      "correct_en": "I wish I had studied harder last year.",
+      "note_ar": "نستخدم الماضي التام بعد التمني عند الندم على حدث ماضٍ."
+    },
+    "exercise": {
+      "prompt_en": "She wishes she ____ saved more money last year.",
+      "answer_en": "had",
+      "prompt_ar": "أكمل جملة الندم بصيغة الماضي التام."
+    },
+    "level": "B2",
+    "register": "neutral",
+    "tags": [
+      "wish",
+      "past regret",
+      "past perfect"
+    ]
+  },
+  {
+    "id": "G0102",
+    "axis_ar": "المبني للمجهول",
+    "axis_en": "Passive voice",
+    "subaxis_ar": "الحاضر البسيط",
+    "subaxis_en": "Present simple passive",
+    "title_ar": "المبني للمجهول في الحاضر البسيط",
+    "title_en": "Passive present simple",
+    "rule_ar": "نستخدم المبني للمجهول عندما يكون التركيز على الحدث أو الشيء المتأثر به لا على الفاعل. في الحاضر البسيط نستخدم صيغة الكون المناسبة متبوعة باسم المفعول.",
+    "pattern_en": "Subject + am/is/are + past participle",
+    "examples": [
+      {
+        "en": "Bread is made in this bakery every morning.",
+        "ar": "يصنع الخبز في هذا المخبز كل صباح."
+      },
+      {
+        "en": "The rooms are cleaned daily.",
+        "ar": "تنظف الغرف يومياً."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "English is speak in many countries.",
+      "correct_en": "English is spoken in many countries.",
+      "note_ar": "نحتاج إلى اسم المفعول بعد فعل الكون، لا إلى الفعل الأساسي."
+    },
+    "exercise": {
+      "prompt_en": "This bridge ____ used by thousands of people.",
+      "answer_en": "is",
+      "prompt_ar": "أكمل جملة المبني للمجهول في الحاضر بصيغة الكون المناسبة."
+    },
+    "level": "A2",
+    "register": "neutral",
+    "tags": [
+      "passive",
+      "present simple"
+    ]
+  },
+  {
+    "id": "G0103",
+    "axis_ar": "المبني للمجهول",
+    "axis_en": "Passive voice",
+    "subaxis_ar": "الماضي البسيط",
+    "subaxis_en": "Past simple passive",
+    "title_ar": "المبني للمجهول في الماضي البسيط",
+    "title_en": "Passive past simple",
+    "rule_ar": "نستخدم هذه الصيغة للحديث عن حدث ماضٍ مع التركيز على الشيء المتأثر به. تتكون من صيغة الكون في الماضي متبوعة باسم المفعول.",
+    "pattern_en": "Subject + was/were + past participle",
+    "examples": [
+      {
+        "en": "The library was built in nineteen eighty.",
+        "ar": "بنيت المكتبة في عام ألف وتسعمئة وثمانين."
+      },
+      {
+        "en": "The windows were repaired yesterday.",
+        "ar": "أصلحت النوافذ أمس."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "The letter was send last week.",
+      "correct_en": "The letter was sent last week.",
+      "note_ar": "نستخدم اسم المفعول من الفعل غير المنتظم، لا صيغته الأساسية."
+    },
+    "exercise": {
+      "prompt_en": "The old house ____ sold last month.",
+      "answer_en": "was",
+      "prompt_ar": "أكمل جملة المبني للمجهول في الماضي بصيغة الكون المناسبة."
+    },
+    "level": "A2",
+    "register": "neutral",
+    "tags": [
+      "passive",
+      "past simple"
+    ]
+  },
+  {
+    "id": "G0104",
+    "axis_ar": "المبني للمجهول",
+    "axis_en": "Passive voice",
+    "subaxis_ar": "الحاضر التام",
+    "subaxis_en": "Present perfect passive",
+    "title_ar": "المبني للمجهول في الحاضر التام",
+    "title_en": "Passive present perfect",
+    "rule_ar": "نستخدم هذه الصيغة لحدث اكتمل وله أثر أو صلة بالحاضر، مع التركيز على النتيجة. تتكون من فعل مساعد في الحاضر ثم صيغة الكون التامة ثم اسم المفعول.",
+    "pattern_en": "Subject + have/has been + past participle",
+    "examples": [
+      {
+        "en": "The report has been finished.",
+        "ar": "لقد أنهي التقرير."
+      },
+      {
+        "en": "All the tickets have been sold.",
+        "ar": "لقد بيعت جميع التذاكر."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "The work has finished by the team.",
+      "correct_en": "The work has been finished by the team.",
+      "note_ar": "نحتاج إلى صيغة الكون التامة قبل اسم المفعول في المبني للمجهول."
+    },
+    "exercise": {
+      "prompt_en": "The road has ____ closed for repairs.",
+      "answer_en": "been",
+      "prompt_ar": "أكمل صيغة المبني للمجهول في الحاضر التام."
+    },
+    "level": "B1",
+    "register": "neutral",
+    "tags": [
+      "passive",
+      "present perfect"
+    ]
+  },
+  {
+    "id": "G0105",
+    "axis_ar": "المبني للمجهول",
+    "axis_en": "Passive voice",
+    "subaxis_ar": "المستقبل والأفعال الناقصة",
+    "subaxis_en": "Future and modal passive",
+    "title_ar": "المبني للمجهول مع المستقبل والأفعال الناقصة",
+    "title_en": "Passive future and modal",
+    "rule_ar": "بعد صيغة المستقبل أو الفعل الناقص نضع صيغة الكون الأساسية ثم اسم المفعول. بهذا نركز على الحدث المستقبلي أو المطلوب دون ذكر الفاعل بالضرورة.",
+    "pattern_en": "Subject + will/modal + be + past participle",
+    "examples": [
+      {
+        "en": "The new school will be opened next year.",
+        "ar": "ستفتتح المدرسة الجديدة في العام المقبل."
+      },
+      {
+        "en": "This form must be signed today.",
+        "ar": "يجب توقيع هذا النموذج اليوم."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "The package will delivered tomorrow.",
+      "correct_en": "The package will be delivered tomorrow.",
+      "note_ar": "لا نحذف صيغة الكون الأساسية بين فعل المستقبل واسم المفعول."
+    },
+    "exercise": {
+      "prompt_en": "The meeting will ____ held on Monday.",
+      "answer_en": "be",
+      "prompt_ar": "أكمل صيغة المبني للمجهول في المستقبل."
+    },
+    "level": "B1",
+    "register": "neutral",
+    "tags": [
+      "passive",
+      "future",
+      "modals"
+    ]
+  },
+  {
+    "id": "G0106",
+    "axis_ar": "المبني للمجهول",
+    "axis_en": "Passive voice",
+    "subaxis_ar": "ذكر الفاعل أو حذفه",
+    "subaxis_en": "Agent with by and agent omission",
+    "title_ar": "ذكر الفاعل أو حذفه في المبني للمجهول",
+    "title_en": "Passive with by and agent omission",
+    "rule_ar": "نذكر الفاعل بعد حرف جر خاص عندما تكون هويته مهمة أو مفاجئة. ونحذفه عندما يكون مجهولاً أو واضحاً من السياق أو غير مهم.",
+    "pattern_en": "Subject + be + past participle + (by + agent)",
+    "examples": [
+      {
+        "en": "This novel was written by a young author.",
+        "ar": "كتبت هذه الرواية بقلم مؤلف شاب."
+      },
+      {
+        "en": "My bicycle was stolen last night.",
+        "ar": "سرقت دراجتي الليلة الماضية."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "The cake was made from my mother.",
+      "correct_en": "The cake was made by my mother.",
+      "note_ar": "نستخدم حرف الجر الخاص بالفاعل، لا حرف الجر الذي يدل على المادة."
+    },
+    "exercise": {
+      "prompt_en": "The bridge was designed ____ a famous engineer.",
+      "answer_en": "by",
+      "prompt_ar": "أكمل الجملة بحرف الجر الذي يقدم الفاعل."
+    },
+    "level": "B1",
+    "register": "neutral",
+    "tags": [
+      "passive",
+      "by agent",
+      "agent omission"
+    ]
+  },
+  {
+    "id": "G0107",
+    "axis_ar": "الكلام المنقول",
+    "axis_en": "Reported speech",
+    "subaxis_ar": "نقل الجمل الخبرية",
+    "subaxis_en": "Reported statements",
+    "title_ar": "نقل الجمل الخبرية وإرجاع الزمن",
+    "title_en": "Reported statements and backshift",
+    "rule_ar": "عند نقل كلام قيل في الماضي نرجع زمن الفعل خطوة إلى الوراء غالباً. كما نغير الضمائر وكلمات الزمان والمكان بحسب سياق النقل.",
+    "pattern_en": "Subject + said (that) + clause with backshifted verb",
+    "examples": [
+      {
+        "en": "Lina said that she was busy.",
+        "ar": "قالت لينا إنها كانت مشغولة."
+      },
+      {
+        "en": "He said that he would call later.",
+        "ar": "قال إنه سيتصل لاحقاً."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "She said that she is tired yesterday.",
+      "correct_en": "She said that she was tired yesterday.",
+      "note_ar": "نرجع الفعل إلى الماضي عند نقل كلام سابق مرتبط بزمن ماضٍ."
+    },
+    "exercise": {
+      "prompt_en": "Omar said that he ____ finished his work.",
+      "answer_en": "had",
+      "prompt_ar": "أكمل الجملة المنقولة بصيغة الماضي التام."
+    },
+    "level": "B1",
+    "register": "neutral",
+    "tags": [
+      "reported speech",
+      "statements",
+      "backshift"
+    ]
+  },
+  {
+    "id": "G0108",
+    "axis_ar": "الكلام المنقول",
+    "axis_en": "Reported speech",
+    "subaxis_ar": "نقل الأسئلة",
+    "subaxis_en": "Reported questions",
+    "title_ar": "نقل الأسئلة",
+    "title_en": "Reported questions",
+    "rule_ar": "عند نقل سؤال نستخدم ترتيب الجملة الخبرية، فلا نقدم الفعل المساعد على الفاعل. ونستخدم أداة ربط للأسئلة المغلقة، ونبقي كلمة السؤال في الأسئلة المفتوحة.",
+    "pattern_en": "Subject + asked + if/whether/wh-word + subject + verb",
+    "examples": [
+      {
+        "en": "She asked if I was ready.",
+        "ar": "سألت إن كنت مستعداً."
+      },
+      {
+        "en": "He asked where the station was.",
+        "ar": "سأل عن مكان المحطة."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "He asked where was the station.",
+      "correct_en": "He asked where the station was.",
+      "note_ar": "نستخدم ترتيب الجملة الخبرية بعد كلمة السؤال المنقولة."
+    },
+    "exercise": {
+      "prompt_en": "She asked ____ I liked the new office.",
+      "answer_en": "if",
+      "prompt_ar": "أكمل السؤال المنقول المغلق بأداة الربط المناسبة.",
+      "accepted_answers": [
+        "if",
+        "whether"
+      ]
+    },
+    "level": "B1",
+    "register": "neutral",
+    "tags": [
+      "reported speech",
+      "questions"
+    ]
+  },
+  {
+    "id": "G0109",
+    "axis_ar": "الكلام المنقول",
+    "axis_en": "Reported speech",
+    "subaxis_ar": "نقل الأوامر والطلبات",
+    "subaxis_en": "Reported imperatives and requests",
+    "title_ar": "نقل الأوامر والطلبات",
+    "title_en": "Reported imperatives and requests with tell and ask",
+    "rule_ar": "عند نقل أمر أو طلب نذكر الشخص المخاطب ثم مصدراً مسبوقاً بحرف جر. وفي النفي نضع أداة النفي قبل حرف الجر والمصدر.",
+    "pattern_en": "Subject + told/asked + object + (not) to + base verb",
+    "examples": [
+      {
+        "en": "The teacher told us to open our books.",
+        "ar": "طلبت المعلمة منا فتح كتبنا."
+      },
+      {
+        "en": "She asked me not to be late.",
+        "ar": "طلبت مني ألا أتأخر."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "He told to me wait outside.",
+      "correct_en": "He told me to wait outside.",
+      "note_ar": "يأتي الشخص المخاطب قبل المصدر مباشرةً في هذه الصيغة."
+    },
+    "exercise": {
+      "prompt_en": "My manager asked me ____ send the email.",
+      "answer_en": "to",
+      "prompt_ar": "أكمل الطلب المنقول بالحرف المناسب قبل الفعل."
+    },
+    "level": "B1",
+    "register": "neutral",
+    "tags": [
+      "reported speech",
+      "imperatives",
+      "requests",
+      "tell",
+      "ask"
+    ]
+  },
+  {
+    "id": "G0110",
+    "axis_ar": "الكلام المنقول",
+    "axis_en": "Reported speech",
+    "subaxis_ar": "أفعال النقل الخاصة",
+    "subaxis_en": "Reporting verbs",
+    "title_ar": "أنماط أفعال النقل الخاصة",
+    "title_en": "Reporting verbs: suggest, admit and deny",
+    "rule_ar": "لكل فعل نقل نمط خاص يتبعه، فقد يتبعه فعل بصيغة الاستمرار أو جملة كاملة. حفظ النمط مع الفعل يمنع خلط الصيغ بعضها ببعض.",
+    "pattern_en": "suggest + verb-ing/that clause; admit/deny + verb-ing/that clause",
+    "examples": [
+      {
+        "en": "She suggested taking a short break.",
+        "ar": "اقترحت أخذ استراحة قصيرة."
+      },
+      {
+        "en": "He admitted making a mistake.",
+        "ar": "اعترف بارتكاب خطأ."
+      }
+    ],
+    "common_mistake": {
+      "wrong_en": "She suggested to take a taxi.",
+      "correct_en": "She suggested taking a taxi.",
+      "note_ar": "يتبع فعل الاقتراح هنا فعل بصيغة الاستمرار، لا مصدر مسبوق بأداة المصدر."
+    },
+    "exercise": {
+      "prompt_en": "He denied ____ the window.",
+      "answer_en": "breaking",
+      "prompt_ar": "أكمل الجملة بصيغة الفعل المناسبة بعد فعل الإنكار."
+    },
+    "level": "B2",
+    "register": "neutral",
+    "tags": [
+      "reported speech",
+      "reporting verbs",
+      "suggest",
+      "admit",
+      "deny"
+    ]
+  }
+]

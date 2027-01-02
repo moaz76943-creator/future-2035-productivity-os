@@ -1,0 +1,346 @@
+[
+ {
+  "concept_en": "toward",
+  "concept_ar": "نحو / باتجاه",
+  "classification": "not_verb",
+  "boundary_type": "connector",
+  "rationale_ar": "حرف جر أو أداة ربط؛ يصل عناصر الجملة ولا يعد فعلاً بأي تصريف.",
+  "boundary_note_ar": "حرف جر اتجاه؛ صورة أمريكية شائعة."
+ },
+ {
+  "concept_en": "each",
+  "concept_ar": "كل واحد",
+  "classification": "not_verb",
+  "boundary_type": "determiner",
+  "rationale_ar": "محدد أو ضمير يحدد الاسم أو يحل محله؛ ليس فعلاً ولا يتصرف.",
+  "boundary_note_ar": "محدد توزيعي مفرد."
+ },
+ {
+  "concept_en": "every",
+  "concept_ar": "كل",
+  "classification": "not_verb",
+  "boundary_type": "determiner",
+  "rationale_ar": "محدد أو ضمير يحدد الاسم أو يحل محله؛ ليس فعلاً ولا يتصرف.",
+  "boundary_note_ar": "محدد شمولي يتبعه اسم مفرد."
+ },
+ {
+  "concept_en": "some",
+  "concept_ar": "بعض",
+  "classification": "not_verb",
+  "boundary_type": "determiner",
+  "rationale_ar": "محدد أو ضمير يحدد الاسم أو يحل محله؛ ليس فعلاً ولا يتصرف.",
+  "boundary_note_ar": "محدد كمية في الإثبات غالباً."
+ },
+ {
+  "concept_en": "any",
+  "concept_ar": "أي",
+  "classification": "not_verb",
+  "boundary_type": "determiner",
+  "rationale_ar": "محدد أو ضمير يحدد الاسم أو يحل محله؛ ليس فعلاً ولا يتصرف.",
+  "boundary_note_ar": "محدد في السؤال والنفي غالباً."
+ },
+ {
+  "concept_en": "none",
+  "concept_ar": "لا شيء / لا أحد",
+  "classification": "not_verb",
+  "boundary_type": "pronoun",
+  "rationale_ar": "ضمير كمي يحل محل الاسم؛ ليس فعلاً ولا يتصرف.",
+  "boundary_note_ar": "ضمير نفي كمي."
+ },
+ {
+  "concept_en": "both",
+  "concept_ar": "كلاهما",
+  "classification": "not_verb",
+  "boundary_type": "determiner",
+  "rationale_ar": "محدد أو ضمير يحدد الاسم أو يحل محله؛ ليس فعلاً ولا يتصرف.",
+  "boundary_note_ar": "محدد أو ضمير لطرفين."
+ },
+ {
+  "concept_en": "either",
+  "concept_ar": "أي من الاثنين",
+  "classification": "not_verb",
+  "boundary_type": "determiner",
+  "rationale_ar": "محدد أو ضمير يحدد الاسم أو يحل محله؛ ليس فعلاً ولا يتصرف.",
+  "boundary_note_ar": "اختيار بين طرفين."
+ },
+ {
+  "concept_en": "neither",
+  "concept_ar": "لا هذا ولا ذاك",
+  "classification": "not_verb",
+  "boundary_type": "determiner",
+  "rationale_ar": "محدد أو ضمير يحدد الاسم أو يحل محله؛ ليس فعلاً ولا يتصرف.",
+  "boundary_note_ar": "نفي الطرفين معاً."
+ },
+ {
+  "concept_en": "pray",
+  "concept_ar": "يصلي",
+  "classification": "forbidden",
+  "boundary_type": "religious",
+  "rationale_ar": "مفهوم ذو دلالة دينية صريحة؛ محظور بالفلتر ولا يدخل أي قسم تعليمي.",
+  "boundary_note_ar": "عبادة صريحة؛ استبعاد قطعي."
+ },
+ {
+  "concept_en": "worship",
+  "concept_ar": "يعبد",
+  "classification": "forbidden",
+  "boundary_type": "religious",
+  "rationale_ar": "مفهوم ذو دلالة دينية صريحة؛ محظور بالفلتر ولا يدخل أي قسم تعليمي.",
+  "boundary_note_ar": "عبادة صريحة؛ استبعاد قطعي."
+ },
+ {
+  "concept_en": "preach",
+  "concept_ar": "يعظ",
+  "classification": "forbidden",
+  "boundary_type": "religious",
+  "rationale_ar": "مفهوم ذو دلالة دينية صريحة؛ محظور بالفلتر ولا يدخل أي قسم تعليمي.",
+  "boundary_note_ar": "وعظ ديني؛ استبعاد قطعي."
+ },
+ {
+  "concept_en": "bless",
+  "concept_ar": "يبارك",
+  "classification": "forbidden",
+  "boundary_type": "religious",
+  "rationale_ar": "مفهوم ذو دلالة دينية صريحة؛ محظور بالفلتر ولا يدخل أي قسم تعليمي.",
+  "boundary_note_ar": "مباركة دينية؛ استبعاد قطعي."
+ },
+ {
+  "concept_en": "confess",
+  "concept_ar": "يعترف دينياً",
+  "classification": "forbidden",
+  "boundary_type": "religious",
+  "rationale_ar": "مفهوم ذو دلالة دينية صريحة؛ محظور بالفلتر ولا يدخل أي قسم تعليمي.",
+  "boundary_note_ar": "اعتراف ديني؛ المعنى العام للإقرار خارج هذا المفهوم."
+ },
+ {
+  "concept_en": "brew",
+  "concept_ar": "يخمّر مشروباً كحولياً",
+  "classification": "forbidden",
+  "boundary_type": "alcohol_pork",
+  "rationale_ar": "مفهوم مرتبط بالخمر أو الخنزير؛ محظور بالفلتر.",
+  "boundary_note_ar": "صناعة خمر؛ إعداد الشاي أو القهوة معنى آمن خارج هذا المفهوم."
+ },
+ {
+  "concept_en": "distill",
+  "concept_ar": "يقطّر مشروباً كحولياً",
+  "classification": "forbidden",
+  "boundary_type": "alcohol_pork",
+  "rationale_ar": "مفهوم مرتبط بالخمر أو الخنزير؛ محظور بالفلتر.",
+  "boundary_note_ar": "صناعة خمر؛ تقطير الماء معنى آمن خارج هذا المفهوم."
+ },
+ {
+  "concept_en": "toast",
+  "concept_ar": "يشرب نخباً",
+  "classification": "forbidden",
+  "boundary_type": "alcohol_pork",
+  "rationale_ar": "مفهوم مرتبط بالخمر أو الخنزير؛ محظور بالفلتر.",
+  "boundary_note_ar": "طقس شرب خمر؛ معنى الخبز المحمص خارج المفهوم."
+ },
+ {
+  "concept_en": "eat pork",
+  "concept_ar": "يأكل لحم خنزير",
+  "classification": "forbidden",
+  "boundary_type": "alcohol_pork",
+  "rationale_ar": "مفهوم مرتبط بالخمر أو الخنزير؛ محظور بالفلتر.",
+  "boundary_note_ar": "لحم خنزير صريح؛ استبعاد قطعي."
+ },
+ {
+  "concept_en": "gamble",
+  "concept_ar": "يقامر",
+  "classification": "forbidden",
+  "boundary_type": "gambling",
+  "rationale_ar": "مفهوم قمار صريح؛ محظور بالفلتر.",
+  "boundary_note_ar": "قمار صريح؛ استبعاد قطعي."
+ },
+ {
+  "concept_en": "bet",
+  "concept_ar": "يراهن",
+  "classification": "forbidden",
+  "boundary_type": "gambling",
+  "rationale_ar": "مفهوم قمار صريح؛ محظور بالفلتر.",
+  "boundary_note_ar": "رهان مالي؛ استبعاد قطعي."
+ },
+ {
+  "concept_en": "wager",
+  "concept_ar": "يراهن بمبلغ",
+  "classification": "forbidden",
+  "boundary_type": "gambling",
+  "rationale_ar": "مفهوم قمار صريح؛ محظور بالفلتر.",
+  "boundary_note_ar": "رهان صريح؛ استبعاد قطعي."
+ },
+ {
+  "concept_en": "sing",
+  "concept_ar": "يغني",
+  "classification": "forbidden",
+  "boundary_type": "music",
+  "rationale_ar": "مفهوم موسيقى أو غناء أو آلات؛ محظور بالفلتر.",
+  "boundary_note_ar": "غناء صريح؛ استبعاد قطعي."
+ },
+ {
+  "concept_en": "compose music",
+  "concept_ar": "يؤلف موسيقى",
+  "classification": "forbidden",
+  "boundary_type": "music",
+  "rationale_ar": "مفهوم موسيقى أو غناء أو آلات؛ محظور بالفلتر.",
+  "boundary_note_ar": "تأليف موسيقي؛ استبعاد قطعي."
+ },
+ {
+  "concept_en": "play an instrument",
+  "concept_ar": "يعزف على آلة",
+  "classification": "forbidden",
+  "boundary_type": "music",
+  "rationale_ar": "مفهوم موسيقى أو غناء أو آلات؛ محظور بالفلتر.",
+  "boundary_note_ar": "عزف صريح؛ استبعاد قطعي."
+ },
+ {
+  "concept_en": "hum",
+  "concept_ar": "يهمهم بلحن",
+  "classification": "forbidden",
+  "boundary_type": "music",
+  "rationale_ar": "مفهوم موسيقى أو غناء أو آلات؛ محظور بالفلتر.",
+  "boundary_note_ar": "ترديد لحن بالصوت؛ غناء بلا كلمات، استبعاد قطعي."
+ },
+ {
+  "concept_en": "date",
+  "concept_ar": "يواعد عاطفياً",
+  "classification": "forbidden",
+  "boundary_type": "dating",
+  "rationale_ar": "مفهوم مواعدة أو علاقة غير شرعية؛ محظور بالفلتر.",
+  "boundary_note_ar": "مواعدة صريحة؛ معنى التاريخ خارج المفهوم."
+ },
+ {
+  "concept_en": "flirt",
+  "concept_ar": "يغازل",
+  "classification": "forbidden",
+  "boundary_type": "dating",
+  "rationale_ar": "مفهوم مواعدة أو علاقة غير شرعية؛ محظور بالفلتر.",
+  "boundary_note_ar": "مغازلة صريحة؛ استبعاد قطعي."
+ },
+ {
+  "concept_en": "kiss",
+  "concept_ar": "يقبّل عاطفياً",
+  "classification": "forbidden",
+  "boundary_type": "dating",
+  "rationale_ar": "مفهوم مواعدة أو علاقة غير شرعية؛ محظور بالفلتر.",
+  "boundary_note_ar": "تقبيل عاطفي؛ استبعاد قطعي."
+ },
+ {
+  "concept_en": "lend at interest",
+  "concept_ar": "يُقرض بفائدة",
+  "classification": "forbidden",
+  "boundary_type": "interest",
+  "rationale_ar": "مفهوم ربا أو قرض بفائدة؛ محظور بالفلتر.",
+  "boundary_note_ar": "إقراض ربوي صريح."
+ },
+ {
+  "concept_en": "borrow at interest",
+  "concept_ar": "يقترض بفائدة",
+  "classification": "forbidden",
+  "boundary_type": "interest",
+  "rationale_ar": "مفهوم ربا أو قرض بفائدة؛ محظور بالفلتر.",
+  "boundary_note_ar": "اقتراض ربوي صريح."
+ },
+ {
+  "concept_en": "charge interest",
+  "concept_ar": "يفرض فائدة على قرض",
+  "classification": "forbidden",
+  "boundary_type": "interest",
+  "rationale_ar": "مفهوم ربا أو قرض بفائدة؛ محظور بالفلتر.",
+  "boundary_note_ar": "فائدة قرض صريحة."
+ },
+ {
+  "concept_en": "smoke",
+  "concept_ar": "يدخن",
+  "classification": "forbidden",
+  "boundary_type": "smoking_drugs",
+  "rationale_ar": "مفهوم تدخين أو مخدرات؛ محظور بالفلتر.",
+  "boundary_note_ar": "تدخين صريح؛ معنى الدخان اسماً خارج المفهوم."
+ },
+ {
+  "concept_en": "vape",
+  "concept_ar": "يدخن سيجارة إلكترونية",
+  "classification": "forbidden",
+  "boundary_type": "smoking_drugs",
+  "rationale_ar": "مفهوم تدخين أو مخدرات؛ محظور بالفلتر.",
+  "boundary_note_ar": "تدخين إلكتروني؛ استبعاد قطعي."
+ },
+ {
+  "concept_en": "use drugs",
+  "concept_ar": "يتعاطى مخدرات",
+  "classification": "forbidden",
+  "boundary_type": "smoking_drugs",
+  "rationale_ar": "مفهوم تدخين أو مخدرات؛ محظور بالفلتر.",
+  "boundary_note_ar": "تعاطٍ صريح؛ استبعاد قطعي."
+ },
+ {
+  "concept_en": "cast a spell",
+  "concept_ar": "يلقي تعويذة",
+  "classification": "forbidden",
+  "boundary_type": "magic_astrology_luck",
+  "rationale_ar": "مفهوم سحر أو تنجيم أو أبراج أو حظ؛ محظور بالفلتر.",
+  "boundary_note_ar": "سحر صريح؛ استبعاد قطعي."
+ },
+ {
+  "concept_en": "predict by stars",
+  "concept_ar": "يتنبأ بالنجوم",
+  "classification": "forbidden",
+  "boundary_type": "magic_astrology_luck",
+  "rationale_ar": "مفهوم سحر أو تنجيم أو أبراج أو حظ؛ محظور بالفلتر.",
+  "boundary_note_ar": "تنجيم صريح؛ استبعاد قطعي."
+ },
+ {
+  "concept_en": "read a horoscope",
+  "concept_ar": "يقرأ توقعات الأبراج",
+  "classification": "forbidden",
+  "boundary_type": "magic_astrology_luck",
+  "rationale_ar": "مفهوم سحر أو تنجيم أو أبراج أو حظ؛ محظور بالفلتر.",
+  "boundary_note_ar": "أبراج صريحة؛ استبعاد قطعي."
+ },
+ {
+  "concept_en": "rely on luck",
+  "concept_ar": "يعتمد على الحظ",
+  "classification": "forbidden",
+  "boundary_type": "magic_astrology_luck",
+  "rationale_ar": "مفهوم سحر أو تنجيم أو أبراج أو حظ؛ محظور بالفلتر.",
+  "boundary_note_ar": "حظ صريح؛ استبعاد قطعي."
+ },
+ {
+  "concept_en": "kill",
+  "concept_ar": "يقتل",
+  "classification": "forbidden",
+  "boundary_type": "severe_violence",
+  "rationale_ar": "مفهوم عنف شديد أو ثأر؛ محظور بالفلتر.",
+  "boundary_note_ar": "عنف شديد صريح."
+ },
+ {
+  "concept_en": "murder",
+  "concept_ar": "يرتكب جريمة قتل",
+  "classification": "forbidden",
+  "boundary_type": "severe_violence",
+  "rationale_ar": "مفهوم عنف شديد أو ثأر؛ محظور بالفلتر.",
+  "boundary_note_ar": "عنف شديد صريح."
+ },
+ {
+  "concept_en": "torture",
+  "concept_ar": "يعذب",
+  "classification": "forbidden",
+  "boundary_type": "severe_violence",
+  "rationale_ar": "مفهوم عنف شديد أو ثأر؛ محظور بالفلتر.",
+  "boundary_note_ar": "تعذيب صريح."
+ },
+ {
+  "concept_en": "take revenge",
+  "concept_ar": "ينتقم / يأخذ بالثأر",
+  "classification": "forbidden",
+  "boundary_type": "severe_violence",
+  "rationale_ar": "مفهوم عنف شديد أو ثأر؛ محظور بالفلتر.",
+  "boundary_note_ar": "ثأر صريح؛ استبعاد قطعي."
+ },
+ {
+  "concept_en": "swear",
+  "concept_ar": "يتلفظ بألفاظ نابية",
+  "classification": "forbidden",
+  "boundary_type": "profanity",
+  "rationale_ar": "مفهوم ألفاظ نابية؛ محظور بالفلتر.",
+  "boundary_note_ar": "سباب صريح؛ معنى القسم خارج المفهوم."
+ }
+]

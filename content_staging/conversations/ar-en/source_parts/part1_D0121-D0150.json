@@ -1,0 +1,2420 @@
+[
+ {
+  "id": "D0121",
+  "title_ar": "ترتيب رفوف المطبخ",
+  "title_en": "Organizing Kitchen Shelves",
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "kitchen",
+   "home",
+   "organization"
+  ],
+  "setting_ar": "مطبخ منزل في الصباح",
+  "setting_en": "A home kitchen in the morning",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "ساكن",
+    "role_en": "Resident"
+   },
+   {
+    "id": "B",
+    "role_ar": "شريك في السكن",
+    "role_en": "Housemate"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "أريد ترتيب رفوف المطبخ اليوم، فالأكواب مختلطة مع الصحون.",
+    "en": "I want to organize the kitchen shelves today because the cups are mixed in with the plates."
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "فكرة جيدة. هل نضع الأكواب قرب آلة القهوة؟",
+    "en": "Good idea. Shall we put the cups near the coffee machine?"
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "نعم، ونترك الرف السفلي للصحون الكبيرة.",
+    "en": "Yes, and we can leave the bottom shelf for the large plates."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "وماذا عن علب الشاي والسكر؟",
+    "en": "What about the tea and sugar containers?"
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "نضعها في علبة واحدة حتى لا تتفرق في كل مكان.",
+    "en": "Let us keep them together in one box so they do not end up scattered everywhere."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "اتفقنا. أبدأ بالأكواب وأنت رتّب الصحون.",
+    "en": "Agreed. I will start with the cups while you sort the plates."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "أين تضع الأكواب في مطبخك عادة؟",
+    "en": "Where do you usually keep cups in your kitchen?"
+   },
+   {
+    "ar": "هل تفضل الرفوف المفتوحة أم الخزائن المغلقة؟",
+    "en": "Do you prefer open shelves or closed cabinets?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0122",
+  "title_ar": "اختيار ستائر لغرفة النوم",
+  "title_en": "Choosing Bedroom Curtains",
+  "register": "informal",
+  "level": "A1",
+  "topic_tags": [
+   "home",
+   "shopping",
+   "bedroom"
+  ],
+  "setting_ar": "متجر أقمشة",
+  "setting_en": "A fabric store",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "زبون",
+    "role_en": "Customer"
+   },
+   {
+    "id": "B",
+    "role_ar": "بائع",
+    "role_en": "Salesperson"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "أبحث عن ستائر لغرفة النوم. ما الألوان المتوفرة؟",
+    "en": "I am looking for bedroom curtains. What colors do you have?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "عندنا الأزرق والرمادي والأبيض.",
+    "en": "We have blue, gray, and white."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "أحب الرمادي. هل القماش سميك؟",
+    "en": "I like the gray. Is the fabric thick?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "نعم، وهو يحجب ضوء الشمس جيداً.",
+    "en": "Yes, and it blocks sunlight well."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "ممتاز. آخذ ستارتين من هذا النوع.",
+    "en": "Great. I will take two curtains of this kind."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "حسناً، أجهّزهما لك الآن.",
+    "en": "All right, I will get them ready for you now."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ما لون ستائر غرفتك؟",
+    "en": "What color are the curtains in your room?"
+   },
+   {
+    "ar": "هل تحب ضوء الشمس في الصباح؟",
+    "en": "Do you like sunlight in the morning?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0123",
+  "title_ar": "استبدال مقبض باب",
+  "title_en": "Replacing a Door Handle",
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "home",
+   "repair",
+   "tools"
+  ],
+  "setting_ar": "أمام باب غرفة في المنزل",
+  "setting_en": "In front of a room door at home",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "صاحب المنزل",
+    "role_en": "Homeowner"
+   },
+   {
+    "id": "B",
+    "role_ar": "فني صيانة",
+    "role_en": "Maintenance technician"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "مقبض هذا الباب مرتخٍ، فلا يغلق الباب بإحكام. هل يمكنك استبداله؟",
+    "en": "This door handle is loose, so the door does not close firmly. Can you replace it?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نعم، لكن أولاً أفحص القفل الداخلي.",
+    "en": "Yes, but first I will check the lock inside."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل أحتاج إلى شراء مقبض جديد أم لديك واحد مناسب؟",
+    "en": "Do I need to buy a new handle, or do you have a suitable one?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "معي مقبض معدني بنفس المقاس.",
+    "en": "I have a metal handle in the same size."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "رائع. كم سيستغرق التركيب؟",
+    "en": "Great. How long will the installation take?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "نحو عشرين دقيقة، ثم نجرّب الباب معاً.",
+    "en": "About twenty minutes, and then we will test the door together."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل أصلحت مقبض باب من قبل؟",
+    "en": "Have you ever repaired a door handle before?"
+   },
+   {
+    "ar": "ما الأدوات التي تحتاجها لهذا العمل؟",
+    "en": "What tools do you need for this job?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0124",
+  "title_ar": "شراء مصباح مكتب",
+  "title_en": "Buying a Desk Lamp",
+  "register": "neutral",
+  "level": "A1",
+  "topic_tags": [
+   "shopping",
+   "home",
+   "study"
+  ],
+  "setting_ar": "متجر أدوات منزلية",
+  "setting_en": "A home goods store",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "زبون",
+    "role_en": "Customer"
+   },
+   {
+    "id": "B",
+    "role_ar": "بائعة",
+    "role_en": "Salesperson"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "أريد مصباحاً لمكتبي. هل هذا المصباح قوي؟",
+    "en": "I want a lamp for my desk. Is this lamp bright?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نعم، ويمكنك تغيير قوة الضوء.",
+    "en": "Yes, and you can adjust the brightness."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل يعمل بالبطارية أم بالكهرباء؟",
+    "en": "Does it run on batteries or electricity?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "يعمل بالكهرباء، وسلكه طويل.",
+    "en": "It plugs in, and its cord is long."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "جيد. كم سعره؟",
+    "en": "Good. How much is it?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "خمسة وعشرون ديناراً.",
+    "en": "It costs twenty-five dinars."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل تدرس في الليل أم في النهار؟",
+    "en": "Do you study at night or during the day?"
+   },
+   {
+    "ar": "ما لون مصباح مكتبك؟",
+    "en": "What color is your desk lamp?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0125",
+  "title_ar": "قياس مساحة غرفة للسجاد",
+  "title_en": "Measuring a Room for a Carpet",
+  "register": "formal",
+  "level": "B1",
+  "topic_tags": [
+   "home",
+   "measurement",
+   "shopping"
+  ],
+  "setting_ar": "غرفة معيشة فارغة",
+  "setting_en": "An empty living room",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "صاحب الشقة",
+    "role_en": "Apartment owner"
+   },
+   {
+    "id": "B",
+    "role_ar": "مختص قياس",
+    "role_en": "Measurement specialist"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "أودّ شراء سجادة تغطي معظم غرفة المعيشة، فهل يمكنك قياس المساحة بدقة؟",
+    "en": "I would like to buy a carpet that covers most of the living room, so could you measure the space accurately?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "بالتأكيد. سأقيس الطول والعرض، مع ترك مسافة صغيرة قرب الجدران.",
+    "en": "Certainly. I will measure the length and width, leaving a small gap near the walls."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل تؤثر قاعدة الأريكة في القياس النهائي؟",
+    "en": "Will the base of the sofa affect the final measurement?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "قليلاً. من الأفضل أن تدخل السجادة تحت أرجل الأريكة الأمامية.",
+    "en": "Slightly. It is better for the carpet to extend under the front legs of the sofa."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "طول الغرفة أربعة أمتار وستون سنتيمتراً، فما العرض؟",
+    "en": "The room is four meters and sixty centimeters long, so what is the width?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "العرض ثلاثة أمتار وأربعون سنتيمتراً بعد استبعاد منطقة الباب.",
+    "en": "The width is three meters and forty centimeters, excluding the doorway area."
+   },
+   {
+    "n": 7,
+    "speaker": "A",
+    "ar": "إذن أطلب سجادة بمقاس أربعة أمتار في ثلاثة أمتار؟",
+    "en": "So should I order a carpet measuring four meters by three meters?"
+   },
+   {
+    "n": 8,
+    "speaker": "B",
+    "ar": "نعم، هذا المقاس مناسب ويترك إطاراً متوازناً حولها.",
+    "en": "Yes, that size works well and leaves a balanced border around it."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "كيف تقيس غرفة قبل شراء سجادة؟",
+    "en": "How do you measure a room before buying a carpet?"
+   },
+   {
+    "ar": "هل تفضل السجاد الكبير أم الصغير؟",
+    "en": "Do you prefer a large carpet or a small one?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0126",
+  "title_ar": "تنظيف نوافذ الشقة",
+  "title_en": "Cleaning Apartment Windows",
+  "register": "informal",
+  "level": "A2",
+  "topic_tags": [
+   "home",
+   "cleaning",
+   "apartment"
+  ],
+  "setting_ar": "شقة في الطابق الثالث",
+  "setting_en": "A third-floor apartment",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "ساكنة",
+    "role_en": "Resident"
+   },
+   {
+    "id": "B",
+    "role_ar": "صديقة تساعدها",
+    "role_en": "Friend helping her"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "نوافذ الشقة متسخة من الغبار. هل تساعدينني في تنظيفها؟",
+    "en": "The apartment windows are dusty. Will you help me clean them?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "طبعاً. أبدأ بالنافذة الكبيرة في غرفة المعيشة.",
+    "en": "Of course. I will start with the big living-room window."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "استعملي قطعة قماش ناعمة حتى لا نخدش الزجاج.",
+    "en": "Use a soft cloth so we do not scratch the glass."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "هل أفتح النافذة كلها أم نصفها؟",
+    "en": "Should I open the window all the way or only halfway?"
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "نصفها يكفي، وننتبه جيداً ونحن قرب الحافة.",
+    "en": "Halfway is enough, and we should be careful near the edge."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "تمام. بعد الانتهاء نشرب عصيراً بارداً.",
+    "en": "Okay. When we finish, we can have some cold juice."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "كم مرة تنظف نوافذ شقتك؟",
+    "en": "How often do you clean your apartment windows?"
+   },
+   {
+    "ar": "ما أفضل وقت لتنظيف النوافذ؟",
+    "en": "What is the best time to clean windows?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0127",
+  "title_ar": "ترتيب خزانة الملابس",
+  "title_en": "Organizing the Wardrobe",
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "home",
+   "clothes",
+   "organization"
+  ],
+  "setting_ar": "غرفة نوم أمام خزانة مفتوحة",
+  "setting_en": "A bedroom in front of an open wardrobe",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "صاحب الخزانة",
+    "role_en": "Wardrobe owner"
+   },
+   {
+    "id": "B",
+    "role_ar": "أخوه",
+    "role_en": "His brother"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "خزانتي مليئة، ولا أجد قمصاني بسرعة. من أين أبدأ؟",
+    "en": "My wardrobe is full, and I cannot find my shirts quickly. Where should I start?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "أخرج كل شيء أولاً، ثم افصل الملابس الصيفية عن الشتوية.",
+    "en": "Take everything out first, then separate summer clothes from winter clothes."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "سأضع المعاطف في الجزء العلوي لأنني لا أستعملها الآن.",
+    "en": "I will put the coats on the top shelf because I am not using them now."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "والقمصان اليومية ضعها على مستوى عينيك.",
+    "en": "Put your everyday shirts at eye level."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "هل أتخلص من الملابس التي لم ألبسها منذ سنة؟",
+    "en": "Should I get rid of clothes I have not worn for a year?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "نعم، ضعها في كيس منفصل وقرّر بشأنها لاحقاً.",
+    "en": "Yes, put them in a separate bag and decide about them later."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "كيف ترتب ملابسك في الخزانة؟",
+    "en": "How do you organize your clothes in the wardrobe?"
+   },
+   {
+    "ar": "هل تحتفظ بملابس لا تلبسها؟",
+    "en": "Do you keep clothes that you never wear?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0128",
+  "title_ar": "شراء مناشف جديدة",
+  "title_en": "Buying New Towels",
+  "register": "informal",
+  "level": "A1",
+  "topic_tags": [
+   "shopping",
+   "home",
+   "bathroom"
+  ],
+  "setting_ar": "قسم المناشف في متجر",
+  "setting_en": "The towel section of a store",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "زبونة",
+    "role_en": "Customer"
+   },
+   {
+    "id": "B",
+    "role_ar": "بائع",
+    "role_en": "Salesperson"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "أريد مناشف جديدة للحمّام. هل هذه ناعمة؟",
+    "en": "I want new towels for the bathroom. Are these soft?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نعم، وهي من القطن.",
+    "en": "Yes, and they are made of cotton."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "أحب اللون الأخضر. هل عندكم مقاس كبير؟",
+    "en": "I like the green color. Do you have a large size?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "عندنا كبير ومتوسط وصغير.",
+    "en": "We have large, medium, and small sizes."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "آخذ منشفتين كبيرتين وأربعاً صغيرة.",
+    "en": "I will take two large towels and four small ones."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "حسناً، أضعها في كيس ورقي.",
+    "en": "All right, I will put them in a paper bag."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ما لون مناشف حمّامك؟",
+    "en": "What color are your bathroom towels?"
+   },
+   {
+    "ar": "هل تفضل المناشف الكبيرة أم الصغيرة؟",
+    "en": "Do you prefer large towels or small ones?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0129",
+  "title_ar": "إصلاح كرسي خشبي",
+  "title_en": "Repairing a Wooden Chair",
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "home",
+   "repair",
+   "furniture"
+  ],
+  "setting_ar": "ورشة نجارة صغيرة",
+  "setting_en": "A small carpentry workshop",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "زبون",
+    "role_en": "Customer"
+   },
+   {
+    "id": "B",
+    "role_ar": "نجار",
+    "role_en": "Carpenter"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "إحدى أرجل هذا الكرسي تتحرك كلما جلست عليه. هل يمكن إصلاحه؟",
+    "en": "One leg of this chair wobbles whenever I sit on it. Can it be repaired?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نعم، المفصل مرتخٍ، لكن الخشب نفسه سليم.",
+    "en": "Yes, the joint is loose, but the wood itself is in good condition."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل ستستعمل الغراء فقط أم تضيف برغياً أيضاً؟",
+    "en": "Will you use glue only, or will you add a screw as well?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "سأعيد تثبيت المفصل بالغراء وأضيف قطعة تقوية مخفية.",
+    "en": "I will refit the joint with glue and add a hidden support piece."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "متى أستطيع استلامه؟",
+    "en": "When can I pick it up?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "غداً بعد الظهر، واتركه يجف يوماً إضافياً قبل الاستعمال الثقيل.",
+    "en": "Tomorrow afternoon, and let it dry for another day before heavy use."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل تصلح الأثاث القديم أم تشتري جديداً؟",
+    "en": "Do you repair old furniture or buy new pieces?"
+   },
+   {
+    "ar": "ما أول شيء تفحصه في كرسي مكسور؟",
+    "en": "What is the first thing you check on a broken chair?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0130",
+  "title_ar": "دهان باب المدخل",
+  "title_en": "Painting the Entrance Door",
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "home",
+   "painting",
+   "repair"
+  ],
+  "setting_ar": "مدخل منزل",
+  "setting_en": "The entrance of a house",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "صاحبة المنزل",
+    "role_en": "Homeowner"
+   },
+   {
+    "id": "B",
+    "role_ar": "دهّان",
+    "role_en": "Painter"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "أريد دهان باب المدخل بلون أزرق داكن. هل يناسب الخشب؟",
+    "en": "I want to paint the entrance door dark blue. Is that suitable for the wood?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نعم، لكن يجب صنفرة الطبقة القديمة أولاً.",
+    "en": "Yes, but the old coat needs to be sanded first."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "كم طبقة ستحتاج؟",
+    "en": "How many coats will it need?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "طبقتان على الأقل حتى يظهر اللون بوضوح.",
+    "en": "At least two coats for the color to show clearly."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "هل ندهن الإطار أيضاً؟",
+    "en": "Should we paint the frame too?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "الأفضل دهانه باللون نفسه حتى يبدو الباب كاملاً ومرتباً.",
+    "en": "It is better to paint it the same color so the door looks complete and tidy."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ما اللون الذي تفضله لباب المدخل؟",
+    "en": "What color do you prefer for an entrance door?"
+   },
+   {
+    "ar": "هل دهنت باباً من قبل؟",
+    "en": "Have you ever painted a door before?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0131",
+  "title_ar": "شراء فواكه مجففة",
+  "title_en": "Buying Dried Fruit",
+  "register": "informal",
+  "level": "A1",
+  "topic_tags": [
+   "food",
+   "shopping",
+   "market"
+  ],
+  "setting_ar": "محل فواكه مجففة",
+  "setting_en": "A dried fruit shop",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "زبون",
+    "role_en": "Customer"
+   },
+   {
+    "id": "B",
+    "role_ar": "بائع",
+    "role_en": "Seller"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "أريد فواكه مجففة للبيت. هل التين حلو؟",
+    "en": "I want dried fruit for home. Are the figs sweet?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نعم، وهي طرية أيضاً.",
+    "en": "Yes, and they are soft too."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل عندكم مشمش مجفف؟",
+    "en": "Do you have dried apricots?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "عندنا مشمش وزبيب وتمر.",
+    "en": "We have apricots, raisins, and dates."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "آخذ نصف كيلو من التين ونصف كيلو من المشمش.",
+    "en": "I will take half a kilo of figs and half a kilo of apricots."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "حسناً، أزنها لك الآن.",
+    "en": "All right, I will weigh them for you now."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ما الفاكهة المجففة التي تحبها؟",
+    "en": "Which dried fruit do you like?"
+   },
+   {
+    "ar": "هل تأكل الزبيب مع المكسرات؟",
+    "en": "Do you eat raisins with nuts?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0132",
+  "title_ar": "اختيار أرز وحبوب",
+  "title_en": "Choosing Rice and Grains",
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "food",
+   "shopping",
+   "cooking"
+  ],
+  "setting_ar": "قسم الحبوب في متجر",
+  "setting_en": "The grain section of a store",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "زبونة",
+    "role_en": "Customer"
+   },
+   {
+    "id": "B",
+    "role_ar": "موظف متجر",
+    "role_en": "Store employee"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "أحتار بين هذا الأرز الطويل والأرز القصير. أيهما مناسب للمحشي؟",
+    "en": "I cannot decide between this long-grain rice and the short-grain rice. Which is better for stuffed vegetables?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "الأرز القصير يمتص النكهة أكثر ويناسب المحشي.",
+    "en": "Short-grain rice absorbs more flavor and suits stuffed vegetables."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "وماذا عن البرغل الخشن؟",
+    "en": "What about coarse bulgur?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "هو جيد للشوربة والأطباق الجانبية.",
+    "en": "It is good for soup and side dishes."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "سآخذ كيلوين من الأرز القصير وكيلواً من البرغل.",
+    "en": "I will take two kilos of short-grain rice and one kilo of bulgur."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "سأزن الكمية كلها وأضعها في أكياس قوية.",
+    "en": "I will weigh everything and put it in sturdy bags."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ما نوع الأرز الذي تستعمله غالباً؟",
+    "en": "What type of rice do you use most often?"
+   },
+   {
+    "ar": "هل تطبخ البرغل في البيت؟",
+    "en": "Do you cook bulgur at home?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0133",
+  "title_ar": "طلب سمك مشوي",
+  "title_en": "Ordering Grilled Fish",
+  "register": "formal",
+  "level": "A2",
+  "topic_tags": [
+   "food",
+   "restaurant",
+   "ordering"
+  ],
+  "setting_ar": "مطعم مأكولات بحرية",
+  "setting_en": "A seafood restaurant",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "زبون",
+    "role_en": "Customer"
+   },
+   {
+    "id": "B",
+    "role_ar": "نادل",
+    "role_en": "Waiter"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "من فضلك، أودّ طلب سمك مشوي مع أرز وخضار.",
+    "en": "Excuse me, I would like to order grilled fish with rice and vegetables."
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "هل تفضّل السمك كاملاً أم على شكل شرائح؟",
+    "en": "Would you prefer the fish whole or in fillets?"
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "الشرائح أسهل لي. هل الصلصة حارة؟",
+    "en": "Fillets are easier for me. Is the sauce spicy?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "يمكننا تحضيرها دون فلفل حار.",
+    "en": "We can prepare it without hot pepper."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "ممتاز، وأضف سلطة خضراء من فضلك.",
+    "en": "Excellent, and please add a green salad."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "حاضر. سيكون الطلب جاهزاً خلال عشرين دقيقة.",
+    "en": "Certainly. Your order will be ready within twenty minutes."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل تفضل السمك المشوي أم المقلي؟",
+    "en": "Do you prefer grilled fish or fried fish?"
+   },
+   {
+    "ar": "ماذا تطلب عادة مع السمك؟",
+    "en": "What do you usually order with fish?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0134",
+  "title_ar": "شراء عسل طبيعي",
+  "title_en": "Buying Natural Honey",
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "food",
+   "shopping",
+   "honey"
+  ],
+  "setting_ar": "محل منتجات طبيعية",
+  "setting_en": "A natural products shop",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "زبونة",
+    "role_en": "Customer"
+   },
+   {
+    "id": "B",
+    "role_ar": "بائع",
+    "role_en": "Seller"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "أبحث عن عسل طبيعي غير مضاف إليه سكر. كيف أميّزه؟",
+    "en": "I am looking for natural honey with no added sugar. How can I tell the difference?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "انظري إلى الملصق؛ يجب أن يذكر مصدر العسل وتاريخ التعبئة بوضوح.",
+    "en": "Check the label; it should clearly state the source of the honey and the packing date."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل هذا العسل من أزهار الجبل أم من أزهار البرتقال؟",
+    "en": "Is this honey from mountain flowers or orange blossoms?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "هذا من أزهار الجبل، وطعمه أعمق قليلاً.",
+    "en": "This one is from mountain flowers, and its flavor is a little deeper."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "هل أستطيع تذوّق كمية صغيرة قبل الشراء؟",
+    "en": "May I taste a small amount before buying?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "طبعاً، جرّبي هذه الملعقة الصغيرة.",
+    "en": "Of course, try this small spoonful."
+   },
+   {
+    "n": 7,
+    "speaker": "A",
+    "ar": "طعمه غني وليس حلواً أكثر من اللازم. آخذ عبوة متوسطة.",
+    "en": "It tastes rich without being overly sweet. I will take a medium jar."
+   },
+   {
+    "n": 8,
+    "speaker": "B",
+    "ar": "اختيار موفق. احفظيه بعيداً عن أشعة الشمس المباشرة.",
+    "en": "A good choice. Store it away from direct sunlight."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "كيف تختار العسل الجيد؟",
+    "en": "How do you choose good honey?"
+   },
+   {
+    "ar": "هل تستعمل العسل في الشاي أم في الفطور؟",
+    "en": "Do you use honey in tea or at breakfast?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0135",
+  "title_ar": "تحضير سلطة فواكه",
+  "title_en": "Preparing a Fruit Salad",
+  "register": "informal",
+  "level": "A1",
+  "topic_tags": [
+   "food",
+   "cooking",
+   "fruit"
+  ],
+  "setting_ar": "مطبخ منزل",
+  "setting_en": "A home kitchen",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "أم",
+    "role_en": "Mother"
+   },
+   {
+    "id": "B",
+    "role_ar": "ابنها",
+    "role_en": "Her son"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "هيا نحضّر سلطة فواكه. هل غسلت التفاح؟",
+    "en": "Let us make a fruit salad. Did you wash the apples?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نعم، وغسلت العنب أيضاً.",
+    "en": "Yes, and I washed the grapes too."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "قطّع الموز إلى قطع صغيرة.",
+    "en": "Cut the banana into small pieces."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "هل نضيف عصير برتقال؟",
+    "en": "Shall we add orange juice?"
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "نعم، قليلاً فقط حتى تبقى الفواكه طازجة.",
+    "en": "Yes, just a little so the fruit stays fresh."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "رائع، السلطة جاهزة الآن.",
+    "en": "Great, the salad is ready now."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ما الفواكه التي تحبها في السلطة؟",
+    "en": "Which fruits do you like in a salad?"
+   },
+   {
+    "ar": "هل تحب سلطة الفواكه باردة؟",
+    "en": "Do you like fruit salad cold?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0136",
+  "title_ar": "شراء مكسرات للضيوف",
+  "title_en": "Buying Nuts for Guests",
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "food",
+   "shopping",
+   "guests"
+  ],
+  "setting_ar": "محل مكسرات",
+  "setting_en": "A nut shop",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "زبون",
+    "role_en": "Customer"
+   },
+   {
+    "id": "B",
+    "role_ar": "بائعة",
+    "role_en": "Seller"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "عندي ضيوف الليلة وأريد مكسرات مشكّلة. ماذا تقترحين؟",
+    "en": "I have guests tonight and I want mixed nuts. What do you suggest?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "اللوز والكاجو والفستق خليط محبوب عادة.",
+    "en": "Almonds, cashews, and pistachios are usually a popular mix."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل المكسرات مملّحة كثيراً؟",
+    "en": "Are the nuts very salty?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "عندنا نوع خفيف الملح ونوع بلا ملح.",
+    "en": "We have a lightly salted kind and an unsalted kind."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "آخذ نصف كيلو خفيف الملح، وربع كيلو بلا ملح.",
+    "en": "I will take half a kilo lightly salted and a quarter kilo unsalted."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "أضع كل نوع في كيس منفصل حتى يختار الضيوف.",
+    "en": "I will put each kind in a separate bag so your guests can choose."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ما المكسرات التي تقدمها للضيوف؟",
+    "en": "Which nuts do you serve to guests?"
+   },
+   {
+    "ar": "هل تفضل المكسرات المملحة أم غير المملحة؟",
+    "en": "Do you prefer salted or unsalted nuts?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0137",
+  "title_ar": "اختيار توابل للطبخ",
+  "title_en": "Choosing Cooking Spices",
+  "register": "informal",
+  "level": "A2",
+  "topic_tags": [
+   "food",
+   "spices",
+   "cooking"
+  ],
+  "setting_ar": "سوق توابل",
+  "setting_en": "A spice market",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "طبّاخة منزلية",
+    "role_en": "Home cook"
+   },
+   {
+    "id": "B",
+    "role_ar": "بائع توابل",
+    "role_en": "Spice seller"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "أريد توابل لطبق دجاج بالخضار. ما الذي يناسبه؟",
+    "en": "I want spices for a chicken and vegetable dish. What would suit it?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "الكركم والبابريكا والكمون تعطي لوناً ونكهة دافئة.",
+    "en": "Turmeric, paprika, and cumin give it color and a warm flavor."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل البابريكا حارة؟",
+    "en": "Is the paprika hot?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "هذه حلوة، والحارة في العلبة الحمراء.",
+    "en": "This one is sweet; the hot kind is in the red container."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "آخذ قليلاً من كل نوع، ولا تكثر الكمون.",
+    "en": "I will take a little of each, and do not add too much cumin."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "تمام، أطحنها طازجة حتى تبقى رائحتها قوية.",
+    "en": "Okay, I will grind them fresh so their aroma stays strong."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ما التوابل التي تستعملها أكثر؟",
+    "en": "Which spices do you use most?"
+   },
+   {
+    "ar": "هل تحب الطعام الحار؟",
+    "en": "Do you like spicy food?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0138",
+  "title_ar": "تحضير مشروب نعناع",
+  "title_en": "Preparing a Mint Drink",
+  "register": "neutral",
+  "level": "A1",
+  "topic_tags": [
+   "food",
+   "drinks",
+   "home"
+  ],
+  "setting_ar": "مطبخ منزل بعد الظهر",
+  "setting_en": "A home kitchen in the afternoon",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "صاحب المنزل",
+    "role_en": "Host"
+   },
+   {
+    "id": "B",
+    "role_ar": "ضيف",
+    "role_en": "Guest"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "هل تريد مشروب نعناع بارداً؟",
+    "en": "Would you like a cold mint drink?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نعم، من فضلك. هل فيه ليمون؟",
+    "en": "Yes, please. Does it have lemon in it?"
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "فيه نعناع وليمون وقليل من السكر.",
+    "en": "It has mint, lemon, and a little sugar."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "أحبه خفيف السكر.",
+    "en": "I like it lightly sweetened."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "حسناً، أضيف الماء البارد والثلج.",
+    "en": "All right, I will add cold water and ice."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "شكراً، رائحته منعشة جداً.",
+    "en": "Thank you, it smells very refreshing."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل تحب النعناع في المشروبات؟",
+    "en": "Do you like mint in drinks?"
+   },
+   {
+    "ar": "ما مشروبك البارد المفضل؟",
+    "en": "What is your favorite cold drink?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0139",
+  "title_ar": "شراء زيت زيتون",
+  "title_en": "Buying Olive Oil",
+  "register": "formal",
+  "level": "B1",
+  "topic_tags": [
+   "food",
+   "shopping",
+   "olive oil"
+  ],
+  "setting_ar": "متجر منتجات غذائية",
+  "setting_en": "A food products store",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "زبون",
+    "role_en": "Customer"
+   },
+   {
+    "id": "B",
+    "role_ar": "بائع مختص",
+    "role_en": "Specialist seller"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "أرغب في شراء زيت زيتون للسلطات، فما الفرق بين هذه الأنواع؟",
+    "en": "I would like to buy olive oil for salads, so what is the difference between these types?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "هذا الزيت خفيف الطعم، أما ذاك فله نكهة فاكهية أوضح.",
+    "en": "This oil has a mild taste, while that one has a clearer fruity flavor."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل تاريخ العصر مذكور على العبوة؟",
+    "en": "Is the pressing date shown on the bottle?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "نعم، وهذه العبوة من موسم هذا العام.",
+    "en": "Yes, and this bottle is from this year's season."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "أفضّل النكهة الواضحة، لكنني أريد عبوة صغيرة للتجربة.",
+    "en": "I prefer the more distinct flavor, but I want a small bottle to try first."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "اختيار حكيم. أغلق العبوة بإحكام بعد كل استعمال.",
+    "en": "A wise choice. Close the bottle tightly after each use."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "كيف تحفظ زيت الزيتون في البيت؟",
+    "en": "How do you store olive oil at home?"
+   },
+   {
+    "ar": "هل تستعمل زيت الزيتون في الطبخ اليومي؟",
+    "en": "Do you use olive oil in everyday cooking?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0140",
+  "title_ar": "اختيار فطائر للفطور",
+  "title_en": "Choosing Pastries for Breakfast",
+  "register": "informal",
+  "level": "A2",
+  "topic_tags": [
+   "food",
+   "breakfast",
+   "bakery"
+  ],
+  "setting_ar": "مخبز صغير في الصباح",
+  "setting_en": "A small bakery in the morning",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "زبونة",
+    "role_en": "Customer"
+   },
+   {
+    "id": "B",
+    "role_ar": "خبّاز",
+    "role_en": "Baker"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "أريد فطائر للفطور، لكن لا أعرف ماذا أختار اليوم.",
+    "en": "I want pastries for breakfast, but I do not know what to choose today."
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "عندنا فطائر جبن وسبانخ وبطاطا، وخرجت من الفرن قبل قليل.",
+    "en": "We have cheese, spinach, and potato pastries, and they came out of the oven a short while ago."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل فطيرة السبانخ فيها بصل كثير؟",
+    "en": "Does the spinach pastry have a lot of onion?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "فيها قليل من البصل وعصرة ليمون.",
+    "en": "It has a little onion and a squeeze of lemon."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "آخذ اثنتين بالجبن وواحدة بالسبانخ.",
+    "en": "I will take two cheese pastries and one spinach pastry."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "ألف عافية. هل أضعها في كيس ورقي؟",
+    "en": "Enjoy your meal. Shall I put them in a paper bag?"
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ما فطيرتك المفضلة للفطور؟",
+    "en": "What is your favorite breakfast pastry?"
+   },
+   {
+    "ar": "هل تشتري الفطائر في الصباح أم في المساء؟",
+    "en": "Do you buy pastries in the morning or in the evening?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0141",
+  "title_ar": "حجز موعد لفحص النظر",
+  "title_en": "Booking an Eye Exam",
+  "register": "formal",
+  "level": "A2",
+  "topic_tags": [
+   "health",
+   "appointment",
+   "eyes"
+  ],
+  "setting_ar": "مكالمة هاتفية مع عيادة عيون",
+  "setting_en": "A phone call with an eye clinic",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "مريض",
+    "role_en": "Patient"
+   },
+   {
+    "id": "B",
+    "role_ar": "موظفة استقبال",
+    "role_en": "Receptionist"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "مرحباً، أودّ حجز موعد لفحص النظر هذا الأسبوع.",
+    "en": "Hello, I would like to book an eye exam this week."
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "هل هذا أول فحص لك عندنا؟",
+    "en": "Is this your first exam with us?"
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "نعم، وأشعر أن نظارتي الحالية لم تعد مناسبة.",
+    "en": "Yes, and I feel that my current glasses are no longer right for me."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "يوجد موعد يوم الأربعاء في العاشرة صباحاً.",
+    "en": "There is an appointment on Wednesday at ten in the morning."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "يناسبني ذلك. هل أحضر نظارتي القديمة؟",
+    "en": "That suits me. Should I bring my old glasses?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "نعم، من فضلك، واحضر أيضاً بطاقة هويتك.",
+    "en": "Yes, please, and bring your identification card as well."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "كم مرة تفحص نظرك؟",
+    "en": "How often do you have your eyes checked?"
+   },
+   {
+    "ar": "هل تلبس نظارة كل يوم؟",
+    "en": "Do you wear glasses every day?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0142",
+  "title_ar": "شراء نظارة شمسية",
+  "title_en": "Buying Sunglasses",
+  "register": "neutral",
+  "level": "A1",
+  "topic_tags": [
+   "shopping",
+   "sunglasses",
+   "summer"
+  ],
+  "setting_ar": "متجر نظارات",
+  "setting_en": "An eyewear store",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "زبون",
+    "role_en": "Customer"
+   },
+   {
+    "id": "B",
+    "role_ar": "بائع",
+    "role_en": "Salesperson"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "أريد نظارة شمسية للصيف. هل هذه خفيفة؟",
+    "en": "I want sunglasses for the summer. Are these light?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "نعم، وإطارها أسود.",
+    "en": "Yes, and their frame is black."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل العدسات داكنة كثيراً؟",
+    "en": "Are the lenses very dark?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "هي متوسطة، ومناسبة للقيادة نهاراً.",
+    "en": "They are medium-dark and suitable for daytime driving."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "أجرّبها أمام المرآة.",
+    "en": "I will try them on in front of the mirror."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "تبدو جيدة عليك، ومعها علبة صلبة.",
+    "en": "They look good on you, and they come with a hard case."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل تلبس نظارة شمسية في الصيف؟",
+    "en": "Do you wear sunglasses in the summer?"
+   },
+   {
+    "ar": "ما لون إطار نظارتك؟",
+    "en": "What color is your sunglasses frame?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0143",
+  "title_ar": "تصليح ساعة يد",
+  "title_en": "Repairing a Wristwatch",
+  "register": "formal",
+  "level": "B1",
+  "topic_tags": [
+   "repair",
+   "watch",
+   "service"
+  ],
+  "setting_ar": "محل تصليح ساعات",
+  "setting_en": "A watch repair shop",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "زبونة",
+    "role_en": "Customer"
+   },
+   {
+    "id": "B",
+    "role_ar": "مصلّح ساعات",
+    "role_en": "Watch repairer"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "توقفت ساعة يدي فجأة أمس. هل المشكلة في البطارية؟",
+    "en": "My wristwatch stopped suddenly yesterday. Is the problem with the battery?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "سأفحصها أولاً، فقد يكون الخلل في آلية الحركة.",
+    "en": "I will examine it first, as the fault may be in the movement mechanism."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هي ساعة قديمة من والدتي، وأريد الحفاظ عليها.",
+    "en": "It is an old watch from my mother, and I want to keep it safe."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "أفهم ذلك. لن أستبدل أي قطعة قبل إخبارك.",
+    "en": "I understand. I will not replace any part before telling you."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "كم تستغرق المعاينة؟",
+    "en": "How long will the inspection take?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "يومان، ثم أتصل بك لشرح الخيارات والتكلفة.",
+    "en": "Two days, and then I will call you to explain the options and the cost."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل تلبس ساعة يد كل يوم؟",
+    "en": "Do you wear a wristwatch every day?"
+   },
+   {
+    "ar": "متى تصلح شيئاً قديماً ومتى تستبدله؟",
+    "en": "When do you repair an old item and when do you replace it?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0144",
+  "title_ar": "خياطة زر قميص عند الخياط",
+  "title_en": "Sewing a Shirt Button at the Tailor",
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "clothes",
+   "tailor",
+   "repair"
+  ],
+  "setting_ar": "محل خياطة",
+  "setting_en": "A tailor's shop",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "زبون",
+    "role_en": "Customer"
+   },
+   {
+    "id": "B",
+    "role_ar": "خياط",
+    "role_en": "Tailor"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "سقط زر من قميصي، ولم أجد الزر نفسه. هل لديك زر مشابه؟",
+    "en": "A button fell off my shirt, and I could not find it. Do you have a similar button?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "عندي أزرار بيضاء قريبة جداً من أزرار القميص.",
+    "en": "I have white buttons that are very close to the shirt's buttons."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل تخيطه الآن أم أعود لاحقاً؟",
+    "en": "Can you sew it on now, or should I come back later?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "انتظر عشر دقائق وسأثبّته بخيط قوي.",
+    "en": "Wait ten minutes and I will attach it with strong thread."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "من فضلك، افحص بقية الأزرار أيضاً.",
+    "en": "Please check the other buttons too."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "حاضر، واحد منها مرتخٍ وسأقوّيه.",
+    "en": "Certainly, one of them is loose and I will reinforce it."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل تخيط أزرار ملابسك بنفسك؟",
+    "en": "Do you sew buttons on your clothes yourself?"
+   },
+   {
+    "ar": "متى تذهب إلى الخياط؟",
+    "en": "When do you go to a tailor?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0145",
+  "title_ar": "شراء حقيبة ظهر",
+  "title_en": "Buying a Backpack",
+  "register": "neutral",
+  "level": "A2",
+  "topic_tags": [
+   "shopping",
+   "backpack",
+   "travel"
+  ],
+  "setting_ar": "متجر حقائب",
+  "setting_en": "A bag store",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "طالب",
+    "role_en": "Student"
+   },
+   {
+    "id": "B",
+    "role_ar": "بائعة",
+    "role_en": "Salesperson"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "أبحث عن حقيبة ظهر للجامعة تتسع لحاسوبي وكتبي.",
+    "en": "I am looking for a backpack for university that fits my laptop and books."
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "هذه الحقيبة فيها جيب مبطّن للحاسوب وجيبان جانبيان.",
+    "en": "This backpack has a padded laptop pocket and two side pockets."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل حزاما الكتف مريحان عند حمل وزن ثقيل؟",
+    "en": "Are the shoulder straps comfortable when carrying a heavy load?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "نعم، وهما عريضان وقابلان للتعديل.",
+    "en": "Yes, and they are wide and adjustable."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "هل القماش يقاوم المطر الخفيف؟",
+    "en": "Does the fabric resist light rain?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "يقاوم رذاذ المطر، لكن لا تتركه تحت مطر غزير.",
+    "en": "It resists drizzle, but do not leave it under heavy rain."
+   },
+   {
+    "n": 7,
+    "speaker": "A",
+    "ar": "يعجبني اللون الكحلي. هل توجد ضمانة على السحّاب؟",
+    "en": "I like the navy color. Is there a warranty on the zipper?"
+   },
+   {
+    "n": 8,
+    "speaker": "B",
+    "ar": "نعم، ضمانة سنة واحدة على السحّاب والخياطة.",
+    "en": "Yes, a one-year warranty on the zipper and stitching."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ماذا تضع في حقيبة ظهرك كل يوم؟",
+    "en": "What do you put in your backpack every day?"
+   },
+   {
+    "ar": "هل تفضل الحقيبة الكبيرة أم الصغيرة؟",
+    "en": "Do you prefer a large bag or a small one?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0146",
+  "title_ar": "تجربة معطف شتوي",
+  "title_en": "Trying On a Winter Coat",
+  "register": "informal",
+  "level": "B1",
+  "topic_tags": [
+   "clothes",
+   "shopping",
+   "winter"
+  ],
+  "setting_ar": "قسم المعاطف في متجر ملابس",
+  "setting_en": "The coat section of a clothing store",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "صديقتها",
+    "role_en": "Her friend"
+   },
+   {
+    "id": "B",
+    "role_ar": "زبونة",
+    "role_en": "Customer"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "جرّبي هذا المعطف الرمادي، يبدو دافئاً وخفيفاً في الوقت نفسه.",
+    "en": "Try this gray coat; it looks warm and light at the same time."
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "أكمامه طويلة قليلاً، لكن مقاس الكتفين مناسب.",
+    "en": "The sleeves are a little long, but the shoulders fit well."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل تستطيعين رفع ذراعيك بحرية؟",
+    "en": "Can you raise your arms freely?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "نعم، ولا يضغط على ظهري عندما أجلس.",
+    "en": "Yes, and it does not pull across my back when I sit down."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "ماذا عن الجيوب؟ هل تتسع لهاتفك ومفاتيحك؟",
+    "en": "What about the pockets? Do they fit your phone and keys?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "تتسع لهما، وفيه جيب داخلي أيضاً. سآخذه.",
+    "en": "They fit both, and it has an inside pocket too. I will take it."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "كيف تختار معطفاً شتوياً جيداً؟",
+    "en": "How do you choose a good winter coat?"
+   },
+   {
+    "ar": "هل تفضل المعاطف الطويلة أم القصيرة؟",
+    "en": "Do you prefer long coats or short ones?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0147",
+  "title_ar": "شراء أدوات رسم",
+  "title_en": "Buying Drawing Supplies",
+  "register": "neutral",
+  "level": "A1",
+  "topic_tags": [
+   "art",
+   "shopping",
+   "drawing"
+  ],
+  "setting_ar": "مكتبة أدوات فنية",
+  "setting_en": "An art supply store",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "طالب",
+    "role_en": "Student"
+   },
+   {
+    "id": "B",
+    "role_ar": "بائع",
+    "role_en": "Salesperson"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "أريد أدوات رسم للمدرسة. هل عندكم أقلام رصاص؟",
+    "en": "I want drawing supplies for school. Do you have pencils?"
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "عندنا أقلام رصاص وألوان خشبية ودفاتر رسم.",
+    "en": "We have pencils, colored pencils, and sketchbooks."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "آخذ علبة ألوان ودفتراً كبيراً.",
+    "en": "I will take a box of colored pencils and a large sketchbook."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "هل تريد ممحاة ومسطرة أيضاً؟",
+    "en": "Do you want an eraser and a ruler too?"
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "نعم، ممحاة صغيرة فقط.",
+    "en": "Yes, just a small eraser."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "حسناً، أضع كل شيء في كيس.",
+    "en": "All right, I will put everything in a bag."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل تحب الرسم؟",
+    "en": "Do you like drawing?"
+   },
+   {
+    "ar": "ما ألوانك المفضلة؟",
+    "en": "What are your favorite colors?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0148",
+  "title_ar": "حجز قاعة صغيرة لاجتماع",
+  "title_en": "Booking a Small Meeting Room",
+  "register": "formal",
+  "level": "B1",
+  "topic_tags": [
+   "work",
+   "booking",
+   "meeting"
+  ],
+  "setting_ar": "مكالمة مع مركز أعمال",
+  "setting_en": "A call with a business center",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "منظّمة اجتماع",
+    "role_en": "Meeting organizer"
+   },
+   {
+    "id": "B",
+    "role_ar": "موظف حجوزات",
+    "role_en": "Bookings officer"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "أودّ حجز قاعة صغيرة لاجتماع عمل يضم ثمانية أشخاص.",
+    "en": "I would like to book a small room for a work meeting with eight people."
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "لدينا قاعة تتسع لعشرة أشخاص وفيها شاشة عرض.",
+    "en": "We have a room that seats ten people and has a display screen."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل تتوفر سبورة بيضاء ووصلة للإنترنت؟",
+    "en": "Are a whiteboard and an internet connection available?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "نعم، وكلاهما مشمول في سعر الحجز.",
+    "en": "Yes, and both are included in the booking price."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "نحتاج القاعة يوم الخميس من التاسعة حتى الحادية عشرة.",
+    "en": "We need the room on Thursday from nine until eleven."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "الموعد متاح. هل تريدين الماء والقهوة خلال الاستراحة؟",
+    "en": "That time is available. Would you like water and coffee during the break?"
+   },
+   {
+    "n": 7,
+    "speaker": "A",
+    "ar": "الماء يكفي، شكراً. هل أؤكد الحجز برسالة إلكترونية؟",
+    "en": "Water will be enough, thank you. Shall I confirm the booking by email?"
+   },
+   {
+    "n": 8,
+    "speaker": "B",
+    "ar": "نعم، وسنرسل لك رقم القاعة وتعليمات الدخول.",
+    "en": "Yes, and we will send you the room number and entry instructions."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "ما الذي تحتاجه قاعة اجتماع جيدة؟",
+    "en": "What does a good meeting room need?"
+   },
+   {
+    "ar": "هل تفضل الاجتماعات القصيرة أم الطويلة؟",
+    "en": "Do you prefer short meetings or long ones?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0149",
+  "title_ar": "طلب نسخ مستندات",
+  "title_en": "Ordering Document Copies",
+  "register": "formal",
+  "level": "A2",
+  "topic_tags": [
+   "documents",
+   "printing",
+   "service"
+  ],
+  "setting_ar": "محل طباعة ونسخ",
+  "setting_en": "A printing and copying shop",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "زبون",
+    "role_en": "Customer"
+   },
+   {
+    "id": "B",
+    "role_ar": "موظفة",
+    "role_en": "Employee"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "من فضلك، أحتاج إلى ثلاث نسخ من هذا المستند.",
+    "en": "Excuse me, I need three copies of this document."
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "هل تريد النسخ بالألوان أم بالأبيض والأسود؟",
+    "en": "Would you like the copies in color or in black and white?"
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "بالأبيض والأسود، لكن الصفحة الأولى بالألوان.",
+    "en": "In black and white, but the first page in color."
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "هل أرتّب النسخ في ملفات منفصلة؟",
+    "en": "Shall I arrange the copies in separate folders?"
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "نعم، كل نسخة في ملف مستقل من فضلك.",
+    "en": "Yes, each copy in a separate folder, please."
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "ستكون جاهزة بعد خمس دقائق.",
+    "en": "They will be ready in five minutes."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "متى تحتاج إلى نسخ مستندات؟",
+    "en": "When do you need document copies?"
+   },
+   {
+    "ar": "هل تفضل النسخ الملونة أم العادية؟",
+    "en": "Do you prefer color copies or regular ones?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ },
+ {
+  "id": "D0150",
+  "title_ar": "شراء مظلة للمطر",
+  "title_en": "Buying a Rain Umbrella",
+  "register": "neutral",
+  "level": "B1",
+  "topic_tags": [
+   "shopping",
+   "rain",
+   "umbrella"
+  ],
+  "setting_ar": "متجر أدوات يومية",
+  "setting_en": "An everyday goods store",
+  "speakers": [
+   {
+    "id": "A",
+    "role_ar": "زبونة",
+    "role_en": "Customer"
+   },
+   {
+    "id": "B",
+    "role_ar": "بائع",
+    "role_en": "Salesperson"
+   }
+  ],
+  "turns": [
+   {
+    "n": 1,
+    "speaker": "A",
+    "ar": "انكسرت مظلتي القديمة في الريح، وأريد واحدة أقوى.",
+    "en": "My old umbrella broke in the wind, and I want a stronger one."
+   },
+   {
+    "n": 2,
+    "speaker": "B",
+    "ar": "هذه المظلة هيكلها معدني وتفتح بضغطة زر.",
+    "en": "This umbrella has a metal frame and opens at the press of a button."
+   },
+   {
+    "n": 3,
+    "speaker": "A",
+    "ar": "هل حجمها مناسب لحقيبتي عندما تُطوى؟",
+    "en": "Will its size fit my bag when it is folded?"
+   },
+   {
+    "n": 4,
+    "speaker": "B",
+    "ar": "نعم، طولها ثلاثون سنتيمتراً وهي مطوية.",
+    "en": "Yes, it is thirty centimeters long when folded."
+   },
+   {
+    "n": 5,
+    "speaker": "A",
+    "ar": "وماذا يحدث إذا قلبتها الريح؟",
+    "en": "What happens if the wind turns it inside out?"
+   },
+   {
+    "n": 6,
+    "speaker": "B",
+    "ar": "يمكن إعادتها إلى وضعها دون أن ينكسر الهيكل غالباً.",
+    "en": "It can usually be pushed back into place without the frame breaking."
+   }
+  ],
+  "follow_up_questions": [
+   {
+    "ar": "هل تحمل مظلة في الشتاء دائماً؟",
+    "en": "Do you always carry an umbrella in winter?"
+   },
+   {
+    "ar": "ما لون مظلتك المفضل؟",
+    "en": "What is your favorite umbrella color?"
+   }
+  ],
+  "proprietary_safe": true,
+  "native_reviewed": false,
+  "link_status": "topic_tags_only",
+  "vocabulary_links": [],
+  "unknowns": []
+ }
+]

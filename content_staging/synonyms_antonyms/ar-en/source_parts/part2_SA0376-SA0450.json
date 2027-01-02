@@ -1,0 +1,1277 @@
+[
+  {
+    "id": "SA0376",
+    "type": "synonym",
+    "word_en": "acquire",
+    "word_ar": "يكتسب",
+    "pair_en": "obtain",
+    "pair_ar": "ينال",
+    "pos": "verb",
+    "nuance_ar": "الاكتساب يوحي بجهد وتملك تدريجي، بينما النيل يركز على بلوغ النتيجة والحصول عليها.",
+    "example_en": "She worked for years to acquire the skills and finally obtained the certificate she wanted.",
+    "example_ar": "عملت سنوات لتكتسب المهارات، وأخيراً نالت الشهادة التي أرادتها.",
+    "level": "B1",
+    "tags": [
+      "achievement",
+      "learning"
+    ]
+  },
+  {
+    "id": "SA0377",
+    "type": "synonym",
+    "word_en": "assist",
+    "word_ar": "يساعد",
+    "pair_en": "aid",
+    "pair_ar": "يعاون",
+    "pos": "verb",
+    "nuance_ar": "المساعدة لفظ عام شائع، بينما المعاونة توحي بمساندة عملية في مهمة محددة.",
+    "example_en": "Volunteers assist elderly neighbours and aid them with shopping each week.",
+    "example_ar": "يساعد المتطوعون الجيران المسنين ويعاونونهم في التسوق كل أسبوع.",
+    "level": "A2",
+    "tags": [
+      "help",
+      "community"
+    ]
+  },
+  {
+    "id": "SA0378",
+    "type": "synonym",
+    "word_en": "reduce",
+    "word_ar": "يقلل",
+    "pair_en": "decrease",
+    "pair_ar": "ينخفض",
+    "pos": "verb",
+    "nuance_ar": "التقليل فعل متعمد يقوم به شخص، بينما الانخفاض يصف النتيجة أو التغير نفسه.",
+    "example_en": "If we reduce waste, our monthly costs will decrease.",
+    "example_ar": "إذا قللنا الهدر، ستنخفض تكاليفنا الشهرية.",
+    "level": "B1",
+    "tags": [
+      "quantity",
+      "change"
+    ]
+  },
+  {
+    "id": "SA0379",
+    "type": "synonym",
+    "word_en": "increase",
+    "word_ar": "يزيد",
+    "pair_en": "raise",
+    "pair_ar": "يرفع",
+    "pos": "verb",
+    "nuance_ar": "الزيادة تناسب الكمية والعدد، بينما الرفع يناسب المستوى أو السعر أو الشيء المادي.",
+    "example_en": "The school will increase class time and raise standards for every student.",
+    "example_ar": "ستزيد المدرسة وقت الحصص وترفع المعايير لكل طالب.",
+    "level": "A2",
+    "tags": [
+      "quantity",
+      "education"
+    ]
+  },
+  {
+    "id": "SA0380",
+    "type": "synonym",
+    "word_en": "choose",
+    "word_ar": "يختار",
+    "pair_en": "select",
+    "pair_ar": "ينتقي",
+    "pos": "verb",
+    "nuance_ar": "الاختيار عام، بينما الانتقاء يوحي بعناية أكبر واختيار الأفضل من بين بدائل.",
+    "example_en": "Please choose a topic, then select the best examples for your presentation.",
+    "example_ar": "اختر موضوعاً، ثم انتق أفضل الأمثلة لعرضك.",
+    "level": "A2",
+    "tags": [
+      "choice",
+      "decision"
+    ]
+  },
+  {
+    "id": "SA0381",
+    "type": "synonym",
+    "word_en": "discover",
+    "word_ar": "يكتشف",
+    "pair_en": "detect",
+    "pair_ar": "يرصد",
+    "pos": "verb",
+    "nuance_ar": "الاكتشاف يعني معرفة شيء لم يكن معروفاً، بينما الرصد يعني ملاحظة وجوده أو أثره بأداة أو انتباه.",
+    "example_en": "Scientists discovered a new species after instruments detected unusual signals in the forest.",
+    "example_ar": "اكتشف العلماء نوعاً جديداً بعد أن رصدت الأجهزة إشارات غير معتادة في الغابة.",
+    "level": "B1",
+    "tags": [
+      "science",
+      "observation"
+    ]
+  },
+  {
+    "id": "SA0382",
+    "type": "synonym",
+    "word_en": "repair",
+    "word_ar": "يصلح",
+    "pair_en": "mend",
+    "pair_ar": "يرتق",
+    "pos": "verb",
+    "nuance_ar": "الإصلاح عام للآلات والأشياء، بينما الرتق يناسب الثياب والأقمشة الممزقة.",
+    "example_en": "He repaired the bicycle wheel and mended the torn seat cover.",
+    "example_ar": "أصلح عجلة الدراجة ورتق غطاء المقعد الممزق.",
+    "level": "B1",
+    "tags": [
+      "maintenance",
+      "objects"
+    ]
+  },
+  {
+    "id": "SA0383",
+    "type": "synonym",
+    "word_en": "protect",
+    "word_ar": "يحمي",
+    "pair_en": "guard",
+    "pair_ar": "يحرس",
+    "pos": "verb",
+    "nuance_ar": "الحماية تعني دفع الأذى عموماً، بينما الحراسة تعني المراقبة والدفاع عن مكان أو شخص بعينه.",
+    "example_en": "A fence protects the garden, and a dog guards the gate at night.",
+    "example_ar": "يحمي سياج الحديقة، ويحرس كلب البوابة ليلاً.",
+    "level": "A2",
+    "tags": [
+      "safety",
+      "home"
+    ]
+  },
+  {
+    "id": "SA0384",
+    "type": "synonym",
+    "word_en": "allow",
+    "word_ar": "يسمح",
+    "pair_en": "permit",
+    "pair_ar": "يأذن",
+    "pos": "verb",
+    "nuance_ar": "السماح لفظ عام في الحياة اليومية، بينما الإذن أكثر رسمية ويرتبط غالباً بقاعدة أو سلطة.",
+    "example_en": "The teacher allows short breaks but does not permit phones during the exam.",
+    "example_ar": "يسمح المعلم باستراحات قصيرة، لكنه لا يأذن بالهواتف أثناء الامتحان.",
+    "level": "B1",
+    "tags": [
+      "permission",
+      "rules"
+    ]
+  },
+  {
+    "id": "SA0385",
+    "type": "synonym",
+    "word_en": "prevent",
+    "word_ar": "يمنع",
+    "pair_en": "hinder",
+    "pair_ar": "يعيق",
+    "pos": "verb",
+    "nuance_ar": "المنع يوقف حدوث الشيء تماماً، بينما الإعاقة تبطئه أو تصعبه دون أن توقفه بالضرورة.",
+    "example_en": "Regular maintenance prevents breakdowns, while dust can hinder the machine's performance.",
+    "example_ar": "تمنع الصيانة المنتظمة الأعطال، بينما قد يعيق الغبار أداء الآلة.",
+    "level": "B1",
+    "tags": [
+      "cause",
+      "work"
+    ]
+  },
+  {
+    "id": "SA0386",
+    "type": "synonym",
+    "word_en": "gather",
+    "word_ar": "يجمع",
+    "pair_en": "assemble",
+    "pair_ar": "يركّب",
+    "pos": "verb",
+    "nuance_ar": "الجمع هو لم الأشياء المتناثرة، بينما التركيب هو وضعها بترتيب لتكوين كل متكامل.",
+    "example_en": "She gathered the scattered papers and assembled the new shelf beside the desk.",
+    "example_ar": "جمعت الأوراق المتناثرة وركبت الرف الجديد بجانب المكتب.",
+    "level": "B1",
+    "tags": [
+      "organization",
+      "objects"
+    ]
+  },
+  {
+    "id": "SA0387",
+    "type": "synonym",
+    "word_en": "escape",
+    "word_ar": "يهرب",
+    "pair_en": "flee",
+    "pair_ar": "يفر",
+    "pos": "verb",
+    "nuance_ar": "الهرب يركز على النجاة من مكان أو خطر، بينما الفرار يوحي بابتعاد سريع خوفاً من مطاردة أو تهديد.",
+    "example_en": "The cat escaped through the window and fled across the garden.",
+    "example_ar": "هربت القطة من النافذة وفرت عبر الحديقة.",
+    "level": "B1",
+    "tags": [
+      "movement",
+      "animals"
+    ]
+  },
+  {
+    "id": "SA0388",
+    "type": "synonym",
+    "word_en": "observe",
+    "word_ar": "يراقب",
+    "pair_en": "watch",
+    "pair_ar": "يشاهد",
+    "pos": "verb",
+    "nuance_ar": "المراقبة انتباه دقيق لغرض الدراسة أو الفحص، بينما المشاهدة نظر عام للمتعة أو الاطلاع.",
+    "example_en": "Astronomers observe distant stars while children watch the moon from the roof.",
+    "example_ar": "يراقب علماء الفلك النجوم البعيدة، بينما يشاهد الأطفال القمر من السطح.",
+    "level": "A2",
+    "tags": [
+      "observation",
+      "science"
+    ]
+  },
+  {
+    "id": "SA0389",
+    "type": "synonym",
+    "word_en": "respond",
+    "word_ar": "يستجيب",
+    "pair_en": "reply",
+    "pair_ar": "يرد",
+    "pos": "verb",
+    "nuance_ar": "الاستجابة قد تكون بفعل أو كلام، بينما الرد يكون عادة جواباً لفظياً أو مكتوباً.",
+    "example_en": "Please respond to the invitation today and reply to my question about parking.",
+    "example_ar": "استجب للدعوة اليوم، ورد على سؤالي عن موقف السيارات.",
+    "level": "A2",
+    "tags": [
+      "communication",
+      "messages"
+    ]
+  },
+  {
+    "id": "SA0390",
+    "type": "synonym",
+    "word_en": "request",
+    "word_ar": "يطلب",
+    "pair_en": "demand",
+    "pair_ar": "يطالب",
+    "pos": "verb",
+    "nuance_ar": "الطلب مهذب ويترك للطرف الآخر حرية القبول، بينما المطالبة أشد وتوحي بإصرار أو حق.",
+    "example_en": "You may request an extension, but you cannot demand one without a reason.",
+    "example_ar": "يمكنك أن تطلب تمديداً، لكنك لا تستطيع أن تطالب به دون سبب.",
+    "level": "B1",
+    "tags": [
+      "communication",
+      "requests"
+    ]
+  },
+  {
+    "id": "SA0391",
+    "type": "synonym",
+    "word_en": "explain",
+    "word_ar": "يشرح",
+    "pair_en": "clarify",
+    "pair_ar": "يوضح",
+    "pos": "verb",
+    "nuance_ar": "الشرح يعرض الفكرة بتفصيل، بينما التوضيح يزيل غموضاً أو التباساً في نقطة محددة.",
+    "example_en": "The guide explained the route and clarified where we should stop for lunch.",
+    "example_ar": "شرح المرشد الطريق ووضح أين ينبغي أن نتوقف للغداء.",
+    "level": "B1",
+    "tags": [
+      "communication",
+      "teaching"
+    ]
+  },
+  {
+    "id": "SA0392",
+    "type": "synonym",
+    "word_en": "describe",
+    "word_ar": "يصف",
+    "pair_en": "portray",
+    "pair_ar": "يصور",
+    "pos": "verb",
+    "nuance_ar": "الوصف يعرض الصفات والحقائق، بينما التصوير يقدم صورة فنية أو انطباعاً مؤثراً.",
+    "example_en": "The report describes the city accurately, while the novel portrays it as mysterious.",
+    "example_ar": "يصف التقرير المدينة بدقة، بينما تصورها الرواية غامضة.",
+    "level": "B2",
+    "tags": [
+      "writing",
+      "description"
+    ]
+  },
+  {
+    "id": "SA0393",
+    "type": "synonym",
+    "word_en": "suggest",
+    "word_ar": "يقترح",
+    "pair_en": "recommend",
+    "pair_ar": "يوصي",
+    "pos": "verb",
+    "nuance_ar": "الاقتراح عرض فكرة للنظر فيها، بينما التوصية ترجيح خيار بعينه بناء على خبرة أو ثقة.",
+    "example_en": "I suggest visiting early, and I recommend booking tickets online.",
+    "example_ar": "أقترح الزيارة مبكراً، وأوصي بحجز التذاكر عبر الإنترنت.",
+    "level": "B1",
+    "tags": [
+      "advice",
+      "travel"
+    ]
+  },
+  {
+    "id": "SA0394",
+    "type": "synonym",
+    "word_en": "consider",
+    "word_ar": "يدرس",
+    "pair_en": "contemplate",
+    "pair_ar": "يتدبر",
+    "pos": "verb",
+    "nuance_ar": "دراسة الخيار فحص عملي لمزاياه وعيوبه، بينما التدبر تأمل أعمق وأبطأ في العواقب.",
+    "example_en": "She considered the offer carefully and contemplated moving to another city.",
+    "example_ar": "درست العرض بعناية وتدبرت فكرة الانتقال إلى مدينة أخرى.",
+    "level": "B2",
+    "tags": [
+      "thinking",
+      "decisions"
+    ]
+  },
+  {
+    "id": "SA0395",
+    "type": "synonym",
+    "word_en": "achieve",
+    "word_ar": "يحقق",
+    "pair_en": "accomplish",
+    "pair_ar": "ينجز",
+    "pos": "verb",
+    "nuance_ar": "التحقيق يرتبط ببلوغ هدف، بينما الإنجاز يرتبط بإتمام مهمة أو عمل بنجاح.",
+    "example_en": "With steady practice, you can achieve your goal and accomplish more than you expected.",
+    "example_ar": "بالتدريب المنتظم يمكنك أن تحقق هدفك وتنجز أكثر مما توقعت.",
+    "level": "B1",
+    "tags": [
+      "achievement",
+      "goals"
+    ]
+  },
+  {
+    "id": "SA0396",
+    "type": "synonym",
+    "word_en": "create",
+    "word_ar": "يبتكر",
+    "pair_en": "produce",
+    "pair_ar": "ينتج",
+    "pos": "verb",
+    "nuance_ar": "الابتكار إنشاء شيء جديد بأصالة، بينما الإنتاج صنع أشياء بكميات أو بصورة عملية متكررة.",
+    "example_en": "Artists create original designs, and factories produce them in large numbers.",
+    "example_ar": "يبتكر الفنانون تصاميم أصلية، وتنتجها المصانع بأعداد كبيرة.",
+    "level": "A2",
+    "tags": [
+      "creativity",
+      "industry"
+    ]
+  },
+  {
+    "id": "SA0397",
+    "type": "synonym",
+    "word_en": "develop",
+    "word_ar": "يطور",
+    "pair_en": "expand",
+    "pair_ar": "يتوسع",
+    "pos": "verb",
+    "nuance_ar": "التطوير تحسين الشيء أو إنماؤه نوعياً، بينما التوسع زيادة حجمه أو نطاقه.",
+    "example_en": "The company will develop new services and expand into smaller towns.",
+    "example_ar": "ستطور الشركة خدمات جديدة وتتوسع في مدن أصغر.",
+    "level": "B2",
+    "tags": [
+      "business",
+      "growth"
+    ]
+  },
+  {
+    "id": "SA0398",
+    "type": "synonym",
+    "word_en": "manage",
+    "word_ar": "يدير",
+    "pair_en": "handle",
+    "pair_ar": "يتعامل",
+    "pos": "verb",
+    "nuance_ar": "الإدارة مسؤولية مستمرة عن عمل أو فريق، بينما التعامل معالجة موقف أو شخص بعينه.",
+    "example_en": "She manages a small team and handles difficult clients calmly.",
+    "example_ar": "تدير فريقاً صغيراً وتتعامل مع العملاء الصعبين بهدوء.",
+    "level": "B1",
+    "tags": [
+      "work",
+      "management"
+    ]
+  },
+  {
+    "id": "SA0399",
+    "type": "synonym",
+    "word_en": "provide",
+    "word_ar": "يوفر",
+    "pair_en": "supply",
+    "pair_ar": "يمد",
+    "pos": "verb",
+    "nuance_ar": "التوفير جعل الشيء متاحاً عند الحاجة، بينما الإمداد تزويد مستمر أو منتظم بمادة أو خدمة.",
+    "example_en": "The centre provides free lessons and supplies books to new students.",
+    "example_ar": "يوفر المركز دروساً مجانية ويمد الطلاب الجدد بالكتب.",
+    "level": "B1",
+    "tags": [
+      "services",
+      "education"
+    ]
+  },
+  {
+    "id": "SA0400",
+    "type": "synonym",
+    "word_en": "include",
+    "word_ar": "يشمل",
+    "pair_en": "contain",
+    "pair_ar": "يحتوي",
+    "pos": "verb",
+    "nuance_ar": "الشمول يكون لعناصر ضمن سعر أو قائمة، بينما الاحتواء يكون لشيء موجود داخل وعاء أو مكان.",
+    "example_en": "The price includes breakfast, and the box contains fresh fruit.",
+    "example_ar": "يشمل السعر الفطور، ويحتوي الصندوق على فاكهة طازجة.",
+    "level": "B1",
+    "tags": [
+      "contents",
+      "shopping"
+    ]
+  },
+  {
+    "id": "SA0401",
+    "type": "synonym",
+    "word_en": "remove",
+    "word_ar": "يزيل",
+    "pair_en": "delete",
+    "pair_ar": "يحذف",
+    "pos": "verb",
+    "nuance_ar": "الإزالة عامة للأشياء المادية والمعنوية، بينما الحذف خاص بالنصوص والملفات والبيانات.",
+    "example_en": "Please remove the old files and delete the copies you no longer need.",
+    "example_ar": "أزل الملفات القديمة واحذف النسخ التي لم تعد تحتاج إليها.",
+    "level": "B1",
+    "tags": [
+      "technology",
+      "organization"
+    ]
+  },
+  {
+    "id": "SA0402",
+    "type": "synonym",
+    "word_en": "replace",
+    "word_ar": "يستبدل",
+    "pair_en": "substitute",
+    "pair_ar": "يحل محل",
+    "pos": "verb",
+    "nuance_ar": "الاستبدال وضع شيء مكان آخر بصورة دائمة غالباً، بينما الحلول محل الشيء سد غيابه ببديل يؤدي الغرض مؤقتاً.",
+    "example_en": "We replaced the broken chair and substituted a lighter one for the heavy table.",
+    "example_ar": "استبدلنا الكرسي المكسور، وحلت طاولة أخف محل الثقيلة.",
+    "level": "B2",
+    "tags": [
+      "objects",
+      "change"
+    ]
+  },
+  {
+    "id": "SA0403",
+    "type": "synonym",
+    "word_en": "announce",
+    "word_ar": "يعلن",
+    "pair_en": "declare",
+    "pair_ar": "يصرح",
+    "pos": "verb",
+    "nuance_ar": "الإعلان إخبار الجمهور بخبر، بينما التصريح إعلان رسمي واضح عن موقف أو قرار.",
+    "example_en": "The mayor announced the new park and declared the project officially open.",
+    "example_ar": "أعلن رئيس البلدية عن الحديقة الجديدة وصرح بافتتاح المشروع رسمياً.",
+    "level": "B2",
+    "tags": [
+      "news",
+      "official"
+    ]
+  },
+  {
+    "id": "SA0404",
+    "type": "synonym",
+    "word_en": "complain",
+    "word_ar": "يشتكي",
+    "pair_en": "protest",
+    "pair_ar": "يحتج",
+    "pos": "verb",
+    "nuance_ar": "الشكوى تعبير عن عدم الرضا، بينما الاحتجاج اعتراض علني أقوى يطالب بالتغيير.",
+    "example_en": "Residents complained about the noise and protested outside the council office.",
+    "example_ar": "اشتكى السكان من الضجيج واحتجوا خارج مكتب المجلس.",
+    "level": "B1",
+    "tags": [
+      "society",
+      "communication"
+    ]
+  },
+  {
+    "id": "SA0405",
+    "type": "synonym",
+    "word_en": "apologize",
+    "word_ar": "يعتذر",
+    "pair_en": "regret",
+    "pair_ar": "يندم",
+    "pos": "verb",
+    "nuance_ar": "الاعتذار موجه إلى شخص متضرر، بينما الندم شعور داخلي بالأسف على فعل أو قرار.",
+    "example_en": "He apologized for arriving late and regretted missing the beginning.",
+    "example_ar": "اعتذر عن وصوله متأخراً وندم على فوات البداية.",
+    "level": "B1",
+    "tags": [
+      "feelings",
+      "communication"
+    ]
+  },
+  {
+    "id": "SA0406",
+    "type": "synonym",
+    "word_en": "celebrate",
+    "word_ar": "يحتفل",
+    "pair_en": "commemorate",
+    "pair_ar": "يحيي ذكرى",
+    "pos": "verb",
+    "nuance_ar": "الاحتفال إظهار الفرح بمناسبة، بينما إحياء الذكرى استحضار حدث أو أشخاص تقديراً لهم.",
+    "example_en": "The town celebrates its festival each year and commemorates its founders with a public ceremony.",
+    "example_ar": "تحتفل المدينة بمهرجانها كل عام وتحيي ذكرى مؤسسيها في حفل عام.",
+    "level": "B1",
+    "tags": [
+      "events",
+      "society"
+    ]
+  },
+  {
+    "id": "SA0407",
+    "type": "synonym",
+    "word_en": "travel",
+    "word_ar": "يسافر",
+    "pair_en": "journey",
+    "pair_ar": "يرتحل",
+    "pos": "verb",
+    "nuance_ar": "السفر لفظ عام للانتقال من مكان إلى آخر، بينما الارتحال يوحي برحلة طويلة أو تنقل ممتد.",
+    "example_en": "They travel by train every summer and journey through mountains and small villages.",
+    "example_ar": "يسافرون بالقطار كل صيف ويرتحلون عبر الجبال والقرى الصغيرة.",
+    "level": "A2",
+    "tags": [
+      "travel",
+      "movement"
+    ]
+  },
+  {
+    "id": "SA0408",
+    "type": "synonym",
+    "word_en": "arrive",
+    "word_ar": "يصل",
+    "pair_en": "reach",
+    "pair_ar": "يبلغ",
+    "pos": "verb",
+    "nuance_ar": "الوصول يركز على نهاية الرحلة، بينما البلوغ يوحي بجهد أو بمسافة تم قطعها حتى الهدف.",
+    "example_en": "We arrived at the station early and reached the hotel before noon.",
+    "example_ar": "وصلنا إلى المحطة مبكراً وبلغنا الفندق قبل الظهر.",
+    "level": "A2",
+    "tags": [
+      "travel",
+      "movement"
+    ]
+  },
+  {
+    "id": "SA0409",
+    "type": "synonym",
+    "word_en": "depart",
+    "word_ar": "يغادر",
+    "pair_en": "leave",
+    "pair_ar": "يرحل",
+    "pos": "verb",
+    "nuance_ar": "المغادرة أكثر رسمية وتناسب مواعيد النقل، بينما الرحيل لفظ عام وقد يوحي بترك المكان نهائياً.",
+    "example_en": "The train departs at dawn, so we must leave home before sunrise.",
+    "example_ar": "يغادر القطار عند الفجر، لذا يجب أن نرحل من البيت قبل شروق الشمس.",
+    "level": "B1",
+    "tags": [
+      "travel",
+      "movement"
+    ]
+  },
+  {
+    "id": "SA0410",
+    "type": "synonym",
+    "word_en": "support",
+    "word_ar": "يدعم",
+    "pair_en": "back",
+    "pair_ar": "يساند",
+    "pos": "verb",
+    "nuance_ar": "الدعم قد يكون مادياً أو معنوياً، بينما المساندة توحي بالوقوف إلى جانب شخص في موقف أو قرار.",
+    "example_en": "Her family supports her decision and backs her plan to study abroad.",
+    "example_ar": "تدعم أسرتها قرارها وتساند خطتها للدراسة في الخارج.",
+    "level": "B2",
+    "tags": [
+      "help",
+      "family"
+    ]
+  },
+  {
+    "id": "SA0411",
+    "type": "synonym",
+    "word_en": "encourage",
+    "word_ar": "يشجع",
+    "pair_en": "motivate",
+    "pair_ar": "يحفز",
+    "pos": "verb",
+    "nuance_ar": "التشجيع يمنح الثقة لبدء الفعل، بينما التحفيز يثير الدافع الداخلي للاستمرار وبذل الجهد.",
+    "example_en": "Good teachers encourage students to ask questions and motivate them to keep practising.",
+    "example_ar": "يشجع المعلمون الجيدون الطلاب على طرح الأسئلة ويحفزونهم على مواصلة التدريب.",
+    "level": "B1",
+    "tags": [
+      "education",
+      "motivation"
+    ]
+  },
+  {
+    "id": "SA0412",
+    "type": "synonym",
+    "word_en": "examine",
+    "word_ar": "يفحص",
+    "pair_en": "inspect",
+    "pair_ar": "يعاين",
+    "pos": "verb",
+    "nuance_ar": "الفحص دراسة دقيقة لحالة أو سبب، بينما المعاينة نظر مباشر للتحقق من سلامة شيء أو مطابقته.",
+    "example_en": "Doctors examine patients carefully, while engineers inspect bridges for damage.",
+    "example_ar": "يفحص الأطباء المرضى بعناية، بينما يعاين المهندسون الجسور بحثاً عن أضرار.",
+    "level": "B2",
+    "tags": [
+      "health",
+      "inspection"
+    ]
+  },
+  {
+    "id": "SA0413",
+    "type": "antonym",
+    "word_en": "expand",
+    "word_ar": "يتمدد",
+    "pair_en": "shrink",
+    "pair_ar": "ينكمش",
+    "pos": "verb",
+    "nuance_ar": "التمدد زيادة في الحجم أو الامتداد، بينما الانكماش نقص في الحجم وانقباض.",
+    "example_en": "The balloon expands in warm air and shrinks when the air cools.",
+    "example_ar": "يتمدد البالون في الهواء الدافئ وينكمش عندما يبرد الهواء.",
+    "level": "B1",
+    "tags": [
+      "size",
+      "science"
+    ]
+  },
+  {
+    "id": "SA0414",
+    "type": "antonym",
+    "word_en": "attract",
+    "word_ar": "يجذب",
+    "pair_en": "repel",
+    "pair_ar": "يصد",
+    "pos": "verb",
+    "nuance_ar": "الجذب يقرب الشيء أو الشخص، بينما الصد يدفعه بعيداً أو ينفره.",
+    "example_en": "Bright flowers attract bees, but strong smells can repel them.",
+    "example_ar": "تجذب الأزهار الزاهية النحل، لكن الروائح القوية قد تصده.",
+    "level": "B2",
+    "tags": [
+      "nature",
+      "reactions"
+    ]
+  },
+  {
+    "id": "SA0415",
+    "type": "antonym",
+    "word_en": "accept",
+    "word_ar": "يقبل",
+    "pair_en": "reject",
+    "pair_ar": "يرفض",
+    "pos": "verb",
+    "nuance_ar": "القبول موافقة على عرض أو فكرة، بينما الرفض ردها وعدم الموافقة عليها.",
+    "example_en": "The committee accepted the first proposal and rejected the second.",
+    "example_ar": "قبلت اللجنة الاقتراح الأول ورفضت الثاني.",
+    "level": "A2",
+    "tags": [
+      "decisions",
+      "work"
+    ]
+  },
+  {
+    "id": "SA0416",
+    "type": "antonym",
+    "word_en": "admit",
+    "word_ar": "يعترف",
+    "pair_en": "deny",
+    "pair_ar": "ينكر",
+    "pos": "verb",
+    "nuance_ar": "الاعتراف إقرار بصحة أمر، بينما الإنكار نفي صحته أو رفض الإقرار به.",
+    "example_en": "He admitted his mistake and did not deny his responsibility.",
+    "example_ar": "اعترف بخطئه ولم ينكر مسؤوليته.",
+    "level": "B1",
+    "tags": [
+      "truth",
+      "communication"
+    ]
+  },
+  {
+    "id": "SA0417",
+    "type": "antonym",
+    "word_en": "advance",
+    "word_ar": "يتقدم",
+    "pair_en": "retreat",
+    "pair_ar": "يتراجع",
+    "pos": "verb",
+    "nuance_ar": "التقدم تحرك إلى الأمام أو تحسن في موقع، بينما التراجع عودة إلى الخلف أو تخلي عن موقع.",
+    "example_en": "The players advanced toward the goal, then retreated when the defense closed in.",
+    "example_ar": "تقدم اللاعبون نحو المرمى، ثم تراجعوا حين أغلق الدفاع الطريق.",
+    "level": "B1",
+    "tags": [
+      "movement",
+      "competition"
+    ]
+  },
+  {
+    "id": "SA0418",
+    "type": "antonym",
+    "word_en": "appear",
+    "word_ar": "يظهر",
+    "pair_en": "disappear",
+    "pair_ar": "يختفي",
+    "pos": "verb",
+    "nuance_ar": "الظهور أن يصبح الشيء مرئياً أو حاضراً، بينما الاختفاء أن يغيب عن النظر أو الوجود الظاهر.",
+    "example_en": "Stars appear after sunset and disappear before dawn.",
+    "example_ar": "تظهر النجوم بعد الغروب وتختفي قبل الفجر.",
+    "level": "A2",
+    "tags": [
+      "nature",
+      "visibility"
+    ]
+  },
+  {
+    "id": "SA0419",
+    "type": "antonym",
+    "word_en": "ascend",
+    "word_ar": "يصعد",
+    "pair_en": "descend",
+    "pair_ar": "ينزل",
+    "pos": "verb",
+    "nuance_ar": "الصعود تحرك نحو الأعلى، بينما النزول تحرك نحو الأسفل.",
+    "example_en": "We ascended the hill slowly and descended by a different path.",
+    "example_ar": "صعدنا التل ببطء ونزلنا من طريق مختلف.",
+    "level": "B2",
+    "tags": [
+      "movement",
+      "direction"
+    ]
+  },
+  {
+    "id": "SA0420",
+    "type": "antonym",
+    "word_en": "borrow",
+    "word_ar": "يستعير",
+    "pair_en": "lend",
+    "pair_ar": "يعير",
+    "pos": "verb",
+    "nuance_ar": "الاستعارة أخذ شيء مؤقتاً من صاحبه، بينما الإعارة إعطاء شيء مؤقتاً لشخص آخر.",
+    "example_en": "May I borrow your dictionary, or could you lend me a smaller one?",
+    "example_ar": "هل أستطيع أن أستعير قاموسك، أم يمكنك أن تعيرني قاموساً أصغر؟",
+    "level": "B1",
+    "tags": [
+      "objects",
+      "daily_life"
+    ]
+  },
+  {
+    "id": "SA0421",
+    "type": "antonym",
+    "word_en": "build",
+    "word_ar": "يبني",
+    "pair_en": "demolish",
+    "pair_ar": "يهدم",
+    "pos": "verb",
+    "nuance_ar": "البناء إنشاء مبنى أو تركيب، بينما الهدم إزالته وتقويضه بالكامل.",
+    "example_en": "Workers built a new library after they demolished the old warehouse.",
+    "example_ar": "بنى العمال مكتبة جديدة بعد أن هدموا المستودع القديم.",
+    "level": "A2",
+    "tags": [
+      "construction",
+      "buildings"
+    ]
+  },
+  {
+    "id": "SA0422",
+    "type": "antonym",
+    "word_en": "capture",
+    "word_ar": "يقبض",
+    "pair_en": "release",
+    "pair_ar": "يحرر",
+    "pos": "verb",
+    "nuance_ar": "القبض إمساك بشخص أو حيوان ومنعه من الحركة، بينما التحرير إطلاقه ومنحه حرية الحركة.",
+    "example_en": "Rescuers captured the injured fox, treated it, and then released it.",
+    "example_ar": "قبض المنقذون على الثعلب المصاب وعالجوه ثم حرروه.",
+    "level": "B1",
+    "tags": [
+      "animals",
+      "rescue"
+    ]
+  },
+  {
+    "id": "SA0423",
+    "type": "antonym",
+    "word_en": "connect",
+    "word_ar": "يربط",
+    "pair_en": "disconnect",
+    "pair_ar": "يفصل",
+    "pos": "verb",
+    "nuance_ar": "الربط وصل شيئين أو جهازين، بينما الفصل قطع هذا الوصل أو إنهاؤه.",
+    "example_en": "Connect the printer to the computer, then disconnect it when you finish.",
+    "example_ar": "اربط الطابعة بالحاسوب، ثم افصلها عندما تنتهي.",
+    "level": "B1",
+    "tags": [
+      "technology",
+      "devices"
+    ]
+  },
+  {
+    "id": "SA0424",
+    "type": "antonym",
+    "word_en": "construct",
+    "word_ar": "يشيد",
+    "pair_en": "dismantle",
+    "pair_ar": "يفكك",
+    "pos": "verb",
+    "nuance_ar": "التشييد بناء تركيب من أجزاء، بينما التفكيك فصل أجزائه وإزالة تركيبه.",
+    "example_en": "They constructed a temporary stage and dismantled it after the festival.",
+    "example_ar": "شيدوا منصة مؤقتة وفككوها بعد المهرجان.",
+    "level": "B2",
+    "tags": [
+      "construction",
+      "events"
+    ]
+  },
+  {
+    "id": "SA0425",
+    "type": "antonym",
+    "word_en": "authorize",
+    "word_ar": "يأذن",
+    "pair_en": "prohibit",
+    "pair_ar": "يحظر",
+    "pos": "verb",
+    "nuance_ar": "الإذن سماح رسمي بفعل، بينما الحظر منع رسمي صارم له.",
+    "example_en": "The director authorized the visit but prohibited photography inside the building.",
+    "example_ar": "أذن المدير بالزيارة، لكنه حظر التصوير داخل المبنى.",
+    "level": "B2",
+    "tags": [
+      "permission",
+      "rules"
+    ]
+  },
+  {
+    "id": "SA0426",
+    "type": "antonym",
+    "word_en": "inflate",
+    "word_ar": "ينفخ",
+    "pair_en": "deflate",
+    "pair_ar": "يفرغ",
+    "pos": "verb",
+    "nuance_ar": "النفخ ملء الشيء بالهواء لزيادة حجمه، بينما التفريغ إخراج الهواء منه لتقليصه.",
+    "example_en": "Inflate the ball before the game and deflate it before packing it away.",
+    "example_ar": "انفخ الكرة قبل اللعب وفرغها قبل حزمها.",
+    "level": "B2",
+    "tags": [
+      "objects",
+      "sport"
+    ]
+  },
+  {
+    "id": "SA0427",
+    "type": "antonym",
+    "word_en": "lift",
+    "word_ar": "يرفع",
+    "pair_en": "drop",
+    "pair_ar": "يوقع",
+    "pos": "verb",
+    "nuance_ar": "الرفع حمل الشيء إلى الأعلى، بينما الإيقاع تركه يسقط إلى الأسفل.",
+    "example_en": "Lift the box carefully and do not drop it on the floor.",
+    "example_ar": "ارفع الصندوق بحذر ولا توقعه على الأرض.",
+    "level": "A2",
+    "tags": [
+      "movement",
+      "objects"
+    ]
+  },
+  {
+    "id": "SA0428",
+    "type": "antonym",
+    "word_en": "insert",
+    "word_ar": "يدخل",
+    "pair_en": "extract",
+    "pair_ar": "يستخرج",
+    "pos": "verb",
+    "nuance_ar": "الإدخال وضع شيء في فتحة أو موضع، بينما الاستخراج إخراجه أو سحبه منه.",
+    "example_en": "Insert the key gently, then extract it after turning the lock.",
+    "example_ar": "أدخل المفتاح برفق، ثم استخرجه بعد إدارة القفل.",
+    "level": "B2",
+    "tags": [
+      "objects",
+      "movement"
+    ]
+  },
+  {
+    "id": "SA0429",
+    "type": "antonym",
+    "word_en": "smile",
+    "word_ar": "يبتسم",
+    "pair_en": "frown",
+    "pair_ar": "يعبس",
+    "pos": "verb",
+    "nuance_ar": "الابتسام تعبير عن سرور أو لطف، بينما العبوس تعبير عن انزعاج أو قلق.",
+    "example_en": "She smiled at the good news, then frowned when she read the price.",
+    "example_ar": "ابتسمت عند سماع الخبر السار، ثم عبست عندما قرأت السعر.",
+    "level": "A2",
+    "tags": [
+      "feelings",
+      "expressions"
+    ]
+  },
+  {
+    "id": "SA0430",
+    "type": "antonym",
+    "word_en": "lead",
+    "word_ar": "يقود",
+    "pair_en": "follow",
+    "pair_ar": "يتبع",
+    "pos": "verb",
+    "nuance_ar": "القيادة أن يتقدم شخص ويدل غيره على الطريق، بينما الاتباع أن يسير خلفه أو يقتدي به.",
+    "example_en": "An experienced guide will lead the group, and the visitors will follow behind.",
+    "example_ar": "سيقود مرشد خبير المجموعة، وسيتبعه الزوار من الخلف.",
+    "level": "A2",
+    "tags": [
+      "movement",
+      "groups"
+    ]
+  },
+  {
+    "id": "SA0431",
+    "type": "antonym",
+    "word_en": "lock",
+    "word_ar": "يقفل",
+    "pair_en": "unlock",
+    "pair_ar": "يفتح",
+    "pos": "verb",
+    "nuance_ar": "الإقفال إغلاق الباب بقفل لمنع الدخول، بينما الفتح هنا إزالة القفل للسماح بالدخول.",
+    "example_en": "Please lock the door at night and unlock it in the morning.",
+    "example_ar": "اقفل الباب ليلاً وافتحه في الصباح.",
+    "level": "A2",
+    "tags": [
+      "home",
+      "safety"
+    ]
+  },
+  {
+    "id": "SA0432",
+    "type": "antonym",
+    "word_en": "misplace",
+    "word_ar": "يضيّع",
+    "pair_en": "locate",
+    "pair_ar": "يعثر",
+    "pos": "verb",
+    "nuance_ar": "التضييع فقدان شيء في موضع غير معروف، بينما العثور عليه اكتشاف موضعه بعد البحث.",
+    "example_en": "I misplaced my keys yesterday, but my sister located them under the sofa.",
+    "example_ar": "أضعت مفاتيحي أمس، لكن أختي عثرت عليها تحت الأريكة.",
+    "level": "B2",
+    "tags": [
+      "objects",
+      "daily_life"
+    ]
+  },
+  {
+    "id": "SA0433",
+    "type": "antonym",
+    "word_en": "obey",
+    "word_ar": "يطيع",
+    "pair_en": "disobey",
+    "pair_ar": "يعصي",
+    "pos": "verb",
+    "nuance_ar": "الطاعة تنفيذ أمر أو قاعدة، بينما العصيان مخالفتهما عمداً.",
+    "example_en": "Children should obey safety rules and never disobey a lifeguard's warning.",
+    "example_ar": "ينبغي للأطفال أن يطيعوا قواعد السلامة وألا يعصوا تحذير المنقذ أبداً.",
+    "level": "B1",
+    "tags": [
+      "rules",
+      "safety"
+    ]
+  },
+  {
+    "id": "SA0434",
+    "type": "antonym",
+    "word_en": "praise",
+    "word_ar": "يمدح",
+    "pair_en": "criticize",
+    "pair_ar": "ينتقد",
+    "pos": "verb",
+    "nuance_ar": "المدح إظهار الإعجاب والتقدير، بينما النقد إبراز العيوب أو مواضع الضعف.",
+    "example_en": "The review praised the actors but criticized the slow ending.",
+    "example_ar": "مدحت المراجعة الممثلين، لكنها انتقدت النهاية البطيئة.",
+    "level": "B1",
+    "tags": [
+      "opinions",
+      "writing"
+    ]
+  },
+  {
+    "id": "SA0435",
+    "type": "antonym",
+    "word_en": "prosper",
+    "word_ar": "يزدهر",
+    "pair_en": "decline",
+    "pair_ar": "يتراجع",
+    "pos": "verb",
+    "nuance_ar": "الازدهار نمو ونجاح متزايد، بينما التراجع ضعف تدريجي وانخفاض في الأداء أو النشاط.",
+    "example_en": "Small shops prosper when streets are busy and decline when customers disappear.",
+    "example_ar": "تزدهر المتاجر الصغيرة عندما تنشط الشوارع وتتراجع عندما يختفي الزبائن.",
+    "level": "B2",
+    "tags": [
+      "business",
+      "change"
+    ]
+  },
+  {
+    "id": "SA0436",
+    "type": "antonym",
+    "word_en": "tighten",
+    "word_ar": "يشد",
+    "pair_en": "loosen",
+    "pair_ar": "يرخي",
+    "pos": "verb",
+    "nuance_ar": "الشد زيادة إحكام الشيء أو توتره، بينما الإرخاء تقليل إحكامه أو توتره.",
+    "example_en": "Tighten the screw a little, then loosen it if the door sticks.",
+    "example_ar": "شد البرغي قليلاً، ثم أرخه إذا علق الباب.",
+    "level": "B2",
+    "tags": [
+      "objects",
+      "maintenance"
+    ]
+  },
+  {
+    "id": "SA0437",
+    "type": "antonym",
+    "word_en": "unite",
+    "word_ar": "يوحد",
+    "pair_en": "divide",
+    "pair_ar": "يفرق",
+    "pos": "verb",
+    "nuance_ar": "التوحيد جمع الناس حول هدف أو كيان واحد، بينما التفريق فصلهم وإثارة الانقسام بينهم.",
+    "example_en": "Shared goals unite a community, while unfair rules divide it.",
+    "example_ar": "توحد الأهداف المشتركة المجتمع، بينما تفرقه القواعد غير العادلة.",
+    "level": "B1",
+    "tags": [
+      "society",
+      "groups"
+    ]
+  },
+  {
+    "id": "SA0438",
+    "type": "antonym",
+    "word_en": "awaken",
+    "word_ar": "يوقظ",
+    "pair_en": "doze",
+    "pair_ar": "يغفو",
+    "pos": "verb",
+    "nuance_ar": "الإيقاظ إنهاء نوم شخص أو غفوته، بينما الغفو دخول في نوم خفيف قصير.",
+    "example_en": "Noise awakened the traveller, who had just begun to doze on the train.",
+    "example_ar": "أيقظ الضجيج المسافر الذي كان قد بدأ يغفو في القطار.",
+    "level": "B2",
+    "tags": [
+      "sleep",
+      "travel"
+    ]
+  },
+  {
+    "id": "SA0439",
+    "type": "antonym",
+    "word_en": "earn",
+    "word_ar": "يكسب",
+    "pair_en": "spend",
+    "pair_ar": "ينفق",
+    "pos": "verb",
+    "nuance_ar": "الكسب الحصول على مال مقابل عمل، بينما الإنفاق دفع المال لشراء شيء أو خدمة.",
+    "example_en": "He earns a modest salary and spends it carefully each month.",
+    "example_ar": "يكسب راتباً متواضعاً وينفقه بحذر كل شهر.",
+    "level": "A2",
+    "tags": [
+      "money",
+      "work"
+    ]
+  },
+  {
+    "id": "SA0440",
+    "type": "antonym",
+    "word_en": "hide",
+    "word_ar": "يخفي",
+    "pair_en": "reveal",
+    "pair_ar": "يكشف",
+    "pos": "verb",
+    "nuance_ar": "الإخفاء حجب الشيء عن النظر أو المعرفة، بينما الكشف إظهاره بعد حجبه.",
+    "example_en": "Clouds hide the mountain in the morning and reveal it by noon.",
+    "example_ar": "تخفي الغيوم الجبل في الصباح وتكشفه بحلول الظهر.",
+    "level": "B1",
+    "tags": [
+      "visibility",
+      "nature"
+    ]
+  },
+  {
+    "id": "SA0441",
+    "type": "antonym",
+    "word_en": "memorize",
+    "word_ar": "يحفظ",
+    "pair_en": "forget",
+    "pair_ar": "ينسى",
+    "pos": "verb",
+    "nuance_ar": "الحفظ تثبيت المعلومة في الذاكرة عمداً، بينما النسيان فقدان تذكرها.",
+    "example_en": "Students memorize new words, but they forget them without regular review.",
+    "example_ar": "يحفظ الطلاب كلمات جديدة، لكنهم ينسونها دون مراجعة منتظمة.",
+    "level": "B1",
+    "tags": [
+      "learning",
+      "memory"
+    ]
+  },
+  {
+    "id": "SA0442",
+    "type": "antonym",
+    "word_en": "approach",
+    "word_ar": "يقترب",
+    "pair_en": "avoid",
+    "pair_ar": "يتجنب",
+    "pos": "verb",
+    "nuance_ar": "الاقتراب تحرك نحو شخص أو شيء، بينما التجنب ابتعاد مقصود عنه أو عن موقف.",
+    "example_en": "Approach the dog slowly and avoid making sudden movements.",
+    "example_ar": "اقترب من الكلب ببطء وتجنب الحركات المفاجئة.",
+    "level": "B1",
+    "tags": [
+      "movement",
+      "animals"
+    ]
+  },
+  {
+    "id": "SA0443",
+    "type": "antonym",
+    "word_en": "continue",
+    "word_ar": "يستمر",
+    "pair_en": "pause",
+    "pair_ar": "يتوقف",
+    "pos": "verb",
+    "nuance_ar": "الاستمرار مواصلة الفعل دون انقطاع، بينما التوقف هنا انقطاع مؤقت قبل الاستئناف.",
+    "example_en": "Continue reading until the end of the page, then pause for a short break.",
+    "example_ar": "استمر في القراءة حتى نهاية الصفحة، ثم توقف لاستراحة قصيرة.",
+    "level": "A2",
+    "tags": [
+      "actions",
+      "learning"
+    ]
+  },
+  {
+    "id": "SA0444",
+    "type": "antonym",
+    "word_en": "save",
+    "word_ar": "يوفر",
+    "pair_en": "waste",
+    "pair_ar": "يهدر",
+    "pos": "verb",
+    "nuance_ar": "التوفير استعمال المورد بحكمة وحفظه، بينما الإهدار استهلاكه دون فائدة أو بإسراف.",
+    "example_en": "Save water at home and do not waste it while washing dishes.",
+    "example_ar": "وفر الماء في البيت ولا تهدره أثناء غسل الصحون.",
+    "level": "B1",
+    "tags": [
+      "resources",
+      "home"
+    ]
+  },
+  {
+    "id": "SA0445",
+    "type": "antonym",
+    "word_en": "strengthen",
+    "word_ar": "يقوي",
+    "pair_en": "weaken",
+    "pair_ar": "يضعف",
+    "pos": "verb",
+    "nuance_ar": "التقوية زيادة القدرة أو المتانة، بينما الإضعاف إنقاصهما.",
+    "example_en": "Exercise strengthens muscles, while long inactivity weakens them.",
+    "example_ar": "تقوي الرياضة العضلات، بينما يضعفها الخمول الطويل.",
+    "level": "B2",
+    "tags": [
+      "health",
+      "change"
+    ]
+  },
+  {
+    "id": "SA0446",
+    "type": "antonym",
+    "word_en": "heat",
+    "word_ar": "يسخن",
+    "pair_en": "cool",
+    "pair_ar": "يبرد",
+    "pos": "verb",
+    "nuance_ar": "التسخين رفع حرارة الشيء، بينما التبريد خفض حرارته.",
+    "example_en": "Heat the soup gently, then cool it before serving it to children.",
+    "example_ar": "سخن الحساء برفق، ثم برده قبل تقديمه للأطفال.",
+    "level": "A2",
+    "tags": [
+      "food",
+      "temperature"
+    ]
+  },
+  {
+    "id": "SA0447",
+    "type": "antonym",
+    "word_en": "fill",
+    "word_ar": "يملأ",
+    "pair_en": "empty",
+    "pair_ar": "يفرغ",
+    "pos": "verb",
+    "nuance_ar": "الملء وضع محتوى داخل وعاء حتى يمتلئ، بينما التفريغ إخراج محتواه منه.",
+    "example_en": "Fill the bottle with water, then empty it before recycling.",
+    "example_ar": "املأ الزجاجة بالماء، ثم فرغها قبل إعادة تدويرها.",
+    "level": "A2",
+    "tags": [
+      "objects",
+      "containers"
+    ]
+  },
+  {
+    "id": "SA0448",
+    "type": "antonym",
+    "word_en": "import",
+    "word_ar": "يستورد",
+    "pair_en": "export",
+    "pair_ar": "يصدر",
+    "pos": "verb",
+    "nuance_ar": "الاستيراد جلب سلعة من الخارج إلى البلد، بينما التصدير إرسال سلعة محلية إلى الخارج.",
+    "example_en": "The country imports coffee and exports dates to many markets.",
+    "example_ar": "يستورد البلد القهوة ويصدر التمر إلى أسواق كثيرة.",
+    "level": "B1",
+    "tags": [
+      "trade",
+      "business"
+    ]
+  },
+  {
+    "id": "SA0449",
+    "type": "antonym",
+    "word_en": "welcome",
+    "word_ar": "يستقبل",
+    "pair_en": "dismiss",
+    "pair_ar": "يصرف",
+    "pos": "verb",
+    "nuance_ar": "الاستقبال قبول القادمين والترحيب بهم، بينما الصرف إنهاء حضورهم والسماح لهم بالمغادرة.",
+    "example_en": "The school welcomed new students in September and dismissed them early on the last day.",
+    "example_ar": "استقبلت المدرسة طلاباً جدداً في سبتمبر وصرفتهم مبكراً في اليوم الأخير.",
+    "level": "B2",
+    "tags": [
+      "education",
+      "groups"
+    ]
+  },
+  {
+    "id": "SA0450",
+    "type": "antonym",
+    "word_en": "agree",
+    "word_ar": "يوافق",
+    "pair_en": "disagree",
+    "pair_ar": "لا يوافق",
+    "pos": "verb",
+    "nuance_ar": "الموافقة قبول رأي أو اقتراح، بينما عدم الموافقة رفض قبوله وتبني موقف مختلف.",
+    "example_en": "I agree with your main idea, but I disagree with your conclusion.",
+    "example_ar": "أوافق على فكرتك الرئيسة، لكني لا أوافق على استنتاجك.",
+    "level": "A2",
+    "tags": [
+      "opinions",
+      "communication"
+    ]
+  }
+]
