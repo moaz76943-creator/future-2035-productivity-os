@@ -168,7 +168,7 @@ documents each recording's source and licence. Each source page is listed so it 
 | source_gen | 4.3.1 | BSD-3-Clause | transitive |
 | source_span | 1.10.2 | BSD-3-Clause | transitive |
 | sqlcipher_flutter_libs | 0.7.0+eol | Apache-2.0 + BSD-3-Clause + MIT | transitive |
-| sqlite3 | 3.9.2 | MIT | app |
+| sqlite3 | 3.9.3 | MIT | app |
 | sqlite3_flutter_libs | 0.6.0+eol | MIT | transitive |
 | sqlparser | 0.45.1 | MIT | transitive |
 | stack_trace | 1.12.2 | BSD-3-Clause | transitive |
