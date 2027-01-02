@@ -2250,7 +2250,7 @@
   "@settingsPrivacy": {
     "description": "Section"
   },
-  "settingsPrivacyStatement": "Your data is stored only on this device and encrypted. There is no account, no analytics and no tracking.",
+  "settingsPrivacyStatement": "Your data is stored only on this device and encrypted. There is no account and no analytics. Ads are shown by Google AdMob, which may collect device identifiers under Google's privacy policy; where required, your consent is asked first.",
   "@settingsPrivacyStatement": {
     "description": "Privacy statement"
   },
@@ -2422,7 +2422,7 @@
   "@onboardPrivateTitle": {
     "description": "Onboarding step 2 title"
   },
-  "onboardPrivateBody": "Everything stays on this device, encrypted. No account. No tracking. You stay in control.",
+  "onboardPrivateBody": "Everything stays on this device, encrypted. No account. Ads are shown by Google AdMob. You stay in control.",
   "@onboardPrivateBody": {
     "description": "Onboarding step 2 body"
   },
@@ -3624,7 +3624,7 @@
   "@onboardingPrivatePointAccount": {
     "description": "Onboarding privacy bullet"
   },
-  "onboardingPrivatePointTracking": "No analytics, no tracking",
+  "onboardingPrivatePointTracking": "No analytics; ads by Google AdMob",
   "@onboardingPrivatePointTracking": {
     "description": "Onboarding privacy bullet"
   },
@@ -5876,7 +5876,7 @@
   "@faqPrivacyQ": {
     "description": "FAQ question"
   },
-  "faqPrivacyA": "On your phone only, in an encrypted database. There is no account and no tracking. The internet is used only by features you turn on yourself, such as the optional assistant.",
+  "faqPrivacyA": "On your phone only, in an encrypted database. There is no account. The internet is used for ads shown by Google AdMob and for features you turn on yourself, such as the optional assistant.",
   "@faqPrivacyA": {
     "description": "FAQ answer"
   },
