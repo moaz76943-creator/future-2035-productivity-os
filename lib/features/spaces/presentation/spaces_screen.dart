@@ -29,7 +29,7 @@ class SpacesScreen extends ConsumerWidget {
     final habitsDone = habits?.where((h) => h.stats.doneToday).length;
 
     final grid = <_Space>[
-      // The module with twenty-two sections was the one module this hub did
+      // The module with eighteen sections was the one module this hub did
       // not hold, so its only door was a tile under every deck in the cards
       // tab. A tile here is passive: it sets nothing up and asks nothing of
       // someone who came for their tasks. The book under its dome is borrowed
