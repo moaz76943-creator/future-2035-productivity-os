@@ -26,6 +26,7 @@ on:
       - 'android/**'
       - 'assets/**'
       - 'tool/**'
+      - 'content-packs/vocabulary/**'
       - 'pubspec.yaml'
       - 'pubspec.lock'
       - 'analysis_options.yaml'
@@ -57,6 +58,15 @@ jobs:
         shard: [0, 1, 2, 3]
     steps:
       - uses: actions/checkout@v5
+      # Word-image orphan guard: every index key must be a shipped concept
+      # pictureKey (one picture per meaning, all 81 languages). Concepts live
+      # on content-packs; 64 known orphans are allow-listed in the tool.
+      - name: Word-image index keys guard
+        if: matrix.shard == 0
+        run: |
+          git fetch origin content-packs --depth=1
+          git show origin/content-packs:content-v2/shared/concepts.jsonl.gz > /tmp/concepts.jsonl.gz
+          python3 tool/vocabulary_media/check_index_keys.py /tmp/concepts.jsonl.gz
       - uses: subosito/flutter-action@v2
         with: {flutter-version: '3.50.0', channel: stable, cache: true}
       - uses: actions/cache@v4
