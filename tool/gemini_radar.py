@@ -25,7 +25,9 @@ def score(n):
     return (v, t, n)
 
 def fetch():
-    with urllib.request.urlopen(f"https://generativelanguage.googleapis.com/v1beta/models?key={keys[0]}", timeout=20) as r:
+    req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models")
+    req.add_unredirected_header("x-goog-api-key", keys[0])
+    with urllib.request.urlopen(req, timeout=20) as r:
         data = json.loads(r.read().decode("utf-8"))
     txt, img = [], []
     for m in data.get("models", []):
@@ -40,7 +42,8 @@ def fetch():
 
 def ping_one(m, k):
     body = json.dumps({"contents": [{"parts": [{"text": "OK"}]}]}).encode("utf-8")
-    req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent?key={k}", data=body, headers={"Content-Type": "application/json"}, method="POST")
+    req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", data=body, headers={"Content-Type": "application/json"}, method="POST")
+    req.add_unredirected_header("x-goog-api-key", k)
     t0 = time.time()
     try:
         with urllib.request.urlopen(req, timeout=20) as r: r.read()

@@ -80,6 +80,36 @@ void main() {
     expect(c.read(focusPlansProvider).value!.saved, isEmpty);
   });
 
+  test('undo puts a removed plan back in place, default mark included', () async {
+    final c = launch();
+    c.listen(focusPlansProvider, (_, _) {});
+    await c.read(focusPlansProvider.future);
+    final n = c.read(focusPlansProvider.notifier);
+    const a = FocusPlan(FocusMode.pomodoro, 50);
+    const b = FocusPlan(FocusMode.countdown, 10);
+    await n.toggleDefault(a);
+    await n.toggleDefault(b); // saved [a, b], default b
+
+    await n.remove(b);
+    var s = c.read(focusPlansProvider).value!;
+    expect([for (final p in s.saved) p.id], [a.id]);
+    expect(s.defaultId, isNull);
+
+    await n.restore(b, index: 1, wasDefault: true);
+    s = c.read(focusPlansProvider).value!;
+    expect([for (final p in s.saved) p.id], [a.id, b.id]);
+    expect(s.defaultId, b.id);
+
+    // Restoring a plan that is already saved changes nothing, and a stale
+    // index is clamped instead of throwing.
+    await n.restore(b, index: 9, wasDefault: false);
+    await n.remove(a);
+    await n.restore(a, index: 9, wasDefault: false);
+    s = c.read(focusPlansProvider).value!;
+    expect([for (final p in s.saved) p.id], [b.id, a.id]);
+    expect(s.defaultId, b.id); // a was not the default, the mark stays on b
+  });
+
   test('the default plan opens by itself after a restart', () async {
     var c = launch();
     c.listen(focusPlansProvider, (_, _) {});

@@ -1,0 +1,262 @@
+branch,en,ar,ne
+common.ideas,favor,,उपकार
+common.ideas,gossip,,अर्काको कुरा काटाइ
+common.ideas,grace,,लावण्य
+common.ideas,mess,,भद्रगोल
+common.ideas,mold,,ढुसी
+common.ideas,trick,,
+common.objects,beacon,,प्रकाश स्तम्भ
+common.objects,bin,,फोहोर फाल्ने भाँडो
+common.objects,flask,,फ्लास्क
+common.objects,gadget,,सानो उपकरण
+common.objects,hide,,जनावरको छाला
+common.qualities,awake,,जागेको
+common.qualities,bare,,नाङ्गो
+common.qualities,chilly,,अलि चिसो
+common.qualities,crisp,,कुरमुरे
+common.qualities,dusty,,धुलाम्मे
+common.qualities,elastic,,
+common.qualities,fertile,,उर्वर
+common.qualities,fluffy,,नरम र फुलेको
+common.qualities,foggy,,कुहिरो लागेको
+common.qualities,gritty,,खस्रो दानादार
+common.qualities,icy,,बरफिलो
+common.qualities,juicy,,
+common.qualities,lukewarm,,मनतातो
+common.qualities,misty,,हुस्सु लागेको
+common.qualities,muddy,,हिलाम्मे
+common.qualities,murky,,
+common.qualities,plump,,भरिलो
+common.qualities,rotten,,सडेको
+common.qualities,rusty,,खिया लागेको
+common.qualities,scarce,,
+common.qualities,silky,,रेशमी
+common.qualities,sleepy,,
+common.qualities,sloppy,,
+common.qualities,stormy,,आँधीबेहरीयुक्त
+common.qualities,tangled,,अल्झिएको
+common.qualities,wrinkled,,चाउरिएको
+common.verbs,allow,,अनुमति दिनु
+common.verbs,borrow,,सापटी लिनु
+common.verbs,continue,,जारी राख्नु
+common.verbs,forgive,,माफ गर्नु
+common.verbs,lend,,सापटी दिनु
+common.verbs,refuse,,अस्वीकार गर्नु
+common.verbs,yawn,,हाई काढ्नु
+home.appliances,air fryer,,एयर फ्रायर
+home.appliances,ceiling fan,,सिलिङ पङ्खा
+home.appliances,coffee maker,,कफी बनाउने मेसिन
+home.appliances,electric oven,,बिजुली ओभन
+home.appliances,exhaust fan,,हावा फाल्ने पङ्खा
+home.appliances,extension board,,एक्सटेन्सन बोर्ड
+home.appliances,gas stove,,ग्यास चुलो
+home.appliances,induction cooker,,इन्डक्सन चुलो
+home.appliances,mixer grinder,,मिक्सर ग्राइन्डर
+home.appliances,rice cooker,,राइस कुकर
+home.appliances,sewing machine,,सिलाइ मेसिन
+home.appliances,voltage stabilizer,,भोल्टेज स्ट्याबिलाइजर
+home.appliances,water dispenser,,पानी निकाल्ने मेसिन
+home.appliances,water purifier,,पानी शुद्ध पार्ने मेसिन
+home.bathroom,bath mug,,नुहाउने मग
+home.bathroom,bath soap,,नुहाउने साबुन
+home.bathroom,bathrobe,,नुहाएपछि लगाउने गाउन
+home.bathroom,bathroom shelf,,बाथरुमको तखता
+home.bathroom,bathroom slippers,,बाथरुम चप्पल
+home.bathroom,dental floss,,दाँत सफा गर्ने धागो
+home.bathroom,hand towel,,हात पुछ्ने रुमाल
+home.bathroom,liquid soap,,झोल साबुन
+home.bathroom,loofah,,नुहाउने जाली
+home.bathroom,scrub brush,,रगड्ने ब्रस
+home.bathroom,shower head,,सावरको मुख
+home.bathroom,toilet brush,,शौचालय सफा गर्ने ब्रस
+home.bathroom,toilet paper,,ट्वाइलेट पेपर
+home.bathroom,toilet seat,,शौचालयको सिट
+home.bedding_laundry,bed linen,,ओछ्यानको कपडा
+home.bedding_laundry,bleach,,ब्लिच
+home.bedding_laundry,clean sheets,,सफा तन्ना
+home.bedding_laundry,dirty clothes,,फोहोर लुगा
+home.bedding_laundry,fitted sheet,,इलास्टिक तन्ना
+home.bedding_laundry,fold clothes,,लुगा पट्याउनु
+home.bedding_laundry,hand wash clothes,,हातले लुगा धुनु
+home.bedding_laundry,hang clothes,,लुगा सुकाउनु
+home.bedding_laundry,iron the clothes,,लुगामा इस्त्री लगाउनु
+home.bedding_laundry,laundry bag,,लुगा राख्ने झोला
+home.bedding_laundry,mosquito net,,झुल
+home.bedding_laundry,neck pillow,,घाँटीको सिरानी
+home.bedding_laundry,squeeze clothes,,लुगा निचोर्नु
+home.bedding_laundry,washing powder,,लुगा धुने पाउडर
+home.bedroom,bed frame,,खाटको ढाँचा
+home.bedroom,bedroom door,,सुत्ने कोठाको ढोका
+home.bedroom,bedroom slippers,,सुत्ने कोठाको चप्पल
+home.bedroom,bedside lamp,,खाट छेउको बत्ती
+home.bedroom,double bed,,दोहोरो खाट
+home.bedroom,mattress cover,,डसनाको खोल
+home.bedroom,night dress,,रातिको पोसाक
+home.bedroom,sleep mask,,सुत्दा लगाउने आँखाको पट्टी
+home.bedroom,sleeping bag,,सुत्ने झोला
+home.bedroom,wall mirror,,भित्ते ऐना
+home.colors,mauve,,
+home.cooking_tools,baking mold,,बेकिङ साँचो
+home.cooking_tools,bottle opener,,बोतल खोल्ने औजार
+home.cooking_tools,knife sharpener,,चक्कु उध्याउने औजार
+home.cooking_tools,masher,,थिच्ने औजार
+home.cooking_tools,mixing bowl,,मिसाउने कचौरा
+home.cooking_tools,non-stick pan,,नटाँसिने तावा
+home.cooking_tools,pizza cutter,,पिज्जा काट्ने औजार
+home.cooking_tools,serving spoon,,पस्कने चम्चा
+home.cooking_tools,steamer,,बाफमा पकाउने भाँडो
+home.cooking_tools,tea strainer,,चिया छान्ने जाली
+home.decor_light,decorative plate,,सजावटी थाल
+home.decor_light,fairy lights,,झिलिमिली बत्ती
+home.decor_light,floor lamp,,भुइँमा राख्ने बत्ती
+home.decor_light,flower arrangement,,फूल सजावट
+home.decor_light,mirror frame,,ऐनाको फ्रेम
+home.decor_light,oil lamp,,दियो
+home.decor_light,paper lantern,,कागजको लालटिन
+home.decor_light,photo album,,फोटो एल्बम
+home.decor_light,tea light,,सानो मैनबत्ती
+home.decor_light,wall art,,भित्ते कलाकृति
+home.doors_windows,back door,,पछाडिको ढोका
+home.doors_windows,bell button,,घण्टीको बटन
+home.doors_windows,door lock,,ढोकाको ताल्चा
+home.doors_windows,exit door,,बाहिर निस्कने ढोका
+home.doors_windows,front door,,अगाडिको ढोका
+home.doors_windows,mosquito screen,,लामखुट्टे रोक्ने जाली
+home.doors_windows,skylight,,छतको झ्याल
+home.doors_windows,sliding door,,सर्ने ढोका
+home.doors_windows,window frame,,झ्यालको चौकोस
+home.doors_windows,window glass,,झ्यालको सिसा
+home.doors_windows,window grill,,झ्यालको फलामे जाली
+home.electronics,charging cable,,चार्जिङ तार
+home.electronics,earbuds,,इयरबड्स
+home.electronics,fitness tracker,,फिटनेस ट्र्याकर
+home.electronics,game controller,,गेम कन्ट्रोलर
+home.electronics,laptop bag,,ल्यापटप झोला
+home.electronics,memory card,,मेमोरी कार्ड
+home.electronics,phone case,,फोनको खोल
+home.electronics,screen protector,,स्क्रिन प्रोटेक्टर
+home.electronics,sim card,,सिम कार्ड
+home.electronics,smart speaker,,स्मार्ट स्पिकर
+home.electronics,smart tv,,स्मार्ट टिभी
+home.electronics,solar panel,,सौर्य पाता
+home.electronics,video game,,भिडियो गेम
+home.electronics,voice assistant,,आवाज सहायक
+home.electronics,wireless mouse,,ताररहित माउस
+home.furniture,bean bag,,बिन ब्याग
+home.furniture,computer chair,,कम्प्युटर कुर्सी
+home.furniture,dining chair,,खाने टेबुलको कुर्सी
+home.furniture,floor cushion,,भुइँको गद्दी
+home.furniture,highchair,,बच्चाको अग्लो कुर्सी
+home.furniture,rocking chair,,हल्लिने कुर्सी
+home.furniture,sofa set,,सोफा सेट
+home.furniture,study table,,पढ्ने टेबुल
+home.furniture,swing chair,,झुलने कुर्सी
+home.furniture,tv stand,,टिभी राख्ने स्ट्यान्ड
+home.furniture,wall unit,,भित्ते दराज
+home.garden_clean,backyard,,घरपछाडिको आँगन
+home.garden_clean,bird feeder,,चराको दाना भाँडो
+home.garden_clean,birdhouse,,चराको घर
+home.garden_clean,broom,,
+home.garden_clean,floor cleaner,,भुइँ सफा गर्ने झोल
+home.garden_clean,flower bed,,फूलबारीको ड्याङ
+home.garden_clean,garbage bag,,फोहोर फाल्ने झोला
+home.garden_clean,gardening gloves,,बगैँचा पञ्जा
+home.garden_clean,hose,,पानी हाल्ने पाइप
+home.garden_clean,mop bucket,,पोछा बाल्टिन
+home.garden_clean,spray bottle,,छर्कने बोतल
+home.garden_clean,sprinkler,,पानी छर्कने यन्त्र
+home.garden_clean,sweeping,,बढार्ने काम
+home.garden_clean,window cleaner,,सिसा सफा गर्ने झोल
+home.house_rooms,acorn,,बाँझको फल
+home.house_rooms,basin,,बेसिन
+home.house_rooms,cork,,कर्क
+home.house_rooms,dressing room,,लुगा फेर्ने कोठा
+home.house_rooms,first floor,,पहिलो तला
+home.house_rooms,ground floor,,भुइँ तला
+home.house_rooms,gutter,,पानी बग्ने नाली
+home.house_rooms,home office,,घरको कार्यालय
+home.house_rooms,lobby,,प्रवेश कक्ष
+home.house_rooms,master bedroom,,मुख्य सुत्ने कोठा
+home.house_rooms,mat,,गुन्द्री
+home.house_rooms,pebble,,सानो ढुङ्गा
+home.house_rooms,pillar,,स्तम्भ
+home.house_rooms,playroom,,खेल्ने कोठा
+home.house_rooms,rack,,
+home.house_rooms,shelter,,आश्रय
+home.house_rooms,sitting room,,
+home.house_rooms,stairwell,,भर्याङ कोठा
+home.house_rooms,top floor,,
+home.house_rooms,vault,,भूमिगत कोठा
+home.kitchen,casserole dish,,क्यासरोल भाँडो
+home.kitchen,citrus juicer,,अमिलो फल निचोर्ने यन्त्र
+home.kitchen,coffee grinder,,कफी पिस्ने मेसिन
+home.kitchen,compost bin,,कम्पोस्ट मलको भाँडो
+home.kitchen,dish rack,,भाँडा राख्ने र्‍याक
+home.kitchen,dish soap,,भाँडा माझ्ने झोल
+home.kitchen,dish towel,,भाँडा पुछ्ने कपडा
+home.kitchen,dishwasher,,भाँडा धुने मेसिन
+home.kitchen,double boiler,,दोहोरो पकाउने भाँडो
+home.kitchen,espresso machine,,एस्प्रेसो मेसिन
+home.kitchen,food processor,,
+home.kitchen,garlic press,,लसुन थिच्ने औजार
+home.kitchen,ice cube tray,,बरफ जमाउने ट्रे
+home.kitchen,kitchen counter,,भान्साको काउन्टर
+home.kitchen,kitchen scale,,भान्साको तराजु
+home.kitchen,kitchen shears,,भान्साको कैँची
+home.kitchen,kitchen timer,,भान्साको टाइमर
+home.kitchen,lunch box,,खाजाको बट्टा
+home.kitchen,mandoline,,तरकारी काट्ने स्लाइसर
+home.kitchen,measuring spoon,,नाप्ने चम्चा
+home.kitchen,muffin tin,,मफिन साँचो
+home.kitchen,mug,,ह्यान्डल भएको कप
+home.kitchen,parchment paper,,बेकिङ कागज
+home.kitchen,pastry brush,,पेस्ट्री ब्रस
+home.kitchen,pie dish,,पाइ पकाउने थाल
+home.kitchen,range hood,,भान्साको चिम्नी
+home.kitchen,roasting pan,,सेक्ने ट्रे
+home.kitchen,salt and pepper,,नुन र मरिच
+home.kitchen,serving dish,,पस्कने भाँडो
+home.kitchen,sink,,भाँडा माझ्ने सिङ्क
+home.kitchen,slotted spoon,,प्वाल परेको चम्चा
+home.kitchen,soup bowl,,सुपको कचौरा
+home.kitchen,spice box,,मसलादानी
+home.kitchen,spice rack,,मसला राख्ने र्‍याक
+home.kitchen,springform pan,,खुल्ने केक साँचो
+home.kitchen,stand mixer,,स्ट्यान्ड मिक्सर
+home.kitchen,storage container,,सामान राख्ने बट्टा
+home.kitchen,waffle iron,,वाफल बनाउने मेसिन
+home.kitchen,water bottle,,पानीको बोतल
+home.kitchen,wooden spoon,,काठको चम्चा
+home.living,air freshener,,हावा सुगन्धित पार्ने स्प्रे
+home.living,coaster,,कप राख्ने चकटी
+home.living,family photo,,पारिवारिक तस्बिर
+home.living,floor mat,,भुइँको म्याट
+home.living,indoor plant,,घरभित्रको बिरुवा
+home.living,magazine rack,,पत्रिका राख्ने र्‍याक
+home.living,newspaper rack,,अखबार राख्ने र्‍याक
+home.living,ottoman,,गद्दीदार मुढा
+home.living,power outlet,,बिजुलीको सकेट
+home.living,recliner,,आरामदायी कुर्सी
+home.living,sitting area,,बस्ने ठाउँ
+home.living,slipcover,,फर्निचरको खोल
+home.living,sofa cover,,सोफाको खोल
+home.living,throw blanket,,सोफाको कम्बल
+home.living,throw pillow,,सजावटी सिरानी
+home.living,upholstery,,फर्निचरको गद्दी कपडा
+home.living,wall paint,,भित्ताको रङ
+home.tools_repair,adhesive tape,,टाँस्ने टेप
+home.tools_repair,anvil,,आरनको लिही
+home.tools_repair,axle,,धुरा
+home.tools_repair,beam,,दलिन
+home.tools_repair,bellows,,भाती
+home.tools_repair,blade,,धारिलो पाता
+home.tools_repair,clamp,,शिकन्जा
+home.tools_repair,cord,,पातलो डोरी
+home.tools_repair,crowbar,,गल
+home.tools_repair,electrical tape,,बिजुलीको टेप
+home.tools_repair,filter,,छान्ने यन्त्र
+home.tools_repair,gauge,,मापक यन्त्र
+home.tools_repair,hacksaw,,फलाम काट्ने आरा
+home.tools_repair,hand drill,,हाते ड्रिल
+home.tools_repair,keychain,,साँचोको झुप्पा
+home.tools_repair,knob,,घुमाउने मुठिया

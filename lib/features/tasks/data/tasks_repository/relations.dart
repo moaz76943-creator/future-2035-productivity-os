@@ -54,6 +54,22 @@ extension TaskRelations on TasksRepository {
   Future<void> deleteChecklistItem(String id) =>
       (_db.delete(_db.checklistItems)..where((c) => c.id.equals(id))).go();
 
+  /// Puts a deleted checklist item back exactly as it was (same id, done
+  /// state and position), for the undo action after a stray delete tap.
+  /// Ignored if the row already exists again.
+  Future<void> restoreChecklistItem(ChecklistItemRow item) => _db
+      .into(_db.checklistItems)
+      .insert(
+        ChecklistItemsCompanion.insert(
+          id: item.id,
+          taskId: item.taskId,
+          label: item.label,
+          done: Value(item.done),
+          position: Value(item.position),
+        ),
+        mode: InsertMode.insertOrIgnore,
+      );
+
   // ---- labels --------------------------------------------------------------
 
   Stream<List<LabelRow>> watchLabels() =>

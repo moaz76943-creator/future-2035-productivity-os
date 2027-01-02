@@ -41,7 +41,7 @@ life.feelings,curious,ciekawy,متجسس,любопитен,nyfiken,好奇,πε�
 life.feelings,embarrassed,zawstydzony,شرمندہ,смутен,generad,尴尬,αμήχανος,смущённый,utanmış,شرمنده,avergonzado,gêné,verlegen
 life.feelings,excited,podekscytowany,پرجوش,развълнуван,upphetsad,兴奋,ενθουσιασμένος,взволнованный,heyecanlı,هیجان‌زده,emocionado,excité,aufgeregt
 life.feelings,grateful,wdzięczny,شکر گزار,благодарен,tacksam,感激,ευγνώμων,благодарный,minnettar,سپاسگزار,agradecido,reconnaissant,dankbar
-life.feelings,guilty,winny,مجرم,виновен,skyldig,内疚,ένοχος,виноватый,suçlu,گناهکار,culpable,coupable,schuldig
+life.feelings,guilty,winny,قصوروار,виновен,skyldig,内疚,ένοχος,виноватый,suçlu,گناهکار,culpable,coupable,schuldig
 life.feelings,happy,szczęśliwy,خوش,щастлив,glad,开心,χαρούμενος,счастливый,mutlu,خوشحال,feliz,heureux,glücklich
 life.feelings,homesick,tęskniący za domem,وطن کی یاد میں,носталгичен,hemlängtan,想家,νοσταλγός,тоскующий по дому,özlem duyan,دلتنگ,nostálgico,nostalgique,heimwehkrank
 life.feelings,jealous,zazdrosny,حسد کرنے والا,ревнив,svartsjuk,嫉妒,ζηλιάρης,ревнивый,kıskanç,حسود,celoso,jaloux,eifersüchtig
@@ -96,7 +96,7 @@ study.opposites,high,wysoki,اونچا,висок,hög,高,ψηλός,высок
 study.opposites,hot,gorący,گرم,горещ,het,热,ζεστός,горячий,sıcak,گرم,caliente,chaud,heiß
 study.opposites,inside,w środku,اندر,вътре,inne,里面,μέσα,внутри,içeride,داخل,dentro,dedans,drinnen
 study.opposites,lose,przegrywać,ہارنا,губя,förlora,输,χάνω,проигрывать,kaybetmek,باختن,perder,perdre,verlieren
-study.opposites,low,niski,نیچا,нисък,låg,低,χαμηλός,низкий,alçak,کم,bajo,bas,niedrig
+study.opposites,low,niski,نیچا,нисък,låg,低,χαμηλός,низкий,alçak,پایین,bajo,bas,niedrig
 study.opposites,near,blisko,قریب,близо,nära,近,κοντά,близко,yakın,نزدیک,cerca,près,nah
 study.opposites,never,nigdy,کبھی نہیں,никога,aldrig,从不,ποτέ,никогда,asla,هرگز,nunca,jamais,nie
 study.opposites,night,noc,رات,нощ,natt,夜晚,νύχτα,ночь,gece,شب,noche,nuit,Nacht
@@ -145,6 +145,6 @@ life.daily_routine,shower,prysznic,شاور,душ,dusch,淋浴,ντους,ду�
 life.daily_routine,sleep,spać,سونا,спя,sova,睡觉,κοιμάμαι,спать,uyumak,خوابیدن,dormir,dormir,schlafen
 life.daily_routine,socks,skarpetki,موزے,чорапи,strumpor,袜子,κάλτσες,носки,çorap,جوراب,calcetines,chaussettes,Socken
 life.daily_routine,towel,ręcznik,تولیہ,кърпа,handduk,毛巾,πετσέτα,полотенце,havlu,حوله,toalla,serviette,Handtuch
-life.daily_routine,traffic,ruch uliczny,ٹریفک,трафик,trafik,交通,κίνηση,пробки,trafik,ترافیک,tráfico,circulation,Verkehr
+life.daily_routine,traffic,ruch uliczny,ٹریفک,трафик,trafik,交通,κίνηση,движение,trafik,ترافیک,tráfico,circulation,Verkehr
 life.daily_routine,wallet,portfel,بٹوہ,портфейл,plånbok,钱包,πορτοφόλι,кошелёк,cüzdan,کیف پول,cartera,portefeuille,Geldbeutel
 life.daily_routine,water,woda,پانی,вода,vatten,水,νερό,вода,su,آب,agua,eau,Wasser

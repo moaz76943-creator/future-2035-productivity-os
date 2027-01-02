@@ -49,19 +49,19 @@ home.house_rooms,wall,muro
 home.house_rooms,window sill,fenestrobreto
 home.tools_repair,hammer,martelo
 home.tools_repair,screwdriver,ŝraŭbturnilo
-home.tools_repair,wrench,ŝlosilo
+home.tools_repair,wrench,ŝraŭbŝlosilo
 home.tools_repair,pliers,tenajlo
 home.tools_repair,saw,segilo
 home.tools_repair,drill,borilo
 home.tools_repair,nail,najlo
 home.tools_repair,screw,ŝraŭbo
-home.tools_repair,bolt,riglilo
+home.tools_repair,bolt,bolto
 home.tools_repair,nut,ŝraŭbonukso
 home.tools_repair,ladder,ŝtupetaro
 home.tools_repair,toolbox,ilarkesto
 home.tools_repair,tape measure,mezurubendo
 home.tools_repair,glue,gluo
-home.tools_repair,paintbrush,penikolo
+home.tools_repair,paintbrush,peniko
 home.tools_repair,sandpaper,sablopapero
 home.tools_repair,spirit level,
 home.tools_repair,flashlight,poŝlampo
@@ -90,7 +90,7 @@ home.electronics,cable,kablo
 home.electronics,plug,ŝtopilo
 home.electronics,socket,konektilo
 home.electronics,switch,ŝaltilo
-home.electronics,power bank,porteblabaterio
+home.electronics,power bank,portebla baterio
 home.electronics,speaker,laŭtparolilo
 home.electronics,display,
 home.electronics,flash drive,memorbastoneto
@@ -117,15 +117,15 @@ home.bedding_laundry,bed cover,litkovrilo
 home.bedding_laundry,prayer mat,preĝotapiŝeto
 home.cooking_tools,pot,poto
 home.cooking_tools,pan,kaserolo
-home.cooking_tools,frying pan,fritilo
+home.cooking_tools,frying pan,fritpato
 home.cooking_tools,kettle,bolkruĉo
-home.cooking_tools,ladle,kuleregho
+home.cooking_tools,ladle,kulerego
 home.cooking_tools,spatula,spatelo
 home.cooking_tools,whisk,vispilo
 home.cooking_tools,grater,raspilo
 home.cooking_tools,colander,kolandro
 home.cooking_tools,cutting board,tranĉtabulo
-home.cooking_tools,rolling pin,kunpremilo
+home.cooking_tools,rolling pin,rulpremilo
 home.cooking_tools,measuring cup,mezurtaso
 home.cooking_tools,pressure cooker,prema kaserolo
 home.cooking_tools,teapot,tekruĉo
@@ -133,7 +133,7 @@ home.cooking_tools,tongs,pinĉilo
 home.cooking_tools,peeler,senŝeligilo
 home.cooking_tools,baking tray,bakplato
 home.cooking_tools,lid,kovrilo
-home.cooking_tools,mortar and pestle,mortero
+home.cooking_tools,mortar and pestle,mortero kaj pistilo
 home.cooking_tools,oven mitt,fornoganto
 home.cooking_tools,blender,miksilo
 home.cooking_tools,strainer,kribrilo
@@ -145,7 +145,7 @@ home.doors_windows,lock,seruro
 home.doors_windows,key,ŝlosilo
 home.doors_windows,doorbell,pordosonorilo
 home.doors_windows,hinge,ĉarniro
-home.doors_windows,gate,elirejo
+home.doors_windows,gate,pordego
 home.doors_windows,glass,vitro
 home.doors_windows,curtain rod,kurtenvergo
 home.doors_windows,shutter,fenestroŝutro
@@ -218,7 +218,7 @@ life.dairy_bakery,muffin,mufino
 life.dairy_bakery,baguette,bagedo
 life.dairy_bakery,flatbread,plata pano
 life.dairy_bakery,fresh cheese,freŝa fromaĝo
-life.dairy_bakery,ghee,ghio
+life.dairy_bakery,ghee,klarigita butero
 life.dairy_bakery,cream cheese,kremfromaĝo
 life.dairy_bakery,sliced bread,tranĉita pano
 life.dairy_bakery,whole wheat bread,plengrajna pano
@@ -230,7 +230,7 @@ life.meat_fish,lamb,ŝafidaĵo
 life.meat_fish,mutton,ŝafaĵo
 life.meat_fish,fish,fiŝo
 life.meat_fish,shrimp,salikoko
-life.meat_fish,tuna,tunuso
+life.meat_fish,tuna,tinuso
 life.meat_fish,salmon,salmo
 life.meat_fish,minced meat,hakita viando
 life.meat_fish,meatball,viandbulo
@@ -274,24 +274,24 @@ life.sweets_snacks,sugar,sukero
 life.sweets_snacks,sweetness,dolĉeco
 life.sweets_snacks,dessert,deserto
 life.cooking_methods,boil,boli
-life.cooking_methods,fry,fari
+life.cooking_methods,fry,friti
 life.cooking_methods,bake,baki
 life.cooking_methods,grill,rosti
 life.cooking_methods,steam,vaporkuiri
 life.cooking_methods,roast,rosti
-life.cooking_methods,stir,movi
+life.cooking_methods,stir,kirli
 life.cooking_methods,chop,haki
 life.cooking_methods,slice,tranĉi
 life.cooking_methods,peel,senŝeligi
 life.cooking_methods,mix,miksi
 life.cooking_methods,knead,knedi
 life.cooking_methods,pour,verŝi
-life.cooking_methods,season,sezono
+life.cooking_methods,season,spici
 life.cooking_methods,wash vegetables,lavi legomojn
 life.cooking_methods,cook,kuiristo
 life.cooking_methods,heat,hejti
 life.cooking_methods,cool down,malvarmigi
-life.cooking_methods,taste,gustado
+life.cooking_methods,taste,gustumi
 life.cooking_methods,serve,servi
 life.cooking_methods,stew,stufi
 life.cooking_methods,sprinkle,ŝpruci
@@ -316,7 +316,7 @@ life.restaurant,spoon,kulero
 life.restaurant,knife,tranĉilo
 life.restaurant,cup,taso
 life.restaurant,bowl,bovlo
-life.restaurant,reservation,rezervo
+life.restaurant,reservation,rezervado
 life.restaurant,delicious,bongusta
 life.restaurant,hungry,malsata
 life.restaurant,full,sata
@@ -348,7 +348,7 @@ life.personal_care,clean hands,puraj manoj
 life.personal_care,hygiene,higieno
 life.personal_care,mirror,
 life.medical,medicine,medicino
-life.medical,tablet,pilolo
+life.medical,tablet,tablojdo
 life.medical,syrup,siropo
 life.medical,injection,injekto
 life.medical,bandage,bandaĝo
@@ -421,7 +421,7 @@ life.relationships,help,helpo
 life.relationships,visit,vizito
 life.relationships,promise,promeso
 life.shopping,shop,butiko
-life.shopping,market,foirejo
+life.shopping,market,bazaro
 life.shopping,supermarket,superbazaro
 life.shopping,price,prezo
 life.shopping,discount,rabato
@@ -439,7 +439,7 @@ life.shopping,change,restmono
 life.shopping,expensive,multekosta
 life.shopping,cheap,malmultekosta
 life.shopping,size,grandeco
-life.shopping,fit,forma
+life.shopping,fit,taŭga
 life.shopping,bag,sako
 life.shopping,shopping list,aĉetlisto
 life.shopping,open,malfermita
@@ -455,7 +455,7 @@ life.hobbies,hiking,migrado
 life.hobbies,cycling,biciklado
 life.hobbies,swimming,naĝado
 life.hobbies,chess,ŝako
-life.hobbies,puzzle,enigmo
+life.hobbies,puzzle,puzlo
 life.hobbies,collecting,kolektado
 life.hobbies,knitting,trikado
 life.hobbies,sewing,kudrado
@@ -471,7 +471,7 @@ life.hobbies,learning,lernado
 life.kids_play,toy,ludilo
 life.kids_play,ball,pilko
 life.kids_play,doll,pupo
-life.kids_play,puzzle piece,pecoj de puzlo
+life.kids_play,puzzle piece,peco de puzlo
 life.kids_play,building blocks,konstrukubetoj
 life.kids_play,slide,glitejo
 life.kids_play,swing,balancilo
@@ -527,7 +527,7 @@ life.senses,feel,senti
 life.senses,loud noise,laŭta bruo
 life.senses,silence,silento
 life.senses,sweet taste,dolĉa gusto
-life.senses,bitter,maldolĉa
+life.senses,bitter,amara
 life.senses,salty,sala
 life.senses,sour taste,acida gusto
 life.senses,soft,mola
@@ -551,7 +551,7 @@ study.subjects,language,lingvo
 study.subjects,literature,literaturo
 study.subjects,grammar,gramatiko
 study.subjects,art,arto
-study.subjects,physical education,sporto
+study.subjects,physical education,korpa edukado
 study.subjects,computer science,informadiko
 study.subjects,economics,ekonomiko
 study.subjects,philosophy,filozofio
@@ -560,11 +560,11 @@ study.subjects,medicine,
 study.subjects,engineering,inĝenierarto
 study.subjects,law,juro
 study.subjects,astronomy,astronomio
-study.subjects,handwriting,mansskribo
+study.subjects,handwriting,manskribo
 study.subjects,reading,
 study.subjects,spelling,literumado
 study.subjects,subject,fako
-study.math,number,numero
+study.math,number,nombro
 study.math,addition,adicio
 study.math,subtraction,subtraho
 study.math,multiplication,multipliko
@@ -675,7 +675,7 @@ study.adverbs,together,kune
 study.adverbs,quickly,rapide
 study.adverbs,slowly,malrapide
 study.adverbs,carefully,zorge
-study.adverbs,well,puto
+study.adverbs,well,bone
 study.adverbs,very,tre
 study.adverbs,too,ankaŭ
 study.adverbs,almost,preskaŭ
@@ -947,7 +947,7 @@ study.calendar,holiday,ferio
 study.calendar,Ramadan,Ramadano
 study.calendar,Eid,Eido
 world.geography,mountain,monto
-world.geography,hill,kolo
+world.geography,hill,monteto
 world.geography,valley,valo
 world.geography,river,rivero
 world.geography,lake,lago
@@ -999,7 +999,7 @@ world.countries,capital,ĉefurbo
 world.countries,flag,flago
 world.countries,border,landlimo
 world.countries,citizen,civitano
-world.countries,nationality,ŝtatanceco
+world.countries,nationality,ŝtataneco
 world.countries,Saudi Arabia,Sauda Arabio
 world.countries,Egypt,Egiptio
 world.countries,Jordan,Jordanio
@@ -1189,7 +1189,7 @@ world.airport,check-in,registriĝo
 world.airport,window seat,fenestra sidloko
 world.airport,security check,sekureca kontrolo
 world.airport,visa,vizo
-world.airport,baggage claim,pakaĵrecepto
+world.airport,baggage claim,pakaĵricevo
 world.airport,take off,ekflugi
 world.airport,land,surteriĝi
 world.airport,round trip,irreveno
@@ -1205,11 +1205,11 @@ world.hotel_tourism,guide,gvidisto
 world.hotel_tourism,tour,ekskurso
 world.hotel_tourism,souvenir,memoraĵo
 world.hotel_tourism,postcard,poŝtkarto
-world.hotel_tourism,sightseeing,vidindaĵoj
+world.hotel_tourism,sightseeing,vizitado de vidindaĵoj
 world.hotel_tourism,camera,
 world.hotel_tourism,map,
 world.hotel_tourism,vacation,ferio
-world.hotel_tourism,check out,eksigi
+world.hotel_tourism,check out,elregistriĝi
 world.hotel_tourism,room for one,unulita ĉambro
 world.hotel_tourism,double room,dulita ĉambro
 world.hotel_tourism,towel service,
@@ -1221,7 +1221,7 @@ world.sports_fitness,exercise,ekzercado
 world.sports_fitness,run,
 world.sports_fitness,walk,
 world.sports_fitness,stretch,streĉi
-world.sports_fitness,push-up,sidlevo
+world.sports_fitness,push-up,puŝlevo
 world.sports_fitness,sit-up,
 world.sports_fitness,yoga,jogo
 world.sports_fitness,gym,gimnastikejo
@@ -1261,7 +1261,7 @@ world.professions,electrician,elektristo
 world.professions,mechanic,mekanikisto
 world.professions,cook,
 world.professions,shopkeeper,butikisto
-world.professions,accountant,revizoro
+world.professions,accountant,librotenisto
 world.professions,programmer,programisto
 world.professions,writer,verkisto
 world.professions,artist,artisto
@@ -1300,7 +1300,7 @@ world.safety,help,
 world.safety,police,polico
 world.safety,warning,averto
 world.safety,alarm,alarmo
-world.safety,first aid kit,unuhelpa skatolo
+world.safety,first aid kit,unuahelpa skatolo
 world.safety,seat belt safety,
 world.safety,helmet safety,
 world.safety,crosswalk,transirejo
@@ -1417,7 +1417,7 @@ world.farm_pets,cow farm,
 world.farm_pets,buffalo,bubalo
 world.farm_pets,goat farm,
 world.farm_pets,sheep farm,
-world.farm_pets,rooster,koko
+world.farm_pets,rooster,virkoko
 world.farm_pets,duck,anaso
 world.farm_pets,goose,ansero
 world.farm_pets,pigeon,kolombo
@@ -1468,7 +1468,7 @@ world.sea_life,crab animal,
 world.sea_life,lobster,omaro
 world.sea_life,seal,foko
 world.sea_life,turtle sea,
-world.sea_life,clam,konko
+world.sea_life,clam,mitulo
 world.sea_life,seaweed,algo
 world.sea_life,fin,naĝilo
 world.sea_life,scales,skvamoj
@@ -1607,7 +1607,7 @@ life.spices_grains,lentils,lensoj
 life.spices_grains,chickpeas,cicero
 life.spices_grains,oats,aveno
 life.spices_grains,semolina,semolo
-life.spices_grains,yeast,fermento
+life.spices_grains,yeast,gisto
 life.spices_grains,baking powder,bakpulvoro
 life.spices_grains,sesame,sezamo
 life.spices_grains,saffron spice,safrano

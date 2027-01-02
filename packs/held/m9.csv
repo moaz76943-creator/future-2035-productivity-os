@@ -1,0 +1,249 @@
+kind,lang,branch,en,word,reason
+word,lt,life.produce,beet,burokėlis,word already in the language
+word,lv,life.produce,beet,biete,word already in the language
+word,et,life.produce,beet,peet,word already in the language
+word,gl,life.produce,beet,remolacha,word already in the language
+word,af,life.produce,beet,beet,word already in the language
+word,sq,life.produce,beet,panxhar,word already in the language
+word,mk,life.produce,beet,цвекло,word already in the language
+word,is,life.produce,beet,rauðrófa,word already in the language
+word,eu,life.produce,beet,erremolatxa,word already in the language
+word,be,life.produce,beet,бурак,word already in the language
+word,az,life.produce,beet,çuğundur,word already in the language
+word,sl,life.produce,berry,jagoda,word already in the language
+word,sq,life.produce,berry,manaferrë,word already in the language
+word,gl,life.produce,persimmon,caqui,word already in the language
+word,mk,life.produce,persimmon,каки,word already in the language
+word,mk,life.produce,pod,мешунка,same word as another concept in the topic
+word,sw,life.produce,pod,ganda,word already in the language
+word,lv,life.produce,rind,miza,word already in the language
+word,et,life.produce,rind,koor,word already in the language
+word,gl,life.produce,rind,cortiza,word already in the language
+word,af,life.produce,rind,skil,word already in the language
+word,sq,life.produce,rind,lëkurë,word already in the language
+word,mk,life.produce,rind,кора,word already in the language
+word,sw,life.produce,rind,ganda,word already in the language
+word,fil,life.produce,turnip,singkamas,blocked by content rules
+word,gl,life.produce,cranberry,arando,word already in the language
+word,sq,life.produce,cranberry,boronicë,word already in the language
+word,lt,life.produce,kernel,branduolys,word already in the language
+word,lv,life.produce,kernel,kodols,word already in the language
+word,et,life.produce,kernel,tuum,word already in the language
+word,sl,life.produce,kernel,jedro,word already in the language
+word,is,life.produce,kernel,kjarni,word already in the language
+word,eu,life.produce,kernel,ale,word already in the language
+word,fil,life.produce,kernel,butil,word already in the language
+word,lt,world.sea_life,aquarium,akvariumas,word already in the language
+word,sl,world.sea_life,aquarium,akvarij,word already in the language
+word,is,world.sea_life,reef,rif,word already in the language
+word,sw,world.sea_life,reef,mwamba,word already in the language
+word,fil,world.sea_life,reef,bahura,same word as another concept in the topic
+word,lt,world.sea_life,sea turtle,jūrų vėžlys,word already in the language
+word,lv,world.sea_life,sea turtle,jūras bruņurupucis,word already in the language
+word,et,world.sea_life,sea turtle,merikilpkonn,word already in the language
+word,sl,world.sea_life,sea turtle,morska želva,word already in the language
+word,gl,world.sea_life,sea turtle,tartaruga mariña,word already in the language
+word,af,world.sea_life,sea turtle,seeskilpad,word already in the language
+word,sq,world.sea_life,sea turtle,breshkë deti,word already in the language
+word,mk,world.sea_life,sea turtle,морска желка,word already in the language
+word,is,world.sea_life,sea turtle,sæskjaldbaka,word already in the language
+word,eu,world.sea_life,sea turtle,itsas dortoka,word already in the language
+word,be,world.sea_life,sea turtle,марская чарапаха,word already in the language
+word,az,world.sea_life,sea turtle,dəniz tısbağası,word already in the language
+word,fil,world.sea_life,sea turtle,pawikan,word already in the language
+word,sw,world.sea_life,sea urchin,kina,word already in the language
+word,lt,world.sea_life,seashell,kriauklė,word already in the language
+word,lv,world.sea_life,seashell,gliemežvāks,word already in the language
+word,sl,world.sea_life,seashell,školjka,word already in the language
+word,gl,world.sea_life,seashell,cuncha,word already in the language
+word,mk,world.sea_life,seashell,школка,word already in the language
+word,be,world.sea_life,seashell,ракавіна,word already in the language
+word,sw,world.sea_life,seashell,kombe,word already in the language
+word,is,world.sea_life,squid,smokkfiskur,blocked by content rules
+word,sw,world.sea_life,stingray,taa,word already in the language
+word,sw,world.sea_life,swordfish,mkunga,word already in the language
+word,mk,world.sea_life,cod,треска,word already in the language
+word,et,world.sea_life,mussel,rannakarp,word already in the language
+word,af,world.sea_life,mussel,mossel,word already in the language
+word,mk,world.sea_life,mussel,школка,word already in the language
+word,eu,world.sea_life,mussel,muskuilua,word already in the language
+word,sw,world.sea_life,mussel,kome,word already in the language
+word,fil,world.farm_pets,ox,baka,word already in the language
+word,sl,world.farm_pets,cowshed,hlev,word already in the language
+word,mk,world.farm_pets,cowshed,штала,word already in the language
+word,mk,world.farm_pets,stable,штала,word already in the language
+word,eu,world.farm_pets,stable,ukuilua,word already in the language
+word,sw,world.farm_pets,stable,zizi,same word as another concept in the topic
+word,lt,world.geography,brook,upelis,word already in the language
+word,lv,world.geography,brook,strauts,word already in the language
+word,et,world.geography,brook,oja,word already in the language
+word,sl,world.geography,brook,potok,word already in the language
+word,gl,world.geography,brook,regato,word already in the language
+word,af,world.geography,brook,spruit,word already in the language
+word,sq,world.geography,brook,përrua,word already in the language
+word,mk,world.geography,brook,поток,word already in the language
+word,is,world.geography,brook,lækur,word already in the language
+word,eu,world.geography,brook,erreka,word already in the language
+word,be,world.geography,brook,ручай,word already in the language
+word,az,world.geography,brook,çay,word already in the language
+word,sw,world.geography,brook,kijito,word already in the language
+word,fil,world.geography,brook,sapa,word already in the language
+word,lt,world.geography,canal,kanalas,word already in the language
+word,lv,world.geography,canal,kanāls,word already in the language
+word,et,world.geography,canal,kanal,word already in the language
+word,sl,world.geography,canal,kanal,word already in the language
+word,gl,world.geography,canal,canle,word already in the language
+word,af,world.geography,canal,kanaal,word already in the language
+word,sq,world.geography,canal,kanal,word already in the language
+word,mk,world.geography,canal,канал,word already in the language
+word,be,world.geography,canal,канал,word already in the language
+word,sw,world.geography,canal,mfereji,word already in the language
+word,lt,world.geography,cavern,ola,word already in the language
+word,sl,world.geography,cavern,jama,word already in the language
+word,af,world.geography,cavern,grot,word already in the language
+word,sq,world.geography,cavern,shpellë,word already in the language
+word,mk,world.geography,cavern,пештера,word already in the language
+word,is,world.geography,cavern,hellir,word already in the language
+word,be,world.geography,cavern,пячора,word already in the language
+word,az,world.geography,cavern,mağara,word already in the language
+word,sw,world.geography,cavern,pango,word already in the language
+word,fil,world.geography,cavern,yungib,word already in the language
+word,lt,world.geography,coastline,pakrantė,word already in the language
+word,sl,world.geography,coastline,obala,word already in the language
+word,gl,world.geography,coastline,costa,word already in the language
+word,sw,world.geography,coastline,pwani,word already in the language
+word,fil,world.geography,coastline,baybayin,word already in the language
+word,lt,world.geography,cove,įlanka,word already in the language
+word,lv,world.geography,cove,līcis,word already in the language
+word,et,world.geography,cove,laht,word already in the language
+word,sl,world.geography,cove,zaliv,word already in the language
+word,af,world.geography,cove,baai,word already in the language
+word,mk,world.geography,cove,залив,word already in the language
+word,is,world.geography,cove,vík,word already in the language
+word,eu,world.geography,cove,badia,word already in the language
+word,az,world.geography,cove,körfəz,word already in the language
+word,fil,world.geography,cove,look,word already in the language
+word,lt,world.geography,gulf,įlanka,word already in the language
+word,lv,world.geography,gulf,līcis,word already in the language
+word,et,world.geography,gulf,laht,word already in the language
+word,sl,world.geography,gulf,zaliv,word already in the language
+word,af,world.geography,gulf,golf,word already in the language
+word,sq,world.geography,gulf,gji,word already in the language
+word,mk,world.geography,gulf,залив,word already in the language
+word,be,world.geography,gulf,заліў,word already in the language
+word,sw,world.geography,gulf,ghuba,word already in the language
+word,lt,world.geography,hillside,šlaitas,word already in the language
+word,et,world.geography,hillside,nõlv,word already in the language
+word,sl,world.geography,hillside,pobočje,word already in the language
+word,lt,world.geography,peak,viršūnė,word already in the language
+word,lv,world.geography,peak,virsotne,word already in the language
+word,sl,world.geography,peak,vrh,word already in the language
+word,mk,world.geography,peak,врв,word already in the language
+word,az,world.geography,peak,zirvə,word already in the language
+word,sw,world.geography,peak,kilele,word already in the language
+word,fil,world.geography,peak,tuktok,word already in the language
+word,gl,world.geography,ridge,cume,same word as another concept in the topic
+word,gl,world.geography,savanna,sabana,word already in the language
+word,gl,world.geography,strait,estreito,word already in the language
+word,sl,world.geography,trail,pot,word already in the language
+word,af,world.geography,trail,roete,word already in the language
+word,sw,world.geography,trail,njia,word already in the language
+word,lt,world.geography,wetland,pelkė,word already in the language
+word,az,world.geography,wetland,bataqlıq,word already in the language
+word,sq,world.geography,algae,alga,word already in the language
+word,mk,world.geography,algae,алги,word already in the language
+word,sw,world.geography,algae,mwani,word already in the language
+word,is,world.geography,gorge,gljúfur,word already in the language
+word,sw,world.geography,gorge,korongo,word already in the language
+word,fil,world.geography,gorge,bangin,word already in the language
+word,be,world.geography,lava,лава,word already in the language
+word,sq,world.geography,puddle,pellg,word already in the language
+word,lv,world.geography,slope,nogāze,same word as another concept in the topic
+word,mk,world.geography,slope,падина,same word as another concept in the topic
+word,be,world.geography,slope,схіл,same word as another concept in the topic
+word,az,world.geography,slope,yamac,word already in the language
+word,sw,world.geography,slope,mteremko,same word as another concept in the topic
+word,lt,world.geography,cliff,uola,word already in the language
+word,et,world.geography,summit,tipp,same word as another concept in the topic
+word,gl,world.geography,summit,cume,same word as another concept in the topic
+word,mk,world.geography,summit,врв,word already in the language
+word,is,world.geography,summit,tindur,same word as another concept in the topic
+word,eu,world.geography,summit,gailurra,same word as another concept in the topic
+word,be,world.geography,summit,вяршыня,same word as another concept in the topic
+word,fil,world.geography,canyon,bangin,word already in the language
+word,lv,world.geography,bog,purvs,word already in the language
+word,af,world.geography,bog,moeras,word already in the language
+word,is,world.geography,bog,mýri,word already in the language
+word,be,world.geography,bog,балота,word already in the language
+word,az,world.geography,bog,bataqlıq,word already in the language
+word,sw,world.geography,bog,kinamasi,word already in the language
+word,fil,world.geography,bog,latian,word already in the language
+word,sw,world.geography,jungle,msitu,word already in the language
+word,fil,world.geography,jungle,gubat,word already in the language
+word,lt,world.geography,marsh,pelkė,word already in the language
+word,et,world.geography,marsh,soo,word already in the language
+word,sl,world.geography,marsh,močvirje,word already in the language
+word,af,world.geography,marsh,vlei,word already in the language
+word,is,world.geography,marsh,mýri,word already in the language
+word,eu,world.geography,marsh,padura,word already in the language
+word,be,world.geography,marsh,балота,word already in the language
+word,az,world.geography,marsh,bataqlıq,word already in the language
+word,sw,world.geography,marsh,kinamasi,word already in the language
+word,sq,world.geography,swamp,moçal,same word as another concept in the topic
+word,mk,world.geography,swamp,мочуриште,same word as another concept in the topic
+word,fil,world.geography,swamp,latian,word already in the language
+word,lt,world.geography,sand dune,kopa,word already in the language
+word,et,world.geography,sand dune,luide,word already in the language
+word,gl,world.geography,sand dune,duna,word already in the language
+word,be,world.geography,sand dune,дзюна,word already in the language
+word,lt,life.produce,arugula,rukola,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.produce,cassava,maniokas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.produce,jackfruit,džekfrutas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.produce,lychee,ličis,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.produce,shallot,askaloninis česnakas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.produce,star fruit,karambola,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,life.produce,tamarind,tamarindas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.geography,stalactite,stalaktitas,spelling doubt: unknown to the dictionary and the frequency list
+word,lt,world.geography,equator,pusiaujis,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.produce,arugula,rukola,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.produce,cassava,manioks,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.produce,jackfruit,džekfrūts,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.produce,lychee,ličī,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.produce,plantain,plantāna banāns,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.produce,shallot,šalote,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.produce,star fruit,karambola,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,life.produce,tamarind,tamarinds,spelling doubt: unknown to the dictionary and the frequency list
+word,lv,world.farm_pets,cowshed,govspiltuve,spelling doubt: unknown to the dictionary and the frequency list
+word,et,life.produce,arugula,rukola,spelling doubt: unknown to the dictionary and the frequency list
+word,et,life.produce,mulberry,mooruspuu,spelling doubt: unknown to the dictionary and the frequency list
+word,et,life.produce,persimmon,kaki,spelling doubt: unknown to the dictionary and the frequency list
+word,et,life.produce,shallot,šalott,spelling doubt: unknown to the dictionary and the frequency list
+word,et,world.sea_life,anchovy,anšoovis,spelling doubt: unknown to the dictionary and the frequency list
+word,et,world.geography,jungle,džunglid,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.produce,cassava,kasava,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.produce,jackfruit,džekfrut,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,life.produce,star fruit,karambola,spelling doubt: unknown to the dictionary and the frequency list
+word,sl,world.geography,isthmus,prevlaka,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,life.produce,arugula,rúcula,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,life.produce,lychee,lichi,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,life.produce,shallot,chalota,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,world.sea_life,halibut,halibut,spelling doubt: unknown to the dictionary and the frequency list
+word,gl,world.geography,wetland,humidal,spelling doubt: unknown to the dictionary and the frequency list
+word,mk,life.produce,jackfruit,џекфрут,spelling doubt: unknown to the dictionary and the frequency list
+word,mk,life.produce,shallot,ескалонка,spelling doubt: unknown to the dictionary and the frequency list
+word,mk,life.produce,star fruit,карамбола,spelling doubt: unknown to the dictionary and the frequency list
+word,mk,world.sea_life,halibut,халибут,spelling doubt: unknown to the dictionary and the frequency list
+word,mk,world.sea_life,anchovy,ингвин,spelling doubt: unknown to the dictionary and the frequency list
+word,mk,world.geography,bog,мочурица,spelling doubt: unknown to the dictionary and the frequency list
+word,is,life.produce,cassava,kassava,spelling doubt: unknown to the dictionary and the frequency list
+word,is,life.produce,fennel,fennika,spelling doubt: unknown to the dictionary and the frequency list
+word,is,life.produce,lychee,lychee,spelling doubt: unknown to the dictionary and the frequency list
+word,is,life.produce,mulberry,mórber,spelling doubt: unknown to the dictionary and the frequency list
+word,is,life.produce,persimmon,persimon,spelling doubt: unknown to the dictionary and the frequency list
+word,is,life.produce,tamarind,tamarind,spelling doubt: unknown to the dictionary and the frequency list
+word,is,world.farm_pets,pony,smáhestur,spelling doubt: unknown to the dictionary and the frequency list
+word,is,world.geography,stalactite,dropasteinn,spelling doubt: unknown to the dictionary and the frequency list
+word,is,world.geography,sand dune,sandalda,spelling doubt: unknown to the dictionary and the frequency list
+word,eu,life.produce,fennel,fenokia,spelling doubt: unknown to the dictionary and the frequency list
+word,eu,world.sea_life,halibut,hogeta,spelling doubt: unknown to the dictionary and the frequency list
+word,eu,world.sea_life,pike,lutzioa,spelling doubt: unknown to the dictionary and the frequency list

@@ -11,7 +11,6 @@ added, never wiped: an existing word is removed only when two different critics 
 call it wrong, and it is then redone on a later run. Progress is saved after every
 branch, so a stop, a timeout or an empty quota loses nothing.
 """
-import csv
 import datetime
 import glob
 import json
@@ -36,6 +35,7 @@ import promote  # noqa: E402
 import purge  # noqa: E402
 import quality  # noqa: E402
 import rules  # noqa: E402
+import seed_input  # noqa: E402
 import spotcheck  # noqa: E402
 import stats  # noqa: E402
 from router import NoModelAvailable, Router  # noqa: E402
@@ -46,7 +46,8 @@ RULES = rules.POLICY
 
 def load(path, default):
     try:
-        return json.load(open(path, encoding='utf-8'))
+        with open(path, encoding='utf-8') as stream:
+            return json.load(stream)
     except (OSError, ValueError):
         return default
 
@@ -95,19 +96,8 @@ class Agent:
         self.lines = []
         self.seeds = self.load_seeds()
 
-    # ---- 0. the user's own word lists (packs/seed/*.csv) ---------------------------
     def load_seeds(self):
-        """lang -> {(branch, arabic meaning): (word, pronunciation)} from the user's CSV files."""
-        seeds = {}
-        for f in sorted(glob.glob(os.path.join(self.root, 'packs', 'seed', '*.csv'))):
-            with open(f, encoding='utf-8') as fh:
-                for row in csv.DictReader(fh):
-                    lang = {'zh-CN': 'zh', 'zh-TW': 'zh_Hant', 'pt-BR': 'pt'}.get(row.get('lang', ''), row.get('lang', ''))
-                    key = f"{row.get('main', '')}.{row.get('sub', '')}"
-                    ar, word = (row.get('ar') or '').strip(), (row.get('target') or '').strip()
-                    if lang and ar and word:
-                        seeds.setdefault(lang, {})[(key, ar)] = (word, (row.get('pron') or '').strip())
-        return seeds
+        return seed_input.read_seeds(self.root)
 
     def in_tree(self, key):
         cat, _, sub = key.partition('.')
@@ -268,15 +258,12 @@ class Agent:
             if rest:
                 out, label = self.ask(system, json.dumps(rest, ensure_ascii=False))
                 for k, v in (out or {}).items():
-                    say = ''
                     if isinstance(v, dict):
-                        v, say = v.get('word', ''), str(v.get('pron') or '').strip()[:60]
+                        v = v.get('word', '')
                     if k in rest and isinstance(v, str) and v.strip():
                         v = quality.normalize(v, code, script)
                         if not rules.term_problem(v, script, rest[k]['en']) and not quality.word_problems(v, code, script)[0]:
                             draft[k] = v
-                            if say and script != 'Latn':
-                                todo[k]['seed'] = (draft[k], say)  # keeps the pronunciation
             bad = self.critic(review, {k: {'en': todo[k]['en'], 'note': todo[k]['note'], 'word': v}
                                        for k, v in draft.items()}, label)
             if bad is None:
@@ -330,8 +317,6 @@ class Agent:
             for sub, title in c['subs'].items():
                 names[f'{cat}.{sub}'] = title
         items = {f'{k}.{cid}': w['en'] for k, ws in self.concepts.items() if self.in_tree(k) for cid, w in ws.items()}
-        pron = {f'{k}.{cid}': self.seeds.get('en', {}).get((k, w.get('ar')), ('', ''))[1]
-                for k, ws in self.concepts.items() if self.in_tree(k) for cid, w in ws.items()}
         emoji = {f'{cat}': c.get('emoji', '') for cat, c in self.catalog.items()}
         emoji.update({f'{k}.{cid}': w['emoji'] for k, ws in self.concepts.items() for cid, w in ws.items() if w.get('emoji')})
         # Phrases (packs/hand/phrases_*.csv, branch phrases.<section>) have no catalog topic, but English

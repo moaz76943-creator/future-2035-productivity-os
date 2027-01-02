@@ -27,8 +27,11 @@ def log(msg):
         f.write(line + "\n")
 
 def pick_model():
-    url = f"https://generativelanguage.googleapis.com/v1beta/models?key={API_KEY}"
-    data = json.loads(urllib.request.urlopen(url, timeout=30).read().decode("utf-8"))
+    url = "https://generativelanguage.googleapis.com/v1beta/models"
+    req = urllib.request.Request(url)
+    req.add_unredirected_header("x-goog-api-key", API_KEY)
+    with urllib.request.urlopen(req, timeout=30) as response:
+        data = json.loads(response.read().decode("utf-8"))
     models = [
         m["name"].replace("models/", "")
         for m in data.get("models", [])
@@ -41,13 +44,14 @@ def pick_model():
     return models[0] if models else None
 
 def call_gemini(model, prompt, retries=5):
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={API_KEY}"
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     payload = json.dumps({
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"temperature": 0.35, "maxOutputTokens": 8192},
     }).encode("utf-8")
     for attempt in range(1, retries + 1):
         req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"})
+        req.add_unredirected_header("x-goog-api-key", API_KEY)
         try:
             with urllib.request.urlopen(req, timeout=120) as resp:
                 data = json.loads(resp.read().decode("utf-8"))
@@ -130,7 +134,7 @@ if "--test" in sys.argv:
 os.makedirs("packs/auto_batches", exist_ok=True)
 open(DONE_FILE, "a", encoding="utf-8").close()
 done = set(open(DONE_FILE, encoding="utf-8").read().splitlines())
-rules_md = open("packs/LANGUAGE_RULES.md", encoding="utf-8").read()[:2500] if os.path.isfile("packs/LANGUAGE_RULES.md") else ""
+rules_md = open("packs/language_rules.json", encoding="utf-8").read()[:2500] if os.path.isfile("packs/language_rules.json") else ""
 
 log(f"🚀 بدء التشغيل الليلي بالنموذج [{MODEL}] ({len(BATCHES)} دفعات)")
 

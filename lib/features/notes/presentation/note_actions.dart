@@ -208,10 +208,10 @@ Widget _choice(
   onTap: onTap,
 );
 
-enum _NoteAction { pin, favorite, archive, move, delete }
+enum _NoteAction { pin, favorite, archive, move, project, delete }
 
 /// Long-press / overflow actions for a note: pin, favorite, archive, move
-/// to notebook and delete (with undo).
+/// to notebook, put in a project, and delete (with undo).
 Future<void> showNoteActions(BuildContext context, WidgetRef ref, NoteRow note) async {
   final l10n = context.l10n;
   final repo = ref.read(notesRepositoryProvider);
@@ -243,6 +243,16 @@ Future<void> showNoteActions(BuildContext context, WidgetRef ref, NoteRow note) 
             title: Text(l10n.noteMoveTo),
             onTap: () => Navigator.pop(ctx, _NoteAction.move),
           ),
+          // The project column, the picker and the project page's note list
+          // all existed; only this door was missing, so a note written
+          // anywhere else could never join a project, and one created
+          // inside a project could never leave it.
+          ListTile(
+            key: const Key('noteProjectAction'),
+            leading: const Icon(Icons.workspaces_outline),
+            title: Text(l10n.noteLinkProject),
+            onTap: () => Navigator.pop(ctx, _NoteAction.project),
+          ),
           ListTile(
             leading: Icon(Icons.delete_outline_rounded, color: ctx.lux.danger),
             title: Text(l10n.actionDelete, style: TextStyle(color: ctx.lux.danger)),
@@ -273,6 +283,13 @@ Future<void> showNoteActions(BuildContext context, WidgetRef ref, NoteRow note) 
       if (picked == null) return;
       // moveTo writes both columns, so keep the existing project.
       await repo.moveTo(note.id, notebookId: picked.value, projectId: note.projectId);
+    case _NoteAction.project:
+      final picked = await pickProject(context, current: note.projectId);
+      if (picked == null) return;
+      // moveTo writes both columns, so keep the existing notebook. "No
+      // project" is a real answer here, which is why the picker returns a
+      // Picked rather than a bare id.
+      await repo.moveTo(note.id, notebookId: note.notebookId, projectId: picked.value);
     case _NoteAction.delete:
       await repo.softDelete(note.id);
       if (context.mounted) {

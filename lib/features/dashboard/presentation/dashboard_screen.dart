@@ -38,6 +38,7 @@ import '../../engagement/presentation/engagement_share.dart';
 import '../../care/presentation/whats_new_sheet.dart';
 import '../../help/presentation/tour_sheet.dart';
 import 'start_my_day.dart';
+import '../../languages/presentation/today_section.dart';
 import '../../../core/design_system/components/luminous_glass_card.dart';
 import '../../../core/design_system/components/app_sheet.dart';
 
@@ -79,6 +80,9 @@ class DashboardScreen extends ConsumerWidget {
           child: CustomScrollView(
             slivers: [
               const SliverToBoxAdapter(child: _HeroBackdrop(child: _Header())),
+              // Today first, above the shortcuts: the daily path used to be
+              // four taps away, which the design review named the defect.
+              const SliverToBoxAdapter(child: TodaySection()),
               const SliverToBoxAdapter(child: _QuickActions()),
               const SliverToBoxAdapter(child: _QuickFocusBanner()),
               const SliverToBoxAdapter(child: _HomeBanners()),

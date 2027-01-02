@@ -18,7 +18,7 @@ home.furniture,carpet,പരവതാനി
 home.furniture,curtain,തിരശ്ശീല
 home.furniture,cushion,തലയിണ
 home.furniture,bench,ബെഞ്ച്
-home.furniture,cupboard,അടുക്കള അലമാര
+home.furniture,cupboard,അലമാര
 home.furniture,crib,തൊട്ടിൽ
 home.furniture,hanger,തുണി തൂക്കുന്ന ഹാങ്ങർ
 home.furniture,shoe rack,ചെരിപ്പ് റാക്ക്
@@ -101,7 +101,7 @@ home.bedding_laundry,bed sheet,കിടക്കവിരി
 home.bedding_laundry,mattress,മെത്ത
 home.bedding_laundry,quilt,രജായി
 home.bedding_laundry,pillowcase,തലയണ ഉറ
-home.bedding_laundry,duvet,നേർത്ത പുതപ്പ്
+home.bedding_laundry,duvet,കട്ടിപ്പുതപ്പ്
 home.bedding_laundry,detergent,അലക്കുപൊടി
 home.bedding_laundry,washing machine,അലക്ക് യന്ത്രം
 home.bedding_laundry,clothesline,തുണി ഉണക്കാനുള്ള അയ
@@ -117,7 +117,7 @@ home.bedding_laundry,bed cover,കിടക്ക മൂടി
 home.bedding_laundry,prayer mat,നമസ്കാര പായ
 home.cooking_tools,pot,പാത്രം
 home.cooking_tools,pan,ചീനച്ചട്ടി
-home.cooking_tools,frying pan,ദോശക്കല്ല്
+home.cooking_tools,frying pan,വറചട്ടി
 home.cooking_tools,kettle,കെറ്റിൽ
 home.cooking_tools,ladle,തവി
 home.cooking_tools,spatula,ചട്ടുകം
@@ -136,8 +136,8 @@ home.cooking_tools,lid,അടപ്പ്
 home.cooking_tools,mortar and pestle,ഉരലും ഉലക്കയും
 home.cooking_tools,oven mitt,ഓവൻ കയ്യുറ
 home.cooking_tools,blender,മിക്സി
-home.cooking_tools,strainer,ചെറിയ അരിപ്പ
-home.cooking_tools,apron,അടുക്കള ഏപ്രൺ
+home.cooking_tools,strainer,അരിപ്പ
+home.cooking_tools,apron,ഏപ്രൺ
 home.doors_windows,door,വാതിൽ
 home.doors_windows,window,ജനൽ
 home.doors_windows,handle,പിടി
@@ -164,8 +164,8 @@ home.decor_light,vase,പൂപ്പാത്രം
 home.decor_light,picture frame,ചിത്രച്ചട്ടം
 home.decor_light,painting,ചിത്രം
 home.decor_light,wallpaper,ചുമർ കടലാസ്
-home.decor_light,clock,ചുമർ ഘടികാരം
-home.decor_light,rug,ചെറിയ പായ
+home.decor_light,clock,ഘടികാരം
+home.decor_light,rug,പരവതാനി
 home.decor_light,flower pot,പൂച്ചട്ടി
 home.decor_light,night light,രാത്രി വിളക്ക്
 home.decor_light,lantern,റാന്തൽ
@@ -199,7 +199,7 @@ life.drinks,carrot juice,കാരറ്റ് ജ്യൂസ്
 life.drinks,ice,ഐസ്
 life.drinks,cold drink,തണുത്ത പാനീയം
 life.drinks,hot drink,ചൂടുള്ള പാനീയം
-life.drinks,thirsty,ദാഹം
+life.drinks,thirsty,ദാഹമുള്ള
 life.dairy_bakery,bread,റൊട്ടി
 life.dairy_bakery,butter,വെണ്ണ
 life.dairy_bakery,cheese,ചീസ്
@@ -221,7 +221,7 @@ life.dairy_bakery,fresh cheese,പുതിയ ചീസ്
 life.dairy_bakery,ghee,നെയ്യ്
 life.dairy_bakery,cream cheese,ക്രീം ചീസ്
 life.dairy_bakery,sliced bread,അരിഞ്ഞ ബ്രെഡ്
-life.dairy_bakery,whole wheat bread,ഗോതമ്പ് ബ്രെഡ്
+life.dairy_bakery,whole wheat bread,മുഴുഗോതമ്പ് ബ്രെഡ്
 life.dairy_bakery,egg,മുട്ട
 life.dairy_bakery,baked,ചുട്ടെടുത്ത
 life.meat_fish,chicken,കോഴിയിറച്ചി
@@ -236,7 +236,7 @@ life.meat_fish,minced meat,കൊത്തിയിറച്ചി
 life.meat_fish,meatball,ഇറച്ചി ഉരുള
 life.meat_fish,kebab,കബാബ്
 life.meat_fish,grilled chicken,ചുട്ട കോഴി
-life.meat_fish,roast,വറുത്ത ഇറച്ചി
+life.meat_fish,roast,ചുട്ട ഇറച്ചി
 life.meat_fish,steak,സ്റ്റീക്ക്
 life.meat_fish,liver,കരൾ
 life.meat_fish,turkey,ടർക്കിക്കോഴി
@@ -278,7 +278,7 @@ life.cooking_methods,fry,വറുക്കുക
 life.cooking_methods,bake,ചുടുക
 life.cooking_methods,grill,ചുട്ടെടുക്കുക
 life.cooking_methods,steam,ആവിയിൽ വേവിക്കുക
-life.cooking_methods,roast,വഴറ്റുക
+life.cooking_methods,roast,തീയിൽ ചുട്ടെടുക്കുക
 life.cooking_methods,stir,ഇളക്കുക
 life.cooking_methods,chop,അരിയുക
 life.cooking_methods,slice,കഷണങ്ങളാക്കുക
@@ -286,7 +286,7 @@ life.cooking_methods,peel,തൊലി കളയുക
 life.cooking_methods,mix,കലർത്തുക
 life.cooking_methods,knead,കുഴയ്ക്കുക
 life.cooking_methods,pour,ഒഴിക്കുക
-life.cooking_methods,season,താളിക്കുക
+life.cooking_methods,season,മസാല ചേർക്കുക
 life.cooking_methods,wash vegetables,പച്ചക്കറി കഴുകുക
 life.cooking_methods,cook,പാചകം ചെയ്യുക
 life.cooking_methods,heat,ചൂടാക്കുക
@@ -346,7 +346,7 @@ life.personal_care,haircut,മുടിവെട്ട്
 life.personal_care,beard,താടി
 life.personal_care,clean hands,വൃത്തിയുള്ള കൈകൾ
 life.personal_care,hygiene,ശുചിത്വം
-life.personal_care,mirror,കുളിമുറിയിലെ കണ്ണാടി
+life.personal_care,mirror,കണ്ണാടി
 life.medical,medicine,മരുന്ന്
 life.medical,tablet,ഗുളിക
 life.medical,syrup,മരുന്ന് സിറപ്പ്
@@ -410,7 +410,7 @@ life.relationships,grandfather,മുത്തച്ഛൻ
 life.relationships,grandmother,മുത്തശ്ശി
 life.relationships,nephew,അനന്തരവൻ
 life.relationships,niece,അനന്തരവൾ
-life.relationships,twin,ഇരട്ടകൾ
+life.relationships,twin,ഇരട്ടക്കുട്ടി
 life.relationships,husband,ഭർത്താവ്
 life.relationships,wife,ഭാര്യ
 life.relationships,in-laws,അമ്മായിയപ്പനും അമ്മായിയമ്മയും
@@ -425,7 +425,7 @@ life.shopping,market,ചന്ത
 life.shopping,supermarket,സൂപ്പർമാർക്കറ്റ്
 life.shopping,price,വില
 life.shopping,discount,വിലക്കിഴിവ്
-life.shopping,cash,പണം
+life.shopping,cash,രൊക്കം പണം
 life.shopping,receipt,രസീത്
 life.shopping,basket,കൊട്ട
 life.shopping,shopping cart,ഷോപ്പിംഗ് വണ്ടി
@@ -444,12 +444,12 @@ life.shopping,bag,സഞ്ചി
 life.shopping,shopping list,വാങ്ങൽ പട്ടിക
 life.shopping,open,തുറന്ന
 life.shopping,closed,അടച്ച
-life.hobbies,reading,വായന ശീലം
+life.hobbies,reading,വായന
 life.hobbies,drawing,വര
 life.hobbies,painting,ചിത്രരചന
 life.hobbies,photography,ഫോട്ടോഗ്രാഫി
 life.hobbies,gardening,പൂന്തോട്ടപരിപാലനം
-life.hobbies,cooking,പാചക ഹോബി
+life.hobbies,cooking,പാചകം
 life.hobbies,fishing,മീൻപിടുത്തം
 life.hobbies,hiking,കാൽനടയാത്ര
 life.hobbies,cycling,സൈക്കിൾ സവാരി
@@ -472,7 +472,7 @@ life.kids_play,toy,കളിപ്പാട്ടം
 life.kids_play,ball,പന്ത്
 life.kids_play,doll,പാവ
 life.kids_play,puzzle piece,പസിൽ കഷണം
-life.kids_play,building blocks,കെട്ടിടം പണിയുന്ന കട്ടകൾ
+life.kids_play,building blocks,കളിക്കട്ടകൾ
 life.kids_play,slide,വഴുക്കുപലക
 life.kids_play,swing,ഊഞ്ഞാൽ
 life.kids_play,playground,കളിസ്ഥലം
@@ -499,7 +499,7 @@ life.appearance,strong,ശക്തനായ
 life.appearance,young,യുവാവായ
 life.appearance,old,വൃദ്ധനായ
 life.appearance,beautiful,സുന്ദരമായ
-life.appearance,handsome,സുന്ദരനായ പുരുഷൻ
+life.appearance,handsome,സുന്ദരനായ
 life.appearance,neat,വൃത്തിയുള്ള
 life.appearance,black hair,കറുത്ത മുടി
 life.appearance,long hair,നീണ്ട മുടി
@@ -514,7 +514,7 @@ life.appearance,pale,വിളറിയ
 life.appearance,tanned,വെയിലേറ്റ് കറുത്ത
 life.appearance,wrinkle,ചുളിവ്
 life.appearance,face,മുഖം
-life.appearance,height,ഉയരം അളവ്
+life.appearance,height,ഉയരം
 life.appearance,weight,ഭാരം
 life.senses,sight,കാഴ്ച
 life.senses,hearing,കേൾവി
@@ -527,8 +527,8 @@ life.senses,feel,അനുഭവിക്കുക
 life.senses,loud noise,ഉച്ചത്തിലുള്ള ശബ്ദം
 life.senses,silence,നിശ്ശബ്ദത
 life.senses,sweet taste,മധുര രുചി
-life.senses,bitter,കയ്പ്പ്
-life.senses,salty,ഉപ്പുരസം
+life.senses,bitter,കയ്പ്പുള്ള
+life.senses,salty,ഉപ്പുള്ള
 life.senses,sour taste,പുളി രുചി
 life.senses,soft,മൃദുവായ
 life.senses,rough,പരുക്കനായ
@@ -536,7 +536,7 @@ life.senses,smooth,മിനുസമുള്ള
 life.senses,hot,ചൂടുള്ള
 life.senses,cold,തണുത്ത
 life.senses,fragrant,സുഗന്ധമുള്ള
-life.senses,bright light,കണ്ണഞ്ചിപ്പിക്കുന്ന വെളിച്ചം
+life.senses,bright light,തിളക്കമുള്ള വെളിച്ചം
 life.senses,sound,ശബ്ദം
 life.senses,color,നിറം
 life.senses,blurry,മങ്ങിയ കാഴ്ച
@@ -561,8 +561,8 @@ study.subjects,engineering,എഞ്ചിനീയറിംഗ്
 study.subjects,law,നിയമം
 study.subjects,astronomy,ജ്യോതിശാസ്ത്രം
 study.subjects,handwriting,കൈയക്ഷരം
-study.subjects,reading,വായനാ ക്ലാസ്
-study.subjects,spelling,അക്ഷരപ്പിശക് പരിശോധന
+study.subjects,reading,വായന
+study.subjects,spelling,അക്ഷരവിന്യാസം
 study.subjects,subject,വിഷയം
 study.math,number,സംഖ്യ
 study.math,addition,സങ്കലനം
@@ -604,7 +604,7 @@ study.science_lab,temperature,താപനില
 study.science_lab,measurement,അളക്കൽ
 study.science_lab,scale,ത്രാസ്
 study.science_lab,result,ഫലം
-study.science_lab,hypothesis,അനുമാനം
+study.science_lab,hypothesis,പരികൽപ്പന
 study.science_lab,observation,നിരീക്ഷണം
 study.science_lab,liquid,ദ്രാവകം
 study.science_lab,solid,ഖരം
@@ -635,7 +635,7 @@ study.computing,update,അപ്ഡേറ്റ്
 study.computing,account,അക്കൗണ്ട്
 study.computing,link,ലിങ്ക്
 study.computing,save,സൂക്ഷിക്കുക
-study.computing,delete,ഒഴിവാക്കുക
+study.computing,delete,ഇല്ലാതാക്കുക
 study.phone_comm,phone call,ഫോൺ വിളി
 study.phone_comm,message,സന്ദേശം
 study.phone_comm,text message,ടെക്സ്റ്റ് സന്ദേശം
@@ -700,7 +700,7 @@ study.prepositions,outside,പുറത്ത്
 study.prepositions,with,കൂടെ
 study.prepositions,without,ഇല്ലാതെ
 study.prepositions,from,നിന്ന്
-study.prepositions,to,വരെ
+study.prepositions,to,ലേക്ക്
 study.prepositions,for,വേണ്ടി
 study.prepositions,about,കുറിച്ച്
 study.prepositions,before,മുമ്പ്
@@ -785,7 +785,7 @@ study.business,interview,അഭിമുഖം
 study.business,resume,ബയോഡാറ്റ
 study.business,trade,വ്യാപാരം
 study.documents,document,രേഖ
-study.documents,form,അപേക്ഷാ ഫോം
+study.documents,form,ഫോം
 study.documents,signature,ഒപ്പ്
 study.documents,passport,പാസ്‌പോർട്ട്
 study.documents,identity card,തിരിച്ചറിയൽ കാർഡ്
@@ -794,8 +794,8 @@ study.documents,letter,കത്ത്
 study.documents,envelope,കവർ
 study.documents,stamp,തപാൽ സ്റ്റാമ്പ്
 study.documents,copy,പകർപ്പ്
-study.documents,original,യഥാർത്ഥ പകർപ്പ്
-study.documents,application form,അപേക്ഷ
+study.documents,original,മൂലപ്രതി
+study.documents,application form,അപേക്ഷാ ഫോം
 study.documents,address,വിലാസം
 study.documents,year of birth,ജനനവർഷം
 study.documents,name,പേര്
@@ -807,7 +807,7 @@ study.documents,print,അച്ചടിക്കുക
 study.documents,scan,സ്കാൻ ചെയ്യുക
 study.documents,fill in,പൂരിപ്പിക്കുക
 study.documents,sign,ഒപ്പിടുക
-study.documents,file,ഫയൽ പെട്ടി
+study.documents,file,ഫയൽ
 study.media_news,news,വാർത്ത
 study.media_news,newspaper,പത്രം
 study.media_news,magazine,മാസിക
@@ -852,13 +852,13 @@ study.language_learning,practice,പരിശീലനം
 study.language_learning,lesson,പാഠം
 study.language_learning,accent,ഉച്ചാരണശൈലി
 study.language_learning,native speaker,മാതൃഭാഷക്കാരൻ
-study.language_learning,fluent,അനായാസമായ
+study.language_learning,fluent,ഒഴുക്കുള്ള
 study.language_learning,beginner,തുടക്കക്കാരൻ
-study.language_learning,advanced,ഉയർന്ന തലം
+study.language_learning,advanced,ഉയർന്ന തലത്തിലുള്ള
 study.language_learning,memorize,മനഃപാഠമാക്കുക
 study.language_learning,review,പുനരവലോകനം
 study.exams_study,exam,പരീക്ഷ
-study.exams_study,test,പരീക്ഷണ പരീക്ഷ
+study.exams_study,test,ടെസ്റ്റ്
 study.exams_study,grade,ഗ്രേഡ്
 study.exams_study,pass,ജയിക്കുക
 study.exams_study,fail,തോൽക്കുക
@@ -867,7 +867,7 @@ study.exams_study,notebook,നോട്ടുബുക്ക്
 study.exams_study,textbook,പാഠപുസ്തകം
 study.exams_study,timetable,സമയപ്പട്ടിക
 study.exams_study,schedule,പരിപാടി പട്ടിക
-study.exams_study,revision,ഉരുവിട്ട് പഠിക്കൽ
+study.exams_study,revision,ആവർത്തിച്ച് പഠിക്കൽ
 study.exams_study,score,മാർക്ക്
 study.exams_study,diploma,ഡിപ്ലോമ
 study.exams_study,degree,ബിരുദം
@@ -880,7 +880,7 @@ study.exams_study,university,സർവ്വകലാശാല
 study.exams_study,school,വിദ്യാലയം
 study.exams_study,research,ഗവേഷണം
 study.exams_study,knowledge,അറിവ്
-study.exams_study,concentrate,ഏകാഗ്രത
+study.exams_study,concentrate,ശ്രദ്ധ കേന്ദ്രീകരിക്കുക
 study.quantities,a lot,ഒരുപാട്
 study.quantities,a little,അല്പം
 study.quantities,many,പലതും
@@ -985,7 +985,7 @@ world.water_sea,bay,ഉൾക്കടൽ
 world.water_sea,harbor,തുറമുഖം
 world.water_sea,boat,വള്ളം
 world.water_sea,ship,കപ്പൽ
-world.water_sea,sail,പായ്ക്കപ്പൽ ഓടിക്കുക
+world.water_sea,sail,കപ്പലിൽ യാത്ര ചെയ്യുക
 world.water_sea,anchor,നങ്കൂരം
 world.water_sea,lighthouse,വിളക്കുമാടം
 world.water_sea,shell,ചിപ്പി
@@ -1034,7 +1034,7 @@ world.plants_trees,leaf,ഇല
 world.plants_trees,branch,ചില്ല
 world.plants_trees,root,വേര്
 world.plants_trees,seed,വിത്ത്
-world.plants_trees,trunk,തടി
+world.plants_trees,trunk,മരത്തടി
 world.plants_trees,bush,കുറ്റിച്ചെടി
 world.plants_trees,palm tree,പന
 world.plants_trees,olive tree,ഒലിവ് മരം
@@ -1057,7 +1057,7 @@ world.farm,crop,വിള
 world.farm,harvest,വിളവെടുപ്പ്
 world.farm,plow,ഉഴുക
 world.farm,tractor,ട്രാക്ടർ
-world.farm,barn,പത്തായം
+world.farm,barn,കളപ്പുര
 world.farm,irrigation,ജലസേചനം
 world.farm,wheat,ഗോതമ്പ്
 world.farm,rice,അരി
@@ -1082,7 +1082,7 @@ world.space,earth,ഭൂമി
 world.space,Mars,ചൊവ്വ
 world.space,Jupiter,വ്യാഴം
 world.space,Saturn,ശനി
-world.space,galaxy,ക്ഷീരപഥം
+world.space,galaxy,ഗാലക്സി
 world.space,sky,ആകാശം
 world.space,cloud,മേഘം
 world.space,comet,ധൂമകേതു
@@ -1158,7 +1158,7 @@ world.vehicles,tram,ട്രാം
 world.vehicles,metro,മെട്രോ
 world.vehicles,helicopter,ഹെലികോപ്റ്റർ
 world.vehicles,ambulance car,ആംബുലൻസ് വാഹനം
-world.vehicles,tractor,കാർഷിക ട്രാക്ടർ
+world.vehicles,tractor,ട്രാക്ടർ
 world.vehicles,scooter,സ്കൂട്ടർ
 world.vehicles,rickshaw,റിക്ഷ
 world.vehicles,wheel,ചക്രം
@@ -1192,7 +1192,7 @@ world.airport,visa,വിസ
 world.airport,baggage claim,ലഗേജ് ശേഖരണ സ്ഥലം
 world.airport,take off,പറന്നുയരുക
 world.airport,land,ഇറങ്ങുക
-world.airport,round trip,പോക്കുവരവ് ടിക്കറ്റ്
+world.airport,round trip,പോക്കുവരവ് യാത്ര
 world.airport,terminal,ടെർമിനൽ
 world.hotel_tourism,hotel,ഹോട്ടൽ
 world.hotel_tourism,room,മുറി
@@ -1203,12 +1203,12 @@ world.hotel_tourism,breakfast included,പ്രഭാതഭക്ഷണം ഉ�
 world.hotel_tourism,tourist,വിനോദസഞ്ചാരി
 world.hotel_tourism,guide,വഴികാട്ടി
 world.hotel_tourism,tour,വിനോദയാത്ര
-world.hotel_tourism,souvenir,ഓർമ്മക്കാഴ്ച
+world.hotel_tourism,souvenir,സ്മരണിക
 world.hotel_tourism,postcard,പോസ്റ്റ് കാർഡ്
 world.hotel_tourism,sightseeing,കാഴ്ച കാണൽ
 world.hotel_tourism,camera,ഫോട്ടോ ക്യാമറ
-world.hotel_tourism,map,നഗര ഭൂപടം
-world.hotel_tourism,vacation,അവധിക്കാല യാത്ര
+world.hotel_tourism,map,ഭൂപടം
+world.hotel_tourism,vacation,അവധിക്കാലം
 world.hotel_tourism,check out,മുറി ഒഴിയുക
 world.hotel_tourism,room for one,ഒരാൾക്കുള്ള മുറി
 world.hotel_tourism,double room,രണ്ടുപേർക്കുള്ള മുറി
@@ -1241,14 +1241,14 @@ world.sports_fitness,archery,അമ്പെയ്ത്ത്
 world.sports_fitness,jogging,മെല്ലെ ഓട്ടം
 world.sports_fitness,sweat,വിയർപ്പ്
 world.sports_fitness,warm up,ശരീരം ഒരുക്കൽ
-world.sports_fitness,fit,ശാരീരിക ക്ഷമത
+world.sports_fitness,fit,ശാരീരികക്ഷമതയുള്ള
 world.professions,doctor,ഡോക്ടർ
-world.professions,teacher,അധ്യാപക വൃത്തി
+world.professions,teacher,അധ്യാപകൻ
 world.professions,engineer,എഞ്ചിനീയർ
 world.professions,farmer,കൃഷിക്കാരൻ
 world.professions,driver,ഡ്രൈവർ
 world.professions,pilot,വിമാനചാലകൻ
-world.professions,nurse,നഴ്സ് തൊഴിൽ
+world.professions,nurse,നഴ്സ്
 world.professions,lawyer,അഭിഭാഷകൻ
 world.professions,judge,ന്യായാധിപൻ
 world.professions,police officer,പോലീസുകാരൻ
@@ -1259,7 +1259,7 @@ world.professions,carpenter,ആശാരി
 world.professions,plumber,പ്ലംബർ
 world.professions,electrician,ഇലക്ട്രീഷ്യൻ
 world.professions,mechanic,മെക്കാനിക്ക്
-world.professions,cook,പാചകക്കാരൻ ജോലി
+world.professions,cook,പാചകക്കാരൻ
 world.professions,shopkeeper,കടക്കാരൻ
 world.professions,accountant,കണക്കപ്പിള്ള
 world.professions,programmer,പ്രോഗ്രാമർ
@@ -1303,7 +1303,7 @@ world.safety,alarm,അപകടമണി
 world.safety,first aid kit,പ്രഥമശുശ്രൂഷ പെട്ടി
 world.safety,seat belt safety,സീറ്റ് ബെൽറ്റ് ധരിക്കുക
 world.safety,helmet safety,ഹെൽമെറ്റ് ധരിക്കുക
-world.safety,crosswalk,കാൽനടപ്പാത
+world.safety,crosswalk,കാൽനട ക്രോസിംഗ്
 world.safety,traffic light,ട്രാഫിക് ലൈറ്റ്
 world.safety,red light,ചുവപ്പ് ലൈറ്റ്
 world.safety,green light,പച്ച ലൈറ്റ്
@@ -1319,8 +1319,8 @@ world.directions,right,വലത്
 world.directions,straight,നേരെ
 world.directions,up,മുകളിലേക്ക്
 world.directions,down,താഴേക്ക്
-world.directions,here,ഈ സ്ഥലം
-world.directions,there,ആ സ്ഥലം
+world.directions,here,ഇവിടെ
+world.directions,there,അവിടെ
 world.directions,far,ദൂരെ
 world.directions,near,അടുത്തുള്ള
 world.directions,corner,മൂല
@@ -1333,7 +1333,7 @@ world.directions,beside,അരികിൽ
 world.directions,middle,നടുവിൽ
 world.directions,where is,എവിടെയാണ്
 world.directions,distance,ദൂരം
-world.directions,address,സ്ഥാനം
+world.directions,address,വിലാസം
 world.directions,road sign,റോഡ് അടയാളം
 world.directions,map reading,ഭൂപടം വായിക്കുക
 world.directions,lost way,വഴി തെറ്റുക
@@ -1385,7 +1385,7 @@ world.materials,cement,സിമന്റ്
 world.materials,clay,കളിമണ്ണ്
 world.materials,concrete,കോൺക്രീറ്റ്
 world.materials,marble,മാർബിൾ
-world.materials,ceramic,പോർസലൈൻ
+world.materials,ceramic,സെറാമിക്
 world.wild_animals,lion,സിംഹം
 world.wild_animals,tiger,കടുവ
 world.wild_animals,elephant,ആന
@@ -1408,7 +1408,7 @@ world.wild_animals,squirrel,അണ്ണാൻ
 world.wild_animals,jackal,കുറുനരി
 world.wild_animals,kangaroo,കംഗാരു
 world.wild_animals,panda,പാണ്ട
-world.wild_animals,gazelle,പുള്ളിമാൻ
+world.wild_animals,gazelle,ഗസെൽ
 world.farm_pets,cat,പൂച്ച
 world.farm_pets,dog,നായ
 world.farm_pets,horse,കുതിര
@@ -1419,7 +1419,7 @@ world.farm_pets,goat farm,വളർത്താട്
 world.farm_pets,sheep farm,വളർത്തുചെമ്മരിയാട്
 world.farm_pets,rooster,പൂവൻകോഴി
 world.farm_pets,duck,താറാവ്
-world.farm_pets,goose,അരയന്നം
+world.farm_pets,goose,വാത്ത
 world.farm_pets,pigeon,പ്രാവ്
 world.farm_pets,parrot,തത്ത
 world.farm_pets,fish pet,വളർത്തുമീൻ
@@ -1431,7 +1431,7 @@ world.farm_pets,lamb animal,ആട്ടിൻകുട്ടി
 world.farm_pets,pet food,വളർത്തുമൃഗ ഭക്ഷണം
 world.farm_pets,pet,വളർത്തുമൃഗം
 world.farm_pets,cage,കൂട്
-world.farm_pets,leash,ചങ്ങല
+world.farm_pets,leash,ലീഷ്
 world.birds_insects,bird,പക്ഷി
 world.birds_insects,eagle,കഴുകൻ
 world.birds_insects,owl,മൂങ്ങ
@@ -1464,9 +1464,9 @@ world.sea_life,octopus,നീരാളി
 world.sea_life,jellyfish,ജെല്ലിഫിഷ്
 world.sea_life,starfish,നക്ഷത്രമത്സ്യം
 world.sea_life,seahorse,കടൽക്കുതിര
-world.sea_life,crab animal,കടൽ ഞണ്ട്
-world.sea_life,lobster,വലിയ ചെമ്മീൻ
-world.sea_life,seal,നീർനായ
+world.sea_life,crab animal,ഞണ്ട്
+world.sea_life,lobster,ലോബ്സ്റ്റർ
+world.sea_life,seal,സീൽ
 world.sea_life,turtle sea,കടലാമ
 world.sea_life,clam,കക്ക
 world.sea_life,seaweed,കടൽപ്പായൽ
@@ -1569,7 +1569,7 @@ life.produce,apple,ആപ്പിൾ
 life.produce,banana,വാഴപ്പഴം
 life.produce,mango,മാമ്പഴം
 life.produce,watermelon,തണ്ണിമത്തൻ
-life.produce,melon,കസ്തൂരി തണ്ണിമത്തൻ
+life.produce,melon,മെലൺ
 life.produce,pear,പിയർ പഴം
 life.produce,peach,പീച്ച് പഴം
 life.produce,plum,പ്ലം പഴം
@@ -1589,12 +1589,12 @@ life.produce,okra,വെണ്ടക്ക
 life.produce,radish,മുള്ളങ്കി
 life.produce,beetroot,ബീറ്റ്റൂട്ട്
 life.produce,pumpkin,മത്തങ്ങ
-life.produce,lettuce,ചീര
+life.produce,lettuce,ലെറ്റൂസ്
 life.produce,coriander,മല്ലിയില
 life.produce,parsley,പാഴ്സ്ലി
 life.produce,mint,പുതിനയില
 life.produce,green chili,പച്ചമുളക്
-life.spices_grains,oil,പാചക എണ്ണ
+life.spices_grains,oil,എണ്ണ
 life.spices_grains,salt,ഉപ്പ്
 life.spices_grains,black pepper,കുരുമുളക്
 life.spices_grains,cumin,ജീരകം
@@ -1607,13 +1607,13 @@ life.spices_grains,lentils,പരിപ്പ് വർഗ്ഗങ്ങൾ
 life.spices_grains,chickpeas,കടല
 life.spices_grains,oats,ഓട്സ്
 life.spices_grains,semolina,റവ
-life.spices_grains,yeast,പുളിപ്പിക്കുന്ന മാവ്
+life.spices_grains,yeast,യീസ്റ്റ്
 life.spices_grains,baking powder,ബേക്കിംഗ് പൗഡർ
 life.spices_grains,sesame,എള്ള്
 life.spices_grains,saffron spice,കുങ്കുമപ്പൂവ്
 life.spices_grains,ginger root,ഇഞ്ചി
 life.spices_grains,garlic clove,വെളുത്തുള്ളി അല്ലി
-life.spices_grains,cooking oil,ശുദ്ധീകരിച്ച എണ്ണ
+life.spices_grains,cooking oil,പാചക എണ്ണ
 life.clothing,shirt,ഷർട്ട്
 life.clothing,trousers,പാന്റ്
 life.clothing,dress,ഉടുപ്പ്
@@ -1628,7 +1628,7 @@ life.clothing,boots,ബൂട്ട്സ്
 life.clothing,pocket,കീശ
 life.clothing,button,ബട്ടൺ
 life.clothing,zipper,സിപ്പ്
-life.clothing,sleeve,കൈ
+life.clothing,sleeve,കുപ്പായക്കൈ
 life.clothing,collar,കോളർ
 life.clothing,pajamas,ഉറക്ക വസ്ത്രം
 life.clothing,traditional dress,പരമ്പരാഗത വസ്ത്രം
@@ -1636,7 +1636,7 @@ life.clothing,headscarf,തലമുണ്ട്
 life.clothing,turban,തലപ്പാവ്
 life.clothing,cap,ചെറിയ തൊപ്പി
 life.clothing,raincoat,മഴക്കോട്ട്
-life.clothing,gloves clothing,തണുപ്പ് കയ്യുറ
+life.clothing,gloves clothing,കയ്യുറ
 life.clothing,umbrella,കുട
 life.clothing,uniform clothing,യൂണിഫോം വസ്ത്രം
 home.furniture,sofa bed,സോഫ ബെഡ്
@@ -1650,7 +1650,7 @@ home.furniture,screen divider,മറ
 home.house_rooms,dining room,ഊണുമുറി
 home.house_rooms,children's room,കുട്ടികളുടെ മുറി
 home.house_rooms,prayer room,പ്രാർത്ഥനാ മുറി
-home.house_rooms,terrace,തുറന്ന ടെറസ്
+home.house_rooms,terrace,ടെറസ്
 home.house_rooms,porch,കോലായ
 home.house_rooms,courtyard,വീട്ടുമുറ്റം
 home.house_rooms,pantry,സാധനം വയ്ക്കുന്ന മുറി
@@ -1659,7 +1659,7 @@ home.house_rooms,chimney,പുകക്കുഴൽ
 home.house_rooms,fence,വേലി
 home.tools_repair,paint,പെയിന്റ്
 home.tools_repair,paint roller,പെയിന്റ് റോളർ
-home.tools_repair,wire,വൈദ്യുതക്കമ്പി
+home.tools_repair,wire,കമ്പി
 home.tools_repair,pipe,കുഴൽ
 home.tools_repair,tap,പൈപ്പ്
 home.tools_repair,leak,ചോർച്ച
@@ -1716,18 +1716,18 @@ life.dairy_bakery,omelette,ഓംലെറ്റ്
 life.dairy_bakery,boiled egg,പുഴുങ്ങിയ മുട്ട
 life.dairy_bakery,fried egg,പൊരിച്ച മുട്ട
 life.dairy_bakery,whipped cream,അടിച്ച ക്രീം
-life.dairy_bakery,loaf,റൊട്ടിക്കഷണം
+life.dairy_bakery,loaf,ബ്രെഡ് ലോഫ്
 life.dairy_bakery,crumb,റൊട്ടിപ്പൊടി
 life.dairy_bakery,crust,റൊട്ടിയുടെ പുറംപാളി
 life.meat_fish,rice and chicken,ചോറും കോഴിയും
 life.meat_fish,fish curry,മീൻകറി
 life.meat_fish,chicken breast,കോഴിയുടെ നെഞ്ച്
-life.meat_fish,goat meat,ആടിറച്ചി കറി
+life.meat_fish,goat meat,ആടിറച്ചി
 life.meat_fish,sausage,സോസേജ്
-life.meat_fish,fresh meat,പച്ച ഇറച്ചി
+life.meat_fish,fresh meat,പുതിയ ഇറച്ചി
 life.meat_fish,fishing net,മീൻവല
 life.meat_fish,fishbone,മീൻമുള്ള്
-life.meat_fish,egg,കോഴിമുട്ട
+life.meat_fish,egg,മുട്ട
 life.restaurant,waitress,വിളമ്പുകാരി
 life.restaurant,buffet,ബുഫേ
 life.restaurant,fast food,ഫാസ്റ്റ് ഫുഡ്
@@ -1748,18 +1748,18 @@ life.personal_care,washing hair,തല കഴുകൽ
 life.personal_care,trimming nails,നഖം വെട്ടൽ
 life.personal_care,combing hair,മുടി ചീകൽ
 life.personal_care,ablution,വുദു
-life.personal_care,bathroom mirror,കുളിമുറി ചെറിയ കണ്ണാടി
+life.personal_care,bathroom mirror,കുളിമുറി കണ്ണാടി
 life.personal_care,bath towel,കുളി തോർത്ത്
 life.personal_care,hair dryer,മുടി ഉണക്കുന്ന യന്ത്രം
-life.personal_care,cream,ക്രീം പുരട്ടൽ
+life.personal_care,cream,ക്രീം
 life.personal_care,henna,മൈലാഞ്ചി
 life.personal_care,kohl,കൺമഷി
-life.personal_care,oil massage,എണ്ണ തേച്ചുകുളി
+life.personal_care,oil massage,എണ്ണ തിരുമ്മൽ
 life.medical,sick,രോഗിയായ
 life.medical,sore throat,തൊണ്ടവേദന
 life.medical,runny nose,മൂക്കൊലിപ്പ്
 life.medical,sneeze,തുമ്മൽ
-life.medical,dizzy,തലകറക്കം
+life.medical,dizzy,തലകറക്കമുള്ള
 life.medical,vomit,ഛർദ്ദി
 life.medical,diarrhea,വയറിളക്കം
 life.medical,rash,ചർമ്മത്തിലെ തടിപ്പ്
@@ -1767,18 +1767,18 @@ life.medical,swelling,വീക്കം
 life.medical,X-ray,എക്സ്-റേ
 life.medical,vaccination,വാക്സിനേഷൻ
 life.medical,eye drops,കണ്ണിൽ ഒഴിക്കുന്ന മരുന്ന്
-life.medical,cough syrup,ചുമ മരുന്ന്
+life.medical,cough syrup,ചുമ സിറപ്പ്
 life.medical,painkiller,വേദനസംഹാരി
 life.medical,ointment,തൈലം
 life.medical,wheelchair,ചക്രക്കസേര
-life.medical,crutches,ഊന്നുവടി
+life.medical,crutches,ക്രച്ചുകൾ
 life.medical,health,ആരോഗ്യം
 life.medical,rest,വിശ്രമം
 life.shopping,bargain,വിലപേശൽ
 life.shopping,sale,വിൽപ്പന കിഴിവ്
 life.shopping,brand,ബ്രാൻഡ്
 life.shopping,label,ലേബൽ
-life.shopping,fresh,പുതുപുത്തൻ
+life.shopping,fresh,പുതുമയുള്ള
 life.shopping,packet,പൊതി
 life.shopping,weigh,തൂക്കി നോക്കുക
 life.shopping,scale shop,കടയിലെ ത്രാസ്
@@ -1787,7 +1787,7 @@ life.shopping,fitting room,വസ്ത്രം മാറുന്ന മുറ
 life.shopping,return,തിരികെ നൽകുക
 life.shopping,refund,പണം തിരികെ
 life.shopping,online shopping,ഓൺലൈൻ ഷോപ്പിംഗ്
-life.shopping,delivery,വീട്ടിലെത്തിക്കൽ
+life.shopping,delivery,ഡെലിവറി
 life.shopping,order online,ഓൺലൈനായി ഓർഡർ ചെയ്യൽ
 life.shopping,shopping mall,ഷോപ്പിംഗ് മാൾ
 life.shopping,grocery store,പലചരക്ക് കട
@@ -1801,7 +1801,7 @@ life.hobbies,board game,ബോർഡ് ഗെയിം
 life.hobbies,carrom,കാരംസ്
 life.hobbies,ludo,ലൂഡോ
 life.hobbies,jigsaw,ജിഗ്‌സോ പസിൽ
-life.hobbies,embroidery,തുന്നൽപ്പണി
+life.hobbies,embroidery,ചിത്രത്തുന്നൽ
 life.hobbies,pottery,മൺപാത്ര നിർമ്മാണം
 life.hobbies,woodwork,മരപ്പണി
 life.hobbies,storytelling,കഥ പറച്ചിൽ

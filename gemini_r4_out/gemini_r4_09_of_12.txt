@@ -1,0 +1,163 @@
+PART 9 of 12
+
+# Task: write vocabulary translations (CSV file)
+
+Below is a CSV. Columns: `english`, `arabic`, `topic`, then one column per language code:
+- `pa` = Punjabi (Gurmukhi script, India)
+- `te` = Telugu
+- `mr` = Marathi
+- `ta` = Tamil
+- `kn` = Kannada
+- `gu` = Gujarati
+- `ml` = Malayalam
+- `uz` = Uzbek (Latin)
+- `kk` = Kazakh (Cyrillic)
+- `ne` = Nepali
+- `hy` = Armenian (Eastern)
+- `ka` = Georgian
+- `mn` = Mongolian (Cyrillic, Khalkha)
+
+The ENGLISH text is the source of truth. The `arabic` column is only a hint; if it disagrees with the English, ignore it and translate the English. `topic` tells you the domain (e.g. study.business, phrases.shop_price).
+
+## How to translate (important)
+- Do NOT translate word by word. Give the natural, correct word or expression a native speaker would really use for that meaning in that topic. Respect each language's own grammar, idioms, politeness level, word order, and natural collocations (e.g. a phrase like "i would like a return ticket" must sound like what a native says at a ticket counter).
+- Pick the right sense using `topic` (a "bank" in study.geography is a river bank, "bat" in sports is not the animal).
+- Use the everyday, common, modern standard word. Avoid rare, literary, dialectal, or machine-sounding forms. Established loanwords are fine when that is what native speakers really say.
+- If you are not sure the word or phrase is correct and natural, LEAVE THE CELL EMPTY. Never guess and never fill a similar but different meaning. An empty cell is better than a wrong one.
+
+## Rules (strict)
+0. Never give two different English words the same translation unless they are true synonyms; if only one fits, leave the other empty. Never use a question mark of any kind (including the Armenian mark ՞). Use only each language's own script: no Hebrew, Telugu, Latin letters inside other scripts.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+
+## OUTPUT FORMAT
+Return the completed table as a downloadable **CSV file** (UTF-8) named `gemini_r4_09_of_12_completed.csv`. If you cannot attach a file, output only one CSV code block.
+
+## The CSV to complete
+
+english,arabic,topic,pa,te,mr,ta,kn,gu,ml,uz,kk,ne,hy,ka,mn
+tall building,مبنى شاهق,world.shapes_sizes,,,,,,,,,,,,,
+black hole,ثقب أسود,world.space,,,,,,,,,,,,,
+gravity pull,جاذبية,world.space,,,,,,,,,,,,,
+moon landing,الهبوط على القمر,world.space,,,,,,,,,,,,,
+new moon,هلال جديد,world.space,,,,,,,,,,,,,
+solar system,المجموعة الشمسية,world.space,,,,,,,,,,,,,
+space station,محطة فضائية,world.space,,,,,,,,,,,,,
+sunrise sky,شروق الشمس,world.space,,,,,,,,,,,,,
+badminton game,ريشة طائرة,world.sports_fitness,,,,,,,,,,,,,
+cricket match,مباراة كريكيت,world.sports_fitness,,,,,,,,,,,,,
+football match,مباراة كرة قدم,world.sports_fitness,,,,,,,,,,,,,
+score a goal,يسجل هدفا,world.sports_fitness,,,,,,,,,,,,,
+skipping rope,حبل القفز,world.sports_fitness,,,,,,,,,,,,,
+table tennis,كرة الطاولة,world.sports_fitness,,,,,,,,,,,,,
+bus ticket,تذكرة حافلة,world.transport_travel,,,,,,,,,,,,,
+car repair,تصليح سيارة,world.transport_travel,,,,,,,,,,,,,
+driver's license,رخصة السواقة,world.transport_travel,,,,,,,,,,,,,
+flat tire,إطار مثقوب,world.transport_travel,,,,,,,,,,,,,
+petrol pump,مضخة وقود,world.transport_travel,,,,,,,,,,,,,
+road trip,رحلة برية,world.transport_travel,,,,,,,,,,,,,
+timetable train,جدول المواعيد,world.transport_travel,,,,,,,,,,,,,
+traffic jam,ازدحام مروري,world.transport_travel,,,,,,,,,,,,,
+train ticket,تذكرة قطار,world.transport_travel,,,,,,,,,,,,,
+battery car,بطارية السيارة,world.vehicles,,,,,,,,,,,,,
+boarding,صعود الطائرة,world.vehicles,,,,,,,,,,,,,
+electric car,سيارة كهربائية,world.vehicles,,,,,,,,,,,,,
+fire truck,سيارة إطفاء,world.vehicles,,,,,,,,,,,,,
+mirror car,مرآة السيارة,world.vehicles,,,,,,,,,,,,,
+police car,سيارة شرطة,world.vehicles,,,,,,,,,,,,,
+spare tire,إطار احتياطي,world.vehicles,,,,,,,,,,,,,
+boat trip,رحلة قارب,world.water_sea,,,,,,,,,,,,,
+ocean wave,موجة محيط,world.water_sea,,,,,,,,,,,,,
+port city,مدينة ساحلية,world.water_sea,,,,,,,,,,,,,
+river mouth,مصب النهر,world.water_sea,,,,,,,,,,,,,
+sea breeze,نسيم البحر,world.water_sea,,,,,,,,,,,,,
+sea level,مستوى سطح البحر,world.water_sea,,,,,,,,,,,,,
+swimming sea,سباحة بحرية,world.water_sea,,,,,,,,,,,,,
+meerkat,ميركات,world.wild_animals,,,,,,,,,,,,,
+polar bear,دب قطبي,world.wild_animals,,,,,,,,,,,,,
+sloth,كسلان,world.wild_animals,,,,,,,,,,,,,
+desk drawer,درج المكتب,world.workplace_tools,,,,,,,,,,,,,
+hard hat,خوذة أمان,world.workplace_tools,,,,,,,,,,,,,
+ladder tool,سلم عمل,world.workplace_tools,,,,,,,,,,,,,
+tool kit,عدة أدوات,world.workplace_tools,,,,,,,,,,,,,
+work boots,حذاء عمل,world.workplace_tools,,,,,,,,,,,,,
+work gloves,قفازات عمل,world.workplace_tools,,,,,,,,,,,,,
+could you call me back,هل يمكنك الاتصال بي لاحقًا,phrases.call,,,,,,,,SKIP,,,,,
+could you call me back later,هل يمكنك الاتصال بي لاحقا,phrases.call,,,,,,,,SKIP,,,,,
+could you tell him i called,هل يمكنك إخباره أنني اتصلت,phrases.call,,,,,,,,SKIP,,,,,
+hello who is this,مرحبًا من المتحدث,phrases.call,,,,,,,,SKIP,,,,,
+"hold on a moment, please",لحظة من فضلك,phrases.call,,,,,,,,SKIP,,,,,
+i am calling about,أتصل بخصوص,phrases.call,,,,,,,,SKIP,,,,,
+i am calling about my booking,أتصل بخصوص حجزي,phrases.call,,,,,,,,SKIP,,,,,
+i can barely hear you,بالكاد أسمعك,phrases.call,,,,,,,,SKIP,,,,,
+i cannot hear you well,لا أسمعك جيدًا,phrases.call,,,,,,,,SKIP,,,,,
+i cannot talk right now,لا أستطيع الكلام الآن,phrases.call,,,,,,,,SKIP,,,,,
+fancy,فاخر,study.adjectives,,,,,,,,,,SKIP,,,
+vacancy,وظيفة شاغرة,study.business,,,,SKIP,,,,,,,,,
+malware,برمجية خبيثة,study.computing,,,,SKIP,,,,,,,,,
+username,اسم المستخدم,study.computing,,,,SKIP,,,,,,,,,
+tuition,دروس خصوصية,study.exams_study,,,,,,,,,,SKIP,,,
+sequel,جزء ثانٍ,study.media_news,,,,SKIP,,,,,,,,,
+share,مشاركة,study.media_news,,,,SKIP,,,,,,,,,
+along,على طول,study.prepositions,,,,SKIP,,,,,,,,,
+ounce,أونصة,study.quantities,,,,SKIP,,,,,,,,,
+ourselves,أنفسنا,study.questions_pron,,,,SKIP,,,,,,,,,
+somebody,شخص ما,study.questions_pron,,,,SKIP,,,,,,,,,
+theirs,لهم,study.questions_pron,,,,SKIP,,,,,,,,,
+themselves,أنفسهم,study.questions_pron,,,,SKIP,,,,,,,,,
+yourself,نفسك,study.questions_pron,,,,SKIP,,,,,,,,,
+freezing,تجمد,study.science_lab,,,,SKIP,,,,,,,,,
+melting,انصهار,study.science_lab,,,,SKIP,,,,,,,,,
+calculus,التفاضل والتكامل,study.subjects,,,,SKIP,,,,,,,,,
+afford,يستطيع تحمل كلفة,study.verbs_daily,,,,,,SKIP,,,,,,,
+claim,يدعي,study.verbs_daily,,,,SKIP,,,,,,,,,
+consume,يستهلك,study.verbs_daily,,,,SKIP,,,,,,,,,
+dodge,يتفادى,study.verbs_daily,,,,,,,,,,SKIP,,,
+enable,يمكّن,study.verbs_daily,,,,SKIP,,,,,,,,,
+impress,يبهر,study.verbs_daily,,,,SKIP,,,,,,,,,
+involve,يشمل,study.verbs_daily,,,,SKIP,,,,,,,,,
+justify,يبرر,study.verbs_daily,,,,SKIP,,,,,,,,,
+lack,افتقر,study.verbs_daily,,,,,,,,,,,,SKIP,
+modify,يعدل,study.verbs_daily,,,,SKIP,,,,,,,,,
+motivate,يحفز,study.verbs_daily,,,,SKIP,,,,,,,,,
+navigate,يتنقل,study.verbs_daily,,,,SKIP,,,,,,,,,
+nod,يومئ,study.verbs_daily,,,,SKIP,,,,,,,,,
+overcome,يتغلب,study.verbs_daily,,,,SKIP,,,,,,,,,
+pretend,يتظاهر,study.verbs_daily,,,,SKIP,,,,,,,,,
+propose,يقترح,study.verbs_daily,,,,SKIP,,,,,,,,,
+react,يتفاعل,study.verbs_daily,,,,SKIP,,,,,,,,,
+rent,أجّر,study.verbs_daily,,,,,,,,,,,,SKIP,
+represent,يمثل,study.verbs_daily,,,,SKIP,,,,,,,,,
+request,يطلب,study.verbs_daily,,,,SKIP,,,,,,,,,
+sigh,يتنهد,study.verbs_daily,,,,SKIP,,,,,,,,,
+squint,حدق بعينين ضيقتين,study.verbs_daily,,,,,,,,,,,,SKIP,
+suggest,يقترح,study.verbs_daily,,,,SKIP,,,,,,,,,
+witness,يشهد,study.verbs_daily,,,,SKIP,,,,,,,,,
+admire,يعجب,study.verbs_mind,,,,SKIP,,,,,,,,,
+predict,يتنبأ,study.verbs_mind,,,,SKIP,,,,,,,,,
+surprise,يفاجئ,study.verbs_mind,,,,SKIP,,,,,,,,,
+jay,قيق,world.birds_insects,,,,,,,,,,,,SKIP,
+mite,عث,world.birds_insects,,,,,,,,,,,,SKIP,
+flyover,جسر علوي,world.city_directions,,,,SKIP,,,,,,,,,
+underpass,نفق مشاة,world.city_directions,,,,SKIP,,,,,,,,,
+thing,شيء,world.common_01,,,,,,,,,,SKIP,,,
+cursor,مؤشر,world.environment,,,,,,,,,,SKIP,,,
+ecosystem,نظام بيئي,world.environment,,,,SKIP,,,,,,,,,
+landfill,مكب نفايات,world.environment,,,,SKIP,,,,,,,,,
+sleet,مطر متجمد,world.environment,SKIP,,,,,,,,,,,,
+wholesaler,تاجر جملة,world.materials_shop,,,,SKIP,,,,,,,,,
+sandstorm,عاصفة رملية,world.nature_weather,,,,SKIP,,,,,,,,,
+evacuation,إخلاء,world.safety,,,,SKIP,,,,,,,,,
+stingray,رعاد,world.sea_life,,,,SKIP,,,,,,,,,
+destination point,وجهة,world.transport_travel,,,,,,,,,SKIP,,,,
+toll,رسوم الطريق,world.transport_travel,,,,SKIP,,,,,,,,,
+baggage,أمتعة,world.vehicles,,,,SKIP,,,,,,,,,
+voyage,رحلة بحرية,world.vehicles,,,,SKIP,,,,,,,,,
+shipwreck,حطام سفينة,world.water_sea,,,,SKIP,,,,,,,,,
+platypus,منقار البط,world.wild_animals,,,,,,,,,,,,SKIP,
+ledger,دفتر حسابات,world.workplace_tools,,,,SKIP,,,,,,,,,

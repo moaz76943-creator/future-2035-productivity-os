@@ -9,16 +9,16 @@ home.furniture,desk,ਲਿਖਣ ਵਾਲਾ ਮੇਜ਼
 home.furniture,drawer,ਦਰਾਜ਼
 home.furniture,stool,ਸਟੂਲ
 home.furniture,armchair,ਆਰਾਮ ਕੁਰਸੀ
-home.furniture,cabinet,ਕੱਪਬੋਰਡ
+home.furniture,cabinet,ਕੈਬਨਿਟ
 home.furniture,shelf,ਛੱਜਾ
 home.furniture,dining table,ਖਾਣ ਵਾਲਾ ਮੇਜ਼
 home.furniture,coffee table,ਵਿਚਕਾਰਲਾ ਮੇਜ਼
 home.furniture,mirror,ਸ਼ੀਸ਼ਾ
 home.furniture,carpet,ਗਲੀਚਾ
 home.furniture,curtain,ਪਰਦਾ
-home.furniture,cushion,ਸਰ੍ਹਾਣਾ
+home.furniture,cushion,ਗੱਦੀ
 home.furniture,bench,ਬੈਂਚ
-home.furniture,cupboard,ਰਸੋਈ ਦੀ ਅਲਮਾਰੀ
+home.furniture,cupboard,ਕੱਪਬੋਰਡ
 home.furniture,crib,ਪੰਘੂੜਾ
 home.furniture,hanger,ਕੱਪੜੇ ਟੰਗਣ ਵਾਲਾ ਹੈਂਗਰ
 home.furniture,shoe rack,ਜੁੱਤੀਆਂ ਦੀ ਰੈਕ
@@ -40,9 +40,9 @@ home.house_rooms,yard,ਵਿਹੜਾ
 home.house_rooms,garden,ਬਾਗ਼
 home.house_rooms,guest room,ਮਹਿਮਾਨ ਕਮਰਾ
 home.house_rooms,study room,ਪੜ੍ਹਾਈ ਦਾ ਕਮਰਾ
-home.house_rooms,storeroom,ਸਟੋਰ
+home.house_rooms,storeroom,ਭੰਡਾਰ ਕਮਰਾ
 home.house_rooms,laundry room,ਕੱਪੜੇ ਧੋਣ ਵਾਲਾ ਕਮਰਾ
-home.house_rooms,entrance,ਦਾਖ਼ਲਾ
+home.house_rooms,entrance,ਪ੍ਰਵੇਸ਼ ਦੁਆਰ
 home.house_rooms,ceiling,ਛੱਤ ਅੰਦਰਲੀ
 home.house_rooms,floor,ਫ਼ਰਸ਼
 home.house_rooms,wall,ਕੰਧ
@@ -61,11 +61,11 @@ home.tools_repair,ladder,ਪੌੜੀ
 home.tools_repair,toolbox,ਸੰਦਾਂ ਦਾ ਡੱਬਾ
 home.tools_repair,tape measure,ਫ਼ੀਤਾ
 home.tools_repair,glue,ਗੂੰਦ
-home.tools_repair,paintbrush,ਬੁਰਸ਼
+home.tools_repair,paintbrush,ਰੰਗ ਕਰਨ ਵਾਲਾ ਬੁਰਸ਼
 home.tools_repair,sandpaper,ਰੇਗਮਾਲ
 home.tools_repair,spirit level,ਲੈਵਲ
 home.tools_repair,flashlight,ਟਾਰਚ
-home.tools_repair,extension cord,ਲੰਮੀ ਤਾਰ
+home.tools_repair,extension cord,ਐਕਸਟੈਂਸ਼ਨ ਤਾਰ
 home.tools_repair,spanner,ਸਪੈਨਰ
 home.tools_repair,chisel,ਛੀਨੀ
 home.tools_repair,shovel,ਬੇਲਚਾ
@@ -116,15 +116,15 @@ home.bedding_laundry,folded clothes,ਤਹਿ ਕੀਤੇ ਕੱਪੜੇ
 home.bedding_laundry,bed cover,ਮੰਜੇ ਦੀ ਚਾਦਰ
 home.bedding_laundry,prayer mat,ਜਾਨਮਾਜ਼
 home.cooking_tools,pot,ਪਤੀਲਾ
-home.cooking_tools,pan,ਤਵਾ
-home.cooking_tools,frying pan,ਕੜਾਹੀ
+home.cooking_tools,pan,ਪੈਨ
+home.cooking_tools,frying pan,ਫਰਾਈ ਪੈਨ
 home.cooking_tools,kettle,ਕੇਤਲੀ
 home.cooking_tools,ladle,ਕੜਛੀ
-home.cooking_tools,spatula,ਝਾਰਾ
-home.cooking_tools,whisk,ਮਧਾਣੀ
+home.cooking_tools,spatula,ਸਪੈਚੁਲਾ
+home.cooking_tools,whisk,ਫੈਂਟਣ ਵਾਲਾ ਔਜ਼ਾਰ
 home.cooking_tools,grater,ਕੱਦੂਕਸ
-home.cooking_tools,colander,ਛਾਣਨੀ
-home.cooking_tools,cutting board,ਚੌਕੀ
+home.cooking_tools,colander,ਪਾਣੀ ਨਿਚੋੜਨ ਵਾਲੀ ਛਾਣਨੀ
+home.cooking_tools,cutting board,ਕੱਟਣ ਵਾਲਾ ਫੱਟਾ
 home.cooking_tools,rolling pin,ਵੇਲਣਾ
 home.cooking_tools,measuring cup,ਮਾਪਣ ਵਾਲਾ ਕੱਪ
 home.cooking_tools,pressure cooker,ਪ੍ਰੈਸ਼ਰ ਕੁੱਕਰ
@@ -134,9 +134,9 @@ home.cooking_tools,peeler,ਛਿੱਲਣ ਵਾਲਾ ਔਜ਼ਾਰ
 home.cooking_tools,baking tray,ਬੇਕਿੰਗ ਟ੍ਰੇ
 home.cooking_tools,lid,ਢੱਕਣ
 home.cooking_tools,mortar and pestle,ਇਮਾਮਦਸਤਾ
-home.cooking_tools,oven mitt,ਓਵਨ ਦੇ ਦਸਤਾਨੇ
+home.cooking_tools,oven mitt,ਓਵਨ ਦਾ ਦਸਤਾਨਾ
 home.cooking_tools,blender,ਬਲੈਂਡਰ
-home.cooking_tools,strainer,ਛਾਣਨੀ ਛੋਟੀ
+home.cooking_tools,strainer,ਛਾਣਨੀ
 home.cooking_tools,apron,ਐਪਰਨ
 home.doors_windows,door,ਦਰਵਾਜ਼ਾ
 home.doors_windows,window,ਖਿੜਕੀ
@@ -148,7 +148,7 @@ home.doors_windows,hinge,ਕਬਜ਼ਾ
 home.doors_windows,gate,ਫਾਟਕ
 home.doors_windows,glass,ਸ਼ੀਸ਼ਾ ਕੱਚ ਦਾ
 home.doors_windows,curtain rod,ਪਰਦੇ ਦਾ ਡੰਡਾ
-home.doors_windows,shutter,ਬਾਰੀ
+home.doors_windows,shutter,ਸ਼ਟਰ
 home.doors_windows,doorway,ਦਰਵਾਜ਼ੇ ਦਾ ਖੁੱਲ੍ਹਾ ਹਿੱਸਾ
 home.doors_windows,frame,ਚੌਖਟਾ
 home.doors_windows,screen door,ਜਾਲੀਦਾਰ ਦਰਵਾਜ਼ਾ
@@ -164,13 +164,13 @@ home.decor_light,vase,ਗੁਲਦਾਨ
 home.decor_light,picture frame,ਤਸਵੀਰ ਦਾ ਫ਼੍ਰੇਮ
 home.decor_light,painting,ਚਿੱਤਰ
 home.decor_light,wallpaper,ਕੰਧ ਦਾ ਕਾਗ਼ਜ਼
-home.decor_light,clock,ਕੰਧ ਘੜੀ
+home.decor_light,clock,ਘੜੀ
 home.decor_light,rug,ਛੋਟਾ ਗਲੀਚਾ
 home.decor_light,flower pot,ਫੁੱਲਾਂ ਦਾ ਗਮਲਾ
 home.decor_light,night light,ਰਾਤ ਦੀ ਬੱਤੀ
 home.decor_light,lantern,ਲਾਲਟੈਨ
 home.decor_light,shade,ਦੀਵੇ ਦਾ ਢੱਕਣ
-home.decor_light,ornament,ਸਜਾਵਟ
+home.decor_light,ornament,ਸਜਾਵਟੀ ਵਸਤੂ
 home.decor_light,sunlight,ਧੁੱਪ
 home.decor_light,shadow,ਪਰਛਾਵਾਂ
 home.decor_light,bright,ਚਮਕਦਾਰ
@@ -184,14 +184,14 @@ life.drinks,lemonade,ਸ਼ਿਕੰਜਵੀ
 life.drinks,orange juice,ਸੰਤਰੇ ਦਾ ਰਸ
 life.drinks,apple juice,ਸੇਬ ਦਾ ਰਸ
 life.drinks,mineral water,ਖਣਿਜ ਪਾਣੀ
-life.drinks,sparkling water,ਸੋਡਾ
-life.drinks,soda,ਠੰਢਾ ਪੀਣ
+life.drinks,sparkling water,ਸੋਡਾ ਵਾਲਾ ਪਾਣੀ
+life.drinks,soda,ਸੋਡਾ
 life.drinks,smoothie,ਸਮੂਦੀ
 life.drinks,milkshake,ਮਿਲਕਸ਼ੇਕ
 life.drinks,green tea,ਹਰੀ ਚਾਹ
 life.drinks,mint tea,ਪੁਦੀਨੇ ਦੀ ਚਾਹ
 life.drinks,hot chocolate,ਗਰਮ ਚਾਕਲੇਟ
-life.drinks,buttermilk,ਲੱਸੀ
+life.drinks,buttermilk,ਛਾਛ
 life.drinks,yogurt drink,ਦਹੀਂ ਦਾ ਪੀਣ
 life.drinks,coconut water,ਨਾਰੀਅਲ ਪਾਣੀ
 life.drinks,pomegranate juice,ਅਨਾਰ ਦਾ ਰਸ
@@ -200,7 +200,7 @@ life.drinks,ice,ਬਰਫ਼
 life.drinks,cold drink,ਠੰਢਾ ਪੇਅ
 life.drinks,hot drink,ਗਰਮ ਪੇਅ
 life.drinks,thirsty,ਪਿਆਸਾ
-life.dairy_bakery,bread,ਰੋਟੀ
+life.dairy_bakery,bread,ਡਬਲ ਰੋਟੀ
 life.dairy_bakery,butter,ਮੱਖਣ
 life.dairy_bakery,cheese,ਚੀਜ਼
 life.dairy_bakery,yogurt,ਦਹੀਂ
@@ -221,7 +221,7 @@ life.dairy_bakery,fresh cheese,ਤਾਜ਼ਾ ਪਨੀਰ
 life.dairy_bakery,ghee,ਘਿਓ
 life.dairy_bakery,cream cheese,ਕ੍ਰੀਮ ਚੀਜ਼
 life.dairy_bakery,sliced bread,ਕੱਟੀ ਹੋਈ ਡਬਲ ਰੋਟੀ
-life.dairy_bakery,whole wheat bread,ਕਣਕ ਦੀ ਡਬਲ ਰੋਟੀ
+life.dairy_bakery,whole wheat bread,ਸਾਬਤ ਕਣਕ ਦੀ ਡਬਲ ਰੋਟੀ
 life.dairy_bakery,egg,ਆਂਡਾ
 life.dairy_bakery,baked,ਭੁੰਨਿਆ ਹੋਇਆ
 life.meat_fish,chicken,ਮੁਰਗ਼ੀ
@@ -233,7 +233,7 @@ life.meat_fish,shrimp,ਝੀਂਗਾ
 life.meat_fish,tuna,ਟੂਨਾ
 life.meat_fish,salmon,ਸੈਲਮਨ
 life.meat_fish,minced meat,ਕੀਮਾ
-life.meat_fish,meatball,ਕੋਫ਼ਤੇ
+life.meat_fish,meatball,ਕੋਫ਼ਤਾ
 life.meat_fish,kebab,ਕਬਾਬ
 life.meat_fish,grilled chicken,ਭੁੰਨੀ ਮੁਰਗ਼ੀ
 life.meat_fish,roast,ਭੁੰਨਿਆ ਮਾਸ
@@ -242,14 +242,14 @@ life.meat_fish,liver,ਕਲੇਜੀ
 life.meat_fish,turkey,ਟਰਕੀ
 life.meat_fish,sardine,ਸਾਰਡੀਨ
 life.meat_fish,crab,ਕੇਕੜਾ
-life.meat_fish,fish fillet,ਮੱਛੀ ਦਾ ਟੁਕੜਾ
+life.meat_fish,fish fillet,ਬਿਨਾਂ ਹੱਡੀ ਵਾਲਾ ਮੱਛੀ ਦਾ ਟੁਕੜਾ
 life.meat_fish,bone broth,ਹੱਡੀਆਂ ਦਾ ਸੂਪ
 life.meat_fish,halal meat,ਹਲਾਲ ਮਾਸ
 life.meat_fish,fresh fish,ਤਾਜ਼ੀ ਮੱਛੀ
 life.meat_fish,frozen meat,ਜੰਮਿਆ ਹੋਇਆ ਮਾਸ
 life.meat_fish,butcher,ਕਸਾਈ
 life.sweets_snacks,chocolate,ਚਾਕਲੇਟ
-life.sweets_snacks,candy,ਟੌਫ਼ੀ
+life.sweets_snacks,candy,ਕੈਂਡੀ
 life.sweets_snacks,ice cream,ਆਈਸਕ੍ਰੀਮ
 life.sweets_snacks,cookie,ਮਿੱਠਾ ਬਿਸਕੁਟ
 life.sweets_snacks,chips,ਚਿਪਸ
@@ -278,7 +278,7 @@ life.cooking_methods,fry,ਤਲਣਾ
 life.cooking_methods,bake,ਸੇਕਣਾ
 life.cooking_methods,grill,ਭੁੰਨਣਾ
 life.cooking_methods,steam,ਭਾਫ਼ ਵਿੱਚ ਪਕਾਉਣਾ
-life.cooking_methods,roast,ਤੜਕਾ ਲਾਉਣਾ
+life.cooking_methods,roast,ਰੋਸਟ ਕਰਨਾ
 life.cooking_methods,stir,ਹਿਲਾਉਣਾ
 life.cooking_methods,chop,ਕੱਟਣਾ
 life.cooking_methods,slice,ਫਾੜੀਆਂ ਕਰਨਾ
@@ -308,8 +308,8 @@ life.restaurant,lunch,ਦੁਪਹਿਰ ਦਾ ਖਾਣਾ
 life.restaurant,dinner,ਰਾਤ ਦਾ ਖਾਣਾ
 life.restaurant,starter,ਸ਼ੁਰੂਆਤੀ ਪਕਵਾਨ
 life.restaurant,main course,ਮੁੱਖ ਪਕਵਾਨ
-life.restaurant,tip,ਇਨਾਮ ਰਕਮ
-life.restaurant,napkin,ਰੁਮਾਲ
+life.restaurant,tip,ਬਖ਼ਸ਼ੀਸ਼
+life.restaurant,napkin,ਨੈਪਕਿਨ
 life.restaurant,plate,ਥਾਲੀ
 life.restaurant,fork,ਕਾਂਟਾ
 life.restaurant,spoon,ਚਮਚਾ
@@ -321,7 +321,7 @@ life.restaurant,delicious,ਸੁਆਦਲਾ
 life.restaurant,hungry,ਭੁੱਖਾ
 life.restaurant,full,ਰੱਜਿਆ ਹੋਇਆ
 life.restaurant,takeaway,ਬੰਨ੍ਹਵਾ ਕੇ ਲੈ ਜਾਣ ਵਾਲਾ ਖਾਣਾ
-life.restaurant,chef,ਰਸੋਈਆ
+life.restaurant,chef,ਸ਼ੈੱਫ
 life.personal_care,soap,ਸਾਬਣ
 life.personal_care,shampoo,ਸ਼ੈਂਪੂ
 life.personal_care,toothbrush,ਦੰਦਾਂ ਦਾ ਬੁਰਸ਼
@@ -439,23 +439,23 @@ life.shopping,change,ਬਾਕੀ ਪੈਸੇ
 life.shopping,expensive,ਮਹਿੰਗਾ
 life.shopping,cheap,ਸਸਤਾ
 life.shopping,size,ਨਾਪ
-life.shopping,fit,ਮੇਲ ਖਾਣਾ
+life.shopping,fit,ਪੂਰਾ ਆਉਣਾ
 life.shopping,bag,ਥੈਲਾ
 life.shopping,shopping list,ਖ਼ਰੀਦਦਾਰੀ ਦੀ ਸੂਚੀ
 life.shopping,open,ਖੁੱਲ੍ਹਾ
 life.shopping,closed,ਬੰਦ
 life.hobbies,reading,ਪੜ੍ਹਨਾ ਸ਼ੌਕ
-life.hobbies,drawing,ਰੇਖਾ-ਚਿੱਤਰ
+life.hobbies,drawing,ਸਕੈਚ ਬਣਾਉਣਾ
 life.hobbies,painting,ਚਿੱਤਰਕਾਰੀ
 life.hobbies,photography,ਫ਼ੋਟੋਗ੍ਰਾਫ਼ੀ
 life.hobbies,gardening,ਬਾਗ਼ਬਾਨੀ
-life.hobbies,cooking,ਰਸੋਈ ਦਾ ਸ਼ੌਕ
+life.hobbies,cooking,ਖਾਣਾ ਪਕਾਉਣਾ
 life.hobbies,fishing,ਮੱਛੀਆਂ ਫੜਨਾ
 life.hobbies,hiking,ਪੈਦਲ ਯਾਤਰਾ
 life.hobbies,cycling,ਸਾਈਕਲ ਚਲਾਉਣਾ
 life.hobbies,swimming,ਤੈਰਾਕੀ
 life.hobbies,chess,ਸ਼ਤਰੰਜ
-life.hobbies,puzzle,ਬੁਝਾਰਤ
+life.hobbies,puzzle,ਪਹੇਲੀ
 life.hobbies,collecting,ਇਕੱਠਾ ਕਰਨਾ
 life.hobbies,knitting,ਬੁਣਾਈ
 life.hobbies,sewing,ਸਿਲਾਈ
@@ -466,19 +466,19 @@ life.hobbies,camping,ਤੰਬੂ ਲਾ ਕੇ ਰਹਿਣਾ
 life.hobbies,football,ਫੁੱਟਬਾਲ
 life.hobbies,cricket,ਕ੍ਰਿਕਟ
 life.hobbies,badminton,ਬੈਡਮਿੰਟਨ
-life.hobbies,volunteering,ਸੇਵਾ
+life.hobbies,volunteering,ਸਵੈਇੱਛਕ ਸੇਵਾ
 life.hobbies,learning,ਸਿੱਖਣਾ
 life.kids_play,toy,ਖਿਡੌਣਾ
 life.kids_play,ball,ਗੇਂਦ
 life.kids_play,doll,ਗੁੱਡੀ
-life.kids_play,puzzle piece,ਬੁਝਾਰਤ ਦਾ ਟੁਕੜਾ
+life.kids_play,puzzle piece,ਪਹੇਲੀ ਦਾ ਟੁਕੜਾ
 life.kids_play,building blocks,ਜੋੜਨ ਵਾਲੇ ਬਲਾਕ
 life.kids_play,slide,ਤਿਲਕਣੀ
 life.kids_play,swing,ਝੂਲਾ
 life.kids_play,playground,ਖੇਡ ਦਾ ਮੈਦਾਨ
 life.kids_play,kite,ਪਤੰਗ
 life.kids_play,balloon,ਗੁਬਾਰਾ
-life.kids_play,crayon,ਰੰਗੀਨ ਮੋਮ
+life.kids_play,crayon,ਮੋਮੀ ਰੰਗ
 life.kids_play,coloring book,ਰੰਗ ਭਰਨ ਵਾਲੀ ਕਿਤਾਬ
 life.kids_play,story,ਕਹਾਣੀ
 life.kids_play,hide and seek,ਲੁਕਣਮੀਟੀ
@@ -499,7 +499,7 @@ life.appearance,strong,ਤਾਕਤਵਰ
 life.appearance,young,ਜਵਾਨ
 life.appearance,old,ਬਜ਼ੁਰਗ
 life.appearance,beautiful,ਸੋਹਣਾ
-life.appearance,handsome,ਸੁੰਦਰ ਮਰਦ
+life.appearance,handsome,ਸੁਨੱਖਾ
 life.appearance,neat,ਸਲੀਕੇ ਵਾਲਾ
 life.appearance,black hair,ਕਾਲੇ ਵਾਲ
 life.appearance,long hair,ਲੰਮੇ ਵਾਲ
@@ -508,9 +508,9 @@ life.appearance,brown eyes,ਭੂਰੀਆਂ ਅੱਖਾਂ
 life.appearance,smile,ਮੁਸਕਰਾਹਟ
 life.appearance,glasses,ਐਨਕ
 life.appearance,hat,ਟੋਪੀ
-life.appearance,scarf,ਮਫ਼ਲਰ
+life.appearance,scarf,ਸਕਾਰਫ਼
 life.appearance,clean clothes,ਸਾਫ਼ ਕੱਪੜੇ
-life.appearance,pale,ਪੀਲਾ ਚਿਹਰਾ
+life.appearance,pale,ਫਿੱਕਾ
 life.appearance,tanned,ਧੁੱਪ ਨਾਲ ਸਾਂਵਲਾ
 life.appearance,wrinkle,ਝੁਰੜੀ
 life.appearance,face,ਚਿਹਰਾ
@@ -540,7 +540,7 @@ life.senses,bright light,ਤੇਜ਼ ਰੌਸ਼ਨੀ
 life.senses,sound,ਆਵਾਜ਼
 life.senses,color,ਰੰਗ
 life.senses,blurry,ਧੁੰਦਲਾ
-study.subjects,mathematics,ਹਿਸਾਬ
+study.subjects,mathematics,ਗਣਿਤ
 study.subjects,science,ਵਿਗਿਆਨ
 study.subjects,physics,ਭੌਤਿਕ ਵਿਗਿਆਨ
 study.subjects,chemistry,ਰਸਾਇਣ ਵਿਗਿਆਨ
@@ -561,10 +561,10 @@ study.subjects,engineering,ਇੰਜੀਨੀਅਰਿੰਗ
 study.subjects,law,ਕਾਨੂੰਨ
 study.subjects,astronomy,ਖਗੋਲ ਵਿਗਿਆਨ
 study.subjects,handwriting,ਲਿਖਾਈ
-study.subjects,reading,ਪੜ੍ਹਨ ਦੀ ਜਮਾਤ
-study.subjects,spelling,ਸ਼ੁੱਧ ਲਿਖਾਈ
+study.subjects,reading,ਪੜ੍ਹਨਾ
+study.subjects,spelling,ਹਿੱਜੇ
 study.subjects,subject,ਵਿਸ਼ਾ
-study.math,number,ਅੰਕ
+study.math,number,ਸੰਖਿਆ
 study.math,addition,ਜੋੜ
 study.math,subtraction,ਘਟਾਓ
 study.math,multiplication,ਗੁਣਾ
@@ -604,7 +604,7 @@ study.science_lab,temperature,ਤਾਪਮਾਨ
 study.science_lab,measurement,ਮਾਪ
 study.science_lab,scale,ਤੱਕੜੀ
 study.science_lab,result,ਨਤੀਜਾ
-study.science_lab,hypothesis,ਕਲਪਨਾ ਪਰਿਕਲਪਨਾ
+study.science_lab,hypothesis,ਪਰਿਕਲਪਨਾ
 study.science_lab,observation,ਨਿਰੀਖਣ
 study.science_lab,liquid,ਤਰਲ
 study.science_lab,solid,ਠੋਸ
@@ -665,7 +665,7 @@ study.adverbs,never,ਕਦੇ ਨਹੀਂ
 study.adverbs,sometimes,ਕਦੇ-ਕਦੇ
 study.adverbs,often,ਅਕਸਰ
 study.adverbs,usually,ਆਮ ਤੌਰ ਤੇ
-study.adverbs,rarely,ਬਹੁਤ ਘੱਟ
+study.adverbs,rarely,ਕਦੇ-ਕਦਾਈਂ
 study.adverbs,now,ਹੁਣ
 study.adverbs,soon,ਛੇਤੀ ਹੀ
 study.adverbs,already,ਪਹਿਲਾਂ ਹੀ
@@ -700,13 +700,13 @@ study.prepositions,outside,ਬਾਹਰ
 study.prepositions,with,ਨਾਲ
 study.prepositions,without,ਬਿਨਾਂ
 study.prepositions,from,ਤੋਂ
-study.prepositions,to,ਤੱਕ
+study.prepositions,to,ਨੂੰ
 study.prepositions,for,ਵਾਸਤੇ
 study.prepositions,about,ਬਾਰੇ
 study.prepositions,before,ਪਹਿਲਾਂ
 study.prepositions,after,ਬਾਅਦ
 study.prepositions,during,ਦੌਰਾਨ
-study.prepositions,until,ਜਦੋਂ ਤੱਕ
+study.prepositions,until,ਤੱਕ
 study.prepositions,across,ਪਾਰ
 study.prepositions,through,ਵਿੱਚੋਂ ਦੀ
 study.prepositions,towards,ਵੱਲ
@@ -733,7 +733,7 @@ study.verbs_motion,fly,ਉੱਡਣਾ
 study.verbs_motion,swim,ਤੈਰਨਾ
 study.verbs_motion,ride,ਸਵਾਰੀ ਕਰਨਾ
 study.verbs_motion,drive,ਗੱਡੀ ਚਲਾਉਣਾ
-study.verbs_motion,carry,ਚੁੱਕਣਾ
+study.verbs_motion,carry,ਚੁੱਕ ਕੇ ਲੈ ਜਾਣਾ
 study.verbs_motion,push,ਧੱਕਣਾ
 study.verbs_motion,pull,ਖਿੱਚਣਾ
 study.verbs_mind,think,ਸੋਚਣਾ
@@ -745,7 +745,7 @@ study.verbs_mind,believe,ਯਕੀਨ ਕਰਨਾ
 study.verbs_mind,decide,ਫ਼ੈਸਲਾ ਕਰਨਾ
 study.verbs_mind,imagine,ਕਲਪਨਾ ਕਰਨਾ
 study.verbs_mind,learn,ਸਿੱਖਣਾ
-study.verbs_mind,wonder,ਹੈਰਾਨ ਹੋਣਾ
+study.verbs_mind,wonder,ਜਾਨਣ ਲਈ ਉਤਸੁਕ ਹੋਣਾ
 study.verbs_mind,guess,ਅੰਦਾਜ਼ਾ ਲਾਉਣਾ
 study.verbs_mind,doubt,ਸ਼ੱਕ ਕਰਨਾ
 study.verbs_mind,hope,ਉਮੀਦ ਕਰਨਾ
@@ -757,7 +757,7 @@ study.verbs_mind,choose,ਚੁਣਨਾ
 study.verbs_mind,agree,ਸਹਿਮਤ ਹੋਣਾ
 study.verbs_mind,disagree,ਅਸਹਿਮਤ ਹੋਣਾ
 study.verbs_mind,focus,ਧਿਆਨ ਕੇਂਦਰਿਤ ਕਰਨਾ
-study.verbs_mind,notice,ਧਿਆਨ ਦੇਣਾ
+study.verbs_mind,notice,ਧਿਆਨ ਵਿੱਚ ਆਉਣਾ
 study.verbs_mind,realize,ਅਹਿਸਾਸ ਹੋਣਾ
 study.verbs_mind,consider,ਵਿਚਾਰਨਾ
 study.business,company,ਕੰਪਨੀ
@@ -773,11 +773,11 @@ study.business,meeting room,ਮੀਟਿੰਗ ਕਮਰਾ
 study.business,project,ਪ੍ਰੋਜੈਕਟ
 study.business,deadline,ਆਖ਼ਰੀ ਤਾਰੀਖ਼
 study.business,budget,ਬਜਟ
-study.business,client,ਮੁਵੱਕਲ
+study.business,client,ਕਲਾਇੰਟ
 study.business,partner,ਭਾਈਵਾਲ
 study.business,market,ਮੰਡੀ
 study.business,product,ਉਤਪਾਦ
-study.business,service,ਸੇਵਾਵਾਂ
+study.business,service,ਸੇਵਾ
 study.business,report,ਰਿਪੋਰਟ
 study.business,goal,ਟੀਚਾ
 study.business,team leader,ਟੀਮ ਆਗੂ
@@ -794,7 +794,7 @@ study.documents,letter,ਚਿੱਠੀ
 study.documents,envelope,ਲਿਫ਼ਾਫ਼ਾ
 study.documents,stamp,ਡਾਕ ਟਿਕਟ
 study.documents,copy,ਨਕਲ
-study.documents,original,ਅਸਲ ਕਾਪੀ
+study.documents,original,ਅਸਲ
 study.documents,application form,ਅਰਜ਼ੀ ਫਾਰਮ
 study.documents,address,ਪਤਾ
 study.documents,year of birth,ਜਨਮ ਸਾਲ
@@ -817,7 +817,7 @@ study.media_news,headline,ਸੁਰਖ਼ੀ
 study.media_news,article,ਲੇਖ
 study.media_news,report,ਖ਼ਬਰ ਰਿਪੋਰਟ
 study.media_news,journalist,ਪੱਤਰਕਾਰ
-study.media_news,interview,ਮੁਲਾਕਾਤੀ ਗੱਲਬਾਤ
+study.media_news,interview,ਇੰਟਰਵਿਊ
 study.media_news,documentary,ਦਸਤਾਵੇਜ਼ੀ ਫ਼ਿਲਮ
 study.media_news,weather forecast,ਮੌਸਮ ਦੀ ਭਵਿੱਖਬਾਣੀ
 study.media_news,advertisement,ਇਸ਼ਤਿਹਾਰ
@@ -854,7 +854,7 @@ study.language_learning,accent,ਲਹਿਜਾ
 study.language_learning,native speaker,ਮਾਂ-ਬੋਲੀ ਵਾਲਾ
 study.language_learning,fluent,ਰਵਾਂ
 study.language_learning,beginner,ਨਵਾਂ ਸਿਖਿਆਰਥੀ
-study.language_learning,advanced,ਉੱਚ ਪੱਧਰ
+study.language_learning,advanced,ਉੱਨਤ
 study.language_learning,memorize,ਯਾਦ ਕਰਨਾ
 study.language_learning,review,ਦੁਹਰਾਈ
 study.exams_study,exam,ਇਮਤਿਹਾਨ
@@ -873,7 +873,7 @@ study.exams_study,diploma,ਡਿਪਲੋਮਾ
 study.exams_study,degree,ਡਿਗਰੀ
 study.exams_study,scholarship,ਵਜ਼ੀਫ਼ਾ
 study.exams_study,semester,ਸਮੈਸਟਰ
-study.exams_study,lecture,ਭਾਸ਼ਣ
+study.exams_study,lecture,ਲੈਕਚਰ
 study.exams_study,library,ਲਾਇਬ੍ਰੇਰੀ
 study.exams_study,student,ਵਿਦਿਆਰਥੀ
 study.exams_study,university,ਯੂਨੀਵਰਸਿਟੀ
@@ -918,7 +918,7 @@ study.calendar,Thursday,ਵੀਰਵਾਰ
 study.calendar,Friday,ਸ਼ੁੱਕਰਵਾਰ
 study.calendar,Saturday,ਸ਼ਨਿੱਚਰਵਾਰ
 study.calendar,Sunday,ਐਤਵਾਰ
-study.calendar,weekend,ਹਫ਼ਤੇ ਦੇ ਅੰਤ ਦੀ ਛੁੱਟੀ
+study.calendar,weekend,ਹਫ਼ਤੇ ਦਾ ਅੰਤ
 study.calendar,January,ਜਨਵਰੀ
 study.calendar,February,ਫ਼ਰਵਰੀ
 study.calendar,March,ਮਾਰਚ
@@ -947,7 +947,7 @@ study.calendar,holiday,ਛੁੱਟੀ ਦਾ ਦਿਨ
 study.calendar,Ramadan,ਰਮਜ਼ਾਨ
 study.calendar,Eid,ਈਦ
 world.geography,mountain,ਪਹਾੜ
-world.geography,hill,ਟਿੱਬਾ
+world.geography,hill,ਪਹਾੜੀ
 world.geography,valley,ਘਾਟੀ
 world.geography,river,ਦਰਿਆ
 world.geography,lake,ਝੀਲ
@@ -969,7 +969,7 @@ world.geography,north,ਉੱਤਰ
 world.geography,south,ਦੱਖਣ
 world.geography,east,ਪੂਰਬ
 world.geography,west,ਪੱਛਮ
-world.geography,globe,ਗੋਲਾ
+world.geography,globe,ਧਰਤੀ ਦਾ ਗੋਲਾ
 world.water_sea,wave,ਲਹਿਰ
 world.water_sea,tide,ਜਵਾਰਭਾਟਾ
 world.water_sea,salt water,ਖਾਰਾ ਪਾਣੀ
@@ -1019,8 +1019,8 @@ world.countries,Germany,ਜਰਮਨੀ
 world.countries,France,ਫ਼ਰਾਂਸ
 world.countries,Spain,ਸਪੇਨ
 world.countries,Italy,ਇਟਲੀ
-world.countries,United Kingdom,ਬਰਤਾਨੀਆ
-world.countries,United States,ਅਮਰੀਕਾ
+world.countries,United Kingdom,ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ
+world.countries,United States,ਸੰਯੁਕਤ ਰਾਜ ਅਮਰੀਕਾ
 world.countries,Canada,ਕੈਨੇਡਾ
 world.countries,Brazil,ਬ੍ਰਾਜ਼ੀਲ
 world.countries,Nigeria,ਨਾਈਜੀਰੀਆ
@@ -1036,7 +1036,7 @@ world.plants_trees,root,ਜੜ੍ਹ
 world.plants_trees,seed,ਬੀਜ
 world.plants_trees,trunk,ਤਣਾ
 world.plants_trees,bush,ਝਾੜੀ
-world.plants_trees,palm tree,ਖਜੂਰ ਦਾ ਰੁੱਖ
+world.plants_trees,palm tree,ਤਾੜ ਦਾ ਰੁੱਖ
 world.plants_trees,olive tree,ਜ਼ੈਤੂਨ ਦਾ ਰੁੱਖ
 world.plants_trees,oak,ਬਲੂਤ
 world.plants_trees,pine,ਚੀਲ
@@ -1055,7 +1055,7 @@ world.farm,farmer,ਕਿਸਾਨ
 world.farm,field,ਖੇਤ
 world.farm,crop,ਫ਼ਸਲ
 world.farm,harvest,ਵਾਢੀ
-world.farm,plow,ਹਲ ਵਾਹੁਣਾ
+world.farm,plow,ਹਲ
 world.farm,tractor,ਟ੍ਰੈਕਟਰ
 world.farm,barn,ਕੋਠਾ
 world.farm,irrigation,ਸਿੰਚਾਈ
@@ -1069,7 +1069,7 @@ world.farm,fertilizer,ਖਾਦ
 world.farm,soil,ਮਿੱਟੀ
 world.farm,scarecrow,ਡਰਾਵਾ
 world.farm,well water,ਖੂਹ ਦਾ ਪਾਣੀ
-world.farm,hay,ਪੱਠੇ
+world.farm,hay,ਸੁੱਕਾ ਘਾਹ
 world.farm,sheep,ਭੇਡ
 world.farm,cow,ਗਾਂ
 world.farm,goat,ਬੱਕਰੀ
@@ -1082,7 +1082,7 @@ world.space,earth,ਧਰਤੀ
 world.space,Mars,ਮੰਗਲ ਗ੍ਰਹਿ
 world.space,Jupiter,ਬ੍ਰਿਹਸਪਤੀ ਗ੍ਰਹਿ
 world.space,Saturn,ਸ਼ਨੀ ਗ੍ਰਹਿ
-world.space,galaxy,ਆਕਾਸ਼ ਗੰਗਾ
+world.space,galaxy,ਗਲੈਕਸੀ
 world.space,sky,ਆਸਮਾਨ
 world.space,cloud,ਬੱਦਲ
 world.space,comet,ਪੂਛਲ ਤਾਰਾ
@@ -1117,7 +1117,7 @@ world.environment,plastic,ਪਲਾਸਟਿਕ
 world.environment,trash can,ਕੂੜੇਦਾਨ
 world.environment,reuse,ਦੁਬਾਰਾ ਵਰਤਣਾ
 world.environment,green,ਹਰਾ
-world.environment,wildlife,ਜੰਗਲੀ ਜੀਵਨ
+world.environment,wildlife,ਜੰਗਲੀ ਜੀਵ
 world.environment,natural resources,ਕੁਦਰਤੀ ਸਾਧਨ
 world.environment,planet earth,ਧਰਤੀ ਗ੍ਰਹਿ
 world.environment,temperature rise,ਤਾਪਮਾਨ ਵਿੱਚ ਵਾਧਾ
@@ -1163,9 +1163,9 @@ world.vehicles,scooter,ਸਕੂਟਰ
 world.vehicles,rickshaw,ਰਿਕਸ਼ਾ
 world.vehicles,wheel,ਪਹੀਆ
 world.vehicles,engine,ਇੰਜਣ
-world.vehicles,fuel,ਤੇਲ
+world.vehicles,fuel,ਬਾਲਣ
 world.vehicles,tire,ਟਾਇਰ
-world.vehicles,steering wheel,ਸਟੀਅਰਿੰਗ
+world.vehicles,steering wheel,ਸਟੀਅਰਿੰਗ ਪਹੀਆ
 world.vehicles,seat belt,ਸੀਟ ਬੈਲਟ
 world.vehicles,brake,ਬ੍ਰੇਕ
 world.vehicles,horn,ਹਾਰਨ
@@ -1192,7 +1192,7 @@ world.airport,visa,ਵੀਜ਼ਾ
 world.airport,baggage claim,ਸਮਾਨ ਲੈਣ ਦੀ ਥਾਂ
 world.airport,take off,ਉਡਾਣ ਭਰਨਾ
 world.airport,land,ਉਤਰਨਾ
-world.airport,round trip,ਆਉਣ-ਜਾਣ ਦੀ ਟਿਕਟ
+world.airport,round trip,ਆਉਣ-ਜਾਣ ਦਾ ਸਫ਼ਰ
 world.airport,terminal,ਟਰਮੀਨਲ
 world.hotel_tourism,hotel,ਹੋਟਲ
 world.hotel_tourism,room,ਕਮਰਾ
@@ -1203,7 +1203,7 @@ world.hotel_tourism,breakfast included,ਨਾਸ਼ਤੇ ਸਮੇਤ
 world.hotel_tourism,tourist,ਸੈਲਾਨੀ
 world.hotel_tourism,guide,ਗਾਈਡ
 world.hotel_tourism,tour,ਸੈਰ
-world.hotel_tourism,souvenir,ਯਾਦਗਾਰ
+world.hotel_tourism,souvenir,ਯਾਦਗਾਰੀ ਵਸਤੂ
 world.hotel_tourism,postcard,ਪੋਸਟਕਾਰਡ
 world.hotel_tourism,sightseeing,ਸੈਰ-ਸਪਾਟਾ
 world.hotel_tourism,camera,ਕੈਮਰਾ
@@ -1241,14 +1241,14 @@ world.sports_fitness,archery,ਤੀਰਅੰਦਾਜ਼ੀ
 world.sports_fitness,jogging,ਹੌਲੀ ਦੌੜ
 world.sports_fitness,sweat,ਪਸੀਨਾ
 world.sports_fitness,warm up,ਸਰੀਰ ਗਰਮ ਕਰਨਾ
-world.sports_fitness,fit,ਤੰਦਰੁਸਤ ਸਰੀਰ
+world.sports_fitness,fit,ਤੰਦਰੁਸਤ
 world.professions,doctor,ਡਾਕਟਰ
-world.professions,teacher,ਅਧਿਆਪਕ ਪੇਸ਼ਾ
+world.professions,teacher,ਅਧਿਆਪਕ
 world.professions,engineer,ਇੰਜੀਨੀਅਰ
-world.professions,farmer,ਕਿਸਾਨ ਪੇਸ਼ਾ
+world.professions,farmer,ਕਿਸਾਨ
 world.professions,driver,ਡਰਾਈਵਰ
 world.professions,pilot,ਹਵਾਈ ਚਾਲਕ
-world.professions,nurse,ਨਰਸ ਪੇਸ਼ਾ
+world.professions,nurse,ਨਰਸ
 world.professions,lawyer,ਵਕੀਲ
 world.professions,judge,ਜੱਜ
 world.professions,police officer,ਪੁਲਿਸ ਵਾਲਾ
@@ -1266,7 +1266,7 @@ world.professions,programmer,ਪ੍ਰੋਗਰਾਮਰ
 world.professions,writer,ਲੇਖਕ
 world.professions,artist,ਕਲਾਕਾਰ
 world.professions,scientist,ਵਿਗਿਆਨੀ
-world.professions,pharmacist,ਦਵਾਈ ਵੇਚਣ ਵਾਲਾ
+world.professions,pharmacist,ਫਾਰਮਾਸਿਸਟ
 world.workplace_tools,computer desk,ਕੰਪਿਊਟਰ ਮੇਜ਼
 world.workplace_tools,stapler,ਸਟੇਪਲਰ
 world.workplace_tools,scissors,ਕੈਂਚੀ
@@ -1279,7 +1279,7 @@ world.workplace_tools,calculator,ਕੈਲਕੁਲੇਟਰ
 world.workplace_tools,whiteboard,ਵ੍ਹਾਈਟਬੋਰਡ
 world.workplace_tools,projector,ਪ੍ਰੋਜੈਕਟਰ
 world.workplace_tools,photocopier,ਫ਼ੋਟੋਕਾਪੀ ਮਸ਼ੀਨ
-world.workplace_tools,paper clip,ਕਲਿੱਪ
+world.workplace_tools,paper clip,ਕਾਗ਼ਜ਼ੀ ਕਲਿੱਪ
 world.workplace_tools,helmet,ਹੈਲਮੈੱਟ
 world.workplace_tools,gloves,ਦਸਤਾਨੇ
 world.workplace_tools,safety glasses,ਸੁਰੱਖਿਆ ਐਨਕ
@@ -1288,11 +1288,11 @@ world.workplace_tools,badge,ਬਿੱਲਾ
 world.workplace_tools,forklift,ਫ਼ੋਰਕਲਿਫ਼ਟ
 world.workplace_tools,crane,ਕਰੇਨ
 world.workplace_tools,bulldozer,ਬੁਲਡੋਜ਼ਰ
-world.workplace_tools,wheelbarrow,ਰੇੜ੍ਹੀ
+world.workplace_tools,wheelbarrow,ਇੱਕ ਪਹੀਏ ਵਾਲੀ ਰੇੜ੍ਹੀ
 world.workplace_tools,workbench,ਕੰਮ ਵਾਲਾ ਮੇਜ਼
 world.safety,danger,ਖ਼ਤਰਾ
 world.safety,safe,ਸੁਰੱਖਿਅਤ
-world.safety,careful,ਸਾਵਧਾਨੀ
+world.safety,careful,ਸਾਵਧਾਨ
 world.safety,fire,ਅੱਗ
 world.safety,fire extinguisher,ਅੱਗ ਬੁਝਾਊ ਯੰਤਰ
 world.safety,emergency exit,ਐਮਰਜੈਂਸੀ ਨਿਕਾਸ
@@ -1360,7 +1360,7 @@ world.shapes_sizes,pattern,ਨਮੂਨਾ
 world.shapes_sizes,striped,ਧਾਰੀਦਾਰ
 world.shapes_sizes,dotted,ਬਿੰਦੀਆਂ ਵਾਲਾ
 world.shapes_sizes,size,ਮਾਪ ਆਕਾਰ
-world.shapes_sizes,shape,ਬਣਤਰ
+world.shapes_sizes,shape,ਆਕਾਰ
 world.shapes_sizes,corner point,ਕੋਨਾ
 world.materials,wood,ਲੱਕੜ
 world.materials,metal,ਧਾਤ
@@ -1382,10 +1382,10 @@ world.materials,cardboard,ਗੱਤਾ
 world.materials,stone,ਪੱਥਰ
 world.materials,brick,ਇੱਟ
 world.materials,cement,ਸੀਮਿੰਟ
-world.materials,clay,ਚਿੱਕੜ ਮਿੱਟੀ
+world.materials,clay,ਚਿਕਣੀ ਮਿੱਟੀ
 world.materials,concrete,ਕੰਕਰੀਟ
 world.materials,marble,ਸੰਗਮਰਮਰ
-world.materials,ceramic,ਚੀਨੀ ਮਿੱਟੀ
+world.materials,ceramic,ਸਿਰਾਮਿਕ
 world.wild_animals,lion,ਸ਼ੇਰ
 world.wild_animals,tiger,ਬਾਘ
 world.wild_animals,elephant,ਹਾਥੀ
@@ -1471,7 +1471,7 @@ world.sea_life,turtle sea,ਸਮੁੰਦਰੀ ਕੱਛੂ
 world.sea_life,clam,ਸਿੱਪੀ ਜੀਵ
 world.sea_life,seaweed,ਸਮੁੰਦਰੀ ਘਾਹ
 world.sea_life,fin,ਪਰ ਮੱਛੀ ਦਾ
-world.sea_life,scales,ਖੱਲ ਕਣ
+world.sea_life,scales,ਮੱਛੀ ਦੇ ਛਿਲਕੇ
 world.sea_life,gills,ਗਿੱਲ
 world.sea_life,school of fish,ਮੱਛੀਆਂ ਦਾ ਝੁੰਡ
 life.body_health,skin,ਚਮੜੀ
@@ -1493,12 +1493,12 @@ life.body_health,kidney,ਗੁਰਦਾ
 life.body_health,spine,ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ
 life.body_health,vein,ਨਾੜੀ
 life.body_health,tear,ਹੰਝੂ
-life.body_health,voice,ਬੋਲ
+life.body_health,voice,ਆਵਾਜ਼
 life.relationships,man,ਆਦਮੀ
 life.relationships,woman,ਔਰਤ
 life.relationships,boy,ਮੁੰਡਾ
 life.relationships,girl,ਕੁੜੀ
-life.relationships,baby,ਨਵਜਾਤ
+life.relationships,baby,ਛੋਟਾ ਬੱਚਾ
 life.relationships,child,ਬੱਚਾ
 life.relationships,adult,ਬਾਲਗ਼
 life.relationships,elder,ਬਜ਼ੁਰਗ ਵਿਅਕਤੀ
@@ -1537,7 +1537,7 @@ study.verbs_daily,fix,ਠੀਕ ਕਰਨਾ
 study.verbs_daily,cut,ਵੱਢਣਾ
 study.verbs_daily,wash,ਧੋਣਾ
 study.verbs_daily,cook meal,ਖਾਣਾ ਬਣਾਉਣਾ
-study.verbs_daily,eat,ਖਾਣਾ ਕ੍ਰਿਆ
+study.verbs_daily,eat,ਖਾਣਾ
 study.verbs_daily,drink,ਪੀਣਾ
 study.verbs_daily,sleep,ਸੌਣਾ
 study.verbs_daily,wake up,ਜਾਗਣਾ
@@ -1612,15 +1612,15 @@ life.spices_grains,baking powder,ਬੇਕਿੰਗ ਪਾਊਡਰ
 life.spices_grains,sesame,ਤਿਲ
 life.spices_grains,saffron spice,ਕੇਸਰ
 life.spices_grains,ginger root,ਅਦਰਕ
-life.spices_grains,garlic clove,ਲਸਣ ਦੀ ਗੰਢੀ
-life.spices_grains,cooking oil,ਰਿਫ਼ਾਈਂਡ ਤੇਲ
+life.spices_grains,garlic clove,ਲਸਣ ਦੀ ਤੁਰੀ
+life.spices_grains,cooking oil,ਖਾਣਾ ਪਕਾਉਣ ਵਾਲਾ ਤੇਲ
 life.clothing,shirt,ਕਮੀਜ਼
 life.clothing,trousers,ਪਤਲੂਨ
 life.clothing,dress,ਪਹਿਰਾਵਾ
 life.clothing,skirt,ਸਕਰਟ
 life.clothing,coat,ਕੋਟ
 life.clothing,sweater,ਸਵੈਟਰ
-life.clothing,belt,ਪਟਕਾ ਪੇਟੀ
+life.clothing,belt,ਪੇਟੀ
 life.clothing,socks,ਜੁਰਾਬਾਂ
 life.clothing,shoes,ਜੁੱਤੀ
 life.clothing,sandals,ਚੱਪਲ
@@ -1654,12 +1654,12 @@ home.house_rooms,terrace,ਖੁੱਲ੍ਹੀ ਛੱਤ
 home.house_rooms,porch,ਡਿਉੜੀ
 home.house_rooms,courtyard,ਵੇਹੜਾ
 home.house_rooms,pantry,ਭੰਡਾਰ ਘਰ
-home.house_rooms,stairs,ਪੌੜੀਆਂ ਸੀੜ੍ਹੀ
+home.house_rooms,stairs,ਪੌੜੀਆਂ
 home.house_rooms,chimney,ਚਿਮਨੀ
 home.house_rooms,fence,ਵਾੜ
 home.tools_repair,paint,ਰੰਗ
 home.tools_repair,paint roller,ਰੰਗ ਕਰਨ ਵਾਲਾ ਰੋਲਰ
-home.tools_repair,wire,ਤਾਰ ਬਿਜਲੀ ਦੀ
+home.tools_repair,wire,ਤਾਰ
 home.tools_repair,pipe,ਨਲੀ
 home.tools_repair,tap,ਟੂਟੀ
 home.tools_repair,leak,ਰਿਸਾਅ
@@ -1688,7 +1688,7 @@ home.electronics,electric kettle,ਬਿਜਲਈ ਕੇਤਲੀ
 home.electronics,remote battery,ਰਿਮੋਟ ਦਾ ਸੈੱਲ
 home.electronics,power cut,ਬਿਜਲੀ ਬੰਦ ਹੋਣਾ
 home.electronics,turn on,ਚਾਲੂ ਕਰਨਾ
-home.electronics,turn off,ਬੰਦ ਕਰਨਾ ਸਵਿੱਚ
+home.electronics,turn off,ਬੰਦ ਕਰਨਾ
 home.electronics,charge,ਚਾਰਜ ਕਰਨਾ
 home.electronics,plug in,ਪਲੱਗ ਲਾਉਣਾ
 life.drinks,cup of tea,ਚਾਹ ਦਾ ਕੱਪ
@@ -1707,7 +1707,7 @@ life.drinks,pour water,ਪਾਣੀ ਪਾਉਣਾ
 life.drinks,boiled water,ਉਬਲਿਆ ਪਾਣੀ
 life.dairy_bakery,paneer,ਪਨੀਰ
 life.dairy_bakery,naan,ਨਾਨ
-life.dairy_bakery,roti,ਫੁਲਕਾ
+life.dairy_bakery,roti,ਰੋਟੀ
 life.dairy_bakery,paratha,ਪਰਾਂਠਾ
 life.dairy_bakery,sandwich,ਸੈਂਡਵਿਚ
 life.dairy_bakery,pizza,ਪੀਜ਼ਾ
@@ -1716,7 +1716,7 @@ life.dairy_bakery,omelette,ਆਮਲੇਟ
 life.dairy_bakery,boiled egg,ਉਬਲਿਆ ਆਂਡਾ
 life.dairy_bakery,fried egg,ਤਲਿਆ ਆਂਡਾ
 life.dairy_bakery,whipped cream,ਫੈਂਟੀ ਹੋਈ ਮਲਾਈ
-life.dairy_bakery,loaf,ਡਬਲ ਰੋਟੀ ਦਾ ਡਲਾ
+life.dairy_bakery,loaf,ਡਬਲ ਰੋਟੀ
 life.dairy_bakery,crumb,ਚੂਰਾ
 life.dairy_bakery,crust,ਛਿਲਕਾ ਰੋਟੀ ਦਾ
 life.meat_fish,rice and chicken,ਚੌਲ ਤੇ ਮੁਰਗ਼ੀ
@@ -1733,22 +1733,22 @@ life.restaurant,buffet,ਬੁਫ਼ੇ
 life.restaurant,fast food,ਫ਼ਾਸਟ ਫ਼ੂਡ
 life.restaurant,café,ਕੈਫ਼ੇ
 life.restaurant,canteen,ਕੰਟੀਨ
-life.restaurant,sweet dish,ਮਿੱਠੀ ਚੀਜ਼
+life.restaurant,sweet dish,ਮਿੱਠਾ ਪਕਵਾਨ
 life.restaurant,spicy food,ਮਿਰਚ ਵਾਲਾ ਖਾਣਾ
-life.restaurant,not spicy,ਫਿੱਕਾ ਖਾਣਾ
+life.restaurant,not spicy,ਮਿਰਚ ਤੋਂ ਬਿਨਾਂ ਖਾਣਾ
 life.restaurant,water please,ਕਿਰਪਾ ਕਰਕੇ ਪਾਣੀ ਦਿਓ
 life.restaurant,the bill please,ਕਿਰਪਾ ਕਰਕੇ ਬਿੱਲ ਲਿਆਓ
-life.restaurant,enjoy your meal,ਖਾਣਾ ਮੁਬਾਰਕ
+life.restaurant,enjoy your meal,ਖਾਣੇ ਦਾ ਆਨੰਦ ਲਓ
 life.restaurant,I am vegetarian,ਮੈਂ ਸ਼ਾਕਾਹਾਰੀ ਹਾਂ
 life.restaurant,salt shaker,ਲੂਣਦਾਨੀ
-life.restaurant,tray,ਪਰਾਤ
+life.restaurant,tray,ਟ੍ਰੇ
 life.personal_care,shaving,ਸ਼ੇਵ ਕਰਨਾ
 life.personal_care,brushing teeth,ਦੰਦ ਸਾਫ਼ ਕਰਨਾ
 life.personal_care,washing hair,ਵਾਲ ਧੋਣਾ
 life.personal_care,trimming nails,ਨਹੁੰ ਕੱਟਣਾ
 life.personal_care,combing hair,ਵਾਲ ਵਾਹੁਣਾ
 life.personal_care,ablution,ਵੁਜ਼ੂ
-life.personal_care,bathroom mirror,ਗ਼ੁਸਲਖ਼ਾਨੇ ਦਾ ਸ਼ੀਸ਼ਾ ਛੋਟਾ
+life.personal_care,bathroom mirror,ਗ਼ੁਸਲਖ਼ਾਨੇ ਦਾ ਸ਼ੀਸ਼ਾ
 life.personal_care,bath towel,ਨਹਾਉਣ ਵਾਲਾ ਤੌਲੀਆ
 life.personal_care,hair dryer,ਵਾਲ ਸੁਕਾਉਣ ਵਾਲਾ
 life.personal_care,cream,ਕਰੀਮ
@@ -1762,12 +1762,12 @@ life.medical,sneeze,ਛਿੱਕ
 life.medical,dizzy,ਚੱਕਰ ਆਉਣਾ
 life.medical,vomit,ਉਲਟੀ
 life.medical,diarrhea,ਦਸਤ
-life.medical,rash,ਖਾਰਸ਼ ਦੇ ਦਾਣੇ
+life.medical,rash,ਚਮੜੀ ਦੇ ਦਾਣੇ
 life.medical,swelling,ਸੋਜ
 life.medical,X-ray,ਐਕਸ-ਰੇ
 life.medical,vaccination,ਟੀਕਾਕਰਨ
 life.medical,eye drops,ਅੱਖਾਂ ਦੀਆਂ ਬੂੰਦਾਂ
-life.medical,cough syrup,ਖੰਘ ਦੀ ਦਵਾਈ
+life.medical,cough syrup,ਖੰਘ ਦਾ ਸੀਰਪ
 life.medical,painkiller,ਦਰਦ ਨਿਵਾਰਕ
 life.medical,ointment,ਮਲ੍ਹਮ
 life.medical,wheelchair,ਪਹੀਏ ਵਾਲੀ ਕੁਰਸੀ
@@ -1778,7 +1778,7 @@ life.shopping,bargain,ਮੁੱਲ ਭਾਅ ਕਰਨਾ
 life.shopping,sale,ਸੇਲ
 life.shopping,brand,ਬ੍ਰਾਂਡ
 life.shopping,label,ਲੇਬਲ
-life.shopping,fresh,ਤਾਜ਼ਾ ਚੀਜ਼
+life.shopping,fresh,ਤਾਜ਼ਾ
 life.shopping,packet,ਪੈਕਟ
 life.shopping,weigh,ਤੋਲਣਾ
 life.shopping,scale shop,ਦੁਕਾਨ ਦੀ ਤੱਕੜੀ
@@ -1794,17 +1794,17 @@ life.shopping,grocery store,ਕਰਿਆਨੇ ਦੀ ਦੁਕਾਨ
 life.hobbies,reading books,ਕਿਤਾਬਾਂ ਪੜ੍ਹਨਾ
 life.hobbies,painting pictures,ਤਸਵੀਰਾਂ ਬਣਾਉਣਾ
 life.hobbies,taking photos,ਫ਼ੋਟੋਆਂ ਖਿੱਚਣਾ
-life.hobbies,growing plants,ਬੂਟੇ ਲਾਉਣਾ
+life.hobbies,growing plants,ਬੂਟੇ ਉਗਾਉਣਾ
 life.hobbies,bird watching,ਪੰਛੀ ਵੇਖਣਾ
 life.hobbies,walking in the park,ਪਾਰਕ ਵਿੱਚ ਸੈਰ
 life.hobbies,board game,ਬੋਰਡ ਖੇਡ
 life.hobbies,carrom,ਕੈਰਮ
 life.hobbies,ludo,ਲੂਡੋ
-life.hobbies,jigsaw,ਜਿਗਸਾ
+life.hobbies,jigsaw,ਜਿਗਸਾ ਪਹੇਲੀ
 life.hobbies,embroidery,ਕਢਾਈ
 life.hobbies,pottery,ਮਿੱਟੀ ਦੇ ਭਾਂਡੇ ਬਣਾਉਣਾ
 life.hobbies,woodwork,ਲੱਕੜ ਦਾ ਕੰਮ
 life.hobbies,storytelling,ਕਹਾਣੀ ਸੁਣਾਉਣਾ
 life.hobbies,learning languages,ਭਾਸ਼ਾਵਾਂ ਸਿੱਖਣਾ
-life.hobbies,memorizing,ਯਾਦ ਕਰਨ ਦਾ ਅਭਿਆਸ
-life.hobbies,exploring,ਖੋਜ ਯਾਤਰਾ
+life.hobbies,memorizing,ਯਾਦ ਕਰਨਾ
+life.hobbies,exploring,ਖੋਜ ਕਰਨਾ

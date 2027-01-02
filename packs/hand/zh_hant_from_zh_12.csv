@@ -13,10 +13,10 @@ life.body_health,immune system,免疫系統
 life.body_health,mental health,心理健康
 life.body_health,metabolism,新陳代謝
 life.body_health,physiotherapy,物理治療
-life.body_health,rehabilitation,康復
+life.body_health,rehabilitation,復健
 life.body_health,stamina,耐力
 life.body_health,vaccine,疫苗
-life.body_health,sugar level,血糖水平
+life.body_health,sugar level,血糖值
 life.body_health,body temperature,體溫
 life.senses,sticky,黏的
 life.senses,slippery feel,滑的
@@ -33,12 +33,12 @@ life.senses,tasteless,無味的
 life.senses,dull,暗淡的
 life.senses,shine,發光
 life.senses,light weight,輕的
-life.clothing,cape,披肩
+life.clothing,cape,披風
 life.clothing,cloak,斗篷
 life.clothing,coveralls,連體工作服
 life.clothing,dungarees,揹帶褲
 life.clothing,overalls,工裝褲
-life.clothing,headwear,頭飾
+life.clothing,headwear,頭戴用品
 life.clothing,joggers,束腳褲
 life.clothing,kurta,庫爾塔
 life.clothing,saree,紗麗
@@ -85,5 +85,5 @@ study.verbs_mind,suppose,假設
 study.verbs_mind,surprise,使驚訝
 study.verbs_motion,throw,扔
 study.verbs_mind,trust,信任
-study.verbs_motion,wander,漫遊
+study.verbs_motion,wander,遊蕩
 study.verbs_mind,worry,擔心

@@ -27,7 +27,7 @@ world.directions,walking distance,步行距離
 world.directions,cardinal directions,基本方位
 world.directions,on the left,在左邊
 world.directions,on the right,在右邊
-world.directions,at the corner,在拐角處
+world.directions,at the corner,在轉角處
 world.directions,follow the road,沿著這條路走
 world.directions,midway,中途
 world.directions,margin,邊距
@@ -109,7 +109,7 @@ life.daily_routine,snooze,小睡
 life.daily_routine,unwind,放鬆
 life.daily_routine,fatigue,疲勞
 life.daily_routine,hydrate,補水
-life.daily_routine,shampoo,洗髮水
+life.daily_routine,shampoo,洗髮精
 life.daily_routine,stretch,伸展
 life.daily_routine,warm-up,熱身
 life.daily_routine,sluggish,遲鈍的
@@ -122,14 +122,14 @@ study.language_learning,tense,時態
 study.language_learning,adverb,副詞
 study.language_learning,plural,複數
 study.language_learning,antonym,反義詞
-study.language_learning,pronoun,代詞
+study.language_learning,pronoun,代名詞
 study.language_learning,proverb,諺語
 study.language_learning,synonym,同義詞
 study.language_learning,feminine,陰性
 study.language_learning,speaking,口語
 study.language_learning,subtitle,字幕
 study.language_learning,adjective,形容詞
-study.language_learning,flashcard,單詞卡
+study.language_learning,flashcard,單字卡
 study.language_learning,listening,聽力
 study.language_learning,masculine,陽性
 study.language_learning,punctuation,標點符號

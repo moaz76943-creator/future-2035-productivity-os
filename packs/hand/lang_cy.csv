@@ -286,9 +286,9 @@ life.cooking_methods,peel,
 life.cooking_methods,mix,
 life.cooking_methods,knead,
 life.cooking_methods,pour,
-life.cooking_methods,season,tymor
+life.cooking_methods,season,sesno
 life.cooking_methods,wash vegetables,
-life.cooking_methods,cook,cogydd
+life.cooking_methods,cook,coginio
 life.cooking_methods,heat,
 life.cooking_methods,cool down,
 life.cooking_methods,taste,
@@ -403,7 +403,7 @@ life.relationships,teacher,athro
 life.relationships,guest,gwestai
 life.relationships,host,
 life.relationships,relative,perthynas
-life.relationships,cousin,cefnder
+life.relationships,cousin,cefnder neu gyfnither
 life.relationships,uncle,ewythr
 life.relationships,aunt,modryb
 life.relationships,grandfather,taid
@@ -526,7 +526,7 @@ life.senses,hear,clywed
 life.senses,feel,teimlo
 life.senses,loud noise,
 life.senses,silence,distawrwydd
-life.senses,sweet taste,melys
+life.senses,sweet taste,blas melys
 life.senses,bitter,chwerw
 life.senses,salty,hallt
 life.senses,sour taste,
@@ -883,10 +883,10 @@ study.exams_study,knowledge,gwybodaeth
 study.exams_study,concentrate,
 study.quantities,a lot,llawer
 study.quantities,a little,ychydig
-study.quantities,many,llawer iawn
+study.quantities,many,llawer
 study.quantities,few,ychydig o
 study.quantities,some,rhai
-study.quantities,all,pob un
+study.quantities,all,i gyd
 study.quantities,none,dim un
 study.quantities,half,hanner
 study.quantities,quarter,chwarter
@@ -934,7 +934,7 @@ study.calendar,December,Rhagfyr
 study.calendar,season,
 study.calendar,spring,gwanwyn
 study.calendar,summer,haf
-study.calendar,autumn,cwymp
+study.calendar,autumn,hydref
 study.calendar,winter,gaeaf
 study.calendar,hour,awr
 study.calendar,minute,munud
@@ -1348,7 +1348,7 @@ world.shapes_sizes,curve,cromlin
 world.shapes_sizes,big,mawr
 world.shapes_sizes,small,bach
 world.shapes_sizes,huge,enfawr
-world.shapes_sizes,tiny,bychan
+world.shapes_sizes,tiny,bychan iawn
 world.shapes_sizes,wide,llydan
 world.shapes_sizes,narrow,cul
 world.shapes_sizes,long,hir
@@ -1562,7 +1562,7 @@ study.verbs_daily,sweep,ysgubo
 study.verbs_daily,pray,gweddïo
 study.verbs_daily,rest,gorffwys
 study.verbs_daily,born,
-study.verbs_daily,grow up,tyfu
+study.verbs_daily,grow up,tyfu i fyny
 study.verbs_daily,die,marw
 life.produce,grape,grawnwin
 life.produce,apple,afal
@@ -1579,7 +1579,7 @@ life.produce,strawberry,mefusen
 life.produce,guava,
 life.produce,papaya,
 life.produce,tomato,tomato
-life.produce,potato,tatws
+life.produce,potato,taten
 life.produce,eggplant,
 life.produce,cauliflower,
 life.produce,cabbage,bresychen

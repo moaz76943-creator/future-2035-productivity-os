@@ -1,0 +1,163 @@
+PART 5 of 12
+
+# Task: write vocabulary translations (CSV file)
+
+Below is a CSV. Columns: `english`, `arabic`, `topic`, then one column per language code:
+- `pa` = Punjabi (Gurmukhi script, India)
+- `te` = Telugu
+- `mr` = Marathi
+- `ta` = Tamil
+- `kn` = Kannada
+- `gu` = Gujarati
+- `ml` = Malayalam
+- `uz` = Uzbek (Latin)
+- `kk` = Kazakh (Cyrillic)
+- `ne` = Nepali
+- `hy` = Armenian (Eastern)
+- `ka` = Georgian
+- `mn` = Mongolian (Cyrillic, Khalkha)
+
+The ENGLISH text is the source of truth. The `arabic` column is only a hint; if it disagrees with the English, ignore it and translate the English. `topic` tells you the domain (e.g. study.business, phrases.shop_price).
+
+## How to translate (important)
+- Do NOT translate word by word. Give the natural, correct word or expression a native speaker would really use for that meaning in that topic. Respect each language's own grammar, idioms, politeness level, word order, and natural collocations (e.g. a phrase like "i would like a return ticket" must sound like what a native says at a ticket counter).
+- Pick the right sense using `topic` (a "bank" in study.geography is a river bank, "bat" in sports is not the animal).
+- Use the everyday, common, modern standard word. Avoid rare, literary, dialectal, or machine-sounding forms. Established loanwords are fine when that is what native speakers really say.
+- If you are not sure the word or phrase is correct and natural, LEAVE THE CELL EMPTY. Never guess and never fill a similar but different meaning. An empty cell is better than a wrong one.
+
+## Rules (strict)
+0. Never give two different English words the same translation unless they are true synonyms; if only one fits, leave the other empty. Never use a question mark of any kind (including the Armenian mark ՞). Use only each language's own script: no Hebrew, Telugu, Latin letters inside other scripts.
+1. Fill every EMPTY cell you are confident about. Cells marked `SKIP` stay `SKIP`. Do not change the first three columns.
+2. One answer per cell: a word or short phrase, max 48 characters, no question mark, no final period, no commas inside (if unavoidable, quote the cell as valid CSV).
+3. Verbs: dictionary/infinitive form (the form the language uses in dictionaries). Nouns: singular. Lowercase unless the language capitalises (proper nouns, af/de-style rules, etc.).
+4. Native script of each language only. No transliteration, no phonetic spelling, no pronunciation notes, no English words mixed in unless it is a real established loanword.
+5. Religion-specific, region-specific or culture-specific concepts (e.g. Indian sweets, spices, clothing, Islamic items): leave empty unless the language has a real, established word.
+6. Do not add, remove, merge, reorder or rename rows or columns. Keep the same header.
+7. No explanations, comments, or markdown in the output.
+
+## OUTPUT FORMAT
+Return the completed table as a downloadable **CSV file** (UTF-8) named `gemini_r4_05_of_12_completed.csv`. If you cannot attach a file, output only one CSV code block.
+
+## The CSV to complete
+
+english,arabic,topic,pa,te,mr,ta,kn,gu,ml,uz,kk,ne,hy,ka,mn
+how do i restart it,كيف أعيد تشغيله,phrases.tech,,,,,,,,,,,,,
+how do i turn this on,كيف أشغل هذا,phrases.tech,,,,,,,,,,,,,
+i cannot open the file,لا أستطيع فتح الملف,phrases.tech,,,,,,,,,,,,,
+i forgot my password,نسيت كلمة المرور,phrases.tech,,,,,,,,,,,,,
+i lost my wi-fi connection,انقطع اتصال الواي فاي,phrases.tech,,,,,,,,,,,,,
+i need to charge my phone,أحتاج إلى شحن هاتفي,phrases.tech,,,,,,,,,,,,,
+make sure to back up your files,احرص على نسخ ملفاتك احتياطيا,phrases.tech,,,,,,,,,,,,,
+my laptop froze,تجمّد حاسوبي المحمول,phrases.tech,,,,,,,,,,,,,
+my phone battery is low,بطارية هاتفي منخفضة,phrases.tech,,,,,,,,,,,,,
+my phone has no battery,نفدت بطارية هاتفي,phrases.tech,,,,,,,,,,,,,
+my phone is not working,هاتفي لا يعمل,phrases.tech,,,,,,,,,,,,,
+my screen is frozen,شاشتي متجمدة,phrases.tech,,,,,,,,,,,,,
+please update the app,حدّث التطبيق من فضلك,phrases.tech,,,,,,,,,,,,,
+please update the software,من فضلك حدث البرنامج,phrases.tech,,,,,,,,,,,,,
+put your phone on silent mode,ضع هاتفك على الوضع الصامت,phrases.tech,,,,,,,,,,,,,
+the app keeps crashing,التطبيق يتوقف باستمرار,phrases.tech,,,,,,,,,,,,,
+the app needs an update,التطبيق يحتاج إلى تحديث,phrases.tech,,,,,,,,,,,,,
+the connection is very slow,الاتصال بطيء جدا,phrases.tech,,,,,,,,,,,,,
+the internet is not working,الإنترنت لا يعمل,phrases.tech,,,,,,,,,,,,,
+the internet is really slow today,الإنترنت بطيء جدا اليوم,phrases.tech,,,,,,,,,,,,,
+the screen is frozen,الشاشة متجمدة,phrases.tech,,,,,,,,,,,,,
+the sound is not working,الصوت لا يعمل,phrases.tech,,,,,,,,,,,,,
+the sound is too low,الصوت منخفض جدًا,phrases.tech,,,,,,,,,,,,,
+the wi-fi is not working,شبكة الواي فاي لا تعمل,phrases.tech,,,,,,,,,,,,,
+what is the wi-fi password,ما كلمة مرور الواي فاي,phrases.tech,,,,,,,,,,,,,
+what is the wifi password,ما كلمة مرور الواي فاي,phrases.tech,,,,,,,,,,,,,
+do not mention it,لا شكر على واجب,phrases.thanks,,,,,,,,,,,,,
+do not worry about it,لا تقلق بشأن ذلك,phrases.thanks,,,,,,,,,,,,,
+i am deeply grateful for your support,أشكرك بعمق على دعمك,phrases.thanks,,,,,,,,,,,,,
+i am thankful for your support,أقدر دعمك كثيرا,phrases.thanks,,,,,,,,,,,,,
+i appreciate your kind words,أقدر كلماتك اللطيفة,phrases.thanks,,,,,,,,,,,,,
+i cannot thank you enough,لا أجد كلمات لشكرك,phrases.thanks,,,,,,,,,,,,,
+my pleasure,على الرحب والسعة,phrases.thanks,,,,,,,,,,,,,
+please help yourself,تفضل بخدمة نفسك,phrases.thanks,,,,,,,,,,,,,
+thank you for everything,شكرًا على كل شيء,phrases.thanks,,,,,,,,,,,,,
+thank you for taking the time,شكرا على وقتك,phrases.thanks,,,,,,,,,,,,,
+thank you for your understanding,شكرًا على تفهمك,phrases.thanks,,,,,,,,,,,,,
+thanks a lot for dinner,شكرا جزيلا على العشاء,phrases.thanks,,,,,,,,,,,,,
+thanks for helping me out,شكرا على مساعدتي,phrases.thanks,,,,,,,,,,,,,
+thanks for the lift,شكرا على التوصيلة,phrases.thanks,,,,,,,,,,,,,
+thanks for waiting,شكرًا على انتظارك,phrases.thanks,,,,,,,,,,,,,
+thanks for your advice,شكرًا على نصيحتك,phrases.thanks,,,,,,,,,,,,,
+that is very kind of you,هذا لطف كبير منك,phrases.thanks,,,,,,,,,,,,,
+that was very thoughtful of you,كان ذلك لطفا كبيرا منك,phrases.thanks,,,,,,,,,,,,,
+as soon as possible,في أقرب وقت ممكن,phrases.time_plans,,,,,,,,,,,,,
+could we make it a little earlier,هل يمكننا أن نجعله أبكر قليلًا,phrases.time_plans,,,,,,,,,,,,,
+how long will it take,كم سيستغرق ذلك,phrases.time_plans,,,,,,,,,,,,,
+i am afraid i will be late,أخشى أنني سأتأخر,phrases.time_plans,,,,,,,,,,,,,
+i am busy this afternoon,لدي ارتباط بعد الظهر,phrases.time_plans,,,,,,,,,,,,,
+i am free after lunch,لدي وقت بعد الغداء,phrases.time_plans,,,,,,,,,,,,,
+i am free after work,أنا متفرغ بعد العمل,phrases.time_plans,,,,,,,,,,,,,
+i am free tomorrow,غدًا لدي وقت,phrases.time_plans,,,,,,,,,,,,,
+i am free tomorrow morning,لدي وقت صباح الغد,phrases.time_plans,,,,,,,,,,,,,
+i am running a bit late,سأتأخر قليلًا,phrases.time_plans,,,,,,,,,,,,,
+i am running late,أنا متأخر,phrases.time_plans,,,,,,,,,,,,,
+i have to leave now,يجب أن أغادر الآن,phrases.time_plans,,,,,,,,,,,,,
+i will arrive a little early,سأصل مبكرا قليلا,phrases.time_plans,,,,,,,,,,,,,
+i will be right back,سأعود حالًا,phrases.time_plans,,,,,,,,,,,,,
+i will be there at noon,سأكون هناك عند الظهر,phrases.time_plans,,,,,,,,,,,,,
+in a couple of hours,بعد ساعتين تقريبًا,phrases.time_plans,,,,,,,,,,,,,
+just a second,لحظة واحدة,phrases.time_plans,,,,,,,,,,,,,
+let us meet at six,لنلتقِ في السادسة,phrases.time_plans,,,,,,,,,,,,,
+let us meet next week,لنلتقي الأسبوع القادم,phrases.time_plans,,,,,,,,,,,,,
+see you at noon,أراك عند الظهر,phrases.time_plans,,,,,,,,,,,,,
+see you at the usual time,نلتقي في الوقت المعتاد,phrases.time_plans,,,,,,,,,,,,,
+take your time,خذ وقتك,phrases.time_plans,,,,,,,,,,,,,
+we are running out of time,الوقت يضيق علينا,phrases.time_plans,,,,,,,,,,,,,
+we have plenty of time,لدينا وقت كافٍ,phrases.time_plans,,,,,,,,,,,,,
+what are you doing today,ماذا ستفعل اليوم,phrases.time_plans,,,,,,,,,,,,,
+what are you doing tomorrow,ماذا ستفعل غدًا,phrases.time_plans,,,,,,,,,,,,,
+what are you doing tonight,ماذا ستفعل الليلة,phrases.time_plans,,,,,,,,,,,,,
+what day is it,ما اليوم,phrases.time_plans,,,,,,,,,,,,,
+what day is it today,أي يوم اليوم,phrases.time_plans,,,,,,,,,,,,,
+what time does it start,متى يبدأ,phrases.time_plans,,,,,,,,,,,,,
+what time is it now,كم الساعة الآن,phrases.time_plans,,,,,,,,,,,,,
+"buckle up, everyone",اربطوا أحزمة الأمان جميعًا,phrases.transport,,,,,,,,,,,,,
+check your mirrors before turning,تفقد المرايا قبل الانعطاف,phrases.transport,,,,,,,,,,,,,
+could you let me know when we arrive,هل يمكنك إخباري عند وصولنا,phrases.transport,,,,,,,,,,,,,
+do i need to change trains,هل علي تغيير القطار,phrases.transport,,,,,,,,,,,,,
+does this bus go to the center,هل تذهب هذه الحافلة إلى المركز,phrases.transport,,,,,,,,,,,,,
+does this train stop at,هل يتوقف هذا القطار في,phrases.transport,,,,,,,,,,,,,
+does this train stop at the airport,هل يتوقف هذا القطار في المطار,phrases.transport,,,,,,,,,,,,,
+drive safely,قد بحذر,phrases.transport,,,,,,,,,,,,,
+"fill it up, please",املأ الخزان من فضلك,phrases.transport,,,,,,,,,,,,,
+follow the gps directions,اتبع إرشادات الملاحة,phrases.transport,,,,,,,,,,,,,
+how many stops is it,كم عدد المحطات,phrases.transport,,,,,,,,,,,,,
+how many stops until the station,كم محطة حتى المحطة,phrases.transport,,,,,,,,,,,,,
+how much is a day ticket,بكم تذكرة اليوم الكامل,phrases.transport,,,,,,,,,,,,,
+how often do the buses run,كم مرة تعمل الحافلات,phrases.transport,,,,,,,,,,,,,
+i am training for a marathon,أتدرب على سباق الماراثون,phrases.transport,,,,,,,,,,,,,
+i have a flat tire,أحد إطاراتي مثقوب,phrases.transport,,,,,,,,,,,,,
+i would like a return ticket,أريد تذكرة ذهاب وعودة,phrases.transport,,,,,,,,,,,,,
+is this seat free,هل هذا المقعد شاغر,phrases.transport,,,,,,,,,,,,,
+is this the right bus,هل هذه الحافلة الصحيحة,phrases.transport,,,,,,,,,,,,,
+is this the right platform,هل هذا الرصيف الصحيح,phrases.transport,,,,,,,,,,,,,
+keep your eyes on the road,أبق عينيك على الطريق,phrases.transport,,,,,,,,,,,,,
+let us take the highway,لنسلك الطريق السريع,phrases.transport,,,,,,,,,,,,,
+my car broke down,تعطلت سيارتي,phrases.transport,,,,,,,,,,,,,
+please stop here,أوقف هنا من فضلك,phrases.transport,,,,,,,,,,,,,
+please take me to this address,من فضلك خذني إلى هذا العنوان,phrases.transport,,,,,,,,,,,,,
+please wake me at the next stop,أيقظني عند المحطة التالية,phrases.transport,,,,,,,,,,,,,
+"slow down, there is a speed bump",خفف السرعة، هناك مطب,phrases.transport,,,,,,,,,,,,,
+turn on the headlights,شغّل المصابيح الأمامية,phrases.transport,,,,,,,,,,,,,
+watch out,انتبه,phrases.transport,,,,,,,,,,,,,
+we missed our connection,فاتتنا رحلة الربط,phrases.transport,,,,,,,,,,,,,
+what time does the train leave,متى يغادر القطار,phrases.transport,,,,,,,,,,,,,
+what time is the last train,متى آخر قطار,phrases.transport,,,,,,,,,,,,,
+when does the next train leave,متى يغادر القطار التالي,phrases.transport,,,,,,,,,,,,,
+where can i get a shopping cart,أين أجد عربة تسوق,phrases.transport,,,,,,,,,,,,,
+where can i park here,أين يمكنني ركن السيارة هنا,phrases.transport,,,,,,,,,,,,,
+where do i change trains,أين أغير القطار,phrases.transport,,,,,,,,,,,,,
+where do i get off,أين أنزل,phrases.transport,,,,,,,,,,,,,
+where does this bus stop,أين تتوقف هذه الحافلة,phrases.transport,,,,,,,,,,,,,
+where does this train go,إلى أين يذهب هذا القطار,phrases.transport,,,,,,,,,,,,,
+where is the ticket office,أين شباك التذاكر,phrases.transport,,,,,,,,,,,,,
+which bus goes to,أي حافلة تذهب إلى,phrases.transport,,,,,,,,,,,,,
+which bus goes to the museum,أي حافلة تذهب إلى المتحف,phrases.transport,,,,,,,,,,,,,
+which line goes downtown,أي خط يذهب إلى وسط المدينة,phrases.transport,,,,,,,,,,,,,
+which platform does it leave from,من أي رصيف يغادر,phrases.transport,,,,,,,,,,,,,
+which train goes to downtown,أي قطار يذهب إلى وسط المدينة,phrases.transport,,,,,,,,,,,,,

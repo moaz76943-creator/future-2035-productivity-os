@@ -22,7 +22,7 @@ LANG['sr'] = """001 Можеш ли да појасниш ту тачку
 016 Молим те, погледај документ у наставку
 017 Шта студираш
 018 Када је рок за задатак
-019 Могу ли да користим твоје белешке
+019 Могу ли да позајмим твоје белешке
 020 Испит је положен
 021 Како се ово изговара
 022 Ове године дипломирам
@@ -37,7 +37,7 @@ LANG['sr'] = """001 Можеш ли да појасниш ту тачку
 031 Какво олакшање
 032 Било је право изненађење
 033 То ме веома радује
-034 Могу ли да користим твоју оловку
+034 Могу ли да позајмим твоју оловку
 035 Планирајмо унапред
 036 Препоручујем да почнемо рано
 037 Нека остане једноставно
@@ -57,7 +57,7 @@ LANG['sr'] = """001 Можеш ли да појасниш ту тачку
 051 Пиј довољно воде током тренинга
 052 Фотографија ме веома занима
 053 Волим да слушам подкасте
-054 Тај филм је вредео погледати
+054 Тај филм је вредело погледати
 055 Волим да читам историјске књиге
 056 Волиш ли активности на отвореном
 057 Баштованство ми помаже да се опустим
@@ -102,7 +102,7 @@ LANG['sl'] = """001 Lahko razložiš to točko
 016 Prosim, preglej dokument spodaj
 017 Kaj študiraš
 018 Kdaj je rok za nalogo
-019 Lahko uporabim tvoje zapiske
+019 Si lahko izposodim tvoje zapiske
 020 Izpit je opravljen
 021 Kako se to izgovori
 022 Letos diplomiram
@@ -117,7 +117,7 @@ LANG['sl'] = """001 Lahko razložiš to točko
 031 Kakšno olajšanje
 032 Bilo je pravo presenečenje
 033 To me zelo veseli
-034 Lahko uporabim tvoj svinčnik
+034 Si lahko izposodim tvoje pisalo
 035 Načrtujmo vnaprej
 036 Priporočam, da začnemo zgodaj
 037 Naj bo preprosto
@@ -169,11 +169,11 @@ LANG['nb'] = """001 Kan du utdype det punktet
 003 La oss fordele oppfølgingspunktene
 004 Et øyeblikk, takk
 005 Kan jeg legge igjen en beskjed
-006 Beklager, du bryter opp
+006 Beklager, du faller ut
 007 Jeg hører deg nesten ikke
 008 Beklager, forbindelsen ble brutt
 009 Takk for at du ringte
-010 Jeg gikk glipp av oppringingen din tidligere
+010 Jeg så ikke at du ringte tidligere
 011 Filen er vedlagt
 012 Takk for det raske svaret
 013 Beklager det sene svaret
@@ -185,7 +185,7 @@ LANG['nb'] = """001 Kan du utdype det punktet
 019 Kan jeg låne notatene dine
 020 Jeg besto eksamen
 021 Hvordan uttaler man dette
-022 Jeg blir ferdig i år
+022 Jeg fullfører utdanningen i år
 023 Hvilke emner tar du
 024 Hvor er auditoriet
 025 Har du søsken
@@ -215,7 +215,7 @@ LANG['nb'] = """001 Kan du utdype det punktet
 049 Musklene mine er veldig støle
 050 Husk å tøye ut etter trening
 051 Drikk nok under treningen
-052 Jeg er veldig opptatt av fotografering
+052 Jeg er veldig glad i fotografering
 053 Jeg elsker å høre på podkaster
 054 Den filmen var verdt å se
 055 Jeg liker å lese historiebøker
@@ -243,7 +243,7 @@ LANG['nb'] = """001 Kan du utdype det punktet
 077 Bruk et sterkt passord
 078 Alt godt til dere begge
 079 Jeg ønsker deg alt godt
-080 Gratulerer med eksamen"""
+080 Gratulerer med fullført utdanning"""
 LANG['fil'] = """001 Maaari mo bang linawin ang puntong iyon
 002 Ano ang mga susunod nating hakbang
 003 Hatiin natin ang mga susunod na gawain
@@ -256,7 +256,7 @@ LANG['fil'] = """001 Maaari mo bang linawin ang puntong iyon
 010 Hindi ko nasagot ang tawag mo kanina
 011 Nakalakip ang file
 012 Salamat sa mabilis na sagot
-013 Pasensya na sa late na sagot
+013 Pasensya na sa nahuli kong sagot
 014 Maikling paalala lang
 015 Salamat sa pakikipag-ugnayan
 016 Pakisuri ang dokumento sa ibaba
@@ -276,7 +276,7 @@ LANG['fil'] = """001 Maaari mo bang linawin ang puntong iyon
 030 Pagod na pagod ako ngayon
 031 Napakalaking ginhawa
 032 Nagulat talaga ako
-033 Napakasaya nito para sa akin
+033 Napakasaya ko dahil dito
 034 Maaari ko bang hiramin ang ballpen mo
 035 Magplano tayo nang maaga
 036 Inirerekomenda kong magsimula nang maaga
@@ -288,17 +288,17 @@ LANG['fil'] = """001 Maaari mo bang linawin ang puntong iyon
 042 Pakisuri ang status ng order ko
 043 Pinahahalagahan ko ang pasensya ninyo
 044 Magandang tulog
-045 Regular ka bang nag-eehersisyo
+045 Madalas ka bang mag-ehersisyo
 046 Nagjo-jogging ako tuwing umaga
 047 Ano ang paborito mong isport
 048 Ano ang huling iskor
 049 Sobrang sakit ng mga kalamnan ko
-050 Mag-unat pagkatapos mag-ehersisyo
+050 Huwag kalimutang mag-unat pagkatapos mag-ehersisyo
 051 Uminom ng sapat na tubig habang nag-eehersisyo
 052 Mahilig na mahilig ako sa photography
 053 Mahilig akong makinig ng podcast
 054 Sulit panoorin ang pelikulang iyon
-055 Gusto kong magbasa ng kasaysayan
+055 Gusto kong magbasa ng mga aklat tungkol sa kasaysayan
 056 Gusto mo ba ng mga gawain sa labas
 057 Nakakarelaks sa akin ang paghahalaman
 058 Mahilig akong lumutas ng puzzle
@@ -321,7 +321,7 @@ LANG['fil'] = """001 Maaari mo bang linawin ang puntong iyon
 075 Mag-log in sa account mo
 076 Tandaang mag-log out
 077 Gumamit ng matibay na password
-078 Pinakamabuting hangarin para sa inyong dalawa
-079 Ang lahat ng pinakamabuti para sa iyo
+078 Pinakamabuting hangarin ko para sa inyong dalawa
+079 Hangad ko ang lahat ng pinakamabuti para sa iyo
 080 Binabati kita sa iyong pagtatapos"""
 T = build(LANG, A, B)

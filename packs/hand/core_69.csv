@@ -1,5 +1,5 @@
 branch,en,de,fr,es,it,pt,nl,ru,pl,tr,uk,cs
-world.buildings_places,barber shop,Herrenfriseur,salon de coiffure,barbería,barbiere,barbearia,herenkapper,барбершоп,zakład fryzjerski,berber dükkanı,барбершоп,holičství
+world.buildings_places,barber shop,Herrenfriseur,salon de coiffure,barbería,barberia,barbearia,herenkapper,барбершоп,zakład fryzjerski,berber dükkanı,барбершоп,holičství
 world.buildings_places,beauty salon,Schönheitssalon,salon de beauté,salón de belleza,salone di bellezza,salão de beleza,schoonheidssalon,салон красоты,salon kosmetyczny,güzellik salonu,салон краси,kosmetický salon
 world.buildings_places,bus stand,Busbahnhof,gare routière,estación de autobuses,autostazione,rodoviária,busstation,автовокзал,dworzec autobusowy,otogar,автовокзал,autobusové nádraží
 world.city_directions,bus stop,Bushaltestelle,arrêt de bus,parada de autobús,fermata dell'autobus,ponto de ônibus,bushalte,автобусная остановка,przystanek autobusowy,otobüs durağı,автобусна зупинка,autobusová zastávka
@@ -21,7 +21,7 @@ world.buildings_places,railway station,Bahnhof,gare,estación de tren,stazione f
 world.city_directions,roundabout,Kreisverkehr,rond-point,rotonda,rotatoria,rotatória,rotonde,круговое движение,rondo,dönel kavşak,кругова розв'язка,kruhový objezd
 world.buildings_places,shopping centre,Einkaufszentrum,centre commercial,centro comercial,centro commerciale,shopping,winkelcentrum,торговый центр,centrum handlowe,alışveriş merkezi,торговий центр,nákupní centrum
 world.city_directions,side street,Seitenstraße,rue latérale,calle lateral,strada laterale,rua lateral,zijstraat,боковая улица,ulica boczna,yan sokak,бічна вулиця,boční ulice
-world.city_directions,signboard,Schild,panneau,letrero,insegna,placa,uithangbord,вывеска,szyld,tabela,вивіска,ceduli
+world.city_directions,signboard,Schild,panneau,letrero,insegna,placa,uithangbord,вывеска,szyld,tabela,вивіска,cedule
 world.buildings_places,skyscraper,Wolkenkratzer,gratte-ciel,rascacielos,grattacielo,arranha-céu,wolkenkrabber,небоскрёб,wieżowiec,gökdelen,хмарочос,mrakodrap
 world.city_directions,suburb,Vorort,banlieue,suburbio,sobborgo,subúrbio,buitenwijk,пригород,przedmieście,banliyö,передмістя,předměstí
 world.city_directions,taxi stand,Taxistand,station de taxis,parada de taxis,posteggio dei taxi,ponto de táxi,taxistandplaats,стоянка такси,postój taksówek,taksi durağı,стоянка таксі,stanoviště taxi
@@ -49,7 +49,7 @@ world.vehicles,jeep,Geländewagen,jeep,todoterreno,fuoristrada,jipe,terreinwagen
 world.transport_travel,journey,Reise,voyage,viaje,viaggio,viagem,reis,путешествие,podróż,yolculuk,подорож,cesta
 world.transport_travel,parking,Parkplatz,parking,aparcamiento,parcheggio,estacionamento,parkeerplaats,парковка,parking,otopark,парковка,parkoviště
 world.transport_travel,petrol pump,Zapfsäule,pompe à essence,surtidor,pompa di benzina,bomba de gasolina,benzinepomp,бензоколонка,dystrybutor paliwa,benzin pompası,бензоколонка,čerpadlo
-world.transport_travel,platform,Bahnsteig,quai,andén,binario,plataforma,perron,платформа,peron,peron,платформа,nástupiště
+world.transport_travel,platform,Bahnsteig,quai,andén,banchina,plataforma,perron,платформа,peron,peron,платформа,nástupiště
 world.vehicles,police car,Polizeiauto,voiture de police,coche de policía,auto della polizia,viatura policial,politieauto,полицейская машина,radiowóz,polis arabası,поліцейська машина,policejní auto
 world.transport_travel,road trip,Autoreise,road trip,viaje por carretera,viaggio in auto,viagem de carro,roadtrip,поездка на машине,wycieczka samochodowa,araba yolculuğu,подорож автомобілем,výlet autem
 world.vehicles,spare tire,Ersatzreifen,roue de secours,rueda de repuesto,ruota di scorta,pneu sobressalente,reservewiel,запасное колесо,koło zapasowe,stepne,запасне колесо,rezervní kolo
@@ -83,7 +83,7 @@ life.body_health,fatigue,Müdigkeit,fatigue,fatiga,affaticamento,fadiga,vermoeid
 life.body_health,flu,Grippe,grippe,gripe,influenza,gripe,griep,грипп,grypa,grip,грип,chřipka
 life.body_health,fracture,Knochenbruch,fracture,fractura,frattura,fratura,breuk,перелом,złamanie,kırık,перелом,zlomenina
 life.body_health,heart attack,Herzinfarkt,crise cardiaque,infarto,infarto,ataque cardíaco,hartaanval,инфаркт,zawał serca,kalp krizi,інфаркт,srdeční infarkt
-life.medical,herbal medicine,Heilkräuter,phytothérapie,medicina herbal,fitoterapia,fitoterapia,kruidengeneeskunde,фитотерапия,ziołolecznictwo,bitkisel tedavi,фітотерапія,bylinná léčba
+life.medical,herbal medicine,pflanzliche Medizin,phytothérapie,medicina herbal,fitoterapia,fitoterapia,kruidengeneeskunde,фитотерапия,ziołolecznictwo,bitkisel tedavi,фітотерапія,bylinná léčba
 life.body_health,infection,Infektion,infection,infección,infezione,infecção,infectie,инфекция,infekcja,enfeksiyon,інфекція,infekce
 life.body_health,inflammation,Entzündung,inflammation,inflamación,infiammazione,inflamação,ontsteking,воспаление,stan zapalny,iltihap,запалення,zánět
 life.body_health,insomnia,Schlaflosigkeit,insomnie,insomnio,insonnia,insônia,slapeloosheid,бессонница,bezsenność,uykusuzluk,безсоння,nespavost
@@ -110,7 +110,7 @@ world.birds_insects,cricket insect,Grille,grillon,grillo,grillo,grilo,krekel,с�
 world.birds_insects,cuckoo,Kuckuck,coucou,cuco,cuculo,cuco,koekoek,кукушка,kukułka,guguk kuşu,зозуля,kukačka
 world.birds_insects,firefly,Glühwürmchen,luciole,luciérnaga,lucciola,vaga-lume,vuurvliegje,светлячок,świetlik,ateş böceği,світлячок,světluška
 world.birds_insects,flamingo,Flamingo,flamant rose,flamenco,fenicottero,flamingo,flamingo,фламинго,flaming,flamingo,фламінго,plameňák
-world.wild_animals,frog,Frosch,grenouille,rana,rana,sapo,kikker,лягушка,żaba,kurbağa,жаба,žába
+world.wild_animals,frog,Frosch,grenouille,rana,rana,rã,kikker,лягушка,żaba,kurbağa,жаба,žába
 world.wild_animals,gorilla,Gorilla,gorille,gorila,gorilla,gorila,gorilla,горилла,goryl,goril,горила,gorila
 world.wild_animals,hedgehog,Igel,hérisson,erizo,riccio,ouriço,egel,ёж,jeż,kirpi,їжак,ježek
 world.birds_insects,hummingbird,Kolibri,colibri,colibrí,colibrì,beija-flor,kolibrie,колибри,koliber,sinekkuşu,колібрі,kolibřík
@@ -119,7 +119,7 @@ world.birds_insects,kingfisher,Eisvogel,martin-pêcheur,martín pescador,martin 
 world.wild_animals,koala,Koala,koala,koala,koala,coala,koala,коала,koala,koala,коала,koala
 world.wild_animals,lizard,Eidechse,lézard,lagarto,lucertola,lagarto,hagedis,ящерица,jaszczurka,kertenkele,ящірка,ještěrka
 world.wild_animals,mongoose,Mungo,mangouste,mangosta,mangusta,mangusto,mangoeste,мангуст,mangusta,firavun faresi,мангуст,mangusta
-world.wild_animals,moose,Elch,élan,alce,alce,alce,eland,лось,łoś,geyik,лось,los
+world.wild_animals,moose,Elch,élan,alce,alce,alce,eland,лось,łoś,Kanada geyiği,лось,los
 world.birds_insects,nightingale,Nachtigall,rossignol,ruiseñor,usignolo,rouxinol,nachtegaal,соловей,słowik,bülbül,соловей,slavík
 world.wild_animals,orangutan,Orang-Utan,orang-outan,orangután,orango,orangotango,orang-oetan,орангутан,orangutan,orangutan,орангутан,orangutan
 world.wild_animals,polar bear,Eisbär,ours polaire,oso polar,orso polare,urso-polar,ijsbeer,белый медведь,niedźwiedź polarny,kutup ayısı,білий ведмідь,lední medvěd

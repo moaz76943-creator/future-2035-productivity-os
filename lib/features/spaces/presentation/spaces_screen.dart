@@ -29,6 +29,20 @@ class SpacesScreen extends ConsumerWidget {
     final habitsDone = habits?.where((h) => h.stats.doneToday).length;
 
     final grid = <_Space>[
+      // The module with twenty-two sections was the one module this hub did
+      // not hold, so its only door was a tile under every deck in the cards
+      // tab. A tile here is passive: it sets nothing up and asks nothing of
+      // someone who came for their tasks. The book under its dome is borrowed
+      // until languages has art of its own; the flashcards picture above was
+      // not an option, since two identical pictures cannot tell two modules
+      // apart.
+      _Space(
+        Icons.translate_rounded,
+        DeepFocusAssets.tasksDomeBook,
+        l10n.wordPacksTitle,
+        ModuleHue.flashcards,
+        Routes.learn,
+      ),
       _Space(
         Icons.water_drop_outlined,
         DeepFocusAssets.spaceSounds,
@@ -181,7 +195,7 @@ class SpacesScreen extends ConsumerWidget {
                     // Big 3D icons fill the wide two-column cards; smaller on wide screens.
                     final wide = MediaQuery.sizeOf(context).width >= 600;
                     final icon = wide ? 64.0 : 84.0;
-                    // Only ten tiles: a shrink-wrapped grid builds them all (nothing hides below the fold).
+                    // Only a dozen tiles: a shrink-wrapped grid builds them all (nothing hides below the fold).
                     return SliverToBoxAdapter(
                       child: GridView.builder(
                         shrinkWrap: true,
@@ -232,6 +246,7 @@ class _Featured extends StatelessWidget {
       excludeSemantics: true,
       // Calm glass card like the design; the module colour lives in the icon orb.
       child: DeepFocusGlassCard(
+        key: Key('space_${space.route}'),
         onTap: () => openRoute(context, space.route),
         child: SizedBox(
           // Icon (fixed) + title + caption (scaled with the font size). Two lines each:
@@ -277,6 +292,7 @@ class _OrbTile extends StatelessWidget {
     label: [space.label, ?space.caption].join(', '),
     excludeSemantics: true,
     child: DeepFocusGlassCard(
+      key: Key('space_${space.route}'),
       onTap: () => openRoute(context, space.route),
       padding: EdgeInsets.zero,
       child: Column(

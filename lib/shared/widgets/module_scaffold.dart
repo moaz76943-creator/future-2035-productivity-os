@@ -65,8 +65,12 @@ class ModuleScaffold extends StatelessWidget {
               SliverAppBar.medium(
                 automaticallyImplyLeading: canPop,
                 // Room for tall scripts (Arabic, Devanagari...): the big title
-                // was clipped at its top in the default 112px.
-                expandedHeight: 128,
+                // was clipped at its top in the default 112px. The room grows
+                // with the text scale too: at doubled text the Arabic title
+                // overflowed this fixed height by 4px on every module screen
+                // (measured at 320px, text x2, ar).
+                expandedHeight:
+                    128 + (MediaQuery.textScalerOf(context).scale(22) - 22).clamp(0, 44),
                 backgroundColor: WidgetStateColor.resolveWith(
                   (states) => states.contains(WidgetState.scrolledUnder)
                       ? lux.background.withValues(alpha: frostedBar ? 0.94 : 0.97)

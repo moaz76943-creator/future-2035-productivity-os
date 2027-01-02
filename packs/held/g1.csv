@@ -1,0 +1,9 @@
+kind,lang,branch,en,word,reason
+word,az,common.objects,jar,banka,"money matter (tax, bank, interest, insurance, loan)"
+word,uz,common.objects,jar,banka,"money matter (tax, bank, interest, insurance, loan)"
+concept,-,common.objects,smoke,smoke,screen: content rules
+concept,-,common.objects,blood,blood,screen: content rules
+word,nb,common.verbs,dig,grave,blocked by content rules
+concept,-,common.verbs,warn,warn,screen: content rules
+word,nb,common.ideas,luck,hell,blocked by content rules
+word,is,common.ideas,topic,efni,same word as another concept in the topic

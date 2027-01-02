@@ -3052,7 +3052,7 @@ abstract class AppLocalizations {
   /// Theme option
   ///
   /// In en, this message translates to:
-  /// **'Dark'**
+  /// **'Soft'**
   String get themeDark;
 
   /// Theme option
@@ -4798,7 +4798,7 @@ abstract class AppLocalizations {
   /// Subtitle of the theme setting
   ///
   /// In en, this message translates to:
-  /// **'Light, dark or follow the system'**
+  /// **'Choose an app theme'**
   String get settingsThemeHint;
 
   /// Tooltip for a minus button of a numeric setting; {setting} is the setting name
@@ -6670,7 +6670,7 @@ abstract class AppLocalizations {
   /// Explains the focus link
   ///
   /// In en, this message translates to:
-  /// **'Your mix starts with a focus session and pauses at breaks.'**
+  /// **'Your sound mix starts when you focus and pauses during breaks.'**
   String get soundsWithFocusHint;
 
   /// Section title: saved sound mixes
@@ -7350,18 +7350,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Turn on up to six real recordings, set each volume and save the mix by name. They keep playing in the background, and a sleep timer can stop them. No music is used.'**
   String get faqSoundsA;
-
-  /// FAQ question
-  ///
-  /// In en, this message translates to:
-  /// **'How do I read my own texts?'**
-  String get faqReadingQ;
-
-  /// FAQ answer
-  ///
-  /// In en, this message translates to:
-  /// **'Open Reading practice, add a text or a file and read it your way. Tap a sentence to hear it and save it as a flashcard. Quiet nature sounds can play while you read.'**
-  String get faqReadingA;
 
   /// FAQ question
   ///
@@ -9474,6 +9462,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Default picture'**
   String get focusBgDefault;
+
+  /// FAQ question
+  ///
+  /// In en, this message translates to:
+  /// **'How do I read my own texts?'**
+  String get faqReadingQ;
+
+  /// FAQ answer
+  ///
+  /// In en, this message translates to:
+  /// **'Open Reading practice, add a text or a file and read it your way. Tap a sentence to hear it and save it as a flashcard. Quiet nature sounds can play while you read.'**
+  String get faqReadingA;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

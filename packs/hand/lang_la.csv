@@ -30,7 +30,7 @@ home.house_rooms,bathroom,balneum
 home.house_rooms,toilet,
 home.house_rooms,hall,atrium
 home.house_rooms,balcony,
-home.house_rooms,garage,raeda
+home.house_rooms,garage,receptaculum autocinetorum
 home.house_rooms,attic,cenaculum
 home.house_rooms,basement,hypogeum
 home.house_rooms,roof,tectum
@@ -273,7 +273,7 @@ life.sweets_snacks,snack,
 life.sweets_snacks,sugar,saccharum
 life.sweets_snacks,sweetness,
 life.sweets_snacks,dessert,bellaria
-life.cooking_methods,boil,coquere
+life.cooking_methods,boil,fervefacere
 life.cooking_methods,fry,frigere
 life.cooking_methods,bake,coquere in furno
 life.cooking_methods,grill,
@@ -286,9 +286,9 @@ life.cooking_methods,peel,decorticare
 life.cooking_methods,mix,miscere
 life.cooking_methods,knead,
 life.cooking_methods,pour,fundere
-life.cooking_methods,season,tempus anni
+life.cooking_methods,season,condire
 life.cooking_methods,wash vegetables,
-life.cooking_methods,cook,coquus
+life.cooking_methods,cook,coquere
 life.cooking_methods,heat,calefacere
 life.cooking_methods,cool down,
 life.cooking_methods,taste,gustatus
@@ -462,13 +462,13 @@ life.hobbies,sewing,sutura
 life.hobbies,writing,scriptio
 life.hobbies,calligraphy,calligraphia
 life.hobbies,travel,iter
-life.hobbies,camping,castra
+life.hobbies,camping,mansio sub divo
 life.hobbies,football,pila pedalis
 life.hobbies,cricket,
 life.hobbies,badminton,
 life.hobbies,volunteering,
 life.hobbies,learning,discere
-life.kids_play,toy,iocus
+life.kids_play,toy,crepundia
 life.kids_play,ball,pila
 life.kids_play,doll,pupa
 life.kids_play,puzzle piece,
@@ -557,7 +557,7 @@ study.subjects,economics,
 study.subjects,philosophy,philosophia
 study.subjects,psychology,psychologia
 study.subjects,medicine,
-study.subjects,engineering,architectura
+study.subjects,engineering,ingeniaria
 study.subjects,law,ius
 study.subjects,astronomy,astronomia
 study.subjects,handwriting,
@@ -581,8 +581,8 @@ study.math,rectangle,rectangulum
 study.math,line,linea
 study.math,area,area
 study.math,perimeter,ambitus
-study.math,volume,capacitas
-study.math,average,medium
+study.math,volume,volumen
+study.math,average,medium arithmeticum
 study.math,zero,nihil
 study.math,even number,numerus par
 study.math,odd number,numerus impar
@@ -611,7 +611,7 @@ study.science_lab,solid,solidum
 study.science_lab,gas,gas
 study.science_lab,oxygen,oxygenium
 study.science_lab,cell,cellula
-study.science_lab,laboratory,officina
+study.science_lab,laboratory,laboratorium
 study.computing,program,programma
 study.computing,software,
 study.computing,hardware,
@@ -675,7 +675,7 @@ study.adverbs,together,una
 study.adverbs,quickly,celeriter
 study.adverbs,slowly,lente
 study.adverbs,carefully,diligenter
-study.adverbs,well,puteus
+study.adverbs,well,bene
 study.adverbs,very,valde
 study.adverbs,too,quoque
 study.adverbs,almost,paene
@@ -695,7 +695,7 @@ study.prepositions,behind,post
 study.prepositions,in front of,ante
 study.prepositions,next to,iuxta
 study.prepositions,near,prope
-study.prepositions,inside,intus
+study.prepositions,inside,intra
 study.prepositions,outside,extra
 study.prepositions,with,cum
 study.prepositions,without,sine
@@ -787,7 +787,7 @@ study.business,trade,commercium
 study.documents,document,documentum
 study.documents,form,
 study.documents,signature,subscriptio
-study.documents,passport,diploma
+study.documents,passport,diploma commeatus
 study.documents,identity card,
 study.documents,certificate,testimonium
 study.documents,letter,epistula
@@ -860,7 +860,7 @@ study.language_learning,review,recensere
 study.exams_study,exam,examen
 study.exams_study,test,probatio
 study.exams_study,grade,gradus
-study.exams_study,pass,transire
+study.exams_study,pass,examen superare
 study.exams_study,fail,deficere
 study.exams_study,homework,pensum
 study.exams_study,notebook,codicillus
@@ -868,7 +868,7 @@ study.exams_study,textbook,liber scholaris
 study.exams_study,timetable,
 study.exams_study,schedule,ordo
 study.exams_study,revision,
-study.exams_study,score,numerus
+study.exams_study,score,numerus punctorum
 study.exams_study,diploma,diploma
 study.exams_study,degree,gradus academicus
 study.exams_study,scholarship,stipendium
@@ -1086,13 +1086,13 @@ world.space,galaxy,galaxias
 world.space,sky,caelum
 world.space,cloud,nubes
 world.space,comet,cometes
-world.space,rocket,missile
+world.space,rocket,pyraulus
 world.space,astronaut,astronauta
 world.space,telescope,telescopium
 world.space,orbit,orbita
-world.space,eclipse,defectus
+world.space,eclipse,eclipsis
 world.space,universe,universum
-world.space,satellite,satelles
+world.space,satellite,satelles artificialis
 world.space,space,spatium
 world.space,light year,
 world.space,crescent moon,
@@ -1103,7 +1103,7 @@ world.environment,environment,ambitus
 world.environment,pollution,contaminatio
 world.environment,recycling,recyclatio
 world.environment,waste,sordes
-world.environment,climate,caelum
+world.environment,climate,clima
 world.environment,energy saving,
 world.environment,solar energy,energia solaris
 world.environment,wind energy,energia venti
@@ -1152,7 +1152,7 @@ world.vehicles,train,tramen
 world.vehicles,airplane,aeroplanum
 world.vehicles,bicycle,
 world.vehicles,motorcycle,motocyclus
-world.vehicles,truck,plaustrum
+world.vehicles,truck,autocurrus onerarius
 world.vehicles,taxi,taxiraeda
 world.vehicles,tram,
 world.vehicles,metro,
@@ -1271,7 +1271,7 @@ world.workplace_tools,computer desk,
 world.workplace_tools,stapler,
 world.workplace_tools,scissors,forfex
 world.workplace_tools,ruler,regula
-world.workplace_tools,pencil,stilus
+world.workplace_tools,pencil,stilus plumbarius
 world.workplace_tools,eraser,
 world.workplace_tools,marker,
 world.workplace_tools,notepad,
@@ -1283,7 +1283,7 @@ world.workplace_tools,paper clip,
 world.workplace_tools,helmet,galea
 world.workplace_tools,gloves,chirothecae
 world.workplace_tools,safety glasses,
-world.workplace_tools,uniform,uniformis
+world.workplace_tools,uniform,vestis uniformis
 world.workplace_tools,badge,
 world.workplace_tools,forklift,
 world.workplace_tools,crane,grus
@@ -1405,7 +1405,7 @@ world.wild_animals,snake,serpens
 world.wild_animals,turtle,testudo
 world.wild_animals,rabbit,cuniculus
 world.wild_animals,squirrel,sciurus
-world.wild_animals,jackal,aureus
+world.wild_animals,jackal,canis aureus
 world.wild_animals,kangaroo,macropus
 world.wild_animals,panda,panda
 world.wild_animals,gazelle,dorcas
@@ -1468,7 +1468,7 @@ world.sea_life,crab animal,
 world.sea_life,lobster,astacus
 world.sea_life,seal,phoca
 world.sea_life,turtle sea,
-world.sea_life,clam,bivalvia
+world.sea_life,clam,chama
 world.sea_life,seaweed,alga
 world.sea_life,fin,pinna
 world.sea_life,scales,squamae
@@ -1486,7 +1486,7 @@ life.body_health,nail,unguis
 life.body_health,wrist,carpus
 life.body_health,ankle,talus
 life.body_health,toe,digitus pedis
-life.body_health,waist,cingulum
+life.body_health,waist,lumbus
 life.body_health,throat,guttur
 life.body_health,lung,pulmo
 life.body_health,kidney,ren
@@ -1612,7 +1612,7 @@ life.spices_grains,baking powder,
 life.spices_grains,sesame,sesamum
 life.spices_grains,saffron spice,crocus
 life.spices_grains,ginger root,zingiber
-life.spices_grains,garlic clove,alium
+life.spices_grains,garlic clove,dens alii
 life.spices_grains,cooking oil,
 life.clothing,shirt,camisia
 life.clothing,trousers,bracae
@@ -1626,7 +1626,7 @@ life.clothing,shoes,calcei
 life.clothing,sandals,soleae
 life.clothing,boots,caligae
 life.clothing,pocket,sacculus
-life.clothing,button,fibula
+life.clothing,button,globulus
 life.clothing,zipper,
 life.clothing,sleeve,manica
 life.clothing,collar,collare

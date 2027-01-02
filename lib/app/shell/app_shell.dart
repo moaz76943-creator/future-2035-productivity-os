@@ -76,7 +76,10 @@ class _AppShellState extends State<AppShell> {
                       child: Padding(
                         padding: const EdgeInsets.symmetric(horizontal: Space.xs),
                         child: NavigationBar(
-                          height: 68,
+                          // The label grows with the text scale; the bar must
+                          // too, or the Arabic label overflows the fixed 68px
+                          // at doubled text (measured 4px at 320px, text x2).
+                          height: ShellScope.barContentHeight(context),
                           backgroundColor: Colors.transparent,
                           surfaceTintColor: Colors.transparent,
                           elevation: 0,
@@ -119,13 +122,20 @@ class ShellScope extends InheritedWidget {
   /// The floating bar with its outer margin.
   static const barHeight = 68.0 + Space.xs + Space.sm;
 
+  /// The bar's own height at the current text scale: 68px plus however much
+  /// the 10.5px destination label has grown.
+  static double barContentHeight(BuildContext context) =>
+      68.0 + (MediaQuery.textScalerOf(context).scale(10.5) - 10.5).clamp(0, 21);
+
   static bool of(BuildContext context) =>
       context.getInheritedWidgetOfExactType<ShellScope>() != null;
 
   /// What the bottom of the shell takes: the bar. Zero outside the shell, so pages
   /// reserve exactly this much.
   static double navHeightOf(BuildContext context) =>
-      context.getInheritedWidgetOfExactType<ShellScope>() == null ? 0 : barHeight;
+      context.getInheritedWidgetOfExactType<ShellScope>() == null
+      ? 0
+      : barContentHeight(context) + Space.xs + Space.sm;
 
   @override
   bool updateShouldNotify(ShellScope oldWidget) => false;

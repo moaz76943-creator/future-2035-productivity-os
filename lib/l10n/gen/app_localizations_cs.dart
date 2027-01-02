@@ -1699,7 +1699,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get themeLight => 'Světlý';
 
   @override
-  String get themeDark => 'Tmavý';
+  String get themeDark => 'Jemný';
 
   @override
   String get themeSystem => 'Podle systému';
@@ -2829,7 +2829,7 @@ class AppLocalizationsCs extends AppLocalizations {
       'Vyberte jazyk celé aplikace. Názvy jsou uvedeny ve vlastním jazyce.';
 
   @override
-  String get settingsThemeHint => 'Světlý, tmavý nebo podle systému';
+  String get settingsThemeHint => 'Vyberte motiv';
 
   @override
   String settingsDecrease(String setting) {
@@ -3965,7 +3965,7 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get soundsWithFocusHint =>
-      'Váš mix se spustí se sezením soustředění a o přestávkách se pozastaví.';
+      'Vybrané zvuky se spustí na začátku soustředění a během přestávek ztichnou.';
 
   @override
   String get soundsSavedMixes => 'Uložené mixy';
@@ -4373,12 +4373,6 @@ class AppLocalizationsCs extends AppLocalizations {
   @override
   String get faqSoundsA =>
       'Zapněte až šest skutečných nahrávek, každé nastavte hlasitost a mix si uložte pod názvem. Hrají dál na pozadí a časovač usnutí je může zastavit. Žádná hudba se nepoužívá.';
-
-  @override
-  String get faqReadingQ => 'Jak si přečtu vlastní texty?';
-
-  @override
-  String get faqReadingA => 'Otevřete Čtecí studio, přidejte text nebo soubor a čtěte po svém. Klepnutím na větu ji uslyšíte a uložíte jako kartu. Při čtení mohou hrát tiché zvuky přírody.';
 
   @override
   String get faqCalendarQ => 'Umí kalendář zobrazit data podle hidžry?';
@@ -5585,4 +5579,11 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Výchozí obrázek';
+
+  @override
+  String get faqReadingQ => 'Jak si přečtu vlastní texty?';
+
+  @override
+  String get faqReadingA =>
+      'Otevřete Čtecí studio, přidejte text nebo soubor a čtěte po svém. Klepnutím na větu ji uslyšíte a uložíte jako kartu. Při čtení mohou hrát tiché zvuky přírody.';
 }

@@ -110,8 +110,13 @@ class _TourState extends State<_Tour> {
             padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.lg),
             child: Row(
               children: [
-                Text(l10n.onboardStep(_i + 1, pages.length), style: context.text.labelMedium),
-                const Spacer(),
+                Expanded(
+                  child: Text(
+                    l10n.onboardStep(_i + 1, pages.length),
+                    style: context.text.labelMedium,
+                  ),
+                ),
+                const SizedBox(width: Space.sm),
                 if (!last)
                   TextButton(
                     key: const Key('tourSkip'),

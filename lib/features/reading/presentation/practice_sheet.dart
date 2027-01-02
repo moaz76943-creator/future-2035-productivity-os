@@ -30,7 +30,9 @@ class _PracticeSheet extends ConsumerWidget {
     final state = ref.watch(readingPlayerProvider);
     final ctl = ref.read(readingPrefsProvider.notifier);
     final fmt = context.fmt;
-    String gap(int ms) => ms == autoPause ? l10n.readingAuto : (ms == 0 ? l10n.soundsSleepOff : '${ms ~/ 1000}s');
+    String gap(int ms) => ms == autoPause
+        ? l10n.readingAuto
+        : (ms == 0 ? l10n.soundsSleepOff : l10n.speechSeconds(fmt.number(ms ~/ 1000)));
 
     Widget choices<T>(List<T> values, T current, String Function(T) label, ValueChanged<T> pick) => Wrap(
       spacing: 8,
@@ -81,7 +83,11 @@ class _PracticeSheet extends ConsumerWidget {
         SwitchListTile(
           contentPadding: EdgeInsets.zero,
           title: Text(l10n.readingRamp),
-          subtitle: Text(speedRamp.map((r) => '${(prefs.rate * r).clamp(0.4, 2.0).toStringAsFixed(2)}x').join(' → ')),
+          subtitle: Text(
+            speedRamp
+                .map((r) => '${fmt.number((prefs.rate * r).clamp(0.4, 2.0), decimals: 2)}x')
+                .join(' → '),
+          ),
           value: prefs.ramp,
           onChanged: prefs.repeat > 1 ? (v) => ctl.set(prefs.copyWith(ramp: v)) : null,
         ),

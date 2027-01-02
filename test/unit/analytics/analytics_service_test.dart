@@ -42,6 +42,137 @@ void main() {
     await env.dispose();
   });
 
+  test('zero sessions and zero reviews are null rates, never 0%', () async {
+    final env = TestEnv();
+    final s = await AnalyticsService(env.db, env.clock).compute(AnalyticsRange.week);
+    expect(s.sessionCompletionRate, isNull);
+    expect(s.againRate, isNull);
+    expect(s.treatmentFailureRate, isNull);
+    expect(s.stuckSections, isEmpty);
+    expect(s.openedUnfinished, 0);
+    expect(s.habitConsistency, isNull);
+    await env.dispose();
+  });
+
+  test('stuck counters come from local graded rows, worst section first', () async {
+    final env = TestEnv(DateTime(2026, 11, 16, 10));
+    final now = DateTime(2026, 11, 16, 9).toUtc();
+    Future<void> session(String id, String outcome) => env.db
+        .into(env.db.focusSessions)
+        .insert(
+          FocusSessionsCompanion.insert(
+            id: id,
+            mode: 'pomodoro',
+            phase: const Value('work'),
+            activeSeconds: 600,
+            startedAt: now,
+            endedAt: now.add(const Duration(minutes: 10)),
+            outcome: outcome,
+          ),
+        );
+    await session('a', 'completed');
+    await session('b', 'completed');
+    await session('c', 'interrupted');
+    await session('d', 'running');
+
+    Future<void> log(String id, String section, int rating) => env.db
+        .into(env.db.contentReviewLogs)
+        .insert(
+          ContentReviewLogsCompanion.insert(
+            id: id,
+            language: 'de',
+            section: section,
+            itemId: id,
+            reviewedAt: now,
+            rating: rating,
+            stateBefore: 'review',
+            intervalBefore: 1,
+            intervalAfter: 2,
+          ),
+        );
+    await log('1', 'verbs', 1);
+    await log('2', 'verbs', 1);
+    await log('3', 'verbs', 3);
+    await log('4', 'words', 3);
+    await log('5', 'words', 4);
+
+    await env.db
+        .into(env.db.learningProgress)
+        .insert(
+          LearningProgressCompanion.insert(
+            language: 'de',
+            section: 'stories',
+            itemId: 's1',
+            state: const Value('opened'),
+            updatedAt: now,
+          ),
+        );
+    await env.db
+        .into(env.db.learningProgress)
+        .insert(
+          LearningProgressCompanion.insert(
+            language: 'de',
+            section: 'stories',
+            itemId: 's2',
+            state: const Value('done'),
+            updatedAt: now,
+          ),
+        );
+
+    Future<void> treatment(String id, String result, bool finished) => env.db
+        .into(env.db.contentTreatmentLogs)
+        .insert(
+          ContentTreatmentLogsCompanion.insert(
+            id: id,
+            sessionId: 'sit',
+            language: 'de',
+            section: 'words',
+            itemId: id,
+            result: Value(result),
+            lapsesBefore: const Value(8),
+            startedAt: now,
+            finishedAt: finished ? Value(now) : const Value.absent(),
+          ),
+        );
+    await treatment('t1', 'failed', true);
+    await treatment('t2', 'succeeded', true);
+    await treatment('t3', 'started', false);
+
+    final s = await AnalyticsService(env.db, env.clock).compute(AnalyticsRange.week);
+    // The still-running session is not decided and counts for neither side.
+    expect(s.sessionCompletionRate, closeTo(2 / 3, 1e-9));
+    expect(s.stuckSections.map((x) => x.section), ['verbs', 'words']);
+    expect(s.stuckSections.first.attempts, 3);
+    expect(s.stuckSections.first.again, 2);
+    expect(s.stuckSections.first.againRate, closeTo(2 / 3, 1e-9));
+    expect(s.stuckSections.last.againRate, 0);
+    expect(s.openedUnfinished, 1);
+    expect(s.treatmentUnfinished, 1);
+    expect(s.treatmentFailureRate, closeTo(1 / 2, 1e-9));
+    await env.dispose();
+  });
+
+  test('a habit with no scheduled day in range is unmeasured, not 0%', () async {
+    // 2026-11-16 is a Monday. A Sunday-only habit created today has
+    // had no scheduled day since it existed.
+    final env = TestEnv(DateTime(2026, 11, 16, 10));
+    await env.db
+        .into(env.db.habits)
+        .insert(
+          HabitsCompanion.insert(
+            id: 'h1',
+            name: 'Sunday only',
+            color: 1,
+            weekdays: const Value(64),
+            createdAt: DateTime(2026, 11, 16, 8).toUtc(),
+            updatedAt: DateTime(2026, 11, 16, 8).toUtc(),
+          ),
+        );
+    final s = await AnalyticsService(env.db, env.clock).compute(AnalyticsRange.week);
+    expect(s.habitConsistency, isNull);
+    await env.dispose();
+  });
+
   test('focus time is measured from work sessions only', () async {
     final env = TestEnv();
     final start = DateTime(2026, 11, 16, 8).toUtc();

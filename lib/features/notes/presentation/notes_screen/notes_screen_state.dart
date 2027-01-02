@@ -61,7 +61,7 @@ class _NotesScreenState extends ConsumerState<NotesScreen> {
       floatingActionButton: FloatingActionButton.extended(
         heroTag: 'notes-fab',
         onPressed: _create,
-        backgroundColor: hue.a,
+        backgroundColor: fillForWhiteText(hue.a),
         foregroundColor: Colors.white,
         icon: const Icon(Icons.edit_note_rounded),
         label: Text(l10n.quickAddNote),
@@ -138,6 +138,7 @@ class _NotesScreenState extends ConsumerState<NotesScreen> {
           ),
         SliverAsyncValueView<List<NoteRow>>(
           value: notes,
+          onRetry: () => ref.invalidate(notesListProvider(query)),
           data: (list) => list.isEmpty
               ? SliverToBoxAdapter(child: _empty(context))
               : SliverToBoxAdapter(

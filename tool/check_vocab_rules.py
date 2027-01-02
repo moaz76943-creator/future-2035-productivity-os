@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 from pathlib import Path
+import csv
 import json
 import re
 import sys
@@ -46,6 +47,18 @@ def main() -> int:
             raw_str = json.dumps(data, ensure_ascii=False)
             if re.search(r'"(pron|pronunciation|phonetic|ipa)"\s*:\s*"[^"]+"', raw_str, flags=re.I):
                 violations.append(f"Written pronunciation field found in {p.relative_to(ROOT)}")
+
+    # Seed files are live inputs. Historical snapshots in backup/ stay unmodified.
+    for path in sorted((ROOT / "packs" / "seed").glob("master*.csv")):
+        with path.open(encoding="utf-8-sig", newline="") as source:
+            rows = csv.reader(source, strict=True)
+            if next(rows, []) != ["lang", "id", "lvl", "pos", "main", "sub", "ar", "target", "pron"]:
+                violations.append(f"Unexpected vocabulary header in {path.name}")
+                continue
+            for row in rows:
+                if len(row) != 9 or row[-1]:
+                    violations.append(f"Invalid column count or written pronunciation: {path.name}:{rows.line_num}")
+                    break
 
     # 3. German nouns must carry der/die/das (target prefix + gender_article); bare 'n' rows are refused
     de_path = ROOT / "packs/built/de.json"

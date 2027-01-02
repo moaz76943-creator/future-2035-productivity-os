@@ -20,11 +20,15 @@ import '../data/analytics_service.dart';
 import '../domain/weekly_recap.dart';
 import 'weekly_recap_card.dart';
 import '../../engagement/presentation/engagement_share.dart';
+import '../../languages/domain/content_manifest.dart';
+import '../../languages/presentation/learn_widgets.dart'
+    show languageOfContent, sectionName;
 import '../../../core/design_system/components/luminous_glass_card.dart';
 
 part 'analytics_screen/analytics_screen_state.dart';
 part 'analytics_screen/horizontal_bar.dart';
 part 'analytics_screen/analytics_cards.dart';
+part 'analytics_screen/learning_counters.dart';
 
 /// Insights: measured and estimated productivity numbers derived from
 /// stored data only.

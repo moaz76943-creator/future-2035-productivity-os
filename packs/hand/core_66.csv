@@ -4,7 +4,7 @@ world.countries,Algeria,Algeria,Algeria,알제리,アルジェリア,আলজ�
 world.countries,Argentina,Argentina,Argentina,아르헨티나,アルゼンチン,আর্জেন্টিনা,الأرجنتين,آرژانتین,ارجنٹائن,阿根廷,อาร์เจนตินา,Аргентина
 world.countries,Bhutan,Bhutan,Bhutan,부탄,ブータン,ভুটান,بوتان,بوتان,بھوٹان,不丹,ภูฏาน,Бутан
 world.countries,Ethiopia,Ethiopia,Ethiopia,에티오피아,エチオピア,ইথিওপিয়া,إثيوبيا,اتیوپی,ایتھوپیا,埃塞俄比亚,เอธิโอเปีย,Етиопија
-world.countries,Greece,Greece,Hy Lạp,그리스,ギリシャ,গ্রিস,اليونان,یونان,یونان,希腊,กรีซ,Грчка
+world.countries,Greece,Yunani,Hy Lạp,그리스,ギリシャ,গ্রিস,اليونان,یونان,یونان,希腊,กรีซ,Грчка
 world.countries,Kenya,Kenya,Kenya,케냐,ケニア,কেনিয়া,كينيا,کنیا,کینیا,肯尼亚,เคนยา,Кенија
 world.countries,Kuwait,Kuwait,Kuwait,쿠웨이트,クウェート,কুয়েত,الكويت,کویت,کویت,科威特,คูเวต,Кувајт
 world.countries,Lebanon,Lubnan,Li-băng,레바논,レバノン,লেবানন,لبنان,لبنان,لبنان,黎巴嫩,เลบานอน,Либан
@@ -33,11 +33,11 @@ world.countries,Vietnam,Vietnam,Việt Nam,베트남,ベトナム,ভিয়�
 world.countries,Yemen,Yaman,Yemen,예멘,イエメン,ইয়েমেন,اليمن,یمن,یمن,也门,เยเมน,Јемен
 world.airport,air hostess,pramugari,tiếp viên hàng không,여승무원,客室乗務員,বিমানবালা,مضيفة طيران,مهماندار هواپیما,ایئر ہوسٹس,空姐,แอร์โฮสเตส,стјуардеса
 world.airport,airline,syarikat penerbangan,hãng hàng không,항공사,航空会社,এয়ারলাইন,شركة طيران,شرکت هواپیمایی,ایئر لائن,航空公司,สายการบิน,авио-компанија
-world.hotel_tourism,brochure,brosur,tờ rơi,안내 책자,パンフレット,ব্রোশিওর,كتيب,بروشور,بروشر,宣传册,โบรชัวร์,брошура
+world.hotel_tourism,brochure,brosur,tờ gấp giới thiệu,안내 책자,パンフレット,ব্রোশিওর,كتيب,بروشور,بروشر,宣传册,โบรชัวร์,брошура
 world.airport,business class,kelas perniagaan,hạng thương gia,비즈니스석,ビジネスクラス,বিজনেস ক্লাস,درجة رجال الأعمال,کلاس تجاری,بزنس کلاس,商务舱,ชั้นธุรกิจ,бизнис класа
-world.airport,cabin crew,anak kapal kabin,phi hành đoàn,승무원,客室乗務員,কেবিন ক্রু,طاقم الطائرة,خدمه پرواز,کیبن کریو,机组人员,ลูกเรือ,кабинско особље
+world.airport,cabin crew,anak kapal kabin,đoàn tiếp viên hàng không,승무원,客室乗務員,কেবিন ক্রু,طاقم الطائرة,خدمه پرواز,کیبن کریو,客舱乘务组,ลูกเรือ,кабинско особље
 world.airport,cancelled flight,penerbangan dibatalkan,chuyến bay bị hủy,취소된 항공편,欠航便,বাতিল ফ্লাইট,رحلة ملغاة,پرواز لغو شده,منسوخ پرواز,取消的航班,เที่ยวบินที่ถูกยกเลิก,отказан лет
-world.hotel_tourism,check in,daftar masuk,làm thủ tục,체크인,チェックイン,চেক ইন,تسجيل الوصول,چک این,چیک ان,办理登机手续,เช็กอิน,пријава
+world.hotel_tourism,check in,daftar masuk,làm thủ tục nhận phòng,체크인,チェックイン,চেক ইন,تسجيل الوصول,چک این,چیک ان,办理入住手续,เช็กอิน,пријава
 world.hotel_tourism,city tour,lawatan bandar,tham quan thành phố,시티 투어,市内観光,শহর ভ্রমণ,جولة في المدينة,گشت شهری,شہر کی سیر,市区游览,ทัวร์ในเมือง,обилазак града
 world.airport,connecting flight,penerbangan sambungan,chuyến bay nối chuyến,환승 항공편,乗り継ぎ便,কানেকটিং ফ্লাইট,رحلة ترانزيت,پرواز ترانزیت,کنیکٹنگ فلائٹ,转机航班,เที่ยวบินต่อเครื่อง,повезани лет
 world.airport,control tower,menara kawalan,tháp điều khiển,관제탑,管制塔,কন্ট্রোল টাওয়ার,برج المراقبة,برج مراقبت,کنٹرول ٹاور,控制塔,หอควบคุม,контролни торањ
@@ -46,7 +46,7 @@ world.airport,direct flight,penerbangan terus,chuyến bay thẳng,직항,直行
 world.airport,duty free,bebas cukai,miễn thuế,면세점,免税,শুল্কমুক্ত,معفى من الرسوم,بدون عوارض گمرکی,ڈیوٹی فری,免税,ปลอดภาษี,бесцаринска продавница
 world.airport,economy class,kelas ekonomi,hạng phổ thông,이코노미석,エコノミークラス,ইকোনমি ক্লাস,الدرجة السياحية,کلاس اقتصادی,اکانومی کلاس,经济舱,ชั้นประหยัด,економска класа
 world.airport,flight number,nombor penerbangan,số hiệu chuyến bay,항공편 번호,フライト番号,ফ্লাইট নম্বর,رقم الرحلة,شماره پرواز,پرواز نمبر,航班号,หมายเลขเที่ยวบิน,број лета
-world.airport,hand luggage,bagasi tangan,hành lý xách tay,기내 수하물,手荷物,হ্যান্ড লাগেজ,حقيبة يد,بار دستی,ہینڈ سامان,手提行李,สัมภาระถือขึ้นเครื่อง,ручни пртљаг
+world.airport,hand luggage,bagasi tangan,hành lý xách tay,기내 수하물,手荷物,হ্যান্ড লাগেজ,أمتعة يدوية,بار دستی,ہینڈ سامان,手提行李,สัมภาระถือขึ้นเครื่อง,ручни пртљаг
 world.airport,lost luggage,bagasi hilang,hành lý thất lạc,분실 수하물,紛失した荷物,হারানো লাগেজ,أمتعة مفقودة,بار گم‌شده,گم شدہ سامان,丢失的行李,สัมภาระสูญหาย,изгубљени пртљаг
 world.hotel_tourism,monument,monumen,tượng đài,기념물,記念碑,স্মৃতিস্তম্ভ,نصب تذكاري,بنای یادبود,یادگار,纪念碑,อนุสาวรีย์,споменик
 world.hotel_tourism,room service,layanan bilik,dịch vụ phòng,룸서비스,ルームサービス,রুম সার্ভিস,خدمة الغرف,سرویس اتاق,روم سروس,客房服务,รูมเซอร์วิส,послуживање у соби
@@ -56,11 +56,11 @@ world.hotel_tourism,swimming pool,kolam renang,hồ bơi,수영장,プール,স
 world.hotel_tourism,ticket counter,kaunter tiket,quầy bán vé,매표소,チケットカウンター,টিকিট কাউন্টার,شباك التذاكر,باجه بلیت,ٹکٹ کاؤنٹر,售票处,เคาน์เตอร์ขายตั๋ว,шалтер за карте
 world.hotel_tourism,travel agency,agensi pelancongan,công ty du lịch,여행사,旅行代理店,ট্রাভেল এজেন্সি,وكالة سفر,آژانس مسافرتی,ٹریول ایجنسی,旅行社,บริษัทท่องเที่ยว,туристичка агенција
 world.hotel_tourism,traveler,pengembara,du khách,여행자,旅行者,ভ্রমণকারী,مسافر,مسافر,مسافر,旅行者,นักเดินทาง,путник
-world.airport,turbulence,pergolakan udara,nhiễu động không khí,난기류,乱気流,টার্বুলেন্স,مطبات هوائية,تلاطم هوا,ہوائی ہچکولے,气流颠簸,อากาศแปรปรวน,турбуленција
+world.airport,turbulence,pergolakan udara,nhiễu động không khí,난기류,乱気流,টার্বুলেন্স,مطبات هوائية,تلاطم هوا,ہوائی ہچکولے,气流颠簸,ความปั่นป่วนของอากาศ,турбуленција
 world.hotel_tourism,extra bed,katil tambahan,giường phụ,추가 침대,エキストラベッド,অতিরিক্ত বিছানা,سرير إضافي,تخت اضافی,اضافی بستر,加床,เตียงเสริม,помоћни лежај
 world.hotel_tourism,local food,makanan tempatan,đồ ăn địa phương,현지 음식,地元料理,স্থানীয় খাবার,طعام محلي,غذای محلی,مقامی کھانا,当地美食,อาหารท้องถิ่น,локална храна
 home.living,air conditioner,penghawa dingin,máy điều hòa,에어컨,エアコン,এয়ার কন্ডিশনার,مكيف هواء,کولر گازی,ایئر کنڈیشنر,空调,เครื่องปรับอากาศ,клима уређај
-home.living,bookcase,rak buku,tủ sách,책장,本棚,বইয়ের তাক,مكتبة,قفسه کتاب,کتابوں کی الماری,书柜,ตู้หนังสือ,полица за књиге
+home.living,bookcase,rak buku,tủ sách,책장,本棚,বইয়ের তাক,خزانة كتب,قفسه کتاب,کتابوں کی الماری,书柜,ตู้หนังสือ,полица за књиге
 home.living,fireplace,pendiangan,lò sưởi,벽난로,暖炉,অগ্নিকুণ্ড,مدفأة,شومینه,آتش دان,壁炉,เตาผิง,камин
 home.decor_light,floor lamp,lampu lantai,đèn cây,플로어 램프,フロアランプ,ফ্লোর ল্যাম্প,مصباح أرضي,چراغ ایستاده,فرشی لیمپ,落地灯,โคมไฟตั้งพื้น,подна лампа
 home.living,floor lamp,lampu lantai,đèn cây,플로어 램프,フロアランプ,ফ্লোর ল্যাম্প,مصباح أرضي,چراغ ایستاده,فرشی لیمپ,落地灯,โคมไฟตั้งพื้น,подна лампа
@@ -68,7 +68,7 @@ home.decor_light,table lamp,lampu meja,đèn bàn,탁상 램프,卓上ランプ,
 home.living,table lamp,lampu meja,đèn bàn,탁상 램프,卓上ランプ,টেবিল ল্যাম্প,مصباح طاولة,چراغ رومیزی,میز کا لیمپ,台灯,โคมไฟตั้งโต๊ะ,стона лампа
 home.decor_light,vase,pasu,bình hoa,꽃병,花瓶,ফুলদানি,مزهرية,گلدان,گلدان,花瓶,แจกัน,ваза
 home.living,vase,pasu,bình hoa,꽃병,花瓶,ফুলদানি,مزهرية,گلدان,گلدان,花瓶,แจกัน,ваза
-home.decor_light,photo album,album foto,album ảnh,사진 앨범,アルバム,ফটো অ্যালবাম,ألبوم صور,آلبوم عکس,فوٹو البم,相册,อัลบั้มรูป,албум са фотографијама
+home.decor_light,photo album,album foto,album ảnh,사진 앨범,フォトアルバム,ফটো অ্যালবাম,ألبوم صور,آلبوم عکس,فوٹو البم,相册,อัลบั้มรูป,албум са фотографијама
 home.living,indoor plant,tumbuhan dalam rumah,cây trong nhà,실내 식물,観葉植物,ঘরের গাছ,نبتة منزلية,گیاه آپارتمانی,گھر کا پودا,室内植物,ไม้ประดับในบ้าน,собна биљка
 home.living,throw pillow,bantal hiasan,gối trang trí,장식 쿠션,クッション,সজ্জার বালিশ,وسادة زينة,کوسن,آرائشی تکیہ,抱枕,หมอนอิง,украсни јастук
 home.living,throw blanket,selimut sofa,chăn sofa,무릎 담요,ブランケット,সোফা কম্বল,بطانية أريكة,پتوی مبل,صوفے کا کمبل,沙发毯,ผ้าห่มโซฟา,ћебе за кауч
@@ -83,7 +83,7 @@ home.living,sofa cover,sarung sofa,vỏ bọc ghế sofa,소파 커버,ソファ
 home.living,coaster,alas gelas,đế lót ly,컵받침,コースター,কোস্টার,قاعدة كوب,زیرلیوانی,کوسٹر,杯垫,ที่รองแก้ว,подметач
 home.living,bench,bangku,ghế dài,벤치,ベンチ,বেঞ্চ,مقعد طويل,نیمکت,بینچ,长凳,ม้านั่งยาว,клупа
 home.cooking_tools,griddle,kuali leper,chảo nướng phẳng,그리들,グリドル,গ্রিডল,صينية شواء مسطحة,ساج,تَوا,平底煎盘,กระทะย่าง,плоча за печење
-home.cooking_tools,masher,penumbuk,dụng cụ nghiền,매셔,マッシャー,ম্যাশার,مهراس,له‌کن,میشر,捣碎器,ที่บดอาหาร,гњечилица
+home.cooking_tools,masher,penumbuk,dụng cụ nghiền,매셔,マッシャー,ম্যাশার,هراسة,له‌کن,میشر,捣碎器,ที่บดอาหาร,гњечилица
 home.kitchen,muffin tin,acuan muffin,khuôn bánh muffin,머핀 틀,マフィン型,মাফিন ট্রে,قالب مافن,قالب مافین,مفن ٹرے,玛芬烤盘,ถาดมัฟฟิน,калуп за мафине
 home.cooking_tools,non-stick pan,kuali tidak melekat,chảo chống dính,코팅 프라이팬,フッ素樹脂加工フライパン,নন-স্টিক প্যান,مقلاة غير لاصقة,تابه نچسب,نان سٹک پین,不粘锅,กระทะเคลือบ,тигањ против пријањања
 home.kitchen,pastry brush,berus pastri,cọ phết bánh,제과용 붓,製菓用ハケ,পেস্ট্রি ব্রাশ,فرشاة معجنات,قلم‌موی شیرینی‌پزی,پیسٹری برش,糕点刷,แปรงทาขนม,четка за пециво
@@ -96,6 +96,6 @@ home.kitchen,stockpot,periuk besar,nồi hầm lớn,육수 냄비,寸胴鍋,ব
 home.kitchen,waffle iron,pembuat wafel,máy làm bánh waffle,와플 메이커,ワッフルメーカー,ওয়াফল মেকার,صانعة وافل,وافل‌ساز,ویفل میکر,华夫饼机,เครื่องทำวาฟเฟิล,апарат за вафле
 home.kitchen,dish towel,kain pengelap pinggan,khăn lau bát đĩa,행주,ふきん,বাসন মোছার তোয়ালে,منشفة أطباق,دستمال ظرف,برتن پونچھنے کا کپڑا,洗碗布,ผ้าเช็ดจาน,крпа за суђе
 home.kitchen,coffee grinder,pengisar kopi,máy xay cà phê,커피 그라인더,コーヒーミル,কফি গ্রাইন্ডার,مطحنة قهوة,آسیاب قهوه,کافی گرائنڈر,咖啡磨豆机,เครื่องบดกาแฟ,млин за кафу
-home.kitchen,compost bin,tong kompos,thùng ủ phân,퇴비통,コンポスト容器,কম্পোস্ট বিন,حاوية سماد,سطل کود,کمپوسٹ بن,堆肥桶,ถังหมักปุ๋ย,канта за компост
-home.cooking_tools,baking mold,acuan penaik,khuôn nướng bánh,베이킹 틀,ケーキ型,বেকিং ছাঁচ,قالب خبز,قالب پخت,بیکنگ سانچہ,烘焙模具,แม่พิมพ์อบขนม,калуп за печење
+home.kitchen,compost bin,tong kompos,thùng ủ phân,퇴비통,コンポスト容器,কম্পোস্ট বিন,حاوية سماد,سطل کمپوست,کمپوسٹ بن,堆肥桶,ถังหมักปุ๋ย,канта за компост
+home.cooking_tools,baking mold,acuan membakar,khuôn nướng bánh,베이킹 틀,ケーキ型,বেকিং ছাঁচ,قالب خبز,قالب پخت,بیکنگ سانچہ,烘焙模具,แม่พิมพ์อบขนม,калуп за печење
 home.kitchen,casserole dish,pinggan kaserol,nồi hầm,캐서롤 접시,キャセロール皿,ক্যাসেরোল ডিশ,طبق كاسرول,ظرف کاسرول,کیسرول ڈش,砂锅,จานแคสเซอโรล,тепсија

@@ -42,6 +42,20 @@ void main() {
 
   List<Map<String, String>> rowsOf(TransferTable t) => t.rows;
 
+  test('a document written as CSV carries the localized body header', () async {
+    const doc = TransferDoc(
+      rtl: true,
+      blocks: [DocBlock(DocBlockKind.title, 'خطة'), DocBlock(DocBlockKind.paragraph, 'نص')],
+    );
+    final bytes = await encoder.doc(
+      doc,
+      TransferFormat.csv,
+      textColumnLabel: ar.transferColBody,
+    );
+    final rows = TransferReader.rows(bytes)!;
+    expect(rows.first, [ar.transferColBody]);
+  });
+
   test('tasks: Excel, CSV and Word keep every column (Arabic headers)', () async {
     for (final f in [TransferFormat.xlsx, TransferFormat.csv, TransferFormat.docx]) {
       final a = TestEnv();
@@ -195,6 +209,7 @@ void main() {
     final docx = await encoder.doc(
       NotesTransfer.noteDoc(note, ar.untitled, rtl: true),
       TransferFormat.docx,
+      textColumnLabel: ar.transferColBody,
     );
     final c = TestEnv();
     final notesC = NotesRepository(c.db, c.clock);
@@ -216,7 +231,7 @@ void main() {
     await notes.create(title: 'خطة', body: '# أهداف\n- بند أول\n- بند ثانٍ');
     final note = await a.db.select(a.db.notes).getSingle();
     for (final f in [TransferFormat.md, TransferFormat.txt]) {
-      final bytes = await encoder.doc(NotesTransfer.noteDoc(note, ar.untitled, rtl: true), f);
+      final bytes = await encoder.doc(NotesTransfer.noteDoc(note, ar.untitled, rtl: true), f, textColumnLabel: ar.transferColBody);
       final b = TestEnv();
       final repoB = NotesRepository(b.db, b.clock);
       await NotesTransfer(b.db, repoB).import((name: 'خطة.${f.extension}', bytes: bytes));

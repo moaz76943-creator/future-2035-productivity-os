@@ -2,6 +2,11 @@ part of '../study_sheets.dart';
 
 class _LayoutSheetState extends ConsumerState<_LayoutSheet> {
   CardLayout? _layout;
+
+  /// Inline undo for a deleted custom field, shown inside the sheet: a
+  /// snackbar would sit under the sheet's barrier, untappable.
+  CustomField? _deletedField;
+  int _deletedIndex = 0;
   final Map<CardField, TextEditingController> _names = {};
 
   @override
@@ -133,6 +138,36 @@ class _LayoutSheetState extends ConsumerState<_LayoutSheet> {
               ),
             ],
           ),
+          if (_deletedField != null)
+            Row(
+              children: [
+                Expanded(
+                  child: Text(
+                    _deletedField!.name,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: context.text.bodySmall?.copyWith(color: context.lux.ink2),
+                  ),
+                ),
+                TextButton(
+                  key: const Key('customUndo'),
+                  onPressed: () {
+                    final f = _deletedField!;
+                    final current = _layout;
+                    _deletedField = null;
+                    if (current == null ||
+                        current.customFields.any((x) => x.id == f.id)) {
+                      setState(() {});
+                      return;
+                    }
+                    final fields = [...current.customFields];
+                    fields.insert(_deletedIndex.clamp(0, fields.length), f);
+                    _save(current.copyWith(customFields: fields));
+                  },
+                  child: Text(l10n.actionUndo),
+                ),
+              ],
+            ),
           for (final f in l.customFields) _customRow(l, f),
           Align(
             alignment: AlignmentDirectional.centerStart,
@@ -190,14 +225,18 @@ class _LayoutSheetState extends ConsumerState<_LayoutSheet> {
               IconButton(
                 key: Key('customDelete_${f.id}'),
                 tooltip: l10n.actionDelete,
-                onPressed: () => _save(
-                  l.copyWith(
-                    customFields: [
-                      for (final x in l.customFields)
-                        if (x.id != f.id) x,
-                    ],
-                  ),
-                ),
+                onPressed: () {
+                  _deletedField = f;
+                  _deletedIndex = l.customFields.indexWhere((x) => x.id == f.id);
+                  _save(
+                    l.copyWith(
+                      customFields: [
+                        for (final x in l.customFields)
+                          if (x.id != f.id) x,
+                      ],
+                    ),
+                  );
+                },
                 icon: const Icon(Icons.delete_outline_rounded),
               ),
             ],

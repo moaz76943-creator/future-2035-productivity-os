@@ -1,0 +1,795 @@
+kind,lang,branch,en,word,reason
+word,uz,phrases.call,i missed your call earlier,boya qoʻngʻirogʻingizni oʻtkazib yubordim,not in Latn script
+word,pa,phrases.formal,it is a pleasure to meet you,ਤੁਹਾਨੂੰ ਮਿਲ ਕੇ ਖੁਸ਼ੀ ਹੋਈ,word already in the language
+word,mr,phrases.formal,it is a pleasure to meet you,तुम्हाला भेटून आनंद झाला,word already in the language
+word,ta,phrases.formal,it is a pleasure to meet you,உங்களைச் சந்தித்ததில் மகிழ்ச்சி,word already in the language
+word,gu,phrases.formal,it is a pleasure to meet you,તમને મળીને આનંદ થયો,word already in the language
+word,ne,phrases.formal,it is a pleasure to meet you,तपाईंलाई भेटेर खुसी लाग्यो,word already in the language
+word,ka,phrases.formal,it is a pleasure to meet you,სასიამოვნოა თქვენი გაცნობა,word already in the language
+word,uz,phrases.friends,do you have any siblings,aka-uka yoki opa-singillaringiz bormi,blocked by content rules
+word,uz,phrases.friends,i have two brothers and one sister,mening ikki akam va bir singlim bor,blocked by content rules
+word,ml,phrases.hello_bye,good to see you,നിങ്ങളെ കണ്ടതിൽ സന്തോഷം,word already in the language
+word,te,phrases.hello_bye,have a good evening,శుభ సాయంత్రం,word already in the language
+word,ta,phrases.hello_bye,have a lovely day,இனிய நாளாக அமையட்டும்,word already in the language
+word,mn,phrases.hello_bye,have a lovely day,өдрийг сайхан өнгөрүүлээрэй,word already in the language
+word,pa,phrases.hello_bye,how are you doing,ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ,word already in the language
+word,te,phrases.hello_bye,how are you doing,మీరు ఎలా ఉన్నారు,word already in the language
+word,mr,phrases.hello_bye,how are you doing,तुम्ही कसे आहात,word already in the language
+word,kn,phrases.hello_bye,how are you doing,ನೀವು ಹೇಗಿದ್ದೀರಿ,word already in the language
+word,gu,phrases.hello_bye,how are you doing,તમે કેમ છો,word already in the language
+word,ne,phrases.hello_bye,how are you doing,तपाईंलाई कस्तो छ,word already in the language
+word,ka,phrases.hello_bye,how are you doing,როგორ ხარ,word already in the language
+word,mn,phrases.hello_bye,how are you doing,сайн байна уу,word already in the language
+word,ta,phrases.hello_bye,i will see you around,பிறகு சந்திப்போம்,word already in the language
+word,ml,phrases.hello_bye,i will see you around,പിന്നീട് കാണാം,word already in the language
+word,ta,phrases.hello_bye,safe travels,பாதுகாப்பான பயணம்,word already in the language
+word,kn,phrases.hello_bye,safe travels,ಸುರಕ್ಷಿತ ಪ್ರಯಾಣ,word already in the language
+word,uz,phrases.hello_bye,safe travels,oq yoʻl,not in Latn script
+word,hy,phrases.hello_bye,safe travels,բարի ճանապարհ,word already in the language
+word,mn,phrases.hello_bye,safe travels,сайн яваарай,word already in the language
+word,pa,phrases.home_talk,can you help me with the cooking,ਕੀ ਤੁਸੀਂ ਖਾਣਾ ਬਣਾਉਣ ਵਿੱਚ ਮੇਰੀ ਮਦਦ ਕਰ ਸਕਦੇ ਹੋ,not a short term
+word,pa,world.space,gravity pull,ਗੁਰੂਤਾ ਖਿੱਚ,word already in the language
+word,kn,world.space,gravity pull,ಗುರುತ್ವಾಕರ್ಷಣೆ,word already in the language
+word,uz,world.space,new moon,yangi oy,word already in the language
+word,hy,world.space,new moon,նորալուսին,word already in the language
+word,ta,world.transport_travel,traffic jam,போக்குவரத்து நெரிசல்,word already in the language
+word,ml,world.transport_travel,traffic jam,ഗതാഗതക്കുരുക്ക്,word already in the language
+word,uz,world.transport_travel,traffic jam,tirbandlik,word already in the language
+word,ne,world.workplace_tools,hard hat,सुरक्षा हेल्मेट,word already in the language
+word,pa,world.workplace_tools,ladder tool,ਪੌੜੀ,word already in the language
+word,te,world.workplace_tools,ladder tool,నిచ్చెన,word already in the language
+word,mr,world.workplace_tools,ladder tool,शिडी,word already in the language
+word,ta,world.workplace_tools,ladder tool,ஏணி,word already in the language
+word,kn,world.workplace_tools,ladder tool,ಏಣಿ,word already in the language
+word,gu,world.workplace_tools,ladder tool,નિસરણી,word already in the language
+word,ml,world.workplace_tools,ladder tool,ഏണി,word already in the language
+word,uz,world.workplace_tools,ladder tool,narvon,word already in the language
+word,kk,world.workplace_tools,ladder tool,саты,word already in the language
+word,ne,world.workplace_tools,ladder tool,भर्याङ,word already in the language
+word,hy,world.workplace_tools,ladder tool,սանդուղք,word already in the language
+word,ka,world.workplace_tools,ladder tool,კიბე,word already in the language
+word,mn,world.workplace_tools,ladder tool,шат,word already in the language
+word,te,world.workplace_tools,tool kit,పనిముట్ల పెట్టె,word already in the language
+word,ta,world.workplace_tools,tool kit,கருவிப் பெட்டி,word already in the language
+word,gu,world.workplace_tools,tool kit,ઓજારોની પેટી,word already in the language
+word,ml,world.workplace_tools,tool kit,ഉപകരണപ്പെട്ടി,word already in the language
+word,ne,world.workplace_tools,tool kit,औजारको बाकस,word already in the language
+word,pa,phrases.call,could you call me back later,ਕੀ ਤੁਸੀਂ ਮੈਨੂੰ ਬਾਅਦ ਵਿੱਚ ਵਾਪਸ ਕਾਲ ਕਰ ਸਕਦੇ ਹੋ,not a short term
+word,pa,phrases.call,could you tell him i called,ਕੀ ਤੁਸੀਂ ਉਸਨੂੰ ਦੱਸ ਸਕਦੇ ਹੋ ਕਿ ਮੈਂ ਕਾਲ ਕੀਤੀ ਸੀ,not a short term
+word,gu,phrases.call,could you tell him i called,શું તમે તેમને કહી શકો છો કે મેં કૉલ કર્યો હતો,not a short term
+word,pa,phrases.call,"hold on a moment, please",ਕਿਰਪਾ ਕਰਕੇ ਇੱਕ ਪਲ ਰੁਕੋ,same word as another concept in the topic
+word,te,phrases.call,"hold on a moment, please",దయచేసి ఒక్క క్షణం ఆగండి,same word as another concept in the topic
+word,mr,phrases.call,"hold on a moment, please",कृपया एक क्षण थांबा,same word as another concept in the topic
+word,kn,phrases.call,"hold on a moment, please",ದಯವಿಟ್ಟು ಒಂದು ಕ್ಷಣ ನಿಲ್ಲಿ,same word as another concept in the topic
+word,ml,phrases.call,"hold on a moment, please",ദയവായി ഒരു നിമിഷം കാത്തിരിക്കൂ,same word as another concept in the topic
+word,kk,phrases.call,"hold on a moment, please",бір сәт күте тұрыңызшы,same word as another concept in the topic
+word,ne,phrases.call,"hold on a moment, please",कृपया एकछिन पर्खनुहोस्,same word as another concept in the topic
+word,hy,phrases.call,"hold on a moment, please",խնդրում եմ մի պահ սպասեք,same word as another concept in the topic
+word,ka,phrases.call,"hold on a moment, please",გთხოვთ ერთი წუთით დაიცადოთ,same word as another concept in the topic
+word,gu,phrases.call,i can barely hear you,મને તમારો અવાજ માંડ માંડ સંભળાય છે,repeated word (degenerate text)
+word,pa,study.adjectives,fancy,ਸ਼ਾਨਦਾਰ,word already in the language
+word,ta,study.adjectives,fancy,ஆடம்பரமான,word already in the language
+word,kk,study.adjectives,fancy,сәнді,word already in the language
+word,ka,study.media_news,sequel,გაგრძელება,word already in the language
+word,ne,study.prepositions,along,सँगै,word already in the language
+word,pa,study.questions_pron,somebody,ਕੋਈ,word already in the language
+word,mr,study.questions_pron,somebody,कोणीतरी,word already in the language
+word,kn,study.questions_pron,somebody,ಯಾರೋ,word already in the language
+word,gu,study.questions_pron,somebody,કોઈક,word already in the language
+word,ml,study.questions_pron,somebody,ആരോ,word already in the language
+word,uz,study.questions_pron,somebody,kimdir,word already in the language
+word,kk,study.questions_pron,somebody,біреу,word already in the language
+word,ne,study.questions_pron,somebody,कोही,word already in the language
+word,hy,study.questions_pron,somebody,ինչ-որ մեկը,word already in the language
+word,ka,study.questions_pron,somebody,ვიღაც,word already in the language
+word,mn,study.questions_pron,somebody,хэн нэгэн,word already in the language
+word,gu,study.questions_pron,theirs,તેમનું,word already in the language
+word,ka,study.questions_pron,theirs,მათი,word already in the language
+word,pa,study.science_lab,freezing,ਜੰਮਣਾ,word already in the language
+word,te,study.science_lab,freezing,గడ్డకట్టడం,word already in the language
+word,mr,study.science_lab,freezing,गोठणे,word already in the language
+word,ne,study.science_lab,freezing,जम्नु,word already in the language
+word,ka,study.science_lab,freezing,გაყინვა,word already in the language
+word,mn,study.science_lab,freezing,хөлдөх,word already in the language
+word,pa,study.science_lab,melting,ਪਿਘਲਣਾ,word already in the language
+word,mr,study.science_lab,melting,वितळणे,word already in the language
+word,kk,study.science_lab,melting,еру,word already in the language
+word,ne,study.science_lab,melting,पग्लनु,word already in the language
+word,ka,study.science_lab,melting,დნობა,word already in the language
+word,mn,study.science_lab,melting,хайлах,word already in the language
+word,hy,study.verbs_daily,claim,պնդել,word already in the language
+word,kn,study.verbs_daily,consume,ಬಳಸುವುದು,word already in the language
+word,te,study.verbs_daily,dodge,తప్పించుకోవడం,word already in the language
+word,ta,study.verbs_daily,dodge,தவிர்த்தல்,word already in the language
+word,kn,study.verbs_daily,dodge,ತಪ್ಪಿಸಿಕೊಳ್ಳುವುದು,word already in the language
+word,hy,study.verbs_daily,dodge,խուսափել,word already in the language
+word,kk,study.verbs_daily,involve,қамту,word already in the language
+word,hy,study.verbs_daily,involve,ներառել,word already in the language
+word,ka,study.verbs_daily,involve,ჩართვა,word already in the language
+word,uz,study.verbs_daily,modify,o'zgartirmoq,word already in the language
+word,kk,study.verbs_daily,modify,өзгерту,word already in the language
+word,ka,study.verbs_daily,modify,შეცვლა,word already in the language
+word,mn,study.verbs_daily,modify,өөрчлөх,word already in the language
+word,kk,study.verbs_daily,motivate,ынталандыру,word already in the language
+word,kk,study.verbs_daily,overcome,жеңу,word already in the language
+word,ml,study.verbs_daily,react,പ്രതികരിക്കുക,word already in the language
+word,uz,study.verbs_daily,react,munosabat bildirmoq,word already in the language
+word,kk,study.verbs_daily,react,әрекет ету,word already in the language
+word,ne,study.verbs_daily,react,प्रतिक्रिया दिनु,word already in the language
+word,hy,study.verbs_daily,react,արձագանքել,word already in the language
+word,ka,study.verbs_daily,react,რეაგირება,word already in the language
+word,mn,study.verbs_daily,react,хариу үйлдэл үзүүлэх,word already in the language
+word,ml,study.verbs_daily,rent,വാടകയ്ക്കെടുക്കുക,word already in the language
+word,hy,study.verbs_daily,represent,ներկայացնել,word already in the language
+word,ka,study.verbs_daily,represent,წარმოდგენა,word already in the language
+word,uz,study.verbs_daily,request,so'ramoq,word already in the language
+word,kk,study.verbs_daily,request,сұрау,word already in the language
+word,mn,study.verbs_daily,request,хүсэх,word already in the language
+word,hy,study.verbs_daily,sigh,հառաչել,word already in the language
+word,uz,study.verbs_daily,suggest,maslahat bermoq,word already in the language
+word,kk,study.verbs_daily,suggest,ұсыну,word already in the language
+word,ka,study.verbs_daily,suggest,შეთავაზება,word already in the language
+word,mr,study.verbs_mind,admire,कौतुक करणे,word already in the language
+word,gu,study.verbs_mind,admire,પ્રશંસા કરવી,word already in the language
+word,ml,study.verbs_mind,admire,പ്രശംസിക്കുക,word already in the language
+word,ne,study.verbs_mind,admire,प्रशंसा गर्नु,word already in the language
+word,te,study.verbs_mind,predict,అంచనా వేయడం,word already in the language
+word,kn,study.verbs_mind,predict,ಊಹಿಸುವುದು,word already in the language
+word,kk,study.verbs_mind,predict,болжау,word already in the language
+word,hy,study.verbs_mind,surprise,զարմացնել,word already in the language
+word,ka,study.verbs_mind,surprise,გაოცება,word already in the language
+word,hy,world.birds_insects,mite,տիզ,word already in the language
+word,mn,world.city_directions,underpass,нүхэн гарц,word already in the language
+word,pa,world.common_01,thing,ਚੀਜ਼,word already in the language
+word,ta,world.common_01,thing,பொருள்,word already in the language
+word,kn,world.common_01,thing,ವಸ್ತು,word already in the language
+word,pa,world.transport_travel,destination point,ਮੰਜ਼ਿਲ,word already in the language
+word,te,world.transport_travel,destination point,గమ్యస్థానం,word already in the language
+word,ta,world.transport_travel,destination point,சேருமிடம்,word already in the language
+word,kn,world.transport_travel,destination point,ಗಮ್ಯಸ್ಥಾನ,word already in the language
+word,ml,world.transport_travel,destination point,ലക്ഷ്യസ്ഥാനം,word already in the language
+word,uz,world.transport_travel,destination point,manzil,word already in the language
+word,ka,world.transport_travel,toll,გზის გადასახადი,"money matter (tax, bank, interest, insurance, loan)"
+word,pa,world.vehicles,baggage,ਸਮਾਨ,word already in the language
+word,te,world.vehicles,baggage,సామాను,word already in the language
+word,mr,world.vehicles,baggage,सामान,word already in the language
+word,gu,world.vehicles,baggage,સામાન,word already in the language
+word,uz,world.vehicles,baggage,yuk,word already in the language
+word,kk,world.vehicles,baggage,жүк,word already in the language
+word,ne,world.vehicles,baggage,सामान,word already in the language
+word,hy,world.vehicles,baggage,ուղեբեռ,word already in the language
+word,ka,world.vehicles,baggage,ბარგი,word already in the language
+word,uz,world.common_01,female,ayol,word already in the language
+word,hy,world.common_01,female,իգական,word already in the language
+word,ka,world.common_01,female,მდედრობითი,word already in the language
+word,ka,world.common_01,life,ცხოვრება,word already in the language
+word,pa,world.common_01,little,ਛੋਟਾ,word already in the language
+word,te,world.common_01,little,చిన్న,word already in the language
+word,mr,world.common_01,little,लहान,word already in the language
+word,kn,world.common_01,little,ಚಿಕ್ಕ,word already in the language
+word,gu,world.common_01,little,નાનું,word already in the language
+word,ml,world.common_01,little,ചെറിയ,word already in the language
+word,hy,world.common_01,little,փոքր,word already in the language
+word,ka,world.common_01,little,პატარა,word already in the language
+word,mn,world.common_01,little,жижиг,word already in the language
+word,pa,world.common_01,local,ਸਥਾਨਕ,word already in the language
+word,kn,world.common_01,local,ಸ್ಥಳೀಯ,word already in the language
+word,kn,world.common_01,main,ಮುಖ್ಯ,word already in the language
+word,mn,world.common_01,main,гол,word already in the language
+word,uz,world.common_01,past,oʻtmish,not in Latn script
+word,pa,world.common_01,personal,ਨਿੱਜੀ,word already in the language
+word,uz,world.common_01,personal,shaxsiy,word already in the language
+word,kk,world.common_01,personal,жеке,word already in the language
+word,hy,world.common_01,personal,անձնական,word already in the language
+word,pa,world.common_01,place,ਥਾਂ,word already in the language
+word,te,world.common_01,place,స్థలం,word already in the language
+word,kn,world.common_01,place,ಸ್ಥಳ,word already in the language
+word,pa,world.common_01,position,ਸਥਿਤੀ,word already in the language
+word,ml,world.common_01,position,സ്ഥാനം,word already in the language
+word,uz,world.common_01,position,joylashuv,word already in the language
+word,kk,world.common_01,position,орналасу,word already in the language
+word,ka,world.common_01,position,მდებარეობა,word already in the language
+word,kk,world.common_01,positive,оң,word already in the language
+word,ml,world.common_01,range,പരിധി,word already in the language
+word,mn,world.common_01,range,хүрээ,word already in the language
+word,pa,world.common_01,response,ਜਵਾਬ,word already in the language
+word,kn,world.common_01,response,ಪ್ರತಿಕ್ರಿಯೆ,word already in the language
+word,ml,world.common_01,response,പ്രതികരണം,word already in the language
+word,uz,world.common_01,response,javob,word already in the language
+word,kk,world.common_01,response,жауап,word already in the language
+word,hy,world.common_01,response,արձագանք,word already in the language
+word,ka,world.common_01,response,პასუხი,word already in the language
+word,mn,world.common_01,response,хариу,word already in the language
+word,te,world.common_01,role,పాత్ర,word already in the language
+word,mn,world.common_01,role,үүрэг,word already in the language
+word,kk,world.common_01,sense,сезім,word already in the language
+word,ka,world.common_01,sense,გრძნობა,word already in the language
+word,te,world.common_01,side,వైపు,word already in the language
+word,mr,world.common_01,side,बाजू,word already in the language
+word,gu,world.common_01,side,બાજુ,word already in the language
+word,uz,world.common_01,side,tomon,word already in the language
+word,kk,world.common_01,side,жақ,word already in the language
+word,mn,world.common_01,side,тал,word already in the language
+word,pa,world.common_01,specific,ਖਾਸ,word already in the language
+word,kn,world.common_01,specific,ನಿರ್ದಿಷ್ಟ,word already in the language
+word,kk,world.common_01,specific,нақты,word already in the language
+word,hy,world.common_01,specific,կոնկրետ,word already in the language
+word,ka,world.common_01,specific,კონკრეტული,word already in the language
+word,mn,world.common_01,specific,тодорхой,word already in the language
+word,ka,world.environment,touchscreen,სენსორული ეკრანი,word already in the language
+word,uz,world.farm_pets,cowshed,molxona,word already in the language
+word,te,world.hotel_tourism,traveler,ప్రయాణికుడు,word already in the language
+word,mr,world.hotel_tourism,traveler,प्रवासी,word already in the language
+word,kn,world.hotel_tourism,traveler,ಪ್ರಯಾಣಿಕ,word already in the language
+word,gu,world.hotel_tourism,traveler,પ્રવાસી,word already in the language
+word,uz,world.jobs_sports,cleaner,farrosh,word already in the language
+word,ka,world.jobs_sports,cleaner,დამლაგებელი,word already in the language
+word,mr,world.sea_life,mussel,शिंपला,word already in the language
+word,kn,world.sea_life,mussel,ಕಪ್ಪೆಚಿಪ್ಪು,word already in the language
+word,gu,world.sea_life,mussel,છીપલું,word already in the language
+word,uz,world.sea_life,mussel,midiya,word already in the language
+word,kk,world.sea_life,mussel,мидия,word already in the language
+word,hy,world.sea_life,mussel,միդիա,word already in the language
+word,ka,world.sea_life,mussel,მიდია,word already in the language
+word,pa,world.sports_fitness,lap,ਚੱਕਰ,word already in the language
+word,mr,world.sports_fitness,lap,फेरी,word already in the language
+word,hy,world.sports_fitness,lap,շրջան,word already in the language
+word,ka,world.sports_fitness,lap,წრე,word already in the language
+word,mn,world.sports_fitness,lap,тойрог,word already in the language
+word,ka,world.vehicles,gear,სიჩქარე,word already in the language
+word,pa,world.wild_animals,porcupine,ਸੇਹ,word already in the language
+word,pa,life.spices_grains,split lentils,ਦਾਲ,word already in the language
+word,te,life.spices_grains,split lentils,పప్పు,word already in the language
+word,mr,life.spices_grains,split lentils,डाळ,word already in the language
+word,ne,life.spices_grains,split lentils,दाल,word already in the language
+word,ka,phrases.hello_bye,until tomorrow,ხვალამდე,word already in the language
+word,hy,phrases.reply,for instance,օրինակ,word already in the language
+word,te,study.adjectives,certain,ఖచ్చితమైన,word already in the language
+word,kn,study.adjectives,certain,ಖಚಿತ,word already in the language
+word,gu,study.adjectives,certain,ચોક્કસ,word already in the language
+word,kk,study.adjectives,certain,анық,word already in the language
+word,pa,study.adjectives,decent,ਸ਼ਾਲੀਨ,word already in the language
+word,te,study.adjectives,decent,మర్యాదగల,word already in the language
+word,mr,study.adjectives,decent,सभ्य,word already in the language
+word,kn,study.adjectives,decent,ಸಭ್ಯ,word already in the language
+word,pa,study.adverbs,later,ਬਾਅਦ ਵਿੱਚ,word already in the language
+word,te,study.adverbs,later,తర్వాత,word already in the language
+word,mr,study.adverbs,later,नंतर,word already in the language
+word,kn,study.adverbs,later,ನಂತರ,word already in the language
+word,ml,study.adverbs,later,പിന്നീട്,word already in the language
+word,mn,study.adverbs,later,дараа нь,word already in the language
+word,te,study.computing,paste,పేస్ట్,word already in the language
+word,kk,study.computing,paste,қою,word already in the language
+word,hy,study.computing,paste,տեղադրել,word already in the language
+word,kk,study.questions_pron,anything,бірдеңе,word already in the language
+word,gu,study.questions_pron,each,દરેક,word already in the language
+word,pa,study.questions_pron,other,ਹੋਰ,word already in the language
+word,kk,study.questions_pron,other,басқа,word already in the language
+word,te,study.verbs_daily,illustrate,వివరించు,word already in the language
+word,mr,study.verbs_daily,illustrate,स्पष्ट करणे,word already in the language
+word,ta,study.verbs_daily,illustrate,விளக்குதல்,word already in the language
+word,hy,study.verbs_daily,illustrate,պարզաբանել,word already in the language
+word,pa,study.verbs_daily,launch,ਸ਼ੁਰੂ ਕਰਨਾ,word already in the language
+word,te,study.verbs_daily,launch,ప్రారంభించు,word already in the language
+word,mr,study.verbs_daily,launch,सुरू करणे,word already in the language
+word,gu,study.verbs_daily,launch,શરૂ કરવું,word already in the language
+word,kn,study.verbs_daily,offend,ನೋಯಿಸು,word already in the language
+word,ta,study.verbs_daily,pause,நிறுத்துதல்,word already in the language
+word,ml,study.verbs_daily,pause,നിർത്തുക,word already in the language
+word,ne,study.verbs_daily,pause,रोक्नु,word already in the language
+word,mn,study.verbs_daily,rely,найдах,word already in the language
+word,mr,study.verbs_daily,tow,ओढणे,word already in the language
+word,ta,study.verbs_daily,tow,இழுத்தல்,word already in the language
+word,kn,study.verbs_daily,tow,ಎಳೆ,word already in the language
+word,ml,study.verbs_daily,tow,വലിക്കുക,word already in the language
+word,kk,study.verbs_daily,tow,сүйреу,word already in the language
+word,ne,study.verbs_daily,tow,तान्नु,word already in the language
+word,te,study.verbs_daily,wag,ఊపు,word already in the language
+word,mr,study.verbs_daily,wag,हलवणे,word already in the language
+word,gu,study.verbs_daily,wag,હલાવવું,word already in the language
+word,ne,study.verbs_daily,wag,हल्लाउनु,word already in the language
+word,hy,study.verbs_daily,wag,թափահարել,word already in the language
+word,pa,study.verbs_motion,cringe,ਸੁੰਗੜਨਾ,word already in the language
+word,ta,study.verbs_motion,cringe,சுருங்குதல்,word already in the language
+word,ne,study.verbs_motion,cringe,खुम्चिनु,word already in the language
+word,kn,study.verbs_motion,crouch,ಬಗ್ಗು,word already in the language
+word,gu,study.verbs_motion,crouch,ઝૂકવું,word already in the language
+word,kn,life.spices_grains,poppy seeds,ಗಸಗಸೆ,word already in the language
+word,pa,life.spices_grains,wheat flour,ਕਣਕ ਦਾ ਆਟਾ,word already in the language
+word,kn,phrases.tech,the app keeps crashing,ಆಪ್ ಪದೇ ಪದೇ ಕ್ರ್ಯಾಶ್ ಆಗುತ್ತಿದೆ,repeated word (degenerate text)
+word,pa,phrases.tech,what is the wifi password,ਵਾਈ-ਫਾਈ ਦਾ ਪਾਸਵਰਡ ਕੀ ਹੈ,same word as another concept in the topic
+word,te,phrases.tech,what is the wifi password,వై-ఫై పాస్‌వర్డ్ ఏమిటి,same word as another concept in the topic
+word,mr,phrases.tech,what is the wifi password,वाय-फायचा पासवर्ड काय आहे,same word as another concept in the topic
+word,ta,phrases.tech,what is the wifi password,வைஃபை பாஸ்வேர்ட் என்ன,same word as another concept in the topic
+word,kn,phrases.tech,what is the wifi password,ವೈ-ಫೈ ಪಾಸ್‌ವರ್ಡ್ ಏನು,same word as another concept in the topic
+word,gu,phrases.tech,what is the wifi password,વાય-ફાયનો પાસવર્ડ શું છે,same word as another concept in the topic
+word,ml,phrases.tech,what is the wifi password,വൈ-ഫൈ പാസ്‌വേഡ് എന്താണ്,same word as another concept in the topic
+word,uz,phrases.tech,what is the wifi password,vay-fay paroli nima,same word as another concept in the topic
+word,kk,phrases.tech,what is the wifi password,вай-фай құпиясөзі қандай,same word as another concept in the topic
+word,ne,phrases.tech,what is the wifi password,वाइफाइको पासवर्ड के हो,same word as another concept in the topic
+word,hy,phrases.tech,what is the wifi password,վայֆայի գաղտնաբառը որն է,same word as another concept in the topic
+word,ka,phrases.tech,what is the wifi password,რა არის ვაი-ფაის პაროლი,same word as another concept in the topic
+word,mn,phrases.tech,what is the wifi password,вай-файн нууц үг юу вэ,same word as another concept in the topic
+word,pa,phrases.thanks,do not mention it,ਕੋਈ ਗੱਲ ਨਹੀਂ,word already in the language
+word,te,phrases.thanks,do not mention it,పర్వాలేదు,word already in the language
+word,mr,phrases.thanks,do not mention it,काही हरकत नाही,word already in the language
+word,ta,phrases.thanks,do not mention it,பரவாயில்லை,word already in the language
+word,kn,phrases.thanks,do not mention it,ಪರವಾಗಿಲ್ಲ,word already in the language
+word,ml,phrases.thanks,do not mention it,സാരമില്ല,word already in the language
+word,uz,phrases.thanks,do not mention it,arzimaydi,word already in the language
+word,kk,phrases.thanks,do not mention it,оқасы жоқ,word already in the language
+word,ka,phrases.thanks,do not mention it,არაფრის,word already in the language
+word,mn,phrases.thanks,do not mention it,зүгээр дээ,word already in the language
+word,uz,phrases.thanks,i cannot thank you enough,sizga qancha rahmat aytsam ham oz,blocked by content rules
+word,uz,phrases.thanks,my pleasure,mamnuniyat bilan,word already in the language
+word,ka,phrases.thanks,my pleasure,სიამოვნებით,word already in the language
+word,gu,phrases.thanks,thanks a lot for dinner,રાતના ભોજન માટે ખૂબ ખૂબ આભાર,repeated word (degenerate text)
+word,ka,phrases.thanks,thanks for helping me out,მადლობა დახმარებისთვის,word already in the language
+word,mn,phrases.thanks,thanks for helping me out,тусалсанд баярлалаа,word already in the language
+word,mn,phrases.time_plans,what time is it now,одоо хэдэн цаг болж байна,word already in the language
+word,ne,phrases.transport,how often do the buses run,बसहरू कति कति समयमा चल्छन्,repeated word (degenerate text)
+word,pa,phrases.transport,watch out,ਧਿਆਨ ਨਾਲ,word already in the language
+word,te,phrases.transport,watch out,జాగ్రత్త,word already in the language
+word,ta,phrases.transport,watch out,கவனம்,word already in the language
+word,uz,phrases.transport,watch out,ehtiyot bo'ling,word already in the language
+word,hy,phrases.transport,watch out,զգույշ,word already in the language
+word,ka,phrases.transport,watch out,ფრთხილად,word already in the language
+word,mn,phrases.transport,watch out,болгоомжтой,word already in the language
+word,pa,phrases.reply,after all,ਆਖ਼ਰਕਾਰ,word already in the language
+word,mr,phrases.reply,after all,शेवटी,word already in the language
+word,gu,phrases.reply,after all,આખરે,word already in the language
+word,ml,phrases.reply,after all,എന്തായാലും,word already in the language
+word,kk,phrases.reply,after all,ақыры,word already in the language
+word,hy,phrases.reply,after all,ի վերջո,word already in the language
+word,pa,phrases.reply,as a result,ਨਤੀਜੇ ਵਜੋਂ,word already in the language
+word,te,phrases.reply,as a result,ఫలితంగా,word already in the language
+word,mr,phrases.reply,as a result,परिणामी,word already in the language
+word,ta,phrases.reply,as a result,இதன் விளைவாக,word already in the language
+word,kn,phrases.reply,as a result,ಪರಿಣಾಮವಾಗಿ,word already in the language
+word,gu,phrases.reply,as a result,પરિણામે,word already in the language
+word,uz,phrases.reply,as a result,natijada,word already in the language
+word,kk,phrases.reply,as a result,нәтижесінде,word already in the language
+word,ne,phrases.reply,as a result,फलस्वरूप,word already in the language
+word,ka,phrases.reply,as a result,შედეგად,word already in the language
+word,pa,phrases.reply,in addition to that,ਇਸ ਤੋਂ ਇਲਾਵਾ,word already in the language
+word,mr,phrases.reply,in addition to that,याव्यतिरिक्त,word already in the language
+word,ml,phrases.reply,in addition to that,അതിനുപുറമെ,word already in the language
+word,uz,phrases.reply,in addition to that,bundan tashqari,word already in the language
+word,hy,phrases.reply,in addition to that,բացի այդ,word already in the language
+word,ka,phrases.reply,in addition to that,გარდა ამისა,word already in the language
+word,mn,phrases.reply,in addition to that,үүнээс гадна,word already in the language
+word,te,phrases.reply,in fact,నిజానికి,word already in the language
+word,ta,phrases.reply,in fact,உண்மையில்,word already in the language
+word,ml,phrases.reply,in fact,വാസ്തവത്തിൽ,word already in the language
+word,uz,phrases.reply,in fact,aslida,word already in the language
+word,kk,phrases.reply,in fact,шын мәнінде,word already in the language
+word,ne,phrases.reply,in fact,वास्तवमा,word already in the language
+word,uz,phrases.reply,let me think about it,bu haqda oʻylab koʻray,not in Latn script
+word,ml,phrases.reply,of course not,ഒരിക്കലുമില്ല,word already in the language
+word,te,phrases.reply,sure thing,తప్పకుండా,word already in the language
+word,mr,phrases.reply,sure thing,नक्कीच,word already in the language
+word,ta,phrases.reply,sure thing,நிச்சயமாக,word already in the language
+word,kn,phrases.reply,sure thing,ಖಂಡಿತ,word already in the language
+word,gu,phrases.reply,sure thing,ચોક્કસ,word already in the language
+word,ml,phrases.reply,sure thing,തീർച്ചയായും,word already in the language
+word,uz,phrases.reply,sure thing,albatta,word already in the language
+word,kk,phrases.reply,sure thing,әрине,word already in the language
+word,kk,phrases.reply,that is fine,жарайды,word already in the language
+word,mn,phrases.reply,that is fine,зүгээр ээ,word already in the language
+word,uz,phrases.reply,that is true,bu toʻgʻri,not in Latn script
+word,pa,phrases.request,can i ask you a quick question,ਕੀ ਮੈਂ ਤੁਹਾਨੂੰ ਇੱਕ ਛੋਟਾ ਜਿਹਾ ਸਵਾਲ ਪੁੱਛ ਸਕਦਾ ਹਾਂ,not a short term
+word,pa,phrases.request,can you show me how it works,ਕੀ ਤੁਸੀਂ ਦਿਖਾ ਸਕਦੇ ਹੋ ਇਹ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ,not a short term
+word,uz,phrases.request,could you speak louder,balandroq gapira olasizmi,word already in the language
+word,uz,phrases.request,count me in,meni ham qoʻshib qoʻying,blocked by content rules
+word,mn,phrases.routine_talk,have a restful sleep,сайхан амраарай,word already in the language
+word,pa,phrases.routine_talk,i go for a walk after dinner,ਮੈਂ ਰਾਤ ਦੇ ਖਾਣੇ ਤੋਂ ਬਾਅਦ ਸੈਰ ਕਰਨ ਜਾਂਦਾ ਹਾਂ,not a short term
+word,pa,phrases.routine_talk,i have lunch at noon,ਮੈਂ ਦੁਪਹਿਰ ਵੇਲੇ ਖਾਣਾ ਖਾਂਦਾ ਹਾਂ,same word as another concept in the topic
+word,te,phrases.routine_talk,i have lunch at noon,నేను మధ్యాహ్నం భోజనం చేస్తాను,same word as another concept in the topic
+word,mr,phrases.routine_talk,i have lunch at noon,मी दुपारी जेवण करतो,same word as another concept in the topic
+word,ta,phrases.routine_talk,i have lunch at noon,நான் நண்பகலில் மதிய உணவு சாப்பிடுகிறேன்,same word as another concept in the topic
+word,kn,phrases.routine_talk,i have lunch at noon,ನಾನು ಮಧ್ಯಾಹ್ನ ಊಟ ಮಾಡುತ್ತೇನೆ,same word as another concept in the topic
+word,gu,phrases.routine_talk,i have lunch at noon,હું બપોરે જમું છું,same word as another concept in the topic
+word,ml,phrases.routine_talk,i have lunch at noon,ഞാൻ ഉച്ചയ്ക്ക് ഭക്ഷണം കഴിക്കും,same word as another concept in the topic
+word,uz,phrases.routine_talk,i have lunch at noon,peshinda tushlik qilaman,same word as another concept in the topic
+word,kk,phrases.routine_talk,i have lunch at noon,түсте түскі ас ішемін,same word as another concept in the topic
+word,ne,phrases.routine_talk,i have lunch at noon,म दिउँसो खाना खान्छु,same word as another concept in the topic
+word,hy,phrases.routine_talk,i have lunch at noon,ես կեսօրին ճաշում եմ,same word as another concept in the topic
+word,ka,phrases.routine_talk,i have lunch at noon,შუადღისას ვსადილობ,same word as another concept in the topic
+word,mn,phrases.routine_talk,i have lunch at noon,би үд дунд өдрийн хоолоо иддэг,same word as another concept in the topic
+word,pa,phrases.routine_talk,i like to plan my day the night before,ਰਾਤ ਨੂੰ ਅਗਲੇ ਦਿਨ ਦੀ ਯੋਜਨਾ ਬਣਾਉਣਾ ਮੈਨੂੰ ਪਸੰਦ ਹੈ,not a short term
+word,pa,phrases.routine_talk,i usually get home around six,ਮੈਂ ਆਮ ਤੌਰ ਤੇ ਛੇ ਵਜੇ ਦੇ ਕਰੀਬ ਘਰ ਪਹੁੰਚਦਾ ਹਾਂ,not a short term
+word,pa,phrases.shop_find,can you help me find this,ਕੀ ਤੁਸੀਂ ਇਹ ਲੱਭਣ ਵਿੱਚ ਮੇਰੀ ਮਦਦ ਕਰ ਸਕਦੇ ਹੋ,not a short term
+word,pa,phrases.shop_find,could you check if you have it in stock,ਕੀ ਤੁਸੀਂ ਦੇਖ ਸਕਦੇ ਹੋ ਕਿ ਇਹ ਸਟਾਕ ਵਿੱਚ ਹੈ,not a short term
+word,pa,phrases.shop_pay,can i have a receipt,ਕੀ ਮੈਨੂੰ ਰਸੀਦ ਮਿਲ ਸਕਦੀ ਹੈ,word already in the language
+word,mr,phrases.shop_pay,can i have a receipt,मला पावती मिळेल का,word already in the language
+word,ta,phrases.shop_pay,can i have a receipt,எனக்கு ரசீது கிடைக்குமா,word already in the language
+word,gu,phrases.shop_pay,can i have a receipt,શું મને રસીદ મળી શકે,word already in the language
+word,uz,phrases.shop_pay,can i have a receipt,menga chek bera olasizmi,word already in the language
+word,pa,phrases.shop_pay,could you deliver it to my address,ਕੀ ਤੁਸੀਂ ਇਸ ਨੂੰ ਮੇਰੇ ਪਤੇ ਤੇ ਭੇਜ ਸਕਦੇ ਹੋ,not a short term
+word,pa,phrases.shop_pay,could you wrap it as a gift,ਕੀ ਤੁਸੀਂ ਇਸ ਨੂੰ ਤੋਹਫ਼ੇ ਵਾਂਗ ਪੈਕ ਕਰ ਸਕਦੇ ਹੋ,not a short term
+word,te,phrases.shop_price,how much does this cost,దీని ధర ఎంత,word already in the language
+word,mr,phrases.shop_price,how much does this cost,याची किंमत किती आहे,word already in the language
+word,ta,phrases.shop_price,how much does this cost,இதன் விலை என்ன,word already in the language
+word,kn,phrases.shop_price,how much does this cost,ಇದರ ಬೆಲೆ ಎಷ್ಟು,word already in the language
+word,gu,phrases.shop_price,how much does this cost,આની કિંમત કેટલી છે,word already in the language
+word,pa,phrases.shop_price,how much is this,ਇਹ ਕਿੰਨੇ ਦਾ ਹੈ,word already in the language
+word,uz,phrases.shop_price,how much is this,bu qancha turadi,word already in the language
+word,ne,phrases.shop_price,how much is this,यो कति हो,word already in the language
+word,mn,phrases.shop_price,how much is this,энэ хэд вэ,word already in the language
+word,uz,phrases.shop_price,it is a win-win situation,bu ikki tomon uchun ham foydali holat,blocked by content rules
+word,uz,phrases.shop_price,let us make sure both sides are happy,ikki tomon ham rozi bo'lishini ta'minlaylik,blocked by content rules
+word,ta,phrases.weather,it is hot today,இன்று வெயிலாக இருக்கிறது,word already in the language
+word,mr,phrases.wishes,all the best for the future,भविष्यासाठी खूप खूप शुभेच्छा,repeated word (degenerate text)
+word,gu,phrases.wishes,all the best for the future,ભવિષ્ય માટે ખૂબ ખૂબ શુભેચ્છાઓ,repeated word (degenerate text)
+word,pa,phrases.wishes,best wishes for the new year,ਨਵੇਂ ਸਾਲ ਦੀਆਂ ਲੱਖ ਲੱਖ ਵਧਾਈਆਂ,repeated word (degenerate text)
+word,te,phrases.wishes,best wishes for the new year,నూతన సంవత్సర శుభాకాంక్షలు,word already in the language
+word,kn,phrases.wishes,best wishes for the new year,ಹೊಸ ವರ್ಷದ ಶುಭಾಶಯಗಳು,word already in the language
+word,ml,phrases.wishes,best wishes for the new year,പുതുവത്സരാശംസകൾ,word already in the language
+word,hy,phrases.wishes,best wishes for the new year,շնորհավոր նոր տարի,word already in the language
+word,uz,phrases.wishes,best wishes to you both,ikkalangizga ham ezgu tilaklar,blocked by content rules
+word,hy,phrases.wishes,enjoy your trip,բարի ճանապարհ,word already in the language
+word,kn,phrases.wishes,happy birthday to you,ಹುಟ್ಟುಹಬ್ಬದ ಶುಭಾಶಯಗಳು,word already in the language
+word,ml,phrases.wishes,happy birthday to you,ജന്മദിനാശംസകൾ,word already in the language
+word,uz,phrases.wishes,happy birthday to you,tug'ilgan kuningiz bilan,word already in the language
+word,kk,phrases.wishes,happy birthday to you,туған күніңмен,word already in the language
+word,hy,phrases.wishes,happy birthday to you,ծնունդդ շնորհավոր,word already in the language
+word,mn,phrases.wishes,happy birthday to you,төрсөн өдрийн мэнд хүргэе,word already in the language
+word,pa,phrases.wishes,take it one step at a time,ਹੌਲੀ ਹੌਲੀ ਇੱਕ ਇੱਕ ਕਦਮ ਵਧਾਓ,repeated word (degenerate text)
+word,mr,phrases.wishes,take it one step at a time,एक एक पाऊल पुढे टाका,repeated word (degenerate text)
+word,gu,phrases.wishes,take it one step at a time,એક એક ડગલું આગળ વધો,repeated word (degenerate text)
+word,ne,phrases.wishes,take it one step at a time,एक एक पाइला अघि बढ्नुहोस्,repeated word (degenerate text)
+word,ka,study.adverbs,far away,შორს,word already in the language
+word,pa,study.adverbs,first of all,ਸਭ ਤੋਂ ਪਹਿਲਾਂ,word already in the language
+word,ta,study.adverbs,first of all,முதலாவதாக,word already in the language
+word,kn,study.adverbs,first of all,ಮೊದಲನೆಯದಾಗಿ,word already in the language
+word,ml,study.adverbs,first of all,ഒന്നാമതായി,word already in the language
+word,ta,study.adverbs,for example,உதாரணமாக,word already in the language
+word,uz,study.adverbs,for example,masalan,word already in the language
+word,kk,study.adverbs,for example,мысалы,word already in the language
+word,hy,study.adverbs,for example,օրինակ,word already in the language
+word,kn,study.documents,application letter,ಅರ್ಜಿ ಪತ್ರ,word already in the language
+word,ka,study.exams_study,study plan,სასწავლო გეგმა,word already in the language
+word,te,study.media_news,newspaper stand,వార్తాపత్రికల స్టాండ్,word already in the language
+word,kk,study.media_news,weather report,ауа райы болжамы,word already in the language
+word,hy,study.media_news,weather report,եղանակի տեսություն,word already in the language
+word,ka,study.media_news,weather report,ამინდის პროგნოზი,word already in the language
+word,mn,study.media_news,weather report,цаг агаарын мэдээ,word already in the language
+word,pa,study.adverbs,really,ਸੱਚਮੁੱਚ,word already in the language
+word,gu,study.adverbs,really,ખરેખર,word already in the language
+word,hy,study.adverbs,really,իսկապես,word already in the language
+word,ka,study.adverbs,really,მართლაც,word already in the language
+word,mn,study.adverbs,really,үнэхээр,word already in the language
+word,hy,study.business,boss,ղեկավար,word already in the language
+word,kk,study.business,income,табыс,word already in the language
+word,te,study.business,loss,నష్టం,word already in the language
+word,gu,study.business,loss,નુકસાન,word already in the language
+word,uz,study.business,loss,zarar,word already in the language
+word,hy,study.business,loss,վնաս,word already in the language
+word,pa,study.business,negotiation,ਗੱਲਬਾਤ,word already in the language
+word,ka,study.business,negotiation,მოლაპარაკება,word already in the language
+word,uz,study.business,resignation,isteʼfo,not in Latn script
+word,uz,study.business,sales,savdo,word already in the language
+word,kk,study.computing,login,кіру,word already in the language
+word,hy,study.computing,login,մուտք,word already in the language
+word,ka,study.computing,login,შესვლა,word already in the language
+word,hy,study.computing,logout,ելք,word already in the language
+word,ka,study.computing,logout,გასვლა,word already in the language
+word,mn,study.computing,logout,гарах,word already in the language
+word,uz,study.documents,photocopy,nusxa,word already in the language
+word,kk,study.documents,photocopy,көшірме,word already in the language
+word,hy,study.documents,photocopy,պատճեն,word already in the language
+word,mn,study.documents,photocopy,хуулбар,word already in the language
+word,kn,study.media_news,comedy,ಹಾಸ್ಯ,word already in the language
+word,mr,study.prepositions,beyond,पलीकडे,word already in the language
+word,hy,study.prepositions,beyond,այն կողմ,word already in the language
+word,te,study.prepositions,except,తప్ప,word already in the language
+word,mn,study.prepositions,except,гадна,word already in the language
+word,pa,study.prepositions,into,ਵਿੱਚ,word already in the language
+word,mr,study.prepositions,into,आत,word already in the language
+word,kn,study.prepositions,into,ಒಳಗೆ,word already in the language
+word,gu,study.prepositions,into,અંદર,word already in the language
+word,hy,study.prepositions,into,մեջ,word already in the language
+word,ka,study.prepositions,into,შიგნით,word already in the language
+word,mn,study.prepositions,into,дотор,word already in the language
+word,pa,study.prepositions,over,ਉੱਤੇ,word already in the language
+word,te,study.prepositions,over,పైన,word already in the language
+word,mr,study.prepositions,over,वर,word already in the language
+word,kn,study.prepositions,over,ಮೇಲೆ,word already in the language
+word,gu,study.prepositions,over,ઉપર,word already in the language
+word,ml,study.prepositions,over,മുകളിൽ,word already in the language
+word,uz,study.prepositions,over,ustida,word already in the language
+word,kk,study.prepositions,over,үстінде,word already in the language
+word,hy,study.prepositions,over,վրա,word already in the language
+word,ka,study.prepositions,over,ზემოთ,word already in the language
+word,mn,study.prepositions,over,дээр,word already in the language
+word,pa,study.quantities,couple,ਜੋੜਾ,word already in the language
+word,mr,study.quantities,couple,जोडी,word already in the language
+word,kn,study.quantities,couple,ಜೋಡಿ,word already in the language
+word,gu,study.quantities,couple,જોડી,word already in the language
+word,uz,study.quantities,couple,juft,word already in the language
+word,kk,study.quantities,couple,жұп,word already in the language
+word,hy,study.quantities,couple,զույգ,word already in the language
+word,ka,study.quantities,couple,წყვილი,word already in the language
+word,mn,study.quantities,couple,хос,word already in the language
+word,kn,study.quantities,every,ಪ್ರತಿ,word already in the language
+word,gu,study.quantities,every,દરેક,word already in the language
+word,mn,study.quantities,every,бүр,word already in the language
+word,kk,study.quantities,extra,қосымша,word already in the language
+word,hy,study.quantities,extra,լրացուցիչ,word already in the language
+word,mn,study.quantities,extra,илүү,word already in the language
+word,pa,study.quantities,part,ਹਿੱਸਾ,word already in the language
+word,te,study.quantities,part,భాగం,word already in the language
+word,kn,study.quantities,part,ಭಾಗ,word already in the language
+word,gu,study.quantities,part,ભાગ,word already in the language
+word,ml,study.quantities,part,ഭാഗം,word already in the language
+word,kk,study.quantities,part,бөлік,word already in the language
+word,mn,study.quantities,part,хэсэг,word already in the language
+word,pa,study.quantities,plenty,ਬਹੁਤ ਸਾਰਾ,word already in the language
+word,kn,study.quantities,plenty,ಸಾಕಷ್ಟು,word already in the language
+word,uz,study.quantities,plenty,moʻl,not in Latn script
+word,kk,study.quantities,plenty,мол,word already in the language
+word,hy,study.quantities,plenty,առատ,word already in the language
+word,pa,study.quantities,several,ਕਈ,word already in the language
+word,gu,study.quantities,several,ઘણા,word already in the language
+word,ka,study.quantities,several,რამდენიმე,word already in the language
+word,te,study.quantities,whole,మొత్తం,word already in the language
+word,pa,study.questions_pron,another,ਹੋਰ,word already in the language
+word,uz,study.questions_pron,another,boshqa,word already in the language
+word,ka,study.questions_pron,another,სხვა,same word as another concept in the topic
+word,te,study.questions_pron,any,ఏదైనా,same word as another concept in the topic
+word,uz,study.questions_pron,anyone,kimdir,word already in the language
+word,mn,study.questions_pron,anyone,хэн нэгэн,word already in the language
+word,pa,study.questions_pron,everybody,ਹਰ ਕੋਈ,word already in the language
+word,te,study.questions_pron,everybody,అందరూ,word already in the language
+word,mr,study.questions_pron,everybody,प्रत्येकजण,word already in the language
+word,kn,study.questions_pron,everybody,ಎಲ್ಲರೂ,word already in the language
+word,ml,study.questions_pron,everybody,എല്ലാവരും,word already in the language
+word,uz,study.questions_pron,everybody,hamma,word already in the language
+word,kk,study.questions_pron,everybody,бәрі,word already in the language
+word,hy,study.questions_pron,everybody,բոլորը,word already in the language
+word,ka,study.questions_pron,everybody,ყველა,word already in the language
+word,mn,study.questions_pron,everybody,бүгд,word already in the language
+word,uz,study.questions_pron,myself,oʻzim,not in Latn script
+word,pa,study.questions_pron,nobody,ਕੋਈ ਨਹੀਂ,word already in the language
+word,gu,study.questions_pron,nobody,કોઈ નહીં,word already in the language
+word,ne,study.questions_pron,nobody,कोही पनि होइन,word already in the language
+word,ml,study.questions_pron,nothing,ഒന്നുമില്ല,word already in the language
+word,mr,study.questions_pron,others,इतर,same word as another concept in the topic
+word,mn,study.questions_pron,others,бусад,same word as another concept in the topic
+word,pa,study.questions_pron,ours,ਸਾਡਾ,word already in the language
+word,gu,study.questions_pron,ours,અમારું,word already in the language
+word,ka,study.questions_pron,ours,ჩვენი,word already in the language
+word,kk,study.school,attendance,қатысу,word already in the language
+word,ka,study.school,attendance,დასწრება,word already in the language
+word,te,study.science_lab,conclusion,ముగింపు,word already in the language
+word,pa,study.science_lab,dissolve,ਘੁਲਣਾ,word already in the language
+word,te,study.science_lab,dissolve,కరగడం,word already in the language
+word,kn,study.science_lab,dissolve,ಕರಗುವುದು,word already in the language
+word,gu,study.science_lab,dissolve,ઓગળવું,word already in the language
+word,uz,study.science_lab,dissolve,erimoq,word already in the language
+word,kk,study.science_lab,dissolve,еру,word already in the language
+word,ka,study.science_lab,dissolve,გახსნა,word already in the language
+word,te,study.subjects,commerce,వాణిజ్యం,word already in the language
+word,uz,study.subjects,commerce,tijorat,word already in the language
+word,hy,study.subjects,commerce,առևտուր,word already in the language
+word,mn,study.subjects,commerce,худалдаа,word already in the language
+word,uz,study.verbs_daily,brag,maqtanmoq,word already in the language
+word,kk,study.verbs_daily,brag,мақтану,word already in the language
+word,hy,study.verbs_daily,brag,պարծենալ,word already in the language
+word,te,study.verbs_daily,dismiss,తొలగించడం,word already in the language
+word,te,study.verbs_daily,indicate,సూచించడం,same word as another concept in the topic
+word,kn,study.verbs_daily,indicate,ಸೂಚಿಸುವುದು,same word as another concept in the topic
+word,kk,study.verbs_daily,indicate,көрсету,word already in the language
+word,hy,study.verbs_daily,indicate,նշել,word already in the language
+word,mn,study.verbs_daily,indicate,заах,word already in the language
+word,kk,study.verbs_daily,occur,болу,word already in the language
+word,pa,study.verbs_daily,require,ਲੋੜ ਹੋਣਾ,word already in the language
+word,mr,study.verbs_daily,require,गरज असणे,word already in the language
+word,kn,study.verbs_daily,require,ಅಗತ್ಯವಿರುವುದು,word already in the language
+word,hy,study.verbs_daily,require,պահանջել,word already in the language
+word,ka,study.verbs_daily,require,მოთხოვნა,word already in the language
+word,ml,study.verbs_daily,slap,അടിക്കുക,word already in the language
+word,uz,study.verbs_daily,upset,xafa qilmoq,same word as another concept in the topic
+word,kk,study.verbs_daily,upset,ренжіту,same word as another concept in the topic
+word,ka,study.verbs_daily,upset,განაწყენება,word already in the language
+word,mn,study.verbs_daily,upset,гомдоох,same word as another concept in the topic
+word,pa,study.verbs_daily,urge,ਪ੍ਰੇਰਿਤ ਕਰਨਾ,same word as another concept in the topic
+word,te,study.verbs_daily,urge,ప్రోత్సహించడం,same word as another concept in the topic
+word,pa,study.verbs_mind,suspect,ਸ਼ੱਕ ਕਰਨਾ,word already in the language
+word,te,study.verbs_mind,suspect,అనుమానించడం,word already in the language
+word,gu,study.verbs_mind,suspect,શંકા કરવી,word already in the language
+word,ml,study.verbs_mind,suspect,സംശയിക്കുക,word already in the language
+word,hy,study.verbs_mind,suspect,կասկածել,word already in the language
+word,kk,study.verbs_motion,jog,баяу жүгіру,word already in the language
+word,uz,study.verbs_motion,squat,choʻnqaymoq,same word as another concept in the topic
+word,kk,study.verbs_motion,squat,жүрелеп отыру,same word as another concept in the topic
+word,ne,study.verbs_motion,squat,टुक्रुक्क बस्नु,same word as another concept in the topic
+word,hy,study.verbs_motion,squat,կքանստել,same word as another concept in the topic
+word,hy,world.birds_insects,cicada,ճպուռ,word already in the language
+word,pa,world.city_directions,roundabout,ਚੌਕ,word already in the language
+word,kn,world.city_directions,roundabout,ವೃತ್ತ,word already in the language
+word,mn,world.city_directions,roundabout,тойрог зам,word already in the language
+word,kk,world.common_01,additional,қосымша,word already in the language
+word,hy,world.common_01,additional,լրացուցիչ,word already in the language
+word,pa,world.common_01,air,ਹਵਾ,word already in the language
+word,te,world.common_01,air,గాలి,word already in the language
+word,kn,world.common_01,air,ಗಾಳಿ,word already in the language
+word,kn,world.common_01,best,ಅತ್ಯುತ್ತಮ,word already in the language
+word,ml,world.common_01,best,മികച്ച,word already in the language
+word,pa,world.common_01,cause,ਕਾਰਨ,word already in the language
+word,te,world.common_01,cause,కారణం,word already in the language
+word,mr,world.common_01,cause,कारण,word already in the language
+word,kn,world.common_01,cause,ಕಾರಣ,word already in the language
+word,gu,world.common_01,cause,કારણ,word already in the language
+word,ml,world.common_01,cause,കാരണം,word already in the language
+word,uz,world.common_01,cause,sabab,word already in the language
+word,kk,world.common_01,cause,себеп,word already in the language
+word,hy,world.common_01,cause,պատճառ,word already in the language
+word,ka,world.common_01,cause,მიზეზი,word already in the language
+word,kn,world.common_01,difference,ವ್ಯತ್ಯಾಸ,word already in the language
+word,gu,world.common_01,difference,તફાવત,word already in the language
+word,ml,world.common_01,difference,വ്യത്യാസം,word already in the language
+word,uz,world.common_01,difference,farq,word already in the language
+word,mn,world.common_01,difference,ялгаа,word already in the language
+word,ml,world.common_01,favorite,പ്രിയപ്പെട്ട,word already in the language
+word,hy,world.common_01,favorite,սիրելի,word already in the language
+word,ka,world.common_01,favorite,საყვარელი,word already in the language
+word,ta,world.buildings_places,shopping centre,வணிக வளாகம்,word already in the language
+word,uz,world.buildings_places,shopping centre,savdo markazi,word already in the language
+word,kk,world.buildings_places,shopping centre,сауда орталығы,word already in the language
+word,hy,world.buildings_places,shopping centre,առևտրի կենտրոն,word already in the language
+word,ka,world.buildings_places,shopping centre,სავაჭრო ცენტრი,word already in the language
+word,mn,world.buildings_places,shopping centre,худалдааны төв,word already in the language
+word,pa,world.city_directions,side street,ਗਲੀ,word already in the language
+word,uz,world.city_directions,side street,yon koʻcha,not in Latn script
+word,ka,world.farm,cut crops,მოსავლის აღება,word already in the language
+word,mn,world.farm,cut crops,ургац хураах,word already in the language
+word,gu,world.farm_pets,fish tank,માછલીઘર,word already in the language
+word,ml,world.farm_pets,fish tank,അക്വേറിയം,word already in the language
+word,uz,world.farm_pets,fish tank,akvarium,word already in the language
+word,kk,world.farm_pets,fish tank,аквариум,word already in the language
+word,hy,world.farm_pets,fish tank,ակվարիում,word already in the language
+word,ka,world.farm_pets,fish tank,აკვარიუმი,word already in the language
+word,uz,world.farm_pets,pet shop,zoodoʻkon,not in Latn script
+word,uz,world.geography,river bank,daryo qirgʻogʻi,not in Latn script
+word,ml,world.geography,sand dune,മണൽക്കുന്ന്,word already in the language
+word,mn,world.hotel_tourism,bill payment,төлбөр төлөх,word already in the language
+word,pa,world.hotel_tourism,check in,ਚੈੱਕ-ਇਨ,word already in the language
+word,te,world.hotel_tourism,check in,చెక్-ఇన్,word already in the language
+word,kn,world.hotel_tourism,check in,ಚೆಕ್-ಇನ್,word already in the language
+word,gu,world.hotel_tourism,check in,ચેક-ઇન,word already in the language
+word,ml,world.hotel_tourism,check in,ചെക്ക്-ഇൻ,word already in the language
+word,uz,world.hotel_tourism,check in,roʻyxatdan oʻtish,not in Latn script
+word,ne,world.hotel_tourism,check in,चेक-इन,word already in the language
+word,hy,world.hotel_tourism,check in,գրանցում,word already in the language
+word,ka,world.hotel_tourism,check in,რეგისტრაცია,word already in the language
+word,mn,world.hotel_tourism,check in,бүртгүүлэх,word already in the language
+word,uz,world.hotel_tourism,tour guide,gid,word already in the language
+word,kk,world.hotel_tourism,tour guide,гид,word already in the language
+word,ka,world.hotel_tourism,tour guide,გიდი,word already in the language
+word,pa,world.jobs_sports,architect designer,ਆਰਕੀਟੈਕਟ,word already in the language
+word,te,world.jobs_sports,architect designer,ఆర్కిటెక్ట్,word already in the language
+word,mr,world.jobs_sports,architect designer,वास्तुविशारद,word already in the language
+word,kn,world.jobs_sports,architect designer,ವಾಸ್ತುಶಿಲ್ಪಿ,word already in the language
+word,gu,world.jobs_sports,architect designer,આર્કિટેક્ટ,word already in the language
+word,uz,world.jobs_sports,architect designer,meʼmor,not in Latn script
+word,kk,world.jobs_sports,architect designer,сәулетші,word already in the language
+word,ne,world.jobs_sports,architect designer,वास्तुकार,word already in the language
+word,hy,world.jobs_sports,architect designer,ճարտարապետ,word already in the language
+word,ka,world.jobs_sports,architect designer,არქიტექტორი,word already in the language
+word,mn,world.jobs_sports,architect designer,архитектор,word already in the language
+word,uz,world.jobs_sports,security guard,qoʻriqchi,not in Latn script
+word,kk,world.jobs_sports,security guard,күзетші,word already in the language
+word,te,world.jobs_sports,veterinary doctor,పశువైద్యుడు,word already in the language
+word,mr,world.jobs_sports,veterinary doctor,पशुवैद्य,word already in the language
+word,uz,world.jobs_sports,veterinary doctor,veterinar,word already in the language
+word,hy,world.jobs_sports,veterinary doctor,անասնաբույժ,word already in the language
+word,ka,world.jobs_sports,veterinary doctor,ვეტერინარი,word already in the language
+word,pa,world.jobs_sports,waiter job,ਵੇਟਰ,word already in the language
+word,uz,world.jobs_sports,waiter job,ofitsiant,word already in the language
+word,kk,world.jobs_sports,waiter job,даяшы,word already in the language
+word,ne,world.jobs_sports,waiter job,वेटर,word already in the language
+word,hy,world.jobs_sports,waiter job,մատուցող,word already in the language
+word,mn,world.jobs_sports,waiter job,зөөгч,word already in the language
+word,pa,world.materials,bamboo material,ਬਾਂਸ,word already in the language
+word,te,world.materials,bamboo material,వెదురు,word already in the language
+word,mr,world.materials,bamboo material,बांबू,word already in the language
+word,ta,world.materials,bamboo material,மூங்கில்,word already in the language
+word,kn,world.materials,bamboo material,ಬಿದಿರು,word already in the language
+word,gu,world.materials,bamboo material,વાંસ,word already in the language
+word,ml,world.materials,bamboo material,മുള,word already in the language
+word,uz,world.materials,bamboo material,bambuk,word already in the language
+word,kk,world.materials,bamboo material,бамбук,word already in the language
+word,ne,world.materials,bamboo material,बाँस,word already in the language
+word,hy,world.materials,bamboo material,բամբուկ,word already in the language
+word,ka,world.materials,bamboo material,ბამბუკი,word already in the language
+word,mn,world.materials,bamboo material,хулс,word already in the language
+word,pa,world.materials,fabric cloth,ਕੱਪੜਾ,word already in the language
+word,mr,world.materials,fabric cloth,कापड,word already in the language
+word,ta,world.materials,fabric cloth,துணி,word already in the language
+word,kn,world.materials,fabric cloth,ಬಟ್ಟೆ,word already in the language
+word,gu,world.materials,fabric cloth,કાપડ,word already in the language
+word,ml,world.materials,fabric cloth,തുണി,word already in the language
+word,uz,world.materials,fabric cloth,mato,word already in the language
+word,kk,world.materials,fabric cloth,мата,word already in the language
+word,ne,world.materials,fabric cloth,कपडा,word already in the language
+word,hy,world.materials,fabric cloth,կտոր,word already in the language
+word,ka,world.materials,fabric cloth,ქსოვილი,word already in the language
+word,mn,world.materials,fabric cloth,даавуу,word already in the language
+word,ml,world.materials,pearl material,മുത്ത്,word already in the language
+word,ne,world.materials,pearl material,मोती,word already in the language
+word,mn,world.materials,pearl material,сувд,word already in the language
+word,uz,world.materials_shop,cash counter,kassa,word already in the language
+word,kk,world.materials_shop,cash counter,касса,word already in the language
+word,hy,world.materials_shop,cash counter,դրամարկղ,word already in the language
+word,ka,world.materials_shop,cash counter,სალარო,word already in the language
+word,mn,world.materials_shop,cash counter,касс,word already in the language
+word,ka,world.materials_shop,packing,შეფუთვა,word already in the language
+word,ka,world.materials_shop,shop owner,მაღაზიის მეპატრონე,word already in the language
+word,mn,world.materials_shop,shop owner,дэлгүүрийн эзэн,word already in the language
+word,pa,world.professions,cashier job,ਕੈਸ਼ੀਅਰ,word already in the language
+word,te,world.professions,cashier job,క్యాషియర్,word already in the language
+word,mr,world.professions,cashier job,रोखपाल,word already in the language
+word,kn,world.professions,cashier job,ಕ್ಯಾಷಿಯರ್,word already in the language
+word,ml,world.professions,cashier job,കാഷ്യർ,word already in the language
+word,uz,world.professions,cashier job,kassir,word already in the language
+word,kk,world.professions,cashier job,кассир,word already in the language
+word,ne,world.professions,cashier job,क्यासियर,word already in the language
+word,hy,world.professions,cashier job,գանձապահ,word already in the language
+word,ka,world.professions,cashier job,მოლარე,word already in the language
+word,mn,world.professions,cashier job,кассчин,word already in the language
+word,pa,world.professions,principal teacher,ਪ੍ਰਿੰਸੀਪਲ,word already in the language
+word,mr,world.professions,principal teacher,मुख्याध्यापक,word already in the language
+word,gu,world.professions,principal teacher,આચાર્ય,word already in the language
+word,ml,world.professions,principal teacher,പ്രിൻസിപ്പൽ,word already in the language
+word,ne,world.professions,principal teacher,प्रधानाध्यापक,word already in the language
+word,te,world.safety,be careful,జాగ్రత్తగా ఉండండి,word already in the language
+word,ta,world.safety,be careful,கவனமாக இருங்கள்,word already in the language
+word,kn,world.safety,be careful,ಎಚ್ಚರಿಕೆಯಿಂದಿರಿ,word already in the language
+word,ml,world.safety,be careful,ശ്രദ്ധിക്കുക,word already in the language
+word,mr,world.safety,keep out,प्रवेश बंद,word already in the language
+word,ml,world.safety,keep out,പ്രവേശനമില്ല,word already in the language
+word,ne,world.safety,keep out,प्रवेश निषेध,word already in the language
+word,hy,world.safety,keep out,մուտքն արգելվում է,word already in the language
+word,ka,world.safety,keep out,შესვლა აკრძალულია,word already in the language
+word,mn,world.safety,keep out,орохыг хориглоно,word already in the language
+word,uz,world.safety,wet floor,hoʻl pol,not in Latn script
+word,mr,world.safety,zebra crossing,झेब्रा क्रॉसिंग,word already in the language
+word,gu,world.safety,zebra crossing,ઝેબ્રા ક્રોસિંગ,word already in the language
+word,ml,world.safety,zebra crossing,സീബ്രാ ക്രോസിംഗ്,word already in the language
+word,kk,world.safety,zebra crossing,жаяу жүргіншілер өткелі,word already in the language
+word,ne,world.safety,zebra crossing,जेब्रा क्रसिङ,word already in the language
+word,hy,world.safety,zebra crossing,հետիոտնային անցում,word already in the language
+word,mn,world.safety,zebra crossing,явган хүний гарц,word already in the language
+word,te,world.sea_life,fisherman net,చేపల వల,word already in the language
+word,mr,world.sea_life,fisherman net,मासेमारीचे जाळे,word already in the language
+word,ta,world.sea_life,fisherman net,மீன்பிடி வலை,word already in the language
+word,ml,world.sea_life,fisherman net,മീൻവല,word already in the language
+word,ne,world.sea_life,fisherman net,माछा मार्ने जाल,word already in the language
+word,hy,world.sea_life,fisherman net,ձկնորսական ցանց,word already in the language
+word,ta,world.sea_life,sea turtle,கடல் ஆமை,word already in the language
+word,kn,world.sea_life,sea turtle,ಸಮುದ್ರ ಆಮೆ,word already in the language
+word,gu,world.sea_life,sea turtle,દરિયાઈ કાચબો,word already in the language
+word,ml,world.sea_life,sea turtle,കടലാമ,word already in the language
+word,uz,world.sea_life,sea turtle,dengiz toshbaqasi,word already in the language
+word,kk,world.sea_life,sea turtle,теңіз тасбақасы,word already in the language
+word,ne,world.sea_life,sea turtle,समुद्री कछुवा,word already in the language
+word,hy,world.sea_life,sea turtle,ծովային կրիա,word already in the language
+word,ka,world.sea_life,sea turtle,ზღვის კუ,word already in the language
+word,mn,world.sea_life,sea turtle,далайн яст мэлхий,word already in the language
+word,ta,world.sea_life,tuna fish,சூரை மீன்,word already in the language
+word,ml,world.sea_life,tuna fish,ചൂര,word already in the language
+word,uz,world.sea_life,tuna fish,tunets,word already in the language
+word,kk,world.sea_life,tuna fish,тунец,word already in the language
+word,gu,world.shapes_sizes,cylinder shape,નળાકાર,word already in the language
+word,pa,world.shapes_sizes,extra large,ਬਹੁਤ ਵੱਡਾ,word already in the language
+word,uz,world.shapes_sizes,extra large,juda katta,word already in the language
+word,pa,world.shapes_sizes,petite,ਨਿੱਕਾ,word already in the language
+word,mr,world.shapes_sizes,petite,लहान,word already in the language
+word,ta,world.shapes_sizes,petite,சிறிய,word already in the language
+word,gu,world.shapes_sizes,petite,નાનું,word already in the language
+word,ml,world.shapes_sizes,petite,ചെറിയ,word already in the language
+word,uz,world.shapes_sizes,petite,ixcham,word already in the language
+word,ne,world.shapes_sizes,petite,सानो,word already in the language
+word,ka,world.shapes_sizes,petite,პატარა,word already in the language
+word,uz,world.shapes_sizes,rectangle shape,toʻgʻri toʻrtburchak shakli,not in Latn script

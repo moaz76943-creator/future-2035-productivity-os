@@ -11,6 +11,7 @@ import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
 import app.future2035.future_os.sound.SoundscapeChannel
+import app.future2035.future_os.sound.MusicTrack
 import app.future2035.future_os.speech.TtsBridge
 
 /**
@@ -160,12 +161,12 @@ class MainActivity : FlutterActivity() {
         if (requestCode == MUSIC_REQUEST) {
             val r = pendingMusic ?: return
             pendingMusic = null
-            val uri = if (resultCode == RESULT_OK) data?.data else null
+            val uri = if (resultCode == RESULT_OK) data?.data?.takeIf(MusicTrack::accepts) else null
             if (uri != null) {
                 try {
                     contentResolver.takePersistableUriPermission(uri, android.content.Intent.FLAG_GRANT_READ_URI_PERMISSION)
                 } catch (_: SecurityException) {}
-                app.future2035.future_os.sound.MusicTrack.choose(uri)
+                MusicTrack.choose(uri)
             }
             r.success(uri != null)
             return
@@ -173,9 +174,13 @@ class MainActivity : FlutterActivity() {
         if (requestCode != SPEECH_REQUEST) return
         val r = pendingSpeech ?: return
         pendingSpeech = null
-        val text = if (resultCode == RESULT_OK) {
-            data?.getStringArrayListExtra(android.speech.RecognizerIntent.EXTRA_RESULTS)?.firstOrNull()
-        } else null
+        val text = try {
+            if (resultCode == RESULT_OK) {
+                data?.getStringArrayListExtra(android.speech.RecognizerIntent.EXTRA_RESULTS)?.firstOrNull()
+            } else null
+        } catch (_: RuntimeException) {
+            null
+        }
         r.success(text)
     }
 
@@ -183,7 +188,7 @@ class MainActivity : FlutterActivity() {
 
     /** System picker for the person's own audio file; the file is not copied. */
     private fun pickMusic(result: MethodChannel.Result) {
-        pendingMusic?.success(false)
+        if (pendingMusic != null) { result.success(false); return }
         pendingMusic = result
         val intent = android.content.Intent(android.content.Intent.ACTION_OPEN_DOCUMENT)
             .addCategory(android.content.Intent.CATEGORY_OPENABLE)
@@ -201,19 +206,19 @@ class MainActivity : FlutterActivity() {
     /** Plays a card's audio clip from the app cache. One clip at a time. */
     private fun playAudio(path: String?, result: MethodChannel.Result) {
         stopAudio()
-        val file = path?.let { java.io.File(it) }
-        // Only files the app itself wrote to its cache directory are played.
-        if (file == null || !file.exists() || !file.canonicalPath.startsWith(cacheDir.canonicalPath)) {
-            result.success("unavailable"); return
-        }
         try {
+            val file = path?.let { java.io.File(it).canonicalFile }
+            val root = cacheDir.canonicalPath + java.io.File.separator
+            if (file == null || !file.path.startsWith(root) || !file.isFile) {
+                result.success("unavailable"); return
+            }
             val p = MediaPlayer()
+            player = p
             p.setDataSource(file.path)
             p.setOnCompletionListener { it.release(); if (player === it) player = null }
             p.setOnErrorListener { mp, _, _ -> mp.release(); if (player === mp) player = null; true }
             p.prepare()
             p.start()
-            player = p
             result.success("ok")
         } catch (e: Exception) {
             stopAudio()
@@ -227,12 +232,18 @@ class MainActivity : FlutterActivity() {
         val id = if (name != null && Regex("^alarm_[a-z]{1,20}$").matches(name)) {
             resources.getIdentifier(name, "raw", packageName)
         } else 0
-        val p = if (id != 0) MediaPlayer.create(this, id) else null
-        if (p == null) { result.success("unavailable"); return }
-        p.setOnCompletionListener { it.release(); if (player === it) player = null }
-        p.start()
-        player = p
-        result.success("ok")
+        try {
+            val p = if (id != 0) MediaPlayer.create(this, id) else null
+            if (p == null) { result.success("unavailable"); return }
+            player = p
+            p.setOnCompletionListener { it.release(); if (player === it) player = null }
+            p.setOnErrorListener { mp, _, _ -> mp.release(); if (player === mp) player = null; true }
+            p.start()
+            result.success("ok")
+        } catch (_: Exception) {
+            stopAudio()
+            result.success("unavailable")
+        }
     }
 
     private fun stopAudio() {
@@ -246,10 +257,15 @@ class MainActivity : FlutterActivity() {
      * Answers "ok", "denied" or "unavailable".
      */
     private fun recordStart(result: MethodChannel.Result) {
+        if (pendingRecord != null || recorder != null) { result.success("unavailable"); return }
         if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
-            if (pendingRecord != null) { result.success("unavailable"); return }
             pendingRecord = result
-            requestPermissions(arrayOf(Manifest.permission.RECORD_AUDIO), RECORD_REQUEST)
+            try {
+                requestPermissions(arrayOf(Manifest.permission.RECORD_AUDIO), RECORD_REQUEST)
+            } catch (_: RuntimeException) {
+                pendingRecord = null
+                result.success("unavailable")
+            }
             return
         }
         result.success(beginRecording())
@@ -267,9 +283,12 @@ class MainActivity : FlutterActivity() {
     private fun beginRecording(): String {
         recordStop(keep = false)
         stopAudio()
-        val file = java.io.File(cacheDir, "card_recording.m4a")
         return try {
+            // A previous clip may still be read and deleted by Dart.
+            val file = java.io.File.createTempFile("card_recording_", ".m4a", cacheDir)
+            recordFile = file
             val r = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) MediaRecorder(this) else @Suppress("DEPRECATION") MediaRecorder()
+            recorder = r
             r.setAudioSource(MediaRecorder.AudioSource.MIC)
             r.setOutputFormat(MediaRecorder.OutputFormat.MPEG_4)
             r.setAudioEncoder(MediaRecorder.AudioEncoder.AAC)
@@ -279,8 +298,6 @@ class MainActivity : FlutterActivity() {
             r.setOutputFile(file.path)
             r.prepare()
             r.start()
-            recorder = r
-            recordFile = file
             "ok"
         } catch (e: Exception) {
             recordStop(keep = false)
@@ -295,7 +312,7 @@ class MainActivity : FlutterActivity() {
         var ok = r != null
         if (r != null) {
             try { r.stop() } catch (_: Exception) { ok = false } // too short or already stopped at max duration
-            r.release()
+            try { r.release() } catch (_: RuntimeException) { ok = false }
         }
         val file = recordFile
         recordFile = null
@@ -311,6 +328,21 @@ class MainActivity : FlutterActivity() {
     }
 
     override fun cleanUpFlutterEngine(flutterEngine: FlutterEngine) {
+        for (name in listOf("speech_input", "audio", "integrity")) {
+            MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "future_os/$name").setMethodCallHandler(null)
+        }
+        pendingMusic?.success(false)
+        pendingMusic = null
+        pendingSpeech?.success(null)
+        pendingSpeech = null
+        pendingRecord?.success("unavailable")
+        pendingRecord = null
+        recordStop(keep = false)
+        stopAudio()
+        care?.dispose()
+        care = null
+        focusTools?.dispose()
+        focusTools = null
         shortcuts?.dispose()
         store?.dispose()
         store = null

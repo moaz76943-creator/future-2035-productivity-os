@@ -3,7 +3,12 @@ import 'dart:convert';
 /// A section the user made. [parent] is 'root' (a top-level card, like a group) or the uid of a
 /// group or of another top-level node of the user's (two levels only).
 class CustomSection {
-  const CustomSection({required this.id, required this.parent, required this.title, this.emoji = '📁'});
+  const CustomSection({
+    required this.id,
+    required this.parent,
+    required this.title,
+    this.emoji = '📁',
+  });
 
   /// 'u1', 'u2', ... (card tags are 'sec_u1').
   final String id;
@@ -67,21 +72,36 @@ class SectionEdits {
 
   /// The edits seen through [move] (today's uid for one saved by an older version, see
   /// Taxonomy.migrateUid). A title, hide or pin made on a part that was merged into a bigger
-  /// section is dropped (it would change the whole section); merges, order and the parents of
+  /// section is dropped (it would change the whole section), while one [follows] accepts — a section
+  /// that was split — carries its title, hide and pin to the first successor. Merges, order and parents of
   /// the user's own sections follow the move. The stored data is not rewritten.
-  SectionEdits migrated(String Function(String uid) move) {
-    bool same(String u) => move(u) == u;
+  SectionEdits migrated(String Function(String uid) move, {bool Function(String uid)? follows}) {
+    bool keep(String u) => move(u) == u || (follows?.call(u) ?? false);
     List<String> mapped(List<String> l) => {for (final u in l) move(u)}.toList();
+    // The successor's own title wins over one carried in from the section that was split.
+    final titles = <String, String>{
+      for (final e in this.titles.entries)
+        if (keep(e.key) && move(e.key) != e.key) move(e.key): e.value,
+      for (final e in this.titles.entries)
+        if (move(e.key) == e.key) e.key: e.value,
+    };
     return SectionEdits(
-      titles: {for (final e in titles.entries) if (same(e.key)) e.key: e.value},
-      hidden: {for (final u in hidden) if (same(u)) u},
-      pinned: [for (final u in pinned) if (same(u)) u],
+      titles: titles,
+      hidden: {
+        for (final u in hidden)
+          if (keep(u)) move(u),
+      },
+      pinned: mapped([
+        for (final u in pinned)
+          if (keep(u)) u,
+      ]),
       order: {
         for (final e in order.entries)
-          if (same(e.key)) e.key: mapped(e.value),
+          if (keep(e.key) || e.key == 'root') move(e.key): mapped(e.value),
       },
       custom: [
-        for (final c in custom) CustomSection(id: c.id, parent: move(c.parent), title: c.title, emoji: c.emoji),
+        for (final c in custom)
+          CustomSection(id: c.id, parent: move(c.parent), title: c.title, emoji: c.emoji),
       ],
       merged: {
         for (final e in merged.entries)
@@ -110,7 +130,12 @@ class SectionEdits {
     return _copy(pinned: value ? [...p, uid] : p);
   }
 
-  SectionEdits reorder(String parent, List<String> uids) => _copy(order: {...order, parent: [...uids]});
+  SectionEdits reorder(String parent, List<String> uids) => _copy(
+    order: {
+      ...order,
+      parent: [...uids],
+    },
+  );
 
   /// New section under [parent]; its id is [nextId] and the next call uses the following one.
   (SectionEdits, CustomSection) addCustom(String parent, String title, {String emoji = '📁'}) {
@@ -125,12 +150,19 @@ class SectionEdits {
 
   /// Deletes a section the user made (its cards fall back to "my words"; no card is deleted).
   SectionEdits removeCustom(String uid) => _copy(
-    custom: [for (final c in custom) if (c.uid != uid) c],
+    custom: [
+      for (final c in custom)
+        if (c.uid != uid) c,
+    ],
     titles: {...titles}..remove(uid),
     hidden: {...hidden}..remove(uid),
-    pinned: [for (final p in pinned) if (p != uid) p],
+    pinned: [
+      for (final p in pinned)
+        if (p != uid) p,
+    ],
     merged: {
-      for (final e in merged.entries) if (e.key != uid && e.value != uid) e.key: e.value,
+      for (final e in merged.entries)
+        if (e.key != uid && e.value != uid) e.key: e.value,
     },
   );
 
@@ -167,9 +199,15 @@ class SectionEdits {
       final j = jsonDecode(raw);
       if (j is! Map) return const SectionEdits();
       Map<String, String> strings(Object? v) => {
-        if (v is Map) for (final e in v.entries) if (e.value is String) '${e.key}': e.value as String,
+        if (v is Map)
+          for (final e in v.entries)
+            if (e.value is String) '${e.key}': e.value as String,
       };
-      List<String> list(Object? v) => [if (v is List) for (final e in v) if (e is String) e];
+      List<String> list(Object? v) => [
+        if (v is List)
+          for (final e in v)
+            if (e is String) e,
+      ];
       return SectionEdits(
         titles: strings(j['titles']),
         hidden: list(j['hidden']).toSet(),

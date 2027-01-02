@@ -1,0 +1,47 @@
+kind,lang,branch,en,word,reason
+word,ar,x,benefit,فائدة,blocked (Arabic rules)
+word,nb,common.ideas,fault,feil,same word as another concept in the topic
+word,hu,common.ideas,fault,hiba,same word as another concept in the topic
+word,da,common.ideas,fault,fejl,same word as another concept in the topic
+word,nb,common.ideas,feeling,følelse,same word as another concept in the topic
+word,da,common.ideas,feeling,følelse,same word as another concept in the topic
+word,sk,common.ideas,foundation,základ,same word as another concept in the topic
+word,lv,common.ideas,foundation,pamats,same word as another concept in the topic
+word,sk,common.ideas,habit,zvyk,same word as another concept in the topic
+word,hu,common.ideas,habit,szokás,same word as another concept in the topic
+word,nb,common.ideas,harm,skade,same word as another concept in the topic
+word,da,common.ideas,harm,skade,same word as another concept in the topic
+word,sk,common.ideas,influence,vplyv,same word as another concept in the topic
+word,hr,common.ideas,influence,utjecaj,same word as another concept in the topic
+word,sl,common.ideas,influence,vpliv,same word as another concept in the topic
+word,et,common.ideas,influence,mõju,same word as another concept in the topic
+word,lv,common.ideas,influence,ietekme,same word as another concept in the topic
+concept,-,common.ideas,interest,interest,screen: content rules
+word,nb,common.ideas,limit,grense,same word as another concept in the topic
+word,ca,common.ideas,limit,límit,same word as another concept in the topic
+word,da,common.ideas,limit,grænse,same word as another concept in the topic
+word,gl,common.ideas,limit,límite,same word as another concept in the topic
+word,lt,common.ideas,limit,riba,same word as another concept in the topic
+word,sk,common.ideas,opportunity,príležitosť,same word as another concept in the topic
+word,af,common.ideas,opportunity,geleentheid,same word as another concept in the topic
+word,sl,common.ideas,opportunity,priložnost,same word as another concept in the topic
+word,hu,common.ideas,option,választási lehetőség,not a single word
+word,da,common.ideas,option,mulighed,same word as another concept in the topic
+word,nb,common.ideas,possibility,mulighet,same word as another concept in the topic
+word,sk,common.ideas,possibility,možnosť,same word as another concept in the topic
+word,hu,common.ideas,possibility,lehetőség,same word as another concept in the topic
+word,da,common.ideas,possibility,mulighed,same word as another concept in the topic
+word,lt,common.ideas,possibility,galimybė,same word as another concept in the topic
+word,sl,common.ideas,possibility,možnost,same word as another concept in the topic
+word,et,common.ideas,possibility,võimalus,same word as another concept in the topic
+word,hu,common.ideas,relation,kapcsolat,same word as another concept in the topic
+word,sk,common.ideas,success,úspech,same word as another concept in the topic
+word,ca,common.ideas,trend,tendència,same word as another concept in the topic
+word,da,common.ideas,trend,tendens,same word as another concept in the topic
+word,gl,common.ideas,trend,tendencia,same word as another concept in the topic
+word,lt,common.ideas,trend,tendencija,same word as another concept in the topic
+word,lv,common.ideas,trend,tendence,same word as another concept in the topic
+word,ca,common.ideas,trouble,problema,same word as another concept in the topic
+word,gl,common.ideas,trouble,problema,same word as another concept in the topic
+word,sl,common.ideas,trouble,težava,same word as another concept in the topic
+word,et,common.ideas,identity,identiteet,spelling doubt: unknown to the dictionary and the frequency list

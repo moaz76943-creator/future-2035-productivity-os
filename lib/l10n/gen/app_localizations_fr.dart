@@ -130,7 +130,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get actionExport => 'Exporter';
 
   @override
-  String get actionPause => 'Suspendre';
+  String get actionPause => 'Mettre en pause';
 
   @override
   String get actionResume => 'Reprendre';
@@ -1616,7 +1616,7 @@ class AppLocalizationsFr extends AppLocalizations {
   }
 
   @override
-  String get assistantEndpoint => 'Point de terminaison de l’API (HTTPS)';
+  String get assistantEndpoint => 'Adresse de l’API (HTTPS)';
 
   @override
   String get assistantModel => 'Modèle';
@@ -1628,7 +1628,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get assistantApiKeyStored => 'Stockée en toute sécurité sur cet appareil';
 
   @override
-  String get assistantHttpsOnly => 'Seuls les points de terminaison HTTPS sont autorisés';
+  String get assistantHttpsOnly => 'Utilisez une adresse HTTPS sans clé ni mot de passe';
 
   @override
   String get assistantConsentTitle => 'Envoyer ce contenu à votre fournisseur d’IA ?';
@@ -1683,7 +1683,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get themeLight => 'Clair';
 
   @override
-  String get themeDark => 'Sombre';
+  String get themeDark => 'Doux';
 
   @override
   String get themeSystem => 'Système';
@@ -2807,7 +2807,7 @@ class AppLocalizationsFr extends AppLocalizations {
       'Choisissez la langue de toute l’app. Les noms s’affichent dans leur propre langue.';
 
   @override
-  String get settingsThemeHint => 'Clair, sombre ou selon le système';
+  String get settingsThemeHint => 'Choisissez un thème';
 
   @override
   String settingsDecrease(String setting) {
@@ -3218,7 +3218,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get focusPlanAutoBreaks => 'Lancer les pauses automatiquement';
 
   @override
-  String get focusPlanAutoFocus => 'Reprendre la concentration après la pause';
+  String get focusPlanAutoFocus => 'Relancer automatiquement une séance après la pause';
 
   @override
   String get focusPlanSave => 'Enregistrer le plan';
@@ -3936,11 +3936,11 @@ class AppLocalizationsFr extends AppLocalizations {
   String get errorLogClear => 'Effacer';
 
   @override
-  String get soundsWithFocus => 'Jouer pendant les sessions de concentration';
+  String get soundsWithFocus => 'Écouter pendant les séances de concentration';
 
   @override
   String get soundsWithFocusHint =>
-      'Votre mélange démarre avec la session et se met en pause aux pauses.';
+      'Les sons choisis démarrent en début de séance et s’interrompent pendant les pauses.';
 
   @override
   String get soundsSavedMixes => 'Mélanges enregistrés';
@@ -4337,7 +4337,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get faqFocusA =>
-      'Choisissez Pomodoro, un compte à rebours ou un temps libre et touchez Démarrer ; les pauses peuvent s’enchaîner. Sur l’écran de concentration, sous le plan des séances, choisissez le son de fin et les sons de la nature de chaque séance. Activez Ne pas déranger pendant la concentration dans Réglages.';
+      'Choisissez le mode Pomodoro, le compte à rebours ou le mode libre, puis appuyez sur Démarrer. Les pauses peuvent commencer automatiquement. Dans Concentration, sous le programme des séances, choisissez le signal de fin et les sons de la nature à écouter. Pour éviter les interruptions, activez le mode Ne pas déranger dans Réglages.';
 
   @override
   String get faqSoundsQ => 'Puis-je mélanger des sons de la nature ?';
@@ -4345,12 +4345,6 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get faqSoundsA =>
       'Activez jusqu’à six enregistrements réels, réglez chaque volume et enregistrez le mélange sous un nom. Ils continuent en arrière-plan et une minuterie peut les arrêter. Aucune musique n’est utilisée.';
-
-  @override
-  String get faqReadingQ => 'Comment lire mes propres textes ?';
-
-  @override
-  String get faqReadingA => 'Ouvrez l\'Atelier de lecture, ajoutez un texte ou un fichier et lisez à votre façon. Touchez une phrase pour l\'écouter et l\'enregistrer comme carte. Des sons de la nature discrets peuvent jouer pendant la lecture.';
 
   @override
   String get faqCalendarQ => 'Le calendrier affiche-t-il les dates de l’Hégire ?';
@@ -5252,7 +5246,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String engageShareAchievement(int minutes) {
-    return 'Je viens de terminer une session de concentration de $minutes minutes sans distraction sur Deep Focus 🎯\nMinuteur d’étude, cartes mémoire intelligentes et planificateur hors ligne :';
+    return 'Je viens de terminer une séance de concentration de $minutes minutes sans distraction sur Deep Focus 🎯\nMinuteur d’étude, cartes mémoire intelligentes et planificateur hors ligne :';
   }
 
   @override
@@ -5561,6 +5555,13 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'Image par défaut';
+
+  @override
+  String get faqReadingQ => 'Comment lire mes propres textes ?';
+
+  @override
+  String get faqReadingA =>
+      'Ouvrez l\'Atelier de lecture, ajoutez un texte ou un fichier et lisez à votre façon. Touchez une phrase pour l\'écouter et l\'enregistrer comme carte. Des sons de la nature discrets peuvent jouer pendant la lecture.';
 }
 
 /// The translations for French, as used in Canada (`fr_CA`).

@@ -9,21 +9,22 @@ CHECK_JSON="${CHECK_JSON:-1}"
 changed_files=$(git status --porcelain | awk '{print $NF}' || true)
 
 if [ -n "$changed_files" ]; then
-  for f in $changed_files; do
+  while IFS= read -r -d '' f; do
     case "$f" in
-      *.dart)
+      *.dart|*.kt|*.java|*.py)
         case "$f" in *.g.dart|*.freezed.dart|*/gen/*) ;;
         *)
           if [ -f "$f" ]; then
-            lines=$(wc -l < "$f" | tr -d " ")
-            if [ "$lines" -gt "$MAX_LINES" ]; then
-              echo "OVERSIZED_CHANGED: $f ($lines > $MAX_LINES)"
+            lines=$(awk 'END {print NR}' "$f")
+            if [ "$lines" -ge 400 ] || [ "$lines" -gt "$MAX_LINES" ]; then
+              echo "OVERSIZED_CHANGED: $f ($lines lines, must be under 400 and at most $MAX_LINES)"
               exit 1
             fi
           fi ;;
         esac ;;
     esac
-  done
+  done < <(git ls-files -z --modified --others --exclude-standard
+           git diff --cached --name-only -z)
 fi
 
 if [ "$BLOCK_DARK_THEME" = "1" ]; then

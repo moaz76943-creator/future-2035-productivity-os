@@ -59,9 +59,9 @@ study.numbers_time,period,период,dönem,okres,period,περίοδος,مد
 study.numbers_time,overdue,просроченный,gecikmiş,zaległy,försenad,εκπρόθεσμος,تاخیر شدہ,逾期的
 study.numbers_time,quarter,квартал,çeyrek,kwartał,kvartal,τρίμηνο,سہ ماہی,季度
 study.numbers_time,duration,продолжительность,süre,czas trwania,varaktighet,διάρκεια,دورانیہ,时长
-study.numbers_time,imminent,неминуемый,yakın,nieuchronny,förestående,επικείμενος,قریب الوقوع,即将来临的
+study.numbers_time,imminent,предстоящий,yakın,nadchodzący,förestående,επικείμενος,قریب الوقوع,即将来临的
 study.numbers_time,interval,интервал,aralık,przerwa,intervall,διάστημα,وقفہ,间隔
-study.numbers_time,punctual,пунктуальный,dakik,punktualny,punktlig,ακριβής,وقت کا پابند,守时的
+study.numbers_time,punctual,пунктуальный,dakik,punktualny,punktlig,συνεπής,وقت کا پابند,守时的
 study.numbers_time,semester,семестр,dönem,semestr,termin,εξάμηνο,سمسٹر,学期
 study.numbers_time,timeline,хронология,zaman çizelgesi,oś czasu,tidslinje,χρονοδιάγραμμα,ٹائم لائن,时间线
 study.numbers_time,timezone,часовой пояс,saat dilimi,strefa czasowa,tidszon,ζώνη ώρας,ٹائم زون,时区
@@ -70,7 +70,7 @@ study.numbers_time,timetable,расписание,zaman çizelgesi,rozkład zaj�
 study.numbers_time,millennium,тысячелетие,bin yıl,tysiąclecie,årtusende,χιλιετία,ہزار سالہ,千年
 study.numbers_time,consecutive,последовательный,ardışık,kolejny,på varandra följande,διαδοχικός,مسلسل,连续的
 study.numbers_time,provisional,временный,geçici,tymczasowy,provisorisk,προσωρινός,عارضی,临时的
-study.numbers_time,punctuality,пунктуальность,dakiklik,punktualność,punktlighet,ακρίβεια,وقت کی پابندی,守时
+study.numbers_time,punctuality,пунктуальность,dakiklik,punktualność,punktlighet,συνέπεια,وقت کی پابندی,守时
 study.numbers_time,intermittent,прерывистый,aralıklı,przerywany,intermittent,διακοπτόμενος,وقفے وقفے سے,间歇的
 study.numbers_time,preliminary,предварительный,ön,wstępny,preliminär,προκαταρκτικός,ابتدائی,初步的
 study.numbers_time,forecast,прогноз,tahmin,prognoza,prognos,πρόβλεψη,پیش گوئی,预测

@@ -1027,7 +1027,7 @@
       "main": "home",
       "sub": "garden_clean",
       "ar": "سلة غسيل",
-      "target": "লaundry ঝুড়ি"
+      "target": "কাপড়ের ঝুড়ি"
     },
     {
       "id": "bn_0173",
@@ -3205,7 +3205,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يقرأ",
-      "target": "पढ़ना"
+      "target": "পড়া"
     },
     {
       "id": "bn_0449",
@@ -3214,7 +3214,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يكتب",
-      "target": "लिखना"
+      "target": "লেখা"
     },
     {
       "id": "bn_0450",
@@ -3223,7 +3223,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يتعلم",
-      "target": "सीखना"
+      "target": "শেখা"
     },
     {
       "id": "bn_0451",
@@ -3232,7 +3232,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يدرس",
-      "target": "अध्ययन करना"
+      "target": "পড়াশোনা করা"
     },
     {
       "id": "bn_0452",
@@ -3241,7 +3241,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يسمع",
-      "target": "सुनना"
+      "target": "শোনা"
     },
     {
       "id": "bn_0453",
@@ -3250,7 +3250,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يتحدث",
-      "target": "बोलना"
+      "target": "কথা বলা"
     },
     {
       "id": "bn_0454",
@@ -3259,7 +3259,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يرى",
-      "target": "देखना"
+      "target": "দেখা"
     },
     {
       "id": "bn_0455",
@@ -3268,7 +3268,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يذهب",
-      "target": "जाना"
+      "target": "যাওয়া"
     },
     {
       "id": "bn_0456",
@@ -3277,7 +3277,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يأتي",
-      "target": "आना"
+      "target": "আসা"
     },
     {
       "id": "bn_0457",
@@ -3286,7 +3286,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يأكل",
-      "target": "खाना"
+      "target": "খাওয়া"
     },
     {
       "id": "bn_0458",
@@ -3295,7 +3295,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يشرب",
-      "target": "पीना"
+      "target": "পান করা"
     },
     {
       "id": "bn_0459",
@@ -3304,7 +3304,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "ينام",
-      "target": "सोना"
+      "target": "ঘুমানো"
     },
     {
       "id": "bn_0460",
@@ -3313,7 +3313,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يعمل",
-      "target": "काम करना"
+      "target": "কাজ করা"
     },
     {
       "id": "bn_0461",
@@ -3322,7 +3322,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يلعب",
-      "target": "खेलना"
+      "target": "খেলা"
     },
     {
       "id": "bn_0462",
@@ -3331,7 +3331,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يساعد",
-      "target": "सहायता करना"
+      "target": "সাহায্য করা"
     },
     {
       "id": "bn_0463",
@@ -3340,7 +3340,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يعرف",
-      "target": "जानना"
+      "target": "জানা"
     },
     {
       "id": "bn_0464",
@@ -3349,7 +3349,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يفكر",
-      "target": "सोचना"
+      "target": "ভাবা"
     },
     {
       "id": "bn_0465",
@@ -3358,7 +3358,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يفتح",
-      "target": "खोलना"
+      "target": "খোলা"
     },
     {
       "id": "bn_0466",
@@ -3367,7 +3367,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يغلق",
-      "target": "बंद करना"
+      "target": "বন্ধ করা"
     },
     {
       "id": "bn_0467",
@@ -3376,7 +3376,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يفهم",
-      "target": "समझना"
+      "target": "বোঝা"
     },
     {
       "id": "bn_0468",
@@ -3385,7 +3385,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يتذكر",
-      "target": "याद रखना"
+      "target": "মনে রাখা"
     },
     {
       "id": "bn_0469",
@@ -3394,7 +3394,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "ينسى",
-      "target": "भूलना"
+      "target": "ভুলে যাওয়া"
     },
     {
       "id": "bn_0470",
@@ -3403,7 +3403,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يشرح",
-      "target": "व्याख्या करना"
+      "target": "ব্যাখ্যা করা"
     },
     {
       "id": "bn_0471",
@@ -3412,7 +3412,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يسأل",
-      "target": "पूछना"
+      "target": "জিজ্ঞাসা করা"
     },
     {
       "id": "bn_0472",
@@ -3421,7 +3421,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يجيب",
-      "target": "उत्तर देना"
+      "target": "উত্তর দেওয়া"
     },
     {
       "id": "bn_0473",
@@ -3430,7 +3430,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يحاول",
-      "target": "कोशिश करना"
+      "target": "চেষ্টা করা"
     },
     {
       "id": "bn_0474",
@@ -3439,7 +3439,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يبدأ",
-      "target": "शुरू करना"
+      "target": "শুরু করা"
     },
     {
       "id": "bn_0475",
@@ -3448,7 +3448,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "ينهي",
-      "target": "समाप्त करना"
+      "target": "শেষ করা"
     },
     {
       "id": "bn_0476",
@@ -3457,7 +3457,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يبني",
-      "target": "निर्माण करना"
+      "target": "নির্মাণ করা"
     },
     {
       "id": "bn_0477",
@@ -3466,7 +3466,7 @@
       "main": "study",
       "sub": "core_verbs",
       "ar": "يختار",
-      "target": "चुनना"
+      "target": "বেছে নেওয়া"
     },
     {
       "id": "bn_0478",
@@ -3754,7 +3754,7 @@
       "main": "study",
       "sub": "grammar_links",
       "ar": "ومع ذلك",
-      "target": "যಾಗেও"
+      "target": "তবে"
     },
     {
       "id": "bn_0511",
@@ -3961,7 +3961,7 @@
       "main": "study",
       "sub": "numbers_time",
       "ar": "منتصف الليل",
-      "target": "मध्य-रात"
+      "target": "মধ্যরাত"
     },
     {
       "id": "bn_0439",
@@ -3970,7 +3970,7 @@
       "main": "study",
       "sub": "numbers_time",
       "ar": "تقويم",
-      "target": "पंजिका"
+      "target": "পঞ্জিকা"
     },
     {
       "id": "bn_0440",
@@ -3979,7 +3979,7 @@
       "main": "study",
       "sub": "numbers_time",
       "ar": "جدول مواعيد",
-      "target": "सूची"
+      "target": "সময়সূচি"
     },
     {
       "id": "bn_0441",
@@ -3988,7 +3988,7 @@
       "main": "study",
       "sub": "numbers_time",
       "ar": "فصل الربيع",
-      "target": "बसंत"
+      "target": "বসন্ত"
     },
     {
       "id": "bn_0442",
@@ -3997,7 +3997,7 @@
       "main": "study",
       "sub": "numbers_time",
       "ar": "فصل الصيف",
-      "target": "ग्रीष्म"
+      "target": "গ্রীষ্ম"
     },
     {
       "id": "bn_0443",
@@ -4006,7 +4006,7 @@
       "main": "study",
       "sub": "numbers_time",
       "ar": "فصل الخريف",
-      "target": "शरद"
+      "target": "শরৎ"
     },
     {
       "id": "bn_0444",
@@ -4015,7 +4015,7 @@
       "main": "study",
       "sub": "numbers_time",
       "ar": "فصل الشتاء",
-      "target": "शीत"
+      "target": "শীত"
     },
     {
       "id": "bn_0445",
@@ -4024,7 +4024,7 @@
       "main": "study",
       "sub": "numbers_time",
       "ar": "عقد زمني",
-      "target": "दशक"
+      "target": "দশক"
     },
     {
       "id": "bn_0446",
@@ -4033,7 +4033,7 @@
       "main": "study",
       "sub": "numbers_time",
       "ar": "قرن زمني",
-      "target": "शताब्दी"
+      "target": "শতাব্দী"
     },
     {
       "id": "bn_0447",
@@ -4042,7 +4042,7 @@
       "main": "study",
       "sub": "numbers_time",
       "ar": "موعد نهائي",
-      "target": "अन्तिम समय"
+      "target": "সময়সীমা"
     },
     {
       "id": "bn_0388",

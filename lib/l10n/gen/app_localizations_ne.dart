@@ -1657,7 +1657,7 @@ class AppLocalizationsNe extends AppLocalizations {
   String get themeLight => 'उज्यालो';
 
   @override
-  String get themeDark => 'अँध्यारो';
+  String get themeDark => 'कोमल';
 
   @override
   String get themeSystem => 'प्रणाली';
@@ -2772,7 +2772,7 @@ class AppLocalizationsNe extends AppLocalizations {
   String get settingsLanguageHint => 'पूरै एपको भाषा छान्नुहोस्। नामहरू तिनकै भाषामा देखाइन्छन्।';
 
   @override
-  String get settingsThemeHint => 'उज्यालो, अँध्यारो वा प्रणाली अनुसार';
+  String get settingsThemeHint => 'थिम छान्नुहोस्';
 
   @override
   String settingsDecrease(String setting) {
@@ -4300,12 +4300,6 @@ class AppLocalizationsNe extends AppLocalizations {
       'छवटासम्म वास्तविक रेकर्डिङ खोल्नुहोस्, हरेकको भोल्युम मिलाउनुहोस् र मिश्रणलाई नामसहित सुरक्षित गर्नुहोस्। तिनीहरू पृष्ठभूमिमा बजिरहन्छन्, र निद्रा टाइमरले रोक्न सक्छ। कुनै सङ्गीत प्रयोग गरिँदैन।';
 
   @override
-  String get faqReadingQ => 'म आफ्नै पाठहरू कसरी पढ्ने?';
-
-  @override
-  String get faqReadingA => 'रिडिङ स्टुडियो खोल्नुहोस्, पाठ वा फाइल थप्नुहोस् र आफ्नै तरिकाले पढ्नुहोस्। वाक्यमा ट्याप गरेर सुन्नुहोस् र फ्ल्यासकार्डका रूपमा सुरक्षित गर्नुहोस्। पढ्दा शान्त प्रकृतिका आवाज बजाउन सकिन्छ।';
-
-  @override
   String get faqCalendarQ => 'के पात्रोले हिजरी मिति देखाउन सक्छ?';
 
   @override
@@ -5505,4 +5499,11 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String get focusBgDefault => 'पूर्वनिर्धारित तस्बिर';
+
+  @override
+  String get faqReadingQ => 'म आफ्नै पाठहरू कसरी पढ्ने?';
+
+  @override
+  String get faqReadingA =>
+      'रिडिङ स्टुडियो खोल्नुहोस्, पाठ वा फाइल थप्नुहोस् र आफ्नै तरिकाले पढ्नुहोस्। वाक्यमा ट्याप गरेर सुन्नुहोस् र फ्ल्यासकार्डका रूपमा सुरक्षित गर्नुहोस्। पढ्दा शान्त प्रकृतिका आवाज बजाउन सकिन्छ।';
 }

@@ -41,7 +41,7 @@ def import_concepts(agent):
         if cid in have or any(c['en'].lower() == en.lower() or (ar and c.get('ar') == ar) for c in have.values()):
             continue
         item = {'en': en, 'note': (r.get('note') or '').strip()[:60], 'emoji': '', 'ar': ar}
-        if rules.concept_problem(cid, item) or (ar and rules.BANNED_AR.search(ar)):
+        if rules.concept_problem(cid, item, phrase=r['branch'].startswith('phrases.')) or (ar and rules.BANNED_AR.search(ar)):
             continue
         have[cid] = item
         added += 1
@@ -74,7 +74,9 @@ def run(agent, lang):
         if key in judged or not isinstance(word, str):
             continue
         word = quality.normalize(word, code, script)
-        if (not word or rules.term_problem(word, script) or quality.word_problems(word, code, script)[0]
+        phrase = key.startswith('phrases.')
+        if (not word or rules.term_problem(word, script, phrase=phrase)
+                or quality.word_problems(word, code, script, phrase=phrase)[0]
                 or quality.same_word_in_branch(items, key, word)):
             continue
         items[key] = added[key] = word
