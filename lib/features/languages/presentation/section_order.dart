@@ -21,7 +21,7 @@ const leadSections = [
 ///
 /// The old line was `wordPacksHint`, "word lists by topic", which is true
 /// of the word-packs sheet that still uses it and false of `/learn`, where
-/// twenty-two sections live. Nobody taps a word list looking for a story.
+/// eighteen sections live. Nobody taps a word list looking for a story.
 /// This composes the section names the destination itself shows, so it
 /// needs no new key in 81 files, it can never disagree with the tiles the
 /// learner lands on, and a regional language that inherits a section name
